@@ -24,3 +24,11 @@ Panorama carousel over a 2-row geometric poster grid. Bauhaus shapes, rainbow gr
 - **Pixel Life** — tetris-like pixel blocks
 - **BAUHAUS EYE** — overlapping black/white circles, small eye, capsules
 - **THE ROOSTER** — geometric rooster around huge eye
+
+## Images
+
+![01](../images/2026-12-08-posterlad-geometric-collection/01.svg) — Gelato pastel semicircles, Ještěd Tower orange lines, rainbow oval
+
+![02](../images/2026-12-08-posterlad-geometric-collection/02.svg) — Gradience bars, Juggle blobs, Cosmic Flower arches, Bauhaus eye
+
+![03](../images/2026-12-08-posterlad-geometric-collection/03.svg) — BAUHAUS EYE circles/capsules, THE ROOSTER geometric
