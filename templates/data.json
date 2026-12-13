@@ -570,6 +570,62 @@
           "category": "복합"
         }
       ]
+    },
+    {
+      "id": "2026-12-10-brand-style-guide-gg",
+      "title": "Brand Style Guide template — gg.designhub",
+      "source_url": "https://www.instagram.com/p/DgxZlS_E5kc/",
+      "author": "@gg.designhub",
+      "posted": "2026-12-10",
+      "items": [
+        {
+          "name": "01 Logo: primary/secondary/icon, clear space = 1 letter height, min 24px/15mm, misuse rules"
+        },
+        {
+          "name": "02 Color: Forest #0F3D2E, Tiger Orange #FF7A00, Bone #F5F1E8, Teak #8B5E3C, Slate #4B5563, 60-30-10"
+        },
+        {
+          "name": "03 Typography: Montserrat Bold/Semibold + Inter, H1 48 / H2 32 / body 16 / caption 12"
+        },
+        {
+          "name": "04 Imagery & pattern: natural light, real texture, line icons"
+        },
+        {
+          "name": "05 Applications: packaging, truck, helmet, apparel, stationery"
+        }
+      ],
+      "notes": "6-section identity guide structure (5 shown). Template DM-gated, not commented."
+    },
+    {
+      "id": "2026-12-10-2027-design-styles-nidzzify",
+      "title": "2027 design styles — nidzzify",
+      "source_url": "https://www.instagram.com/p/DgxIU4yI1Lr/",
+      "author": "@nidzzify",
+      "posted": "2026-12-10",
+      "items": [
+        {
+          "name": "Neoclassical"
+        },
+        {
+          "name": "Imperfect"
+        },
+        {
+          "name": "Futuristic"
+        },
+        {
+          "name": "Clay Style"
+        },
+        {
+          "name": "Heatmap"
+        },
+        {
+          "name": "Handwritten"
+        },
+        {
+          "name": "Graffiti"
+        }
+      ],
+      "notes": "Filed under templates per user label; content is style menu. Caption promises 30+ via DM, only 7 shown."
     }
   ]
 }

@@ -29,6 +29,31 @@
           "what": "Fairytale everyday magic"
         }
       ]
+    },
+    {
+      "id": "2026-12-09-2027-trends-basedgrid",
+      "title": "5 design trends for 2027 — basedgrid",
+      "source_url": "https://www.instagram.com/p/Dgs0DQXGytB/",
+      "author": "@basedgrid",
+      "posted": "2026-12-09",
+      "items": [
+        {
+          "name": "Heat map — music/sports/nightlife"
+        },
+        {
+          "name": "Blurry gradient — covers/apps/beauty"
+        },
+        {
+          "name": "Textured glass — fashion/skincare/interiors"
+        },
+        {
+          "name": "Ink marks — zines/streetwear/gig posters"
+        },
+        {
+          "name": "Motion smear — album art/film/fashion"
+        }
+      ],
+      "notes": "Each trend: effect + best-for. Hide part of photo to hold attention; blur leaves text room."
     }
   ]
 }

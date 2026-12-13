@@ -31,3 +31,4 @@
 - [2026-12-02 · Viral Website Prompts Part 14](collections/2026-12-02-viral-website-prompts-part14.md) (@thedzianis, 5 items)
 - [2026-12-04 · Textura Award Picks Part 6](collections/2026-12-04-textura-award-picks-part6.md) (@textura.eu, 4 items)
 - [2026-12-12 · Textura Logos & Identity Part 10](collections/2026-12-12-textura-logos-identity-part10.md) (@textura.us, 4 items)
+- [2026-12-13-portfolio-websites-shiv](collections/2026-12-13-portfolio-websites-shiv.md) — 10 portfolio websites — designbyshiv (6)

@@ -23,3 +23,5 @@ AI 디자인 스킬과 도구
 1. `collections/YYYY-MM-DD-<slug>.md` 생성
 2. `data.json`에 같은 내용 추가
 3. 이 README 목록에 링크 추가
+- [2026-11-29-design-skills-claude-noah](collections/2026-11-29-design-skills-claude-noah.md) — Design Skills for Claude — Noah Elhadedy (8)
+- [2026-11-05-claude-skills-uiux-nisha](collections/2026-11-05-claude-skills-uiux-nisha.md) — 5 Claude Skills for UI/UX — nishakumari.design (5)

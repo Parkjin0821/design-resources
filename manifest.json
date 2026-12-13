@@ -9,17 +9,21 @@
     "manifest.json"
   ],
   "categories": {
+    "colors": {
+      "collections": 4,
+      "items": 25
+    },
     "design-skills": {
-      "collections": 5,
-      "items": 43
+      "collections": 8,
+      "items": 59
     },
     "fonts": {
-      "collections": 25,
-      "items": 166
+      "collections": 30,
+      "items": 192
     },
     "grids": {
-      "collections": 3,
-      "items": 16
+      "collections": 5,
+      "items": 27
     },
     "icons": {
       "collections": 1,
@@ -30,30 +34,31 @@
       "items": 16
     },
     "posters": {
-      "collections": 18,
-      "items": 182
+      "collections": 19,
+      "items": 207
     },
     "templates": {
-      "collections": 2,
-      "items": 110
+      "collections": 4,
+      "items": 122
     },
     "textures": {
       "collections": 4,
       "items": 15
     },
     "trends": {
-      "collections": 1,
-      "items": 5
+      "collections": 2,
+      "items": 10
     },
     "ui-design": {
       "collections": 3,
       "items": 19
     },
     "websites": {
-      "collections": 13,
-      "items": 65
+      "collections": 14,
+      "items": 71
     }
   },
-  "total_collections": 79,
-  "total_items": 642
+  "total_collections": 98,
+  "total_items": 768,
+  "usable_fonts": 60
 }

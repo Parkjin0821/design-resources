@@ -170,3 +170,24 @@
 | BLESSED | paid |  | Great Vibes | alternative | 2026-11-25-font-pairings-part3 |
 | NAUTICA | paid |  | Monsieur La Doulaise | alternative | 2026-11-25-font-pairings-part3 |
 | RADIO GROTESK | paid |  | Space Grotesk | alternative | 2026-11-25-font-pairings-part3 |
+| FORTUNE DAILY | paid |  | Fraunces | alternative | 2026-11-27-premium-fonts-oshea |
+| WORKING | paid |  | Archivo | alternative | 2026-11-27-premium-fonts-oshea |
+| DJINGO | paid |  | Anton | alternative | 2026-11-27-premium-fonts-oshea |
+| DUCK PRO | paid |  | Playfair Display | alternative | 2026-11-27-premium-fonts-oshea |
+| CUKO | unknown |  | Baloo 2 | alternative | 2026-11-29-super-fonts-yash |
+| SHAKE | unknown |  | Anton | alternative | 2026-11-29-super-fonts-yash |
+| RUNVA | unknown |  | Archivo Black | alternative | 2026-11-29-super-fonts-yash |
+| DROPSKY | unknown |  | Oswald | alternative | 2026-11-29-super-fonts-yash |
+| GALIOS | unknown |  | Fredoka | alternative | 2026-11-29-super-fonts-yash |
+| STARVO | unknown |  | Archivo | alternative | 2026-11-29-super-fonts-yash |
+| DRUK TEXT WIDE | paid |  | Archivo Black | alternative | 2026-12-03-cinematic-fonts-oshea |
+| BLUE COSMIC | unknown |  | Cormorant Garamond | alternative | 2026-12-03-cinematic-fonts-oshea |
+| THUNDER FAMILY | unknown |  | Oswald | alternative | 2026-12-03-cinematic-fonts-oshea |
+| FRANDY SCRIPT | unknown |  | Great Vibes | alternative | 2026-12-03-cinematic-fonts-oshea |
+| Teko | free_ofl |  | Teko | original | 2026-12-01-futuristic-fonts-orbix |
+| Exo 2 | free_ofl |  | Exo 2 | original | 2026-12-01-futuristic-fonts-orbix |
+| Gebuk | unknown |  | Quicksand | alternative | 2026-12-01-logo-type-fonts-deb |
+| King Sky | unknown |  | Anton | alternative | 2026-12-01-logo-type-fonts-deb |
+| ROBA | unknown |  | Orbitron | alternative | 2026-12-01-logo-type-fonts-deb |
+| Sogen | unknown |  | Comfortaa | alternative | 2026-12-01-logo-type-fonts-deb |
+| kagsto | unknown |  | Baloo 2 | alternative | 2026-12-01-logo-type-fonts-deb |

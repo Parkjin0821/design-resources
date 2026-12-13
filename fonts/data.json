@@ -2088,6 +2088,342 @@
           "style": "clean grotesque sans caps"
         }
       ]
+    },
+    {
+      "id": "2026-11-27-premium-fonts-oshea",
+      "title": "Premium Fonts — OSHEA",
+      "source_url": "https://www.instagram.com/p/DgQ6XYtm32G/",
+      "author": "@osheacreations",
+      "posted": "2026-11-27",
+      "items": [
+        {
+          "name": "FORTUNE DAILY",
+          "license_status": "paid",
+          "price_usd": null,
+          "license": "unverified",
+          "source_url": "",
+          "free_alternative": "Fraunces",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "high-contrast decorative serif, swashes"
+        },
+        {
+          "name": "WORKING",
+          "license_status": "paid",
+          "price_usd": null,
+          "license": "unverified",
+          "source_url": "",
+          "free_alternative": "Archivo",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "bold tight grotesque"
+        },
+        {
+          "name": "DJINGO",
+          "license_status": "paid",
+          "price_usd": null,
+          "license": "unverified",
+          "source_url": "",
+          "free_alternative": "Anton",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "ultra-bold condensed"
+        },
+        {
+          "name": "DUCK PRO",
+          "license_status": "paid",
+          "price_usd": null,
+          "license": "unverified",
+          "source_url": "",
+          "free_alternative": "Playfair Display",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "retro high-contrast serif"
+        },
+        {
+          "name": "NOS",
+          "license_status": "paid",
+          "price_usd": null,
+          "license": "unverified",
+          "source_url": "",
+          "free_alternative": "Space Grotesk",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "wide geometric, cut diagonals"
+        }
+      ],
+      "notes": "Premium = paid, originals excluded from USABLE; alternatives only."
+    },
+    {
+      "id": "2026-11-29-super-fonts-yash",
+      "title": "Super Fonts — designeryash_",
+      "source_url": "https://www.instagram.com/p/DgU3Q8Tjhk7/",
+      "author": "@designeryash_",
+      "posted": "2026-11-29",
+      "items": [
+        {
+          "name": "CUKO",
+          "license_status": "unknown",
+          "price_usd": null,
+          "license": "unverified",
+          "source_url": "",
+          "free_alternative": "Baloo 2",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "chunky rounded display"
+        },
+        {
+          "name": "SHAKE",
+          "license_status": "unknown",
+          "price_usd": null,
+          "license": "unverified",
+          "source_url": "",
+          "free_alternative": "Anton",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "tall ultra-bold condensed"
+        },
+        {
+          "name": "RUNVA",
+          "license_status": "unknown",
+          "price_usd": null,
+          "license": "unverified",
+          "source_url": "",
+          "free_alternative": "Archivo Black",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "angular block sans"
+        },
+        {
+          "name": "DROPSKY",
+          "license_status": "unknown",
+          "price_usd": null,
+          "license": "unverified",
+          "source_url": "",
+          "free_alternative": "Oswald",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "tall condensed, cut diagonals"
+        },
+        {
+          "name": "GALIOS",
+          "license_status": "unknown",
+          "price_usd": null,
+          "license": "unverified",
+          "source_url": "",
+          "free_alternative": "Fredoka",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "rounded ultra-bold"
+        },
+        {
+          "name": "STARVO",
+          "license_status": "unknown",
+          "price_usd": null,
+          "license": "unverified",
+          "source_url": "",
+          "free_alternative": "Archivo",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "narrow bold block"
+        }
+      ],
+      "notes": "License unverified (DM download, not commented); originals excluded, alternatives only."
+    },
+    {
+      "id": "2026-12-03-cinematic-fonts-oshea",
+      "title": "Cinematic Fonts — OSHEA",
+      "source_url": "https://www.instagram.com/p/DgfqKGYG2YQ/",
+      "author": "@osheacreations",
+      "posted": "2026-12-03",
+      "items": [
+        {
+          "name": "THE PICNIC CLUB",
+          "license_status": "paid",
+          "price_usd": null,
+          "license": "unverified",
+          "source_url": "",
+          "free_alternative": "Bodoni Moda",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "elegant high-contrast serif"
+        },
+        {
+          "name": "DRUK TEXT WIDE",
+          "license_status": "paid",
+          "price_usd": null,
+          "license": "unverified",
+          "source_url": "",
+          "free_alternative": "Archivo Black",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "wide ultra-bold caps"
+        },
+        {
+          "name": "BLUE COSMIC",
+          "license_status": "unknown",
+          "price_usd": null,
+          "license": "unverified",
+          "source_url": "",
+          "free_alternative": "Cormorant Garamond",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "italic-mix high-contrast serif"
+        },
+        {
+          "name": "THUNDER FAMILY",
+          "license_status": "unknown",
+          "price_usd": null,
+          "license": "unverified",
+          "source_url": "",
+          "free_alternative": "Oswald",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "tall condensed bold"
+        },
+        {
+          "name": "FRANDY SCRIPT",
+          "license_status": "unknown",
+          "price_usd": null,
+          "license": "unverified",
+          "source_url": "",
+          "free_alternative": "Great Vibes",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "brush script"
+        }
+      ],
+      "notes": "Cream type over sunset photos, light green/red cover system."
+    },
+    {
+      "id": "2026-12-01-futuristic-fonts-orbix",
+      "title": "Futuristic Fonts — Orbix Studio",
+      "source_url": "https://www.instagram.com/p/DgX5_UYFHzl/",
+      "author": "@orbix_marketing",
+      "posted": "2026-12-01",
+      "items": [
+        {
+          "name": "Audiowide",
+          "license_status": "free_ofl",
+          "price_usd": null,
+          "license": "SIL OFL (Google Fonts)",
+          "source_url": "https://fonts.google.com/",
+          "free_alternative": "Audiowide",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "original",
+          "style": "wide techno display"
+        },
+        {
+          "name": "Orbitron",
+          "license_status": "free_ofl",
+          "price_usd": null,
+          "license": "SIL OFL (Google Fonts)",
+          "source_url": "https://fonts.google.com/",
+          "free_alternative": "Orbitron",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "original",
+          "style": "angular SF geometric"
+        },
+        {
+          "name": "Unbounded",
+          "license_status": "free_ofl",
+          "price_usd": null,
+          "license": "SIL OFL (Google Fonts)",
+          "source_url": "https://fonts.google.com/",
+          "free_alternative": "Unbounded",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "original",
+          "style": "wide bold rounded"
+        },
+        {
+          "name": "Teko",
+          "license_status": "free_ofl",
+          "price_usd": null,
+          "license": "SIL OFL (Google Fonts)",
+          "source_url": "https://fonts.google.com/",
+          "free_alternative": "Teko",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "original",
+          "style": "tall condensed headline"
+        },
+        {
+          "name": "Exo 2",
+          "license_status": "free_ofl",
+          "price_usd": null,
+          "license": "SIL OFL (Google Fonts)",
+          "source_url": "https://fonts.google.com/",
+          "free_alternative": "Exo 2",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "original",
+          "style": "geometric tech sans"
+        }
+      ],
+      "notes": "All five are Google Fonts OFL — originals usable directly."
+    },
+    {
+      "id": "2026-12-01-logo-type-fonts-deb",
+      "title": "Logo Type Fonts — design.deb",
+      "source_url": "https://www.instagram.com/p/DgbokuBk4mO/",
+      "author": "@design.deb",
+      "posted": "2026-12-01",
+      "items": [
+        {
+          "name": "Gebuk",
+          "license_status": "unknown",
+          "price_usd": null,
+          "license": "unverified",
+          "source_url": "",
+          "free_alternative": "Quicksand",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "rounded monoline"
+        },
+        {
+          "name": "King Sky",
+          "license_status": "unknown",
+          "price_usd": null,
+          "license": "unverified",
+          "source_url": "",
+          "free_alternative": "Anton",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "narrow block display"
+        },
+        {
+          "name": "ROBA",
+          "license_status": "unknown",
+          "price_usd": null,
+          "license": "unverified",
+          "source_url": "",
+          "free_alternative": "Orbitron",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "futuristic geometric"
+        },
+        {
+          "name": "Sogen",
+          "license_status": "unknown",
+          "price_usd": null,
+          "license": "unverified",
+          "source_url": "",
+          "free_alternative": "Comfortaa",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "monoline geometric"
+        },
+        {
+          "name": "kagsto",
+          "license_status": "unknown",
+          "price_usd": null,
+          "license": "unverified",
+          "source_url": "",
+          "free_alternative": "Baloo 2",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "bold rounded futuristic"
+        }
+      ],
+      "notes": "License unverified (DM download, not commented); alternatives only."
     }
   ]
 }

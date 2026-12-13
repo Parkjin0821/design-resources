@@ -1,0 +1,140 @@
+{
+  "category": "colors",
+  "collections": [
+    {
+      "id": "2026-12-08-color-combos-raktim",
+      "title": "Color Combos — brand personality palettes",
+      "source_url": "https://www.instagram.com/p/DgsAOoEk7Ne/",
+      "author": "@raktimcreates",
+      "posted": "2026-12-08",
+      "items": [
+        {
+          "name": "ROSY BLUSH / PEACH CREAM / DENIM SKY"
+        },
+        {
+          "name": "OLIVE GROVE / STONE LINEN / FOREST INK"
+        },
+        {
+          "name": "MERLOT VELVET / LATTE FOAM / SAGE MIST"
+        },
+        {
+          "name": "CHARCOAL SILK / WARM SAND / SOFT PEARL"
+        },
+        {
+          "name": "MIDNIGHT INDIGO / ICE WHISPER / VIOLET VOLTAGE"
+        }
+      ],
+      "notes": "WARNING: no HEX in post; codes are DM-gated (comment COLOR, not done). Names/moods only — sample color from images before production."
+    },
+    {
+      "id": "2026-12-07-aqua-splash-pairs",
+      "title": "Color Pairs — Aqua Splash edition",
+      "source_url": "https://www.instagram.com/p/Dgppa3swK3_/",
+      "author": "@thedesignchutney",
+      "posted": "2026-12-07",
+      "items": [
+        {
+          "name": "TIDAL MERLOT",
+          "hex": "#85CED1 / #712F39"
+        },
+        {
+          "name": "LAGOON BLOOM",
+          "hex": "#85CED1 / #7B3B75"
+        },
+        {
+          "name": "CITRUS SPLASH",
+          "hex": "#85CED1 / #F36216"
+        },
+        {
+          "name": "AFTER HOURS",
+          "hex": "#85CED1 / #394671"
+        },
+        {
+          "name": "CHERRY CURRENT",
+          "hex": "#85CED1 / #BF112B"
+        },
+        {
+          "name": "MIDNIGHT DIP",
+          "hex": "#85CED1 / #351E28"
+        },
+        {
+          "name": "COASTAL CARAMEL",
+          "hex": "#85CED1 / #9F602F"
+        }
+      ],
+      "notes": "AQUA SPLASH #85CED1 (Pantone 14-4812 TCX) paired 7 ways. HEX/RGB/CMYK verified consistent."
+    },
+    {
+      "id": "2026-11-25-8-palettes-vamshi",
+      "title": "8 Color Palettes, 48 HEX — vamshi.work",
+      "source_url": "https://www.instagram.com/p/DgKtHZenw0Z/",
+      "author": "@vamshi.work",
+      "posted": "2026-11-25",
+      "items": [
+        {
+          "name": "Ruby Red",
+          "hex": "900 #4A0010, 700 #800021, 500 #B3123B, 300 #E0436A, 100 #F59AB0, 50 #FFE4EA"
+        },
+        {
+          "name": "Ocean Teal",
+          "hex": "900 #03314B, 700 #05668D, 500 #028090, 300 #00A896, 100 #02C39A, 50 #D8F8EF"
+        },
+        {
+          "name": "Forest Green",
+          "hex": "900 #1B2E1F, 700 #2D4A32, 500 #4F7942, 300 #7FA66A, 100 #B9D4A3, 50 #EEF5E6"
+        },
+        {
+          "name": "Royal Plum",
+          "hex": "900 #2A0E33, 700 #4B1D5C, 500 #6E2C82, 300 #9B5BB0, 100 #CFA6DC, 50 #F4E9F7"
+        },
+        {
+          "name": "Sunset Orange",
+          "hex": "900 #3D1308, 700 #9A2E10, 500 #E2541F, 300 #F78B3D, 100 #FFC27A, 50 #FFF1DC"
+        },
+        {
+          "name": "Monochrome",
+          "hex": "900 #111114, 700 #2E2E33, 500 #5A5A63, 300 #9A9AA3, 100 #D4D4D9, 50 #F6F6F4"
+        },
+        {
+          "name": "Slate Blue",
+          "hex": "900 #0F172A, 700 #1E3A5F, 500 #2F5D8A, 300 #5B8DBE, 100 #A7C4E0, 50 #EAF2FA"
+        },
+        {
+          "name": "Soft Lavender",
+          "hex": "900 #2E2A5C, 700 #4B4A9C, 500 #7A7FD6, 300 #A9B0F0, 100 #D3D8FA, 50 #F2F4FF"
+        }
+      ],
+      "notes": "UI palette scales 50-900 (missing 200/400/600/800). Ocean Teal 100 is saturated, uneven steps."
+    },
+    {
+      "id": "2026-11-21-best-color-combo-346eur",
+      "title": "Best Color Combo Part 15 — 346eur",
+      "source_url": "https://www.instagram.com/p/DgAW3lVEREJ/",
+      "author": "@346eur",
+      "posted": "2026-11-21",
+      "items": [
+        {
+          "name": "COFFEE BEAN / RASPBERRY RED",
+          "hex": "#2E1E1F / #E30B5C"
+        },
+        {
+          "name": "BERRY RED / ICY BLUE",
+          "hex": "#C21121 / #B3E6FB"
+        },
+        {
+          "name": "REGAL NAVY / LEMON CHIFFON",
+          "hex": "#0D3B66 / #FAF0CA"
+        },
+        {
+          "name": "VIBRANT CORAL / MORNING BUTTER",
+          "hex": "#FE6F61 / #F3D98F"
+        },
+        {
+          "name": "HUNTER GREEN / SAND DUNE",
+          "hex": "#3E5F44 / #DDD6B9"
+        }
+      ],
+      "notes": "Two-color split slides, name printed in opposite color. HEX verified against backgrounds."
+    }
+  ]
+}

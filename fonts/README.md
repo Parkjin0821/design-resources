@@ -51,3 +51,8 @@
 - [2026-12-10 · Best Bold Fonts](collections/2026-12-10-bold-fonts-uxintace.md) (@uxintace, 5 items)
 - [2026-11-20 · Premium Serif Fonts](collections/2026-11-20-premium-serif-oshea.md) (@osheacreations, 5 items)
 - [2026-11-25 · Font Pairings Part 3](collections/2026-11-25-font-pairings-part3.md) (@uxintace, 10 items)
+- [2026-11-27-premium-fonts-oshea](collections/2026-11-27-premium-fonts-oshea.md) — Premium Fonts — OSHEA (5)
+- [2026-11-29-super-fonts-yash](collections/2026-11-29-super-fonts-yash.md) — Super Fonts — designeryash_ (6)
+- [2026-12-03-cinematic-fonts-oshea](collections/2026-12-03-cinematic-fonts-oshea.md) — Cinematic Fonts — OSHEA (5)
+- [2026-12-01-futuristic-fonts-orbix](collections/2026-12-01-futuristic-fonts-orbix.md) — Futuristic Fonts — Orbix Studio (5)
+- [2026-12-01-logo-type-fonts-deb](collections/2026-12-01-logo-type-fonts-deb.md) — Logo Type Fonts — design.deb (5)

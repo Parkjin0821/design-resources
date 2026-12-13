@@ -253,6 +253,98 @@
           "name": "Visuals support message"
         }
       ]
+    },
+    {
+      "id": "2026-12-14-figma-design-skills-nowb",
+      "title": "Claude x Figma design skills — NOWB",
+      "source_url": "https://www.instagram.com/p/Dg59y9CmK54/",
+      "author": "@designer.nowb",
+      "posted": "2026-12-14",
+      "items": [
+        {
+          "name": "figma-designer",
+          "url": "https://github.com/elayadesign/ai-design-skills",
+          "install": "npx skills add https://github.com/elayadesign/ai-design-skills --skill figma-designer"
+        },
+        {
+          "name": "audit-design-system",
+          "url": "https://github.com/edenspiekermann/Skills",
+          "install": "npx skills add https://github.com/edenspiekermann/Skills --skill audit-design-system"
+        },
+        {
+          "name": "balise-ui-states",
+          "url": "https://github.com/mrstev3n/balise-skills",
+          "install": "npx skills add https://github.com/mrstev3n/balise-skills --skill balise-ui-states"
+        }
+      ],
+      "notes": "Design-only (not dev) Claude skills tested by author. figma-designer builds screens + variables/text styles; audit finds detached/non-component layers; balise fills loading/error/empty states on a copy."
+    },
+    {
+      "id": "2026-11-29-design-skills-claude-noah",
+      "title": "Design Skills for Claude — Noah Elhadedy",
+      "source_url": "https://www.instagram.com/p/DgUq4wjF199/",
+      "author": "@noahelhadedy",
+      "posted": "2026-11-29",
+      "items": [
+        {
+          "name": "frontend-design",
+          "url": "https://skills.sh/anthropics/skills/frontend-design"
+        },
+        {
+          "name": "Impeccable",
+          "url": "https://impeccable.style"
+        },
+        {
+          "name": "Taste Skill",
+          "url": "https://tasteskill.dev"
+        },
+        {
+          "name": "UI/UX Pro Max",
+          "url": "https://uupm.cc"
+        },
+        {
+          "name": "emil-design-eng",
+          "url": "https://skills.sh/emilkowalski/skills/emil-design-eng"
+        },
+        {
+          "name": "web-design-guidelines",
+          "url": "https://skills.sh/vercel-labs/agent-skills/web-design-guidelines"
+        },
+        {
+          "name": "better-ui",
+          "url": "https://skills.sh/jakubkrehel/skills/better-ui"
+        },
+        {
+          "name": "refero-design",
+          "url": "https://skills.sh/referodesign/refero_skill/refero-design"
+        }
+      ],
+      "notes": "Start frontend-design, clean with Impeccable, motion with Emil. UI/UX Pro Max: 57 styles, 95 palettes, 56 font pairings."
+    },
+    {
+      "id": "2026-11-05-claude-skills-uiux-nisha",
+      "title": "5 Claude Skills for UI/UX — nishakumari.design",
+      "source_url": "https://www.instagram.com/p/DfXiVmvkmAP/",
+      "author": "@nishakumari.design",
+      "posted": "2026-11-05",
+      "items": [
+        {
+          "name": "/figma-generate-design"
+        },
+        {
+          "name": "/audit-design-system"
+        },
+        {
+          "name": "/frontend-design"
+        },
+        {
+          "name": "/rad-spacing"
+        },
+        {
+          "name": "/accessibility-check"
+        }
+      ],
+      "notes": "No install URLs in post (DM-gated, not commented). Spacing audit 8/12/20→8/16/24; contrast 2.4:1→4.5:1."
     }
   ]
 }

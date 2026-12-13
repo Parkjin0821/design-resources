@@ -64,4 +64,8 @@
 | VT323 | SIL OFL (Google Fonts) | pixelr | pixel / bitmap display |
 | Zilla Slab | SIL OFL (Google Fonts) | CHOGA | modern logo slab serif |
 
+| Teko | SIL OFL (Google Fonts) | Teko | tall condensed headline |
+
+| Exo 2 | SIL OFL (Google Fonts) | Exo 2 | geometric tech sans |
+
 한글은 Pretendard 또는 Noto Sans KR과 조합한다.
