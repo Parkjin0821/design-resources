@@ -141,3 +141,8 @@
 | THE YOUTH | unknown |  |  | do_not_use_until_verified | 2026-12-04-poster-design-fonts |
 | DOPE | unknown |  |  | do_not_use_until_verified | 2026-12-04-poster-design-fonts |
 | CALCIO | unknown |  |  | do_not_use_until_verified | 2026-12-04-poster-design-fonts |
+| DOUGLAS THOMSON PRO | unknown |  | Playfair Display | alternative | 2026-11-18-brand-fonts-part3 |
+| KORCA | paid |  | Comfortaa | alternative | 2026-11-18-brand-fonts-part3 |
+| ROCPAR | unknown |  | Audiowide | alternative | 2026-11-18-brand-fonts-part3 |
+| ASTORISA | paid |  | Jost | alternative | 2026-11-18-brand-fonts-part3 |
+| VEMANEM PRO | paid |  | Michroma | alternative | 2026-11-18-brand-fonts-part3 |

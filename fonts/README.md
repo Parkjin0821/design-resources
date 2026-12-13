@@ -44,3 +44,4 @@
 5. 유료면 비슷한 무료 대체 폰트(Google Fonts, SIL OFL 우선)를 `free_alternative`에 기록하고 specimen.html에 추가
 6. 무료면 라이선스와 출처 URL 기록, `use_in_production: original`
 7. `INDEX.md` 표 갱신
+- [2026-11-18 · Brand fonts Part 3](collections/2026-11-18-brand-fonts-part3.md) (@osheacreations, 5 items)

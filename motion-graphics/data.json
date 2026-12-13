@@ -119,6 +119,20 @@
           "what": "20+ browser motion/kinetic/generative effects"
         }
       ]
+    },
+    {
+      "id": "2026-11-28-swinging-logo-hero",
+      "title": "Swinging-logo hero",
+      "source": "https://www.instagram.com/reel/DgT5eRKT9SR/",
+      "author": "@smartduke_technologies",
+      "posted": "2026-11-28",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "Pendulum swinging logo",
+          "url": "https://smartduke.studio/templates/pendulum"
+        }
+      ]
     }
   ]
 }

@@ -21,3 +21,4 @@
 1. `collections/YYYY-MM-DD-<slug>.md` 생성
 2. `data.json`에 같은 내용 추가
 3. 이 README 목록에 링크 추가
+- [2026-11-28 · Swinging-logo hero](collections/2026-11-28-swinging-logo-hero.md) (@smartduke_technologies, 1 items)
