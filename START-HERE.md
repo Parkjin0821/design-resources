@@ -43,3 +43,5 @@
 - `websites/` — 컬렉션 10개, 항목 52개
 
 레퍼런스를 작업물에 녹이는 전체 프롬프트: [`PROMPT.md`](PROMPT.md)
+
+창의성 장치: [`CREATIVITY.md`](CREATIVITY.md) — 충돌 조합, 제약, 과장, 감정 단어 3개.

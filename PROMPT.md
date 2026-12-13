@@ -16,6 +16,7 @@ https://github.com/Parkjin0821/design-resources
 2. README.md
 3. CLAUDE.md
 4. DESIGN-TRANSLATION.md
+5. CREATIVITY.md
 5. manifest.json
 6. 작업에 맞는 카테고리의 data.json
 7. 필요한 collections/*.md
@@ -56,6 +57,13 @@ USABLE.md의 무료 폰트가 57종이 아니면 옛날 버전을 읽고 있는 
 - 폰트 이름 (USABLE.md에 있는 무료 폰트만), 한글 조합 폰트
 - 모션 시간(ms), easing, stagger
 - 텍스처 적용법 (블렌딩 모드, 투명도)
+
+## 4.5 창의성 장치 (CREATIVITY.md 적용)
+- 충돌 조합: 서로 다른 세계의 레퍼런스 2개를 합치고, 왜 재밌는지 적는다
+- 제약 2개 이상 건다 (색 2개만, 글자만, 여백 50% 등)
+- 과장 다이얼: 한 요소를 3배 키우거나 1/3로 줄인다
+- 감정 단어 3개를 정하고 모든 선택을 거기에 맞춘다
+- 반대 방향 안을 한 번 만든다
 
 ## 5. 3방향 제안
 - A 안전한 방향

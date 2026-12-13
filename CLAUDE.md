@@ -50,3 +50,5 @@
 ## 필수
 - 제작 전에 `DESIGN-TRANSLATION.md`를 읽고, 분석→원칙→수치→자기 평가 순서로 작업한다.
 - 폰트는 `fonts/USABLE.md`의 무료 폰트만 후보로 쓴다. 유료 원본과 미검증 폰트는 후보에 넣지 않는다.
+
+창의성 장치: [`CREATIVITY.md`](CREATIVITY.md) — 충돌 조합, 제약, 과장, 감정 단어 3개.
