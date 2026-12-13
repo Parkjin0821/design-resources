@@ -25,7 +25,7 @@ https://github.com/Parkjin0821/design-resources
 답변 첫 줄에 읽은 파일을 밝힌다.
 예: 읽은 파일: START-HERE.md, DESIGN-TRANSLATION.md, fonts/USABLE.md, posters/data.json
 파일을 열 수 없으면 추측하지 말고, 열 수 없다고 말하고 필요한 파일을 요청한다.
-최신 버전 확인 (2026-12-13): 컬렉션 98개, 항목 768개, USABLE.md 무료 폰트 60종.
+최신 버전 확인 (2026-12-13): 컬렉션 99개, 항목 778개, USABLE.md 무료 폰트 62종.
 이 숫자와 다르면 옛날 버전을 읽고 있는 것이니 git pull 하거나 다시 읽는다.
 
 ## 1. 작업 이해

@@ -18,8 +18,8 @@
       "items": 59
     },
     "fonts": {
-      "collections": 30,
-      "items": 192
+      "collections": 31,
+      "items": 202
     },
     "grids": {
       "collections": 5,
@@ -58,7 +58,7 @@
       "items": 71
     }
   },
-  "total_collections": 98,
-  "total_items": 768,
-  "usable_fonts": 60
+  "total_collections": 99,
+  "total_items": 778,
+  "usable_fonts": 62
 }

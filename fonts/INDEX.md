@@ -191,3 +191,13 @@
 | ROBA | unknown |  | Orbitron | alternative | 2026-12-01-logo-type-fonts-deb |
 | Sogen | unknown |  | Comfortaa | alternative | 2026-12-01-logo-type-fonts-deb |
 | kagsto | unknown |  | Baloo 2 | alternative | 2026-12-01-logo-type-fonts-deb |
+| Garet Heavy | unknown |  | Poppins | alternative | 2026-12-11-font-pairings-raktim |
+| Monument Extended | paid |  | Archivo Black | alternative | 2026-12-11-font-pairings-raktim |
+| Mea Culpa | unknown |  | Great Vibes | alternative | 2026-12-11-font-pairings-raktim |
+| Druk Wide Bold | paid |  | Archivo Black | alternative | 2026-12-11-font-pairings-raktim |
+| Unbounded Bold | free_ofl |  | Unbounded | original | 2026-12-11-font-pairings-raktim |
+| Instrument Serif Italic | free_ofl |  | Instrument Serif | original | 2026-12-11-font-pairings-raktim |
+| Belgan Aesthetic | unknown |  | Playfair Display | alternative | 2026-12-11-font-pairings-raktim |
+| Nympha | unknown |  | Cormorant Garamond | alternative | 2026-12-11-font-pairings-raktim |
+| Placard Next Condensed | paid |  | Oswald | alternative | 2026-12-11-font-pairings-raktim |
+| Slight | unknown |  | Pinyon Script | alternative | 2026-12-11-font-pairings-raktim |

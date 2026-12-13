@@ -56,3 +56,4 @@
 - [2026-12-03-cinematic-fonts-oshea](collections/2026-12-03-cinematic-fonts-oshea.md) — Cinematic Fonts — OSHEA (5)
 - [2026-12-01-futuristic-fonts-orbix](collections/2026-12-01-futuristic-fonts-orbix.md) — Futuristic Fonts — Orbix Studio (5)
 - [2026-12-01-logo-type-fonts-deb](collections/2026-12-01-logo-type-fonts-deb.md) — Logo Type Fonts — design.deb (5)
+- [2026-12-11-font-pairings-raktim](collections/2026-12-11-font-pairings-raktim.md) — Font pairings — raktimcreates (10)

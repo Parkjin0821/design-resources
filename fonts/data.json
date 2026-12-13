@@ -2424,6 +2424,126 @@
         }
       ],
       "notes": "License unverified (DM download, not commented); alternatives only."
+    },
+    {
+      "id": "2026-12-11-font-pairings-raktim",
+      "title": "Font pairings — raktimcreates",
+      "source_url": "https://www.instagram.com/p/DgzpoB6ka-W/",
+      "author": "@raktimcreates",
+      "posted": "2026-12-11",
+      "items": [
+        {
+          "name": "Garet Heavy",
+          "license_status": "unknown",
+          "price_usd": null,
+          "license": "unverified",
+          "source_url": "",
+          "free_alternative": "Poppins",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "heavy geometric sans"
+        },
+        {
+          "name": "Monument Extended",
+          "license_status": "paid",
+          "price_usd": null,
+          "license": "unverified",
+          "source_url": "",
+          "free_alternative": "Archivo Black",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "extended grotesque caps"
+        },
+        {
+          "name": "Mea Culpa",
+          "license_status": "unknown",
+          "price_usd": null,
+          "license": "unverified",
+          "source_url": "",
+          "free_alternative": "Great Vibes",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "elegant calligraphy script"
+        },
+        {
+          "name": "Druk Wide Bold",
+          "license_status": "paid",
+          "price_usd": null,
+          "license": "unverified",
+          "source_url": "",
+          "free_alternative": "Archivo Black",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "wide bold caps"
+        },
+        {
+          "name": "Unbounded Bold",
+          "license_status": "free_ofl",
+          "price_usd": null,
+          "license": "SIL OFL (Google Fonts)",
+          "source_url": "https://fonts.google.com/",
+          "free_alternative": "Unbounded",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "original",
+          "style": "bold display sans"
+        },
+        {
+          "name": "Instrument Serif Italic",
+          "license_status": "free_ofl",
+          "price_usd": null,
+          "license": "SIL OFL (Google Fonts)",
+          "source_url": "https://fonts.google.com/",
+          "free_alternative": "Instrument Serif",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "original",
+          "style": "italic serif"
+        },
+        {
+          "name": "Belgan Aesthetic",
+          "license_status": "unknown",
+          "price_usd": null,
+          "license": "unverified",
+          "source_url": "",
+          "free_alternative": "Playfair Display",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "high-contrast serif"
+        },
+        {
+          "name": "Nympha",
+          "license_status": "unknown",
+          "price_usd": null,
+          "license": "unverified",
+          "source_url": "",
+          "free_alternative": "Cormorant Garamond",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "flowing italic serif"
+        },
+        {
+          "name": "Placard Next Condensed",
+          "license_status": "paid",
+          "price_usd": null,
+          "license": "unverified",
+          "source_url": "",
+          "free_alternative": "Oswald",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "tall condensed sans"
+        },
+        {
+          "name": "Slight",
+          "license_status": "unknown",
+          "price_usd": null,
+          "license": "unverified",
+          "source_url": "",
+          "free_alternative": "Pinyon Script",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "thin script"
+        }
+      ],
+      "notes": "Pairs: DETAILS matter (Monument Extended+Garet Heavy); Trust TIMING (Mea Culpa+Druk Wide Bold); Stay. curious (Unbounded Bold+Instrument Serif Italic, both free); Think differently (Belgan+Nympha); Start simple (Slight+Placard Next Condensed). Script/serif contrast word + bold sans anchor."
     }
   ]
 }

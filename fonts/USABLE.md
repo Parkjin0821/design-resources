@@ -68,4 +68,8 @@
 
 | Exo 2 | SIL OFL (Google Fonts) | Exo 2 | geometric tech sans |
 
+| Unbounded Bold | SIL OFL (Google Fonts) | Unbounded Bold | bold display sans |
+
+| Instrument Serif Italic | SIL OFL (Google Fonts) | Instrument Serif Italic | italic serif |
+
 한글은 Pretendard 또는 Noto Sans KR과 조합한다.
