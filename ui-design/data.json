@@ -1,0 +1,72 @@
+{
+  "collections": [
+    {
+      "id": "2026-12-01-ui-libraries",
+      "title": "6 more UI libraries worth bookmarking",
+      "source": "https://www.instagram.com/p/DgasK1njUq6/",
+      "author": "@griffinwooldridge1",
+      "posted": "2026-12-01",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "BoardUI",
+          "what": "19 charts and 100+ components for dashboards"
+        },
+        {
+          "name": "Bencho",
+          "what": "Playful interactions you can drag, swipe and fling"
+        },
+        {
+          "name": "React Bits",
+          "what": "Animated text, backgrounds and effects for landing pages"
+        },
+        {
+          "name": "Animate UI",
+          "what": "Smooth motion for tabs, toggles, popovers and inputs"
+        },
+        {
+          "name": "Skiper UI",
+          "what": "One-off showpiece components you can copy and paste"
+        },
+        {
+          "name": "affectUI",
+          "what": "UI for AI agents (autonomy controls, approvals, checkpoints)"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-21st-gallery-components",
+      "title": "Gallery components (21st)",
+      "source": "https://www.instagram.com/p/Dgv82Cho2QJ/",
+      "author": "@21st_dev",
+      "posted": "2026-12-09",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "Image Stream Hero",
+          "by": "Ruixen"
+        },
+        {
+          "name": "Coverflow Carousel",
+          "by": "Ruixen"
+        },
+        {
+          "name": "Arc Gallery",
+          "by": "ReactHive"
+        },
+        {
+          "name": "Flipping Website Screenshot Deck",
+          "by": "Kedhareswer Naidu"
+        },
+        {
+          "name": "Works Wheel",
+          "by": "Crafter UI"
+        },
+        {
+          "name": "3D Curved Carousel",
+          "by": "Kedhareswer Naidu"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "collections": [
+    {
+      "id": "2026-11-27-textura-website-prompts",
+      "title": "Five website prompts (Textura)",
+      "source": "https://www.instagram.com/p/DgQhgrKDohc/",
+      "author": "@textura.eu",
+      "posted": "2026-11-27",
+      "added": "2026-12-13",
+      "note": "Comment BUILD for all five prompts behind these websites. First screen decides everything: headline, image, one moment of motion. Copy a prompt into your AI to get the site back as one HTML file, then transform and ship with any stack. Prompts also at getlayers.ai. Slide contents being read.",
+      "items": [
+        {
+          "name": "Relay",
+          "prompt_url": "getlayers.ai/layer/relay",
+          "headline": "The handoffs run themselves.",
+          "first_screen": "Dark UI; workflow automation between tools, human called only when needed",
+          "prompt_lines": 1545
+        },
+        {
+          "name": "Lumea",
+          "prompt_url": "getlayers.ai/layer/lumea",
+          "headline": "Crafted to spark wonder.",
+          "first_screen": "Dark, glowing concentric circles; studio for brand identity, motion, immersive web",
+          "prompt_lines": 637
+        },
+        {
+          "name": "Flora",
+          "prompt_url": "getlayers.ai/layer/flora",
+          "headline": "SEND FIRST. BE SEEN LATER.",
+          "first_screen": "Dark; site name STEMLINE, private relay for transactions",
+          "prompt_lines": 8175
+        },
+        {
+          "name": "Aerra",
+          "prompt_url": "getlayers.ai/layer/aerra",
+          "headline": "Where the road ends and the quiet begins.",
+          "first_screen": "A-frame house photo, large outline type; booking site",
+          "prompt_lines": 1151
+        },
+        {
+          "name": "Stride",
+          "prompt_url": "getlayers.ai/layer/stride",
+          "headline": "Turn balance into momentum",
+          "first_screen": "Blue/black radial background; stats 4.9 / 30k / 15k",
+          "prompt_lines": 1227
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-textura-sections-pages",
+      "title": "Sections & pages references (Textura Part 7)",
+      "source": "https://www.instagram.com/p/DgqLITNkYC1/",
+      "author": "@textura.eu",
+      "posted": "2026-12-07",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "Supahero",
+          "url": "supahero.io",
+          "what": "Curated library of website hero sections only; compare fifty openings in a minute",
+          "best_for": "Best for the first screen"
+        },
+        {
+          "name": "Pricing Pages",
+          "url": "pricingpages.design",
+          "what": "Real pricing pages filterable by component: tier cards, comparison tables, monthly/annual switches, usage calculators",
+          "best_for": "Best for the page that sells"
+        },
+        {
+          "name": "CTA Gallery",
+          "url": "cta.gallery",
+          "what": "Calls to action from real sites sorted by type: buttons, forms, pop-ups, newsletters, pricing",
+          "best_for": "Best for the moment someone decides"
+        },
+        {
+          "name": "GetLayers",
+          "url": "getlayers.ai/templates",
+          "what": "Immersive website templates each with the prompt that rebuilds it; 65 templates, new ones weekly",
+          "best_for": "Looking turns into building"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-textura-real-sites",
+      "title": "Real sites, fresh picks (Textura Part 9)",
+      "source": "https://www.instagram.com/p/Dgsq1p0EXOY/",
+      "author": "@textura.us",
+      "posted": "2026-12-08",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "Admire The Web",
+          "url": "admiretheweb.com",
+          "what": "Web design inspiration every day; minimal, clean, responsive websites",
+          "best_for": "Best for a daily dose"
+        },
+        {
+          "name": "Made in Webflow",
+          "url": "webflow.com/made-in-webflow",
+          "what": "Sites from the Webflow community; filter cloneable ones and open them up",
+          "best_for": "Best for seeing how it's built"
+        },
+        {
+          "name": "Curated",
+          "url": "curated.design",
+          "what": "Websites and their sections, picked by hand, ready to hand to your coding agent",
+          "best_for": "Best for real, live references"
+        },
+        {
+          "name": "GetLayers",
+          "url": "getlayers.ai/templates",
+          "what": "Immersive templates each with rebuilding prompt; 65 templates, new weekly",
+          "best_for": "Looking turns into building"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-textura-sections-components",
+      "title": "Sections & components (Textura Part 8)",
+      "source": "https://www.instagram.com/p/Dgk3BljDYuX/",
+      "author": "@textura.us",
+      "posted": "2026-12-05",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "The Component Gallery",
+          "url": "component.gallery",
+          "what": "Interface components from real design systems, with every name a component goes by",
+          "best_for": "Best for building a design system"
+        },
+        {
+          "name": "Unsection",
+          "url": "unsection.com",
+          "what": "Heroes, features, pricing, FAQs and footers from real sites, filtered by style and layout",
+          "best_for": "Best for one section at a time"
+        },
+        {
+          "name": "Footer",
+          "url": "footer.design",
+          "what": "Curated gallery of website footers, sorted by type and style",
+          "best_for": "Best for the part everyone forgets"
+        },
+        {
+          "name": "GetLayers",
+          "url": "getlayers.ai/templates",
+          "what": "Immersive templates each with rebuilding prompt; 65 templates, new weekly",
+          "best_for": "Looking turns into building"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-22-websites-designers-use",
+      "title": "Websites for designers that I actually use",
+      "source": "https://www.instagram.com/p/DgE2u_KjiC_/",
+      "author": "@noahelhadedy",
+      "posted": "2026-11-22",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "Slidshift",
+          "url": "slidshift.com",
+          "what": "Gallery of real pitch decks to steal layouts from"
+        },
+        {
+          "name": "Typogram",
+          "url": "typogram.co",
+          "what": "Typography-first canvas for brand work"
+        },
+        {
+          "name": "Shotreel",
+          "url": "shotreel.app",
+          "what": "Screenshots into looping showcase videos"
+        },
+        {
+          "name": "Fudge",
+          "url": "withfudge.com",
+          "what": "Gives your AI agent real references so it designs better"
+        },
+        {
+          "name": "Neat Icons",
+          "url": "neaticons.com",
+          "what": "Icon set, 1,209 icons in four styles"
+        },
+        {
+          "name": "MotionSites",
+          "url": "motionsites.ai",
+          "what": "Animated site designs with the prompts behind them"
+        },
+        {
+          "name": "DesignBookmark",
+          "url": "designbookmark.com",
+          "what": "All design tools and sites in one place"
+        },
+        {
+          "name": "DjectStudio",
+          "url": "djectstudio.com",
+          "what": "UI kits and templates for sale"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-best-websites-suraj",
+      "title": "Best websites for designers (Suraj)",
+      "source": "https://www.instagram.com/p/Dg2mV0TCMlO/",
+      "author": "@suraj.dsgn",
+      "posted": "2026-12-12",
+      "added": "2026-12-13",
+      "note": "URLs not shown except CTA.gallery; Supahero known from earlier collection.",
+      "items": [
+        {
+          "name": "Pryzm",
+          "url": null,
+          "what": "Custom gradient, glass, grain backgrounds with animated effects"
+        },
+        {
+          "name": "Ascii Magic",
+          "url": null,
+          "what": "Images/videos into ASCII art, pixel and other styles"
+        },
+        {
+          "name": "Screens Design",
+          "url": null,
+          "what": "App screens and user flows for mobile UI references"
+        },
+        {
+          "name": "CTA Gallery",
+          "url": "cta.gallery",
+          "what": "Call-to-action designs from real websites"
+        },
+        {
+          "name": "Supahero",
+          "url": "supahero.io",
+          "what": "Real website hero sections library"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-26-premium-interactions",
+      "title": "Seven premium website interactions",
+      "source": "https://www.instagram.com/p/DgNTvDZCMNX/",
+      "author": "@thedesignshop.tds",
+      "posted": "2026-11-26",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "Cursor trail",
+          "pro": "First screen memorable",
+          "con": "Disappears on phones"
+        },
+        {
+          "name": "Background shift",
+          "pro": "Long page rhythm",
+          "con": "Can fail on contrast"
+        },
+        {
+          "name": "Spotlight cursor",
+          "pro": "Builds mood",
+          "con": "Can hide content"
+        },
+        {
+          "name": "Footer reveal",
+          "pro": "Ending feels designed",
+          "con": "Needs care on mobile"
+        },
+        {
+          "name": "Hover distortion",
+          "pro": "Images tactile",
+          "con": "Costs performance"
+        },
+        {
+          "name": "Scroll-driven scenes",
+          "pro": "Whole screen",
+          "con": "Heaviest to build"
+        },
+        {
+          "name": "Full-screen showreels",
+          "pro": "Whole screen",
+          "con": "Heaviest to build"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-obsydian-prompts",
+      "title": "Obsydian prompt library",
+      "source": "https://www.instagram.com/p/Dgt1Lw9kfS9/",
+      "author": "@danielsnows",
+      "posted": "2026-12-08",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "Obsydian (OBS)",
+          "what": "Component/website prompts, free prompts inside"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-reference-sites-curation-club",
+      "title": "Reference sites beyond Pinterest",
+      "source": "https://www.instagram.com/p/DghOckVIXad/",
+      "author": "@curation_club",
+      "posted": "2026-12-04",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "Fuse.kiwi",
+          "what": "Designer/studio website archive"
+        },
+        {
+          "name": "eyecannndy",
+          "what": "Video technique library"
+        },
+        {
+          "name": "Typographic Posters",
+          "what": "Typographic poster archive"
+        },
+        {
+          "name": "Frameset",
+          "what": "Film/drama stills by keyword"
+        },
+        {
+          "name": "Letterform Archive Online",
+          "what": "Rare print & type specimens"
+        },
+        {
+          "name": "FILMGRAB",
+          "what": "Film stills by title"
+        },
+        {
+          "name": "Recent",
+          "what": "Newly published websites archive"
+        },
+        {
+          "name": "Fonts In Use",
+          "what": "Fonts used in real design"
+        },
+        {
+          "name": "Are.na",
+          "what": "Images/text/links connected by theme"
+        },
+        {
+          "name": "It's Nice That",
+          "what": "London creative magazine"
+        }
+      ]
+    }
+  ]
+}

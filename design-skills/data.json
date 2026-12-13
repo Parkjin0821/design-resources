@@ -1,0 +1,125 @@
+{
+  "collections": [
+    {
+      "id": "2026-11-27-make-it-move-skills",
+      "title": "Make it move — 10 design skills",
+      "source": "https://www.instagram.com/p/DgRw-OnkTab/",
+      "author": "@thebotfather.ai",
+      "posted": "2026-11-27",
+      "added": "2026-12-13",
+      "note": "Pick one for the hero: Unicorn Studio or ShaderGradient for moving background; MCP for Blender for real 3D; Motion for hover/scroll. Slide contents being read.",
+      "items": [
+        {
+          "name": "Unicorn Studio",
+          "url": "unicorn.studio",
+          "what": "Animated 3D heroes in the browser; MCP so agents can build too"
+        },
+        {
+          "name": "ShaderGradient",
+          "url": "shadergradient.co",
+          "what": "Live-tuned animated 3D gradients as React component, Figma or Framer"
+        },
+        {
+          "name": "MCP for Blender",
+          "url": "mcp-for-blender.com",
+          "what": "LLMs control Blender; describe games, rooms, products"
+        },
+        {
+          "name": "Vanta.js",
+          "url": "vantajs.com",
+          "what": "Animated 3D backgrounds (birds, fog, waves, clouds) in a few lines"
+        },
+        {
+          "name": "Paper Shaders",
+          "url": "shaders.paper.design",
+          "what": "Dependency-free fast shaders: halftone, fluted glass, water, mesh gradients"
+        },
+        {
+          "name": "Motion",
+          "url": "motion.dev/examples",
+          "what": "Animation library for React/JS/Vue; 550 copyable examples for agents"
+        },
+        {
+          "name": "Jitter",
+          "url": "jitter.video",
+          "what": "Browser motion design; templates + AI effects, export for web"
+        },
+        {
+          "name": "fffuel",
+          "url": "fffuel.co",
+          "what": "Free gradient/blob/texture/pattern generators; SVG straight into build"
+        },
+        {
+          "name": "Haikei",
+          "url": "haikei.app",
+          "what": "SVG waves, blobs, blurry gradient backgrounds; free, no signup"
+        },
+        {
+          "name": "COBE",
+          "url": "cobe.vercel.app",
+          "what": "5KB WebGL globe with markers in a few lines"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-18-motion-3d-polish-skills",
+      "title": "Motion, 3D & Polish skills Part 02",
+      "source": "https://www.instagram.com/p/Df4kU6KD4ft/",
+      "author": "@thebotfather.ai",
+      "posted": "2026-11-18",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "GSAP ScrollTrigger",
+          "url": "gsap.com/scroll",
+          "what": "Scroll pinning, timeline scrubbing, clean teardown"
+        },
+        {
+          "name": "Diagram Design",
+          "url": "diagramdesign.dev",
+          "what": "44 editorial diagram layouts, HTML+inline SVG"
+        },
+        {
+          "name": "Design Engineering",
+          "url": "emilkowal.ski/skill",
+          "what": "Emil Kowalski spring physics, easing, micro-timing; npx skills add emilkowalski/skill"
+        },
+        {
+          "name": "Three.js Scroll Worlds",
+          "url": "github.com/MengTo/Skills",
+          "what": "Continuous 3D camera scenes driven by native scroll"
+        },
+        {
+          "name": "Refactoring UI",
+          "url": "skills.wondel.ai",
+          "what": "Audit hierarchy/spacing/contrast/depth; free MIT; npx skills add wondelai/skills/refactoring-ui --global"
+        },
+        {
+          "name": "Motion Design",
+          "url": "github.com/LottieFiles/motion-design-skill",
+          "what": "LottieFiles choreography/duration/easing tables"
+        },
+        {
+          "name": "Frontend Slides",
+          "url": "github.com/zarazhangrui/frontend-slides",
+          "what": "Markdown/prompt to animated HTML deck, PPTX export"
+        },
+        {
+          "name": "Shader Dev",
+          "url": "github.com/MiniMax-AI/skills",
+          "what": "36 ShaderToy techniques"
+        },
+        {
+          "name": "Web Interface Guidelines",
+          "url": "vercel.com/design/guidelines",
+          "what": "Vercel UI/interaction review, file+line issues"
+        },
+        {
+          "name": "Craftwork Skill",
+          "url": "craftwork.design/skill",
+          "what": "Replace AI placeholders with curated fonts/icons/layouts"
+        }
+      ]
+    }
+  ]
+}

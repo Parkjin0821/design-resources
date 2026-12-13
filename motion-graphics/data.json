@@ -1,0 +1,124 @@
+{
+  "collections": [
+    {
+      "id": "2026-12-02-8-motion-tools",
+      "title": "8 tools for motion designers",
+      "source": "https://www.instagram.com/p/Dgenm_Qlzvc/",
+      "author": "@noahelhadedy",
+      "posted": "2026-12-02",
+      "added": "2026-12-13",
+      "note": "From animated type to shaders and code. Most free to start (caption).",
+      "items": [
+        {
+          "name": "Swash",
+          "url": "swashmotion.com",
+          "what": "Animated text in the browser; kinetic typography presets (Cylinder, Helix, Text tunnel, Möbius, Torus)",
+          "pricing": "not shown"
+        },
+        {
+          "name": "Shotreel",
+          "url": "shotreel.app",
+          "what": "Turn screenshots into moving animations; 146 ways to move the same screenshot",
+          "pricing": "not shown"
+        },
+        {
+          "name": "Cavalry",
+          "url": "cavalry.studio",
+          "what": "Real-time 2D motion design; changes propagate system-wide, spreadsheet data for large-scale animation",
+          "pricing": "free download shown"
+        },
+        {
+          "name": "Unicorn",
+          "url": "unicorn.studio",
+          "what": "Visual design studio for motion, effects and interactive web graphics",
+          "pricing": "start free"
+        },
+        {
+          "name": "LottieFiles",
+          "url": "lottiefiles.com",
+          "what": "Create, manage and implement lightweight animations for web, apps, presentations, social",
+          "pricing": "get started free"
+        },
+        {
+          "name": "anime.js",
+          "url": "animejs.com",
+          "what": "Fast, versatile, lightweight JavaScript animation engine for the web",
+          "pricing": "not shown"
+        },
+        {
+          "name": "ShaderGradient",
+          "url": "shadergradient.co",
+          "what": "Animated gradients for Figma, Framer and React components",
+          "pricing": "not shown"
+        },
+        {
+          "name": "GSAP",
+          "url": "gsap.com",
+          "what": "Professional JavaScript animation library for anything JavaScript can touch",
+          "pricing": "not shown"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-motion-keywords-yeonsidesign",
+      "title": "Motion keywords 6",
+      "source": "https://www.instagram.com/p/Dg33atzoyNV/",
+      "author": "@yeonsidesign",
+      "posted": "2026-12-12",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "Stroke Draw",
+          "korean": "라인 드로잉",
+          "use_when": "Logo/icon first appearance; titles that just pop in",
+          "prompt_example": "Draw the text box and letters as lines"
+        },
+        {
+          "name": "Bounce",
+          "korean": "바운스",
+          "use_when": "Light elements like words/stickers; stiff text",
+          "prompt_example": "Word blocks drop and settle with a bounce"
+        },
+        {
+          "name": "Morph",
+          "korean": "모프",
+          "use_when": "Smoothly changing photo frames/button shapes; abrupt transitions",
+          "prompt_example": "Photo frame morphs square → circle → arch"
+        },
+        {
+          "name": "Stagger",
+          "korean": "스태거",
+          "use_when": "Showing several photos/cards; everything appearing at once",
+          "prompt_example": "9 photos fly in one by one and stack with stagger"
+        },
+        {
+          "name": "Mask Reveal",
+          "korean": "마스크 리빌",
+          "use_when": "First reveal of photos/products; plain fades",
+          "prompt_example": "Photo mask-reveals from center up and down"
+        },
+        {
+          "name": "Kinetic Typography",
+          "korean": "키네틱 타이포",
+          "use_when": "Brand names and short phrases; static text that doesn't read",
+          "prompt_example": "Words cut-transition on the beat"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-oddmentslab",
+      "title": "OddmentsLab",
+      "source": "https://www.instagram.com/reel/Dg2NmJItmaI/",
+      "author": "@oddmentslab",
+      "posted": "2026-12-12",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "OddmentsLab",
+          "url": "oddmentslab.com",
+          "what": "20+ browser motion/kinetic/generative effects"
+        }
+      ]
+    }
+  ]
+}

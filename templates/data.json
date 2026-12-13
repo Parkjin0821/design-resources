@@ -1,0 +1,165 @@
+{
+  "collections": [
+    {
+      "id": "2026-11-26-top-100-websites",
+      "title": "Top 100 websites for designers & developers",
+      "source": "https://www.instagram.com/p/DgNTAGXiLew/",
+      "author": "@uxintace",
+      "posted": "2026-11-26",
+      "added": "2026-12-13",
+      "note": "100 sites in 10 categories.",
+      "items": [
+        {
+          "category": "Design Inspiration",
+          "names": [
+            "Behance",
+            "Dribbble",
+            "Awwwards",
+            "SiteInspire",
+            "Land-book",
+            "Mobbin",
+            "UI Movement",
+            "Godly",
+            "Collect UI",
+            "Lapa Ninja"
+          ]
+        },
+        {
+          "category": "UI/UX Design Tools",
+          "names": [
+            "Figma",
+            "Framer",
+            "Canva",
+            "Adobe Express",
+            "Lunacy",
+            "Penpot",
+            "ProtoPie",
+            "UXPin",
+            "MockFlow",
+            "Balsamiq"
+          ]
+        },
+        {
+          "category": "Fonts & Typography",
+          "names": [
+            "Google Fonts",
+            "Fontshare",
+            "DaFont",
+            "Typewolf",
+            "Fontpair",
+            "Pangram Pangram",
+            "Velvetyne",
+            "Adobe Fonts",
+            "WhatFont",
+            "Fontjoy"
+          ]
+        },
+        {
+          "category": "Color Palette Tools",
+          "names": [
+            "Coolors",
+            "Color Hunt",
+            "Khroma",
+            "Happy Hues",
+            "Muzli Colors",
+            "Colormind",
+            "BrandColors",
+            "Eva Colors",
+            "UI Colors",
+            "ColorSpace"
+          ]
+        },
+        {
+          "category": "Mockups & Devices",
+          "names": [
+            "Mockup World",
+            "LS Graphics",
+            "Angle.sh",
+            "Artboard Studio",
+            "Previewed",
+            "Shots.so",
+            "Smartmockups",
+            "Rotato",
+            "Mockuuups Studio",
+            "Screely"
+          ]
+        },
+        {
+          "category": "Free Illustrations",
+          "names": [
+            "Storyset",
+            "unDraw",
+            "DrawKit",
+            "ManyPixels",
+            "Icons8 Ouch",
+            "IRA Design",
+            "Humaaans",
+            "Open Doodles",
+            "Blush",
+            "Lukasz Adam"
+          ]
+        },
+        {
+          "category": "Icons & Assets",
+          "names": [
+            "Flaticon",
+            "Icons8",
+            "Phosphor Icons",
+            "Heroicons",
+            "Feather Icons",
+            "Remix Icon",
+            "Lucide",
+            "SVG Repo",
+            "Noun Project",
+            "Iconoir"
+          ]
+        },
+        {
+          "category": "Stock Images & Videos",
+          "names": [
+            "Pexels",
+            "Unsplash",
+            "Pixabay",
+            "Mixkit",
+            "Coverr",
+            "Freepik",
+            "Videvo",
+            "Life of Vids",
+            "Burst",
+            "Mazwai"
+          ]
+        },
+        {
+          "category": "Animation & Motion",
+          "names": [
+            "LottieFiles",
+            "Rive",
+            "Jitter",
+            "Haiku Animator",
+            "Spline",
+            "Principle",
+            "Motionity",
+            "Animista",
+            "Loading.io",
+            "Keyshape"
+          ]
+        },
+        {
+          "category": "3D Design Resources",
+          "names": [
+            "Spline",
+            "Blender",
+            "Sketchfab",
+            "Vectary",
+            "Poly Pizza",
+            "CGTrader",
+            "Clara.io",
+            "Adobe Substance 3D",
+            "Thangs",
+            "Dimensions"
+          ]
+        }
+      ]
+    }
+  ]
+}
