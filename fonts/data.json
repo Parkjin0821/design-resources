@@ -968,6 +968,41 @@
           "free_alternative": null
         }
       ]
+    },
+    {
+      "id": "2026-12-04-poster-design-fonts",
+      "title": "Poster design fonts",
+      "source": "https://www.instagram.com/p/DgiX1pzk25V/",
+      "author": "@illustrator.blog_artist",
+      "posted": "2026-12-04",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "ZETAN",
+          "price_usd": null,
+          "free_alternative": null
+        },
+        {
+          "name": "NEXUSBOLD",
+          "price_usd": null,
+          "free_alternative": null
+        },
+        {
+          "name": "THE YOUTH",
+          "price_usd": null,
+          "free_alternative": null
+        },
+        {
+          "name": "DOPE",
+          "price_usd": null,
+          "free_alternative": null
+        },
+        {
+          "name": "CALCIO",
+          "price_usd": null,
+          "free_alternative": null
+        }
+      ]
     }
   ]
 }
