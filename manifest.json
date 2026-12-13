@@ -1,0 +1,90 @@
+{
+  "read_order": [
+    "START-HERE.md",
+    "README.md",
+    "CLAUDE.md",
+    "<category>/data.json",
+    "<category>/collections/*.md",
+    "fonts/INDEX.md (fonts only, before choosing a font)"
+  ],
+  "categories": [
+    {
+      "category": "design-skills",
+      "index": "design-skills/data.json",
+      "readme": "design-skills/README.md",
+      "collections": 5,
+      "items": 43
+    },
+    {
+      "category": "fonts",
+      "index": "fonts/data.json",
+      "readme": "fonts/README.md",
+      "collections": 21,
+      "items": 142
+    },
+    {
+      "category": "grids",
+      "index": "grids/data.json",
+      "readme": "grids/README.md",
+      "collections": 2,
+      "items": 11
+    },
+    {
+      "category": "icons",
+      "index": "icons/data.json",
+      "readme": "icons/README.md",
+      "collections": 1,
+      "items": 5
+    },
+    {
+      "category": "motion-graphics",
+      "index": "motion-graphics/data.json",
+      "readme": "motion-graphics/README.md",
+      "collections": 4,
+      "items": 16
+    },
+    {
+      "category": "posters",
+      "index": "posters/data.json",
+      "readme": "posters/README.md",
+      "collections": 6,
+      "items": 45
+    },
+    {
+      "category": "templates",
+      "index": "templates/data.json",
+      "readme": "templates/README.md",
+      "collections": 2,
+      "items": 110
+    },
+    {
+      "category": "textures",
+      "index": "textures/data.json",
+      "readme": "textures/README.md",
+      "collections": 4,
+      "items": 15
+    },
+    {
+      "category": "trends",
+      "index": "trends/data.json",
+      "readme": "trends/README.md",
+      "collections": 1,
+      "items": 5
+    },
+    {
+      "category": "ui-design",
+      "index": "ui-design/data.json",
+      "readme": "ui-design/README.md",
+      "collections": 3,
+      "items": 19
+    },
+    {
+      "category": "websites",
+      "index": "websites/data.json",
+      "readme": "websites/README.md",
+      "collections": 10,
+      "items": 52
+    }
+  ],
+  "font_rule": "paid -> free_alternative; unknown/unverified/personal-only -> do not use; free_ofl -> original"
+}

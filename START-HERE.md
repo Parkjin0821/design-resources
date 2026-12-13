@@ -1,0 +1,42 @@
+# START HERE — 반드시 이 순서로 읽는다
+
+이 저장소를 쓰는 AI는 아래 순서를 건너뛰지 않는다.
+순서를 지키지 않은 답변은 레퍼런스를 제대로 쓴 것이 아니다.
+
+## 읽는 순서 (필수)
+
+1. `START-HERE.md` (지금 이 파일)
+2. `README.md` — 전체 구조와 카테고리
+3. `CLAUDE.md` — 제작 규칙
+4. `manifest.json` — 카테고리 목록과 파일 위치
+5. 작업에 맞는 카테고리의 `data.json`
+6. 필요한 `collections/*.md`
+7. 폰트 작업이면 폰트를 고르기 전에 `fonts/INDEX.md`
+
+## 확인 절차
+
+답변을 시작할 때, 어떤 파일을 읽었는지 한 줄로 밝힌다.
+예: `읽은 파일: START-HERE.md, fonts/INDEX.md, fonts/data.json`
+
+파일을 열 수 없으면 추측하지 말고, 열 수 없다고 말하고 필요한 파일을 요청한다.
+
+## 폰트 규칙 (요약)
+
+- `paid` → 원본 금지, `free_alternative` 사용
+- `unknown` / `free_claimed_unverified` / `free_personal_only` → 제작 사용 금지
+- `free_ofl` → 원본 사용 가능
+- 한글은 Pretendard 또는 Noto Sans KR과 조합
+
+## 카테고리
+
+- `design-skills/` — 컬렉션 5개, 항목 43개
+- `fonts/` — 컬렉션 21개, 항목 142개
+- `grids/` — 컬렉션 2개, 항목 11개
+- `icons/` — 컬렉션 1개, 항목 5개
+- `motion-graphics/` — 컬렉션 4개, 항목 16개
+- `posters/` — 컬렉션 6개, 항목 45개
+- `templates/` — 컬렉션 2개, 항목 110개
+- `textures/` — 컬렉션 4개, 항목 15개
+- `trends/` — 컬렉션 1개, 항목 5개
+- `ui-design/` — 컬렉션 3개, 항목 19개
+- `websites/` — 컬렉션 10개, 항목 52개

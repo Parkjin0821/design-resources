@@ -1,3 +1,5 @@
+> **먼저 [`START-HERE.md`](START-HERE.md)를 읽고 그 순서를 따른다.**
+
 # Design Resources — Claude 사용 지침
 
 인스타그램 등에서 모은 디자인 레퍼런스 라이브러리. Claude가 디자인 제작 시 참고하는 저장소다.
