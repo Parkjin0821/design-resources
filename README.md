@@ -11,3 +11,4 @@ appended here over time, by category.
 - [`design-skills/`](design-skills/README.md) — design skills and tools for AI-assisted work
 - [`templates/`](templates/README.md) — template and resource-site collections
 - [`icons/`](icons/README.md) — icon libraries and icon MCPs
+- [`grids/`](grids/README.md) — grid systems and layout references

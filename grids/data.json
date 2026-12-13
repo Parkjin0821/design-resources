@@ -1,0 +1,39 @@
+{
+  "collections": [
+    {
+      "id": "2026-11-28-grid-systems-nidzzify",
+      "title": "Grid systems",
+      "source": "https://www.instagram.com/p/DgSD-l1iNrU/",
+      "author": "@nidzzify",
+      "posted": "2026-11-28",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "Radial Grid",
+          "how": "Around a central point, circular flow",
+          "best_for": "Circular layouts, infographics, event posters"
+        },
+        {
+          "name": "Modular Grid",
+          "how": "Rows+columns equal sections",
+          "best_for": "Magazines, dashboards, editorial"
+        },
+        {
+          "name": "Column Grid",
+          "how": "Vertical columns alignment",
+          "best_for": "Websites, newspapers, magazines"
+        },
+        {
+          "name": "Baseline Grid",
+          "how": "Horizontal lines, even text spacing",
+          "best_for": "Typography, books, editorial"
+        },
+        {
+          "name": "Axial Grid",
+          "how": "Along central axis, balance",
+          "best_for": "Posters, editorial, typography"
+        }
+      ]
+    }
+  ]
+}

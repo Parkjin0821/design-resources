@@ -14,6 +14,8 @@ findings here over time; Claude should read the relevant category before design 
 
 - `icons/` — index `icons/README.md`, data `icons/data.json`
 
+- `grids/` — index `grids/README.md`, data `grids/data.json`
+
 ## Rules
 - Prefer free alternatives when suggesting or implementing typography.
 - Listed fonts are Latin-only; pair with Pretendard or Noto Sans KR for Korean text.
