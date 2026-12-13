@@ -933,6 +933,41 @@
           "free_alternative": null
         }
       ]
+    },
+    {
+      "id": "2026-11-26-free-fonts-part25",
+      "title": "Free fonts Part 25",
+      "source": "https://www.instagram.com/p/DgNQu9XjXiQ/",
+      "author": "@yel.creative",
+      "posted": "2026-11-26",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "Head Turner",
+          "price_usd": 0,
+          "free_alternative": null
+        },
+        {
+          "name": "Gembiras",
+          "price_usd": 0,
+          "free_alternative": null
+        },
+        {
+          "name": "Bacaghi",
+          "price_usd": 0,
+          "free_alternative": null
+        },
+        {
+          "name": "Cave Stone",
+          "price_usd": 0,
+          "free_alternative": null
+        },
+        {
+          "name": "Better Castilo",
+          "price_usd": 0,
+          "free_alternative": null
+        }
+      ]
     }
   ]
 }

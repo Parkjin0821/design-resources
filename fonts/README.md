@@ -35,3 +35,4 @@ and are Latin-only — pair with Pretendard or Noto Sans KR for Korean text.
 - [2026-11-02 · Logo fonts Part 2](collections/2026-11-02-logo-fonts-part2-lumiere.md) (@lumieresign)
 - [2026-12-05 · Christmas fonts](collections/2026-12-05-christmas-fonts.md) (@justdesigner.ai)
 - [2026-11-28 · Favorite fonts](collections/2026-11-28-favorite-fonts-november.md) (@osheacreations)
+- [2026-11-26 · Free fonts Part 25](collections/2026-11-26-free-fonts-part25.md) (@yel.creative)
