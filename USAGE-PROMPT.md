@@ -26,3 +26,5 @@ https://github.com/Parkjin0821/design-resources
 추측으로 레퍼런스를 만들지 않는다.
 
 ---
+
+레퍼런스를 작업물에 녹이는 전체 프롬프트: [`PROMPT.md`](PROMPT.md)
