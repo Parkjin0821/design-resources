@@ -25,7 +25,7 @@ https://github.com/Parkjin0821/design-resources
 답변 첫 줄에 읽은 파일을 밝힌다.
 예: 읽은 파일: START-HERE.md, DESIGN-TRANSLATION.md, fonts/USABLE.md, posters/data.json
 파일을 열 수 없으면 추측하지 말고, 열 수 없다고 말하고 필요한 파일을 요청한다.
-최신 버전 확인 (2026-12-13): 컬렉션 77개, 항목 624개, USABLE.md 무료 폰트 58종.
+최신 버전 확인 (2026-12-13): 컬렉션 79개, 항목 642개, USABLE.md 무료 폰트 58종.
 이 숫자와 다르면 옛날 버전을 읽고 있는 것이니 git pull 하거나 다시 읽는다.
 
 ## 1. 작업 이해
@@ -99,3 +99,7 @@ https://github.com/Parkjin0821/design-resources
 ---
 
 이미지 규칙: [`IMAGES.md`](IMAGES.md) — 컬렉션마다 대표 이미지 3~6장, 설명과 짝지어 넣고, 제작 전에 이미지를 열어본다.
+
+## 원본 게시물 확인 (필수)
+
+레퍼런스를 쓰기 전에 컬렉션의 Source 게시물을 직접 열어 모든 슬라이드를 본다. `collections/*.md` 설명만으로 판단하지 않는다. 열지 못한 게시물은 보지 못했다고 밝힌다. 원본 이미지, 로고, 문구를 작업물에 그대로 가져오지 않는다.
