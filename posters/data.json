@@ -326,6 +326,56 @@
           "description": "red/white stripes top, green/yellow stripes bottom, big black calligraphy"
         }
       ]
+    },
+    {
+      "id": "2026-11-26-brad-mead-posters",
+      "title": "Brad Mead poster series",
+      "source": "https://www.instagram.com/p/DgORAxJAG2w/",
+      "author": "@_bradmead",
+      "posted": "2026-11-26",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "NO IDEA IS A BAD IDEA",
+          "description": "cream, blue halftone pigeon cropped top, orange oversized sans filling width; blue-orange contrast, crop, halftone"
+        },
+        {
+          "name": "NOT EVERYTHING HAS A MEANING",
+          "description": "red bg, black oversized sans, indented word breaks with long hyphens; word split creates meaning"
+        },
+        {
+          "name": "THE SHAPE OF A SOUL",
+          "description": "huge black circle overlapping type, letters invert to cream inside circle; figure-ground"
+        },
+        {
+          "name": "IT'S OK NOT TO FIT IN.",
+          "description": "black bg, grey rectangle packed edge-to-edge with type, huge period; type forced into block"
+        },
+        {
+          "name": "KEEP GOING",
+          "description": "black bg, cream arrow grid compressing in perspective to right; repetition + motion"
+        },
+        {
+          "name": "未知美 THE UNKNOWN IS BEAUTIFUL",
+          "description": "red top with golden-ratio spiral/grid, cream band below with huge kanji; split layout, characters as image"
+        },
+        {
+          "name": "bread.",
+          "description": "dark green, repeated lowercase bread. cropped at edges, halftone pigeons, scale contrast"
+        },
+        {
+          "name": "PLAY MORE WORRY LESS",
+          "description": "cream, black type frame top/bottom, tilted yellow smiley cube center; static frame vs diagonal object"
+        },
+        {
+          "name": "TOKYO 東京タワー",
+          "description": "cream, huge red circle, black skyline silhouette, white car, symmetry, vintage travel poster"
+        },
+        {
+          "name": "NOT IN THE MOOD.",
+          "description": "red bg, black oversized type left, cropped cow head right; absurd unrelated image as joke"
+        }
+      ]
     }
   ]
 }
