@@ -20,3 +20,4 @@
 1. `collections/YYYY-MM-DD-<slug>.md` 생성
 2. `data.json`에 같은 내용 추가
 3. 이 README 목록에 링크 추가
+- [2026-11-25 · Grid systems every designer should know](collections/2026-11-25-grid-systems-designchutney.md) (@thedesignchutney, 5 items)

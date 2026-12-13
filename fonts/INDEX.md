@@ -160,3 +160,13 @@
 | PIPER | paid |  | Cormorant Garamond | alternative | 2026-11-20-premium-serif-oshea |
 | THE PICNIC CLUB | paid |  | Bodoni Moda | alternative | 2026-11-20-premium-serif-oshea |
 | KULFA | paid |  | Cinzel Decorative | alternative | 2026-11-20-premium-serif-oshea |
+| NOIRDEN | paid |  | Archivo | alternative | 2026-11-25-font-pairings-part3 |
+| BICKHAM SCRIPT | paid |  | Pinyon Script | alternative | 2026-11-25-font-pairings-part3 |
+| THE ZONDAYA | paid |  | Playfair Display | alternative | 2026-11-25-font-pairings-part3 |
+| GROTESKA | paid |  | Inter | alternative | 2026-11-25-font-pairings-part3 |
+| FANILING | paid |  | Cormorant Garamond | alternative | 2026-11-25-font-pairings-part3 |
+| TRADE GOTHIC | paid |  | Archivo | alternative | 2026-11-25-font-pairings-part3 |
+| MORGANITE | paid |  | Oswald | alternative | 2026-11-25-font-pairings-part3 |
+| BLESSED | paid |  | Great Vibes | alternative | 2026-11-25-font-pairings-part3 |
+| NAUTICA | paid |  | Monsieur La Doulaise | alternative | 2026-11-25-font-pairings-part3 |
+| RADIO GROTESK | paid |  | Space Grotesk | alternative | 2026-11-25-font-pairings-part3 |

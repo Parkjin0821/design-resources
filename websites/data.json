@@ -372,6 +372,101 @@
           "what": "Templates with rebuild prompts"
         }
       ]
+    },
+    {
+      "id": "2026-12-02-viral-website-prompts-part14",
+      "title": "Viral Website Prompts Part 14",
+      "source": "https://www.instagram.com/p/Dgc923ojSof/",
+      "author": "@thedzianis",
+      "posted": "2026-12-02",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "Aerra",
+          "url": "https://getlayers.ai/layer/aerra",
+          "description": "dark modern mountain house at dusk, warm beige/brown, +1,151 lines"
+        },
+        {
+          "name": "Codescan",
+          "url": "https://getlayers.ai/layer/codescan",
+          "description": "retro TV wall, dark mode, orange pixel transition, +1,462 lines"
+        },
+        {
+          "name": "Halden",
+          "url": "https://getlayers.ai/layer/halden",
+          "description": "minimal furniture shop, beige, zoom intro, red band, +1,203 lines"
+        },
+        {
+          "name": "Flora",
+          "url": "https://getlayers.ai/layer/flora",
+          "description": "dandelion seeds and star particles, dreamy abstract, +8,175 lines"
+        },
+        {
+          "name": "Halcyon",
+          "url": "https://getlayers.ai/layer/halcyon",
+          "description": "pocket watch over sea, serif chapters, narrative site, +855 lines"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-textura-award-picks-part6",
+      "title": "Textura Award Picks Part 6",
+      "source": "https://www.instagram.com/p/Dgil4WykT7b/",
+      "author": "@textura.eu",
+      "posted": "2026-12-04",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "CSS Winner",
+          "url": "https://csswinner.com",
+          "description": "Site of the Day with design/usability/content scores"
+        },
+        {
+          "name": "Orpetron",
+          "url": "https://orpetron.com",
+          "description": "award sites tagged by tech: GSAP, WebGL, 404, custom cursor, Lenis"
+        },
+        {
+          "name": "Best Website Gallery",
+          "url": "https://bestwebsite.gallery",
+          "description": "hand-picked sites, calm curated feed"
+        },
+        {
+          "name": "GetLayers",
+          "url": "https://getlayers.ai/templates",
+          "description": "65 immersive templates, prompt to rebuild in your stack"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-textura-logos-identity-part10",
+      "title": "Textura Logos & Identity Part 10",
+      "source": "https://www.instagram.com/p/Dg0hGY0kVHk/",
+      "author": "@textura.us",
+      "posted": "2026-12-12",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "Logobook",
+          "url": "https://logobook.com",
+          "description": "logos sorted by letter/shape/object/nature; study one idea in 50 versions"
+        },
+        {
+          "name": "Logosystem",
+          "url": "https://logosystem.co",
+          "description": "curated current logos/wordmarks/animated, credited, 1,600+"
+        },
+        {
+          "name": "Brand New",
+          "url": "https://underconsideration.com/brandnew",
+          "description": "identity reviews with before/after reasoning"
+        },
+        {
+          "name": "GetLayers",
+          "url": "https://getlayers.ai/templates",
+          "description": "65 templates with prompts"
+        }
+      ]
     }
   ]
 }

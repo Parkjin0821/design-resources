@@ -22,15 +22,15 @@
       "category": "fonts",
       "index": "fonts/data.json",
       "readme": "fonts/README.md",
-      "collections": 24,
-      "items": 156
+      "collections": 25,
+      "items": 166
     },
     {
       "category": "grids",
       "index": "grids/data.json",
       "readme": "grids/README.md",
-      "collections": 2,
-      "items": 11
+      "collections": 3,
+      "items": 16
     },
     {
       "category": "icons",
@@ -50,8 +50,8 @@
       "category": "posters",
       "index": "posters/data.json",
       "readme": "posters/README.md",
-      "collections": 9,
-      "items": 73
+      "collections": 16,
+      "items": 164
     },
     {
       "category": "templates",
@@ -85,8 +85,8 @@
       "category": "websites",
       "index": "websites/data.json",
       "readme": "websites/README.md",
-      "collections": 10,
-      "items": 52
+      "collections": 13,
+      "items": 65
     }
   ],
   "font_rule": "Only fonts in fonts/USABLE.md are production candidates. Paid originals, personal-use-only, and unverified fonts are never candidates; use the free alternative in USABLE.md. Korean text pairs with Pretendard or Noto Sans KR.",

@@ -38,6 +38,7 @@
 | Luckiest Guy | SIL OFL (Google Fonts) | BURGER PRO | bold display (no exact match found in search) |
 | Marcellus | SIL OFL (Google Fonts) | Sleight | high-contrast titling sans, sharp terminals, multiple widths |
 | Michroma | SIL OFL (Google Fonts) | Futurik | bold futuristic all-caps display sans |
+| Monsieur La Doulaise | SIL OFL (Google Fonts) | NAUTICA | delicate high-contrast script, big swash N |
 | Montserrat | SIL OFL (Google Fonts) | Wosker | bold modern friendly display sans |
 | Mountains of Christmas | SIL OFL (Google Fonts) | JDR-SweatKnitted | knitted ugly-sweater Christmas display |
 | Orbitron | SIL OFL (Google Fonts) | GC Nozzle | Futuristic geometric, sharp angles |

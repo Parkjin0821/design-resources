@@ -62,6 +62,36 @@
           "name": "Radial Grid"
         }
       ]
+    },
+    {
+      "id": "2026-11-25-grid-systems-designchutney",
+      "title": "Grid systems every designer should know",
+      "source": "https://www.instagram.com/p/DgMmMXQlfAx/",
+      "author": "@thedesignchutney",
+      "posted": "2026-11-25",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "Column grid",
+          "description": "vertical sections; clean, flexible, most used. Example: A SIMPLE FAVOR poster"
+        },
+        {
+          "name": "Axial grid",
+          "description": "central/diagonal axis; dynamic but harmonious. Example: olma St. Gallen 1959"
+        },
+        {
+          "name": "Hierarchical grid",
+          "description": "by importance not uniformity. Example: SUPRA poster"
+        },
+        {
+          "name": "Modular grid",
+          "description": "columns + rows matrix; structured, repeatable. Example: SKYLINE magazine"
+        },
+        {
+          "name": "Radial grid",
+          "description": "from a focal point outward; balance and flow. Example: BEACON ACADEMY exhibition"
+        }
+      ]
     }
   ]
 }

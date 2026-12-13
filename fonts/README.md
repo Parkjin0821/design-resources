@@ -50,3 +50,4 @@
 - [2026-12-01 · 자주 쓰는 폰트 4가지](collections/2026-12-01-frequent-fonts-kangjunh2e.md) (@kangjunh2e, 4 items)
 - [2026-12-10 · Best Bold Fonts](collections/2026-12-10-bold-fonts-uxintace.md) (@uxintace, 5 items)
 - [2026-11-20 · Premium Serif Fonts](collections/2026-11-20-premium-serif-oshea.md) (@osheacreations, 5 items)
+- [2026-11-25 · Font Pairings Part 3](collections/2026-11-25-font-pairings-part3.md) (@uxintace, 10 items)

@@ -1968,6 +1968,126 @@
           "style": "bold wedge display serif"
         }
       ]
+    },
+    {
+      "id": "2026-11-25-font-pairings-part3",
+      "title": "Font Pairings Part 3",
+      "source": "https://www.instagram.com/p/DgKqYgzEs-f/",
+      "author": "@uxintace",
+      "posted": "2026-11-25",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "NOIRDEN",
+          "license_status": "paid",
+          "price_usd": null,
+          "license": null,
+          "source_url": null,
+          "free_alternative": "Archivo",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "bold tight sans"
+        },
+        {
+          "name": "BICKHAM SCRIPT",
+          "license_status": "paid",
+          "price_usd": null,
+          "license": null,
+          "source_url": null,
+          "free_alternative": "Pinyon Script",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "elegant calligraphy script, big loops"
+        },
+        {
+          "name": "THE ZONDAYA",
+          "license_status": "paid",
+          "price_usd": null,
+          "license": null,
+          "source_url": null,
+          "free_alternative": "Playfair Display",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "italic high-contrast serif display"
+        },
+        {
+          "name": "GROTESKA",
+          "license_status": "paid",
+          "price_usd": null,
+          "license": null,
+          "source_url": null,
+          "free_alternative": "Inter",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "clean grotesque sans caps"
+        },
+        {
+          "name": "FANILING",
+          "license_status": "paid",
+          "price_usd": null,
+          "license": null,
+          "source_url": null,
+          "free_alternative": "Cormorant Garamond",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "high-contrast serif, long descender g"
+        },
+        {
+          "name": "TRADE GOTHIC",
+          "license_status": "paid",
+          "price_usd": null,
+          "license": null,
+          "source_url": null,
+          "free_alternative": "Archivo",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "sturdy bold sans caps"
+        },
+        {
+          "name": "MORGANITE",
+          "license_status": "paid",
+          "price_usd": null,
+          "license": null,
+          "source_url": null,
+          "free_alternative": "Oswald",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "very condensed tall sans"
+        },
+        {
+          "name": "BLESSED",
+          "license_status": "paid",
+          "price_usd": null,
+          "license": null,
+          "source_url": null,
+          "free_alternative": "Great Vibes",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "bold elegant script"
+        },
+        {
+          "name": "NAUTICA",
+          "license_status": "paid",
+          "price_usd": null,
+          "license": null,
+          "source_url": null,
+          "free_alternative": "Monsieur La Doulaise",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "delicate high-contrast script, big swash N"
+        },
+        {
+          "name": "RADIO GROTESK",
+          "license_status": "paid",
+          "price_usd": null,
+          "license": null,
+          "source_url": null,
+          "free_alternative": "Space Grotesk",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "clean grotesque sans caps"
+        }
+      ]
     }
   ]
 }
