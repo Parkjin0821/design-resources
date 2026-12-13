@@ -8,6 +8,9 @@
 3. 필요한 컬렉션의 `collections/*.md`를 읽어 상세 맥락을 확인한다.
 4. 폰트 작업이면 `fonts/INDEX.md`를 반드시 먼저 본다.
 
+## 다른 AI에게 적용하기
+[`USAGE-PROMPT.md`](USAGE-PROMPT.md)의 프롬프트를 복사해 프로젝트 지침에 붙여넣는다. 저장소 링크만 주는 것으로는 부족하다.
+
 ## 카테고리
 - [`fonts/`](fonts/README.md) — 폰트. 유료 원본과 무료 대체 폰트, 라이선스 상태
 - [`motion-graphics/`](motion-graphics/README.md) — 모션 디자인 도구와 레퍼런스
