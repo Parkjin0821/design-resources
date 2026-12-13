@@ -1,9 +1,9 @@
 # <Title>
 
-- Source: <post URL>
-- Author: <@handle>
-- Posted: YYYY-MM-DD · Added: YYYY-MM-DD
+- Source:
+- Author:
+- Posted: · Added:
 
-| Original | Price (USD) | Style | Free alternative (Google Fonts, OFL) |
-|---|---:|---|---|
-| Font Name | $00 | style description | Free Font |
+| Font | License status | Price | License | Source URL | Free alternative | Use in production |
+|---|---|---|---|---|---|---|
+|  | paid/free_ofl/free_personal_only/unknown |  |  |  |  | alternative/original/do_not_use_until_verified |

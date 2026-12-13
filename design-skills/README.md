@@ -1,20 +1,25 @@
-# Design Skills
+# design-skills
 
-Design skills, tools and techniques for AI-assisted design work, collected
-from Instagram / design posts.
+AI 디자인 스킬과 도구
 
 ## Collections
-- [2026-11-27 · Make it move — 10 design skills](collections/2026-11-27-make-it-move-skills.md) (@thebotfather.ai)
+
+- [2026-11-27 · Make it move — 10 design skills](collections/2026-11-27-make-it-move-skills.md) (@thebotfather.ai, 10 items)
+- [2026-11-18 · Motion, 3D & Polish skills Part 02](collections/2026-11-18-motion-3d-polish-skills.md) (@thebotfather.ai, 10 items)
+- [2026-11-22 · 7 Claude Code design skills](collections/2026-11-22-claude-code-design-skills-robin.md) (@ux.robin, 7 items)
+- [2026-11-22 · Design Skills Part 03](collections/2026-11-22-design-skills-part03.md) (@thebotfather.ai, 10 items)
+- [2026-11-03 · Visual hierarchy 6 ways](collections/2026-11-03-visual-hierarchy-6-ways.md) (@gg.designhub, 6 items)
+
 
 ## Files
-- `data.json` — machine-readable index of every collection (append here too)
-- `TEMPLATE.md` — copy this when adding a new collection
+
+- `data.json` — 기계가 읽는 전체 인덱스. 제작 시 이 파일을 먼저 읽는다.
+- `collections/*.md` — 컬렉션별 상세 설명.
+- `TEMPLATE.md` — 새 컬렉션 양식.
+
 
 ## How to add a new collection
-1. Copy `TEMPLATE.md` to `collections/YYYY-MM-DD-<slug>.md` and fill it in.
-2. Append the same data to `data.json` under `collections`.
-3. Add the collection link to the list above.
-- [2026-11-18 · Motion 3D Polish skills](collections/2026-11-18-motion-3d-polish-skills.md) (@thebotfather.ai)
-- [2026-11-22 · Claude Code design skills](collections/2026-11-22-claude-code-design-skills-robin.md) (@ux.robin)
-- [2026-11-22 · Design Skills Part 03](collections/2026-11-22-design-skills-part03.md) (@thebotfather.ai)
-- [2026-11-03 · Visual hierarchy](collections/2026-11-03-visual-hierarchy-6-ways.md) (@gg.designhub)
+
+1. `collections/YYYY-MM-DD-<slug>.md` 생성
+2. `data.json`에 같은 내용 추가
+3. 이 README 목록에 링크 추가

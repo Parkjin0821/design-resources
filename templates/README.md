@@ -1,16 +1,22 @@
-# Templates
+# templates
 
-Template and resource-site collections from Instagram / design posts.
+템플릿과 리소스 사이트 모음
 
 ## Collections
-- [2026-11-26 · Top 100 websites for designers & developers](collections/2026-11-26-top-100-websites.md) (@uxintace)
+
+- [2026-11-26 · Top 100 websites for designers & developers](collections/2026-11-26-top-100-websites.md) (@uxintace, 10 items)
+- [2026-12-04 · 국내 디자인 스튜디오 100곳](collections/2026-12-04-korean-design-studios-100.md) (@nodd_mag, 100 items)
+
 
 ## Files
-- `data.json` — machine-readable index of every collection (append here too)
-- `TEMPLATE.md` — copy this when adding a new collection
+
+- `data.json` — 기계가 읽는 전체 인덱스. 제작 시 이 파일을 먼저 읽는다.
+- `collections/*.md` — 컬렉션별 상세 설명.
+- `TEMPLATE.md` — 새 컬렉션 양식.
+
 
 ## How to add a new collection
-1. Copy `TEMPLATE.md` to `collections/YYYY-MM-DD-<slug>.md` and fill it in.
-2. Append the same data to `data.json` under `collections`.
-3. Add the collection link to the list above.
-- [2026-12-04 · 국내 디자인 스튜디오 100곳](collections/2026-12-04-korean-design-studios-100.md) (@nodd_mag)
+
+1. `collections/YYYY-MM-DD-<slug>.md` 생성
+2. `data.json`에 같은 내용 추가
+3. 이 README 목록에 링크 추가

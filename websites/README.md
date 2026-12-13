@@ -1,26 +1,30 @@
-# Websites
+# websites
 
-Website references, prompts and first-screen / hero design examples collected
-from Instagram / design posts. Each collection keeps the source post and what
-it lists, so Claude can reuse the patterns.
+웹사이트 레퍼런스와 프롬프트
 
 ## Collections
-- [2026-11-27 · Five website prompts (Textura)](collections/2026-11-27-textura-website-prompts.md) (@textura.eu)
-- [2026-12-07 · Sections & pages references (Textura Part 7)](collections/2026-12-07-textura-sections-pages.md) (@textura.eu)
-- [2026-12-08 · Real sites, fresh picks (Textura Part 9)](collections/2026-12-08-textura-real-sites.md) (@textura.us)
-- [2026-12-05 · Sections & components (Textura Part 8)](collections/2026-12-05-textura-sections-components.md) (@textura.us)
-- [2026-11-22 · Websites for designers that I actually use](collections/2026-11-22-websites-designers-use.md) (@noahelhadedy)
-- [2026-12-12 · Best websites for designers (Suraj)](collections/2026-12-12-best-websites-suraj.md) (@suraj.dsgn)
+
+- [2026-11-27 · Five website prompts (Textura)](collections/2026-11-27-textura-website-prompts.md) (@textura.eu, 5 items)
+- [2026-12-07 · Sections & pages references (Textura Part 7)](collections/2026-12-07-textura-sections-pages.md) (@textura.eu, 4 items)
+- [2026-12-08 · Real sites, fresh picks (Textura Part 9)](collections/2026-12-08-textura-real-sites.md) (@textura.us, 4 items)
+- [2026-12-05 · Sections & components (Textura Part 8)](collections/2026-12-05-textura-sections-components.md) (@textura.us, 4 items)
+- [2026-11-22 · Websites for designers that I actually use](collections/2026-11-22-websites-designers-use.md) (@noahelhadedy, 8 items)
+- [2026-12-12 · Best websites for designers (Suraj)](collections/2026-12-12-best-websites-suraj.md) (@suraj.dsgn, 5 items)
+- [2026-11-26 · Seven premium website interactions](collections/2026-11-26-premium-interactions.md) (@thedesignshop.tds, 7 items)
+- [2026-12-08 · Obsydian prompt library](collections/2026-12-08-obsydian-prompts.md) (@danielsnows, 1 items)
+- [2026-12-04 · Reference sites beyond Pinterest](collections/2026-12-04-reference-sites-curation-club.md) (@curation_club, 10 items)
+- [2026-12-10 · UX & real sites (Textura)](collections/2026-12-10-textura-ux-real-sites.md) (@textura.eu, 4 items)
+
 
 ## Files
-- `data.json` — machine-readable index of every collection (append here too)
-- `TEMPLATE.md` — copy this when adding a new collection
+
+- `data.json` — 기계가 읽는 전체 인덱스. 제작 시 이 파일을 먼저 읽는다.
+- `collections/*.md` — 컬렉션별 상세 설명.
+- `TEMPLATE.md` — 새 컬렉션 양식.
+
 
 ## How to add a new collection
-1. Copy `TEMPLATE.md` to `collections/YYYY-MM-DD-<slug>.md` and fill it in.
-2. Append the same data to `data.json` under `collections`.
-3. Add the collection link to the list above.
-- [2026-11-26 · Premium interactions](collections/2026-11-26-premium-interactions.md) (@thedesignshop.tds)
-- [2026-12-08 · Obsydian prompts](collections/2026-12-08-obsydian-prompts.md) (@danielsnows)
-- [2026-12-04 · Reference sites](collections/2026-12-04-reference-sites-curation-club.md) (@curation_club)
-- [2026-12-10 · UX & real sites](collections/2026-12-10-textura-ux-real-sites.md) (@textura.eu)
+
+1. `collections/YYYY-MM-DD-<slug>.md` 생성
+2. `data.json`에 같은 내용 추가
+3. 이 README 목록에 링크 추가

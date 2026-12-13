@@ -12,61 +12,111 @@
           "name": "Magnuvo",
           "price_usd": 31,
           "style": "Bold geometric display, sharp angular cuts",
-          "free_alternative": "Chakra Petch"
+          "free_alternative": "Chakra Petch",
+          "license_status": "paid",
+          "license": null,
+          "source_url": null,
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "Xipta Sans",
           "price_usd": 23,
           "style": "Neo-grotesk, three weights",
-          "free_alternative": "Inter"
+          "free_alternative": "Inter",
+          "license_status": "paid",
+          "license": null,
+          "source_url": null,
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "Hook",
           "price_usd": 14,
           "style": "Bold display sans for headlines, 16 styles",
-          "free_alternative": "Archivo"
+          "free_alternative": "Archivo",
+          "license_status": "paid",
+          "license": null,
+          "source_url": null,
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "Forten Crush",
           "price_usd": 30,
           "style": "Retro sans, softly rounded corners",
-          "free_alternative": "Fredoka"
+          "free_alternative": "Fredoka",
+          "license_status": "paid",
+          "license": null,
+          "source_url": null,
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "GC Skywrath",
           "price_usd": 54,
           "style": "Variable sans, eight weights, inktrap details",
-          "free_alternative": "Bricolage Grotesque"
+          "free_alternative": "Bricolage Grotesque",
+          "license_status": "paid",
+          "license": null,
+          "source_url": null,
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "Artocle",
           "price_usd": 31,
           "style": "Sharp condensed display, tall narrow letterforms",
-          "free_alternative": "Oswald"
+          "free_alternative": "Oswald",
+          "license_status": "paid",
+          "license": null,
+          "source_url": null,
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "Zunero Club",
           "price_usd": 30,
           "style": "Playful geometric",
-          "free_alternative": "Baloo 2"
+          "free_alternative": "Baloo 2",
+          "license_status": "paid",
+          "license": null,
+          "source_url": null,
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "Oklean",
           "price_usd": 35,
           "style": "Elegant sans for logos and brand marks",
-          "free_alternative": "Jost"
+          "free_alternative": "Jost",
+          "license_status": "paid",
+          "license": null,
+          "source_url": null,
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "Nuvorqa",
           "price_usd": 10,
           "style": "Rounded unicase, five weights",
-          "free_alternative": "Comfortaa"
+          "free_alternative": "Comfortaa",
+          "license_status": "paid",
+          "license": null,
+          "source_url": null,
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "Vyreliq",
           "price_usd": 10,
           "style": "Contemporary sans for identities and editorials",
-          "free_alternative": "Plus Jakarta Sans"
+          "free_alternative": "Plus Jakarta Sans",
+          "license_status": "paid",
+          "license": null,
+          "source_url": null,
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         }
       ]
     },
@@ -82,61 +132,111 @@
           "name": "GC Nozzle",
           "price_usd": 54,
           "style": "Futuristic geometric, sharp angles",
-          "free_alternative": "Orbitron"
+          "free_alternative": "Orbitron",
+          "license_status": "paid",
+          "license": null,
+          "source_url": null,
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "VT NORIOUS",
           "price_usd": 20,
           "style": "Hand-drawn vintage display",
-          "free_alternative": "Rye"
+          "free_alternative": "Rye",
+          "license_status": "paid",
+          "license": null,
+          "source_url": null,
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "Mochi Riot",
           "price_usd": 30,
           "style": "Playful bubble, soft rounded curves",
-          "free_alternative": "Baloo 2"
+          "free_alternative": "Baloo 2",
+          "license_status": "paid",
+          "license": null,
+          "source_url": null,
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "VT Golera Boldies",
           "price_usd": 19,
           "style": "Hand-drawn sans with ligatures",
-          "free_alternative": "Patrick Hand"
+          "free_alternative": "Patrick Hand",
+          "license_status": "paid",
+          "license": null,
+          "source_url": null,
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "Havock Sans",
           "price_usd": 0,
           "style": "Bold semi-condensed, all caps (free download; check commercial license)",
-          "free_alternative": "Anton"
+          "free_alternative": "Anton",
+          "license_status": "free_claimed_unverified",
+          "license": null,
+          "source_url": null,
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Banuk",
           "price_usd": null,
           "style": "Techno, slanted accents, rounded edges",
-          "free_alternative": "Audiowide"
+          "free_alternative": "Audiowide",
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Futurik",
           "price_usd": null,
           "style": "Futuristic all-caps display",
-          "free_alternative": "Michroma"
+          "free_alternative": "Michroma",
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Thurkle",
           "price_usd": 12,
           "style": "Bold sharp serif, semi-condensed",
-          "free_alternative": "Cinzel"
+          "free_alternative": "Cinzel",
+          "license_status": "paid",
+          "license": null,
+          "source_url": null,
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "Grifalo",
           "price_usd": 49,
           "style": "High-contrast transitional serif",
-          "free_alternative": "Playfair Display"
+          "free_alternative": "Playfair Display",
+          "license_status": "paid",
+          "license": null,
+          "source_url": null,
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "Moreblanc",
           "price_usd": 22,
           "style": "Handcrafted serif, rough ink vintage",
-          "free_alternative": "IM Fell English"
+          "free_alternative": "IM Fell English",
+          "license_status": "paid",
+          "license": null,
+          "source_url": null,
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         }
       ]
     },
@@ -153,67 +253,122 @@
           "name": "Ransom Note",
           "price_usd": null,
           "style": null,
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "PIONARE",
           "price_usd": null,
           "style": null,
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "CHAERIN",
           "price_usd": null,
           "style": null,
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Garside",
           "price_usd": null,
           "style": null,
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Ghellis",
           "price_usd": null,
           "style": null,
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Meloki",
           "price_usd": null,
           "style": null,
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Dood",
           "price_usd": null,
           "style": null,
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "pixelr",
           "price_usd": null,
           "style": null,
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "azmeon",
           "price_usd": null,
           "style": null,
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Spanik",
           "price_usd": null,
           "style": null,
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "LEAFY JOY",
           "price_usd": null,
           "style": null,
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         }
       ]
     },
@@ -230,31 +385,56 @@
           "name": "Sunny Chunk",
           "price_usd": null,
           "style": "bold display",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Cantry",
           "price_usd": null,
           "style": "bold display",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Hisyam",
           "price_usd": null,
           "style": "bold display",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Balgin",
           "price_usd": null,
           "style": "bold display",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Wosker",
           "price_usd": null,
           "style": "bold display",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         }
       ]
     },
@@ -270,31 +450,56 @@
           "name": "King",
           "price_usd": null,
           "style": "logo type",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Rugis",
           "price_usd": null,
           "style": "logo type",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "NOTCHE",
           "price_usd": null,
           "style": "logo type",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "BURNODS",
           "price_usd": null,
           "style": "logo type",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "BAMZER",
           "price_usd": null,
           "style": "logo type",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         }
       ]
     },
@@ -310,31 +515,56 @@
           "name": "DALTOWN",
           "price_usd": null,
           "style": "display",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "BURGER PRO",
           "price_usd": null,
           "style": "display",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "COMPARISON DISPLAY",
           "price_usd": null,
           "style": "display",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "TURNKEY CONDENSED",
           "price_usd": null,
           "style": "display",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "NOS",
           "price_usd": null,
           "style": "display",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         }
       ]
     },
@@ -351,55 +581,100 @@
           "name": "SAVAGE ROSES",
           "price_usd": null,
           "style": "display",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Qaisar",
           "price_usd": null,
           "style": "display",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "AROME",
           "price_usd": null,
           "style": "display",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "PRAISE",
           "price_usd": null,
           "style": "display",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "AMSIO",
           "price_usd": null,
           "style": "display",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "ENTERS GEORGE",
           "price_usd": null,
           "style": "display",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "CARONA",
           "price_usd": null,
           "style": "display",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Roken",
           "price_usd": null,
           "style": "display",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Bulgash",
           "price_usd": null,
           "style": "display",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         }
       ]
     },
@@ -416,31 +691,56 @@
           "name": "MONR PRO",
           "price_usd": null,
           "style": "modern display",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "TT BACKWARDS",
           "price_usd": null,
           "style": "modern display",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "DIRTY STAINS",
           "price_usd": null,
           "style": "modern display",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "EDITION",
           "price_usd": null,
           "style": "modern display",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "THE MEZIRANE",
           "price_usd": null,
           "style": "modern display",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         }
       ]
     },
@@ -457,37 +757,67 @@
           "name": "Instrument Serif",
           "price_usd": null,
           "style": "Editorial & expressive",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "MEGION DEMO",
           "price_usd": null,
           "style": "Bold & sharp",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Jakarta Sans",
           "price_usd": null,
           "style": "Friendly & versatile",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Brixela",
           "price_usd": null,
           "style": "Energetic & expressive",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "nexover",
           "price_usd": null,
           "style": "Modern & geometric",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Mediate",
           "price_usd": null,
           "style": "Minimal & refined",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         }
       ]
     },
@@ -504,43 +834,78 @@
           "name": "BENSOON",
           "price_usd": null,
           "style": "logo",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "ATEROZ",
           "price_usd": null,
           "style": "logo",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "BITHO",
           "price_usd": null,
           "style": "logo",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "MARTINA",
           "price_usd": null,
           "style": "logo",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "CLOTH",
           "price_usd": null,
           "style": "logo",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "CHOGA",
           "price_usd": null,
           "style": "logo",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "GEONOVA",
           "price_usd": null,
           "style": "logo",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         }
       ]
     },
@@ -557,55 +922,100 @@
           "name": "Twinkle Boots",
           "price_usd": null,
           "style": "handmade display",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "They Ruined Arial",
           "price_usd": null,
           "style": "handmade display",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Stardust Jam",
           "price_usd": null,
           "style": "handmade display",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Uncle Naive",
           "price_usd": null,
           "style": "handmade display",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Simple Bert",
           "price_usd": null,
           "style": "handmade display",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Too Ghoul for School",
           "price_usd": null,
           "style": "handmade display",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Plump Riot",
           "price_usd": null,
           "style": "handmade display",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Butter Club",
           "price_usd": null,
           "style": "handmade display",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Diabolish",
           "price_usd": null,
           "style": "handmade display",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         }
       ]
     },
@@ -621,49 +1031,89 @@
           "name": "MORBAUT",
           "price_usd": null,
           "style": "logo",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "ENRITCH BINGO",
           "price_usd": null,
           "style": "logo",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "CATHOR",
           "price_usd": null,
           "style": "logo",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Frigtal Sans",
           "price_usd": null,
           "style": "logo",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "VIREON",
           "price_usd": null,
           "style": "logo",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "SCATER",
           "price_usd": null,
           "style": "logo",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Moga",
           "price_usd": null,
           "style": "logo",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Vegna",
           "price_usd": null,
           "style": "logo",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         }
       ]
     },
@@ -679,61 +1129,121 @@
           "rank": 1,
           "name": "Söhne",
           "foundry": "Klim Type Foundry",
-          "style": "Clean grotesque sans, versatile"
+          "style": "Clean grotesque sans, versatile",
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "free_alternative": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "rank": 2,
           "name": "Eiko",
           "foundry": "Pangram Pangram",
-          "style": "Elegant high-contrast serif"
+          "style": "Elegant high-contrast serif",
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "free_alternative": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "rank": 3,
           "name": "Season",
           "foundry": "Displaay",
-          "style": "Serif/sans mix styles"
+          "style": "Serif/sans mix styles",
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "free_alternative": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "rank": 4,
           "name": "Arole",
           "foundry": "Serpentype",
-          "style": "Playful natural lines"
+          "style": "Playful natural lines",
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "free_alternative": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "rank": 5,
           "name": "Agna",
           "foundry": "DSType",
-          "style": "Classical serif from 18th-c French type"
+          "style": "Classical serif from 18th-c French type",
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "free_alternative": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "rank": 6,
           "name": "Epic",
           "foundry": "Fuego Fonts",
-          "style": "Round curves vs sharp terminals"
+          "style": "Round curves vs sharp terminals",
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "free_alternative": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "rank": 7,
           "name": "Signifier",
           "foundry": "Klim Type Foundry",
-          "style": "Classical serif, sharp"
+          "style": "Classical serif, sharp",
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "free_alternative": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "rank": 8,
           "name": "Sleight",
           "foundry": "Plattner Type",
-          "style": "High contrast, old-signage curves"
+          "style": "High contrast, old-signage curves",
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "free_alternative": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "rank": 9,
           "name": "FH 1089",
           "foundry": "Typografische",
-          "style": "Sharp-soft serif, screen+print"
+          "style": "Sharp-soft serif, screen+print",
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "free_alternative": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "rank": 10,
           "name": "Atkinson Hyperlegible Next",
           "foundry": "Braille Institute",
-          "style": "Low-vision legibility; free"
+          "style": "Low-vision legibility; free",
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "free_alternative": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         }
       ]
     },
@@ -750,37 +1260,67 @@
           "name": "SERIOUS",
           "price_usd": null,
           "style": "condensed",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "HIGED",
           "price_usd": null,
           "style": "condensed",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "INGROVIA",
           "price_usd": null,
           "style": "condensed",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "MAGNU",
           "price_usd": null,
           "style": "condensed",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "ROBERN",
           "price_usd": null,
           "style": "condensed",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "iNSANE",
           "price_usd": null,
           "style": "condensed",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         }
       ]
     },
@@ -796,31 +1336,56 @@
           "name": "DRUK X CONDENSED",
           "price_usd": null,
           "style": "tall condensed",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "EXTENDA",
           "price_usd": null,
           "style": "tall condensed",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "THE NATIONAL",
           "price_usd": null,
           "style": "tall condensed",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "CALCIO SUPER COND.",
           "price_usd": null,
           "style": "tall condensed",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "NEXUS BOLD",
           "price_usd": null,
           "style": "tall condensed",
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         }
       ]
     },
@@ -835,27 +1400,52 @@
         {
           "name": "Signord",
           "price_usd": null,
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Reaga",
           "price_usd": null,
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Agency Fonts",
           "price_usd": null,
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Qurova",
           "price_usd": null,
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Ngetic",
           "price_usd": null,
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         }
       ]
     },
@@ -870,32 +1460,62 @@
         {
           "name": "JDR-SweatKnitted",
           "price_usd": null,
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Christmas Calling",
           "price_usd": null,
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Frosty Christmas",
           "price_usd": null,
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Christmas Mallow",
           "price_usd": null,
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Amore Christmas",
           "price_usd": null,
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Last Christmas",
           "price_usd": null,
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         }
       ]
     },
@@ -910,27 +1530,52 @@
         {
           "name": "THE ACRES SERIF",
           "price_usd": null,
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "VEROLAND",
           "price_usd": null,
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "NABIRE 1943",
           "price_usd": null,
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "DOKANI",
           "price_usd": null,
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "KURVAN",
           "price_usd": null,
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         }
       ]
     },
@@ -945,27 +1590,52 @@
         {
           "name": "Head Turner",
           "price_usd": 0,
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "free_claimed_unverified",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Gembiras",
           "price_usd": 0,
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "free_claimed_unverified",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Bacaghi",
           "price_usd": 0,
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "free_claimed_unverified",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Cave Stone",
           "price_usd": 0,
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "free_claimed_unverified",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "Better Castilo",
           "price_usd": 0,
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "free_claimed_unverified",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         }
       ]
     },
@@ -980,27 +1650,52 @@
         {
           "name": "ZETAN",
           "price_usd": null,
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "NEXUSBOLD",
           "price_usd": null,
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "THE YOUTH",
           "price_usd": null,
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "DOPE",
           "price_usd": null,
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         },
         {
           "name": "CALCIO",
           "price_usd": null,
-          "free_alternative": null
+          "free_alternative": null,
+          "license_status": "unknown",
+          "license": null,
+          "source_url": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified"
         }
       ]
     }

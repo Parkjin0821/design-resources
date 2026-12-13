@@ -1,21 +1,26 @@
-# Posters
+# posters
 
-Poster design references collected from Instagram / design posts. Each
-collection keeps the source post and describes the designs shown.
+포스터 디자인 레퍼런스
 
 ## Collections
-- [2026-11-30 · Rīm poster shop](collections/2026-11-30-rimatelier-poster-shop.md) (@rimatelier_)
-- [2026-11-23 · Sports moodboard](collections/2026-11-23-leonora-sports-moodboard.md) (@leonoraestudio)
+
+- [2026-11-30 · Rīm poster shop](collections/2026-11-30-rimatelier-poster-shop.md) (@rimatelier_, 18 items)
+- [2026-11-23 · Sports culture moodboard (Leonora)](collections/2026-11-23-leonora-sports-moodboard.md) (@leonoraestudio, 1 items)
+- [2026-10-23 · 20 AI design styles](collections/2026-10-23-ai-design-styles-20.md) (@sebintel, 5 items)
+- [2026-12-09 · Visual trends 2026](collections/2026-12-09-visual-trends-2026.md) (@itsdesignare, 6 items)
+- [2026-12-03 · 5 graphic design textures](collections/2026-12-03-graphic-design-textures-tombell.md) (@tombell.designs, 5 items)
+- [2026-11-22 · adgod x the act](collections/2026-11-22-adgod-the-act.md) (@adgod.ai, 10 items)
+
 
 ## Files
-- `data.json` — machine-readable index of every collection (append here too)
-- `TEMPLATE.md` — copy this when adding a new collection
+
+- `data.json` — 기계가 읽는 전체 인덱스. 제작 시 이 파일을 먼저 읽는다.
+- `collections/*.md` — 컬렉션별 상세 설명.
+- `TEMPLATE.md` — 새 컬렉션 양식.
+
 
 ## How to add a new collection
-1. Copy `TEMPLATE.md` to `collections/YYYY-MM-DD-<slug>.md` and fill it in.
-2. Append the same data to `data.json` under `collections`.
-3. Add the collection link to the list above.
-- [2026-10-23 · 20 AI design styles](collections/2026-10-23-ai-design-styles-20.md) (@sebintel)
-- [2026-12-09 · Visual trends 2026](collections/2026-12-09-visual-trends-2026.md) (@itsdesignare)
-- [2026-12-03 · 5 graphic design textures](collections/2026-12-03-graphic-design-textures-tombell.md) (@tombell.designs)
-- [2026-11-22 · adgod x the act](collections/2026-11-22-adgod-the-act.md) (@adgod.ai)
+
+1. `collections/YYYY-MM-DD-<slug>.md` 생성
+2. `data.json`에 같은 내용 추가
+3. 이 README 목록에 링크 추가
