@@ -13,6 +13,81 @@
           "count": "300+"
         }
       ]
+    },
+    {
+      "id": "2026-12-07-texture-overlays-prachi",
+      "title": "Texture overlays",
+      "source": "https://www.instagram.com/p/DgprusDE6jd/",
+      "author": "@prachis_designs",
+      "posted": "2026-12-07",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "Vintage Light Film"
+        },
+        {
+          "name": "Shattered Glass"
+        },
+        {
+          "name": "Burn Light"
+        },
+        {
+          "name": "Dotted Halftone"
+        },
+        {
+          "name": "Plastic"
+        },
+        {
+          "name": "Paper Grain"
+        },
+        {
+          "name": "Grunge Concrete"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-textures-to-steal-2027",
+      "title": "Textures to steal for 2027",
+      "source": "https://www.instagram.com/p/Dgy-7nIDdmE/",
+      "author": "@itsdesignare",
+      "posted": "2026-12-10",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "Vintage risograph print + tissue paper",
+          "effect": "Organic, artisanal vibe"
+        },
+        {
+          "name": "Frosted glass",
+          "effect": "Modern tactile feel; beauty/luxury campaigns"
+        },
+        {
+          "name": "Motion blur",
+          "effect": "Directs attention, tells a story"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-textures-olivar",
+      "title": "Textures (Olivar)",
+      "source": "https://www.instagram.com/p/DgXCvW3Go5a/",
+      "author": "@olivar.dsgn",
+      "posted": "2026-11-30",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "35MM Film Dust"
+        },
+        {
+          "name": "Holographic Foil Texture"
+        },
+        {
+          "name": "Brushed Metal"
+        },
+        {
+          "name": "Iridescent Foil Close Up"
+        }
+      ]
     }
   ]
 }

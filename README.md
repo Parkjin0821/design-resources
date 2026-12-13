@@ -13,3 +13,4 @@ appended here over time, by category.
 - [`icons/`](icons/README.md) — icon libraries and icon MCPs
 - [`grids/`](grids/README.md) — grid systems and layout references
 - [`textures/`](textures/README.md) — texture packs and references
+- [`trends/`](trends/README.md) — design trend reports

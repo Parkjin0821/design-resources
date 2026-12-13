@@ -30,3 +30,8 @@ and are Latin-only — pair with Pretendard or Noto Sans KR for Korean text.
 4. If a new free alternative appears, add it to `specimen.html`.
 - [2026-12-07 · New logo fonts](collections/2026-12-07-logo-fonts-yash.md) (@designeryash_)
 - [2026-12-07 · 2027 font trends TOP 10](collections/2026-12-07-2027-font-trends-top10.md) (@nofol.mag)
+- [2026-11-20 · Condensed fonts (Lumiere Sign)](collections/2026-11-20-condensed-fonts-lumiere.md) (@lumieresign)
+- [2026-12-02 · Tall fonts](collections/2026-12-02-tall-fonts-oshea.md) (@osheacreations)
+- [2026-11-02 · Logo fonts Part 2](collections/2026-11-02-logo-fonts-part2-lumiere.md) (@lumieresign)
+- [2026-12-05 · Christmas fonts](collections/2026-12-05-christmas-fonts.md) (@justdesigner.ai)
+- [2026-11-28 · Favorite fonts](collections/2026-11-28-favorite-fonts-november.md) (@osheacreations)

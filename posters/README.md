@@ -15,3 +15,7 @@ collection keeps the source post and describes the designs shown.
 1. Copy `TEMPLATE.md` to `collections/YYYY-MM-DD-<slug>.md` and fill it in.
 2. Append the same data to `data.json` under `collections`.
 3. Add the collection link to the list above.
+- [2026-10-23 · 20 AI design styles](collections/2026-10-23-ai-design-styles-20.md) (@sebintel)
+- [2026-12-09 · Visual trends 2026](collections/2026-12-09-visual-trends-2026.md) (@itsdesignare)
+- [2026-12-03 · 5 graphic design textures](collections/2026-12-03-graphic-design-textures-tombell.md) (@tombell.designs)
+- [2026-11-22 · adgod x the act](collections/2026-11-22-adgod-the-act.md) (@adgod.ai)

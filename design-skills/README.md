@@ -15,3 +15,5 @@ from Instagram / design posts.
 2. Append the same data to `data.json` under `collections`.
 3. Add the collection link to the list above.
 - [2026-11-18 · Motion 3D Polish skills](collections/2026-11-18-motion-3d-polish-skills.md) (@thebotfather.ai)
+- [2026-11-22 · Claude Code design skills](collections/2026-11-22-claude-code-design-skills-robin.md) (@ux.robin)
+- [2026-11-22 · Design Skills Part 03](collections/2026-11-22-design-skills-part03.md) (@thebotfather.ai)

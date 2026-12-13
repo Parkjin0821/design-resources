@@ -120,6 +120,111 @@
           "what": "Replace AI placeholders with curated fonts/icons/layouts"
         }
       ]
+    },
+    {
+      "id": "2026-11-22-claude-code-design-skills-robin",
+      "title": "7 Claude Code design skills",
+      "source": "https://www.instagram.com/p/DgCbnhtiCzI/",
+      "author": "@ux.robin",
+      "posted": "2026-11-22",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "Stageshow",
+          "url": "benji.org/stageshow",
+          "what": "Animated product demos and bento grids"
+        },
+        {
+          "name": "Dimensional Drawing",
+          "url": "github.com/enesozturk/dimensional-drawing",
+          "what": "Components as technical spec sheets"
+        },
+        {
+          "name": "Oil UI",
+          "url": "github.com/oil-oil/oil-ui",
+          "what": "Several design directions side by side"
+        },
+        {
+          "name": "Emil Kowalski",
+          "url": "aiforui.dev/skills/emil-design-eng",
+          "what": "UI animation rules"
+        },
+        {
+          "name": "Taste Skill",
+          "url": "github.com/Leonxlnx/taste-skill",
+          "what": "Layout/motion/density dials"
+        },
+        {
+          "name": "Brand Identity",
+          "url": "github.com/fatihaydost/brand-identity-skill",
+          "what": "Logo+type+color as one system"
+        },
+        {
+          "name": "Awwwards MCP",
+          "url": "awwwards-mcp.vercel.app",
+          "what": "Pull award-site references before building"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-22-design-skills-part03",
+      "title": "Design Skills Part 03",
+      "source": "https://www.instagram.com/p/DgCfkfij01Y/",
+      "author": "@thebotfather.ai",
+      "posted": "2026-11-22",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "Spline MCP",
+          "url": "spline.design",
+          "what": "Interactive 3D in Spline editor"
+        },
+        {
+          "name": "Rive MCP",
+          "url": "rive.app",
+          "what": "Animation, layout, state machines"
+        },
+        {
+          "name": "Remotion Skills",
+          "url": "remotion.dev/skills",
+          "what": "Video/motion in React"
+        },
+        {
+          "name": "HyperFrames",
+          "url": "hyperframes.heygen.com",
+          "what": "Describe video -> editable HTML"
+        },
+        {
+          "name": "React Bits",
+          "url": "reactbits.dev",
+          "what": "Animated backgrounds/text/components"
+        },
+        {
+          "name": "pen.dev",
+          "url": "pen.dev",
+          "what": "Design canvas in code editor"
+        },
+        {
+          "name": "Paper",
+          "url": "paper.design",
+          "what": "HTML/CSS design canvas"
+        },
+        {
+          "name": "Google Stitch",
+          "url": "stitch.withgoogle.com",
+          "what": "AI design to Claude Code via MCP"
+        },
+        {
+          "name": "Mobbin MCP",
+          "url": "mobbin.com/mcp",
+          "what": "600k+ real app screens"
+        },
+        {
+          "name": "Excalidraw MCP",
+          "url": "github.com/excalidraw/excalidraw-mcp",
+          "what": "Hand-drawn diagrams"
+        }
+      ]
     }
   ]
 }

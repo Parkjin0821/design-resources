@@ -67,6 +67,51 @@
           "by": "Kedhareswer Naidu"
         }
       ]
+    },
+    {
+      "id": "2026-12-02-ui-skills-claude-robin",
+      "title": "7 UI skills for Claude",
+      "source": "https://www.instagram.com/p/DgcKnFDCHDc/",
+      "author": "@ux.robin",
+      "posted": "2026-12-02",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "Unslop",
+          "url": "github.com/heydamir/unslop",
+          "what": "Fix AI-looking UI"
+        },
+        {
+          "name": "Antislop",
+          "url": "github.com/miqdadbadjuber/anti-slop",
+          "what": "Rewrite AI copy"
+        },
+        {
+          "name": "Generate Icons",
+          "url": "github.com/sergiobanhos/generate-icons",
+          "what": "Custom icon sets"
+        },
+        {
+          "name": "Transitions.dev",
+          "url": null,
+          "what": "Caption only, no slide"
+        },
+        {
+          "name": "Impeccable",
+          "url": "github.com/pbakaus/impeccable",
+          "what": "Design audit /audit"
+        },
+        {
+          "name": "Break UI",
+          "url": "aiforui.dev/skills/break-ui",
+          "what": "Stress test UI"
+        },
+        {
+          "name": "Web Design Guidelines",
+          "url": "github.com/vercel-labs/agent-skills",
+          "what": "Accessibility audit"
+        }
+      ]
     }
   ]
 }

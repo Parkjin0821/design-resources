@@ -23,3 +23,4 @@ it lists, so Claude can reuse the patterns.
 - [2026-11-26 · Premium interactions](collections/2026-11-26-premium-interactions.md) (@thedesignshop.tds)
 - [2026-12-08 · Obsydian prompts](collections/2026-12-08-obsydian-prompts.md) (@danielsnows)
 - [2026-12-04 · Reference sites](collections/2026-12-04-reference-sites-curation-club.md) (@curation_club)
+- [2026-12-10 · UX & real sites](collections/2026-12-10-textura-ux-real-sites.md) (@textura.eu)

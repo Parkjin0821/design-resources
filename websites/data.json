@@ -342,6 +342,36 @@
           "what": "London creative magazine"
         }
       ]
+    },
+    {
+      "id": "2026-12-10-textura-ux-real-sites",
+      "title": "UX & real sites (Textura)",
+      "source": "https://www.instagram.com/p/DgxtN6TEQC6/",
+      "author": "@textura.eu",
+      "posted": "2026-12-10",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "Nicelydone",
+          "url": "nicelydone.club",
+          "what": "Real product flows"
+        },
+        {
+          "name": "Checklist Design",
+          "url": "checklist.design",
+          "what": "Checklists per page/component/flow"
+        },
+        {
+          "name": "Framer Gallery",
+          "url": "framer.com/gallery",
+          "what": "Real Framer sites by industry"
+        },
+        {
+          "name": "GetLayers",
+          "url": "getlayers.ai/templates",
+          "what": "Templates with rebuild prompts"
+        }
+      ]
     }
   ]
 }

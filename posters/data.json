@@ -115,6 +115,125 @@
           "style": "sports culture, motion blur"
         }
       ]
+    },
+    {
+      "id": "2026-10-23-ai-design-styles-20",
+      "title": "20 AI design styles",
+      "source": "https://www.instagram.com/reel/De1g24PjT0-/",
+      "author": "@sebintel",
+      "posted": "2026-10-23",
+      "added": "2026-12-13",
+      "note": "Styles named in caption: Minimalism, Cyberpunk, Glassmorphism, Y2K, Surreal Design (of 20).",
+      "items": [
+        {
+          "name": "Minimalism"
+        },
+        {
+          "name": "Cyberpunk"
+        },
+        {
+          "name": "Glassmorphism"
+        },
+        {
+          "name": "Y2K"
+        },
+        {
+          "name": "Surreal Design"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-visual-trends-2026",
+      "title": "Visual trends 2026",
+      "source": "https://www.instagram.com/p/Dgwi4OLkXsw/",
+      "author": "@itsdesignare",
+      "posted": "2026-12-09",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "Nature-inspired palettes"
+        },
+        {
+          "name": "Gothic revival"
+        },
+        {
+          "name": "Ornamental typography"
+        },
+        {
+          "name": "Cut-out collage"
+        },
+        {
+          "name": "Cross-stitch graphics"
+        },
+        {
+          "name": "Cyanotype"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-graphic-design-textures-tombell",
+      "title": "5 graphic design textures",
+      "source": "https://www.instagram.com/p/DgfpSAmEaxv/",
+      "author": "@tombell.designs",
+      "posted": "2026-12-03",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "Neon Spill"
+        },
+        {
+          "name": "Liquid Style Glass"
+        },
+        {
+          "name": "Liquid Chrome"
+        },
+        {
+          "name": "Fractal Haze"
+        },
+        {
+          "name": "Foggy Glass"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-22-adgod-the-act",
+      "title": "adgod x the act",
+      "source": "https://www.instagram.com/p/DgC1QIIE3t4/",
+      "author": "@adgod.ai",
+      "posted": "2026-11-22",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "Editorial prompts poster"
+        },
+        {
+          "name": "Contact sheet"
+        },
+        {
+          "name": "Cafe still life"
+        },
+        {
+          "name": "Cream texture tray"
+        },
+        {
+          "name": "Lab concept"
+        },
+        {
+          "name": "Shopping bag"
+        },
+        {
+          "name": "Hands squeezing"
+        },
+        {
+          "name": "Espresso tray"
+        },
+        {
+          "name": "Suit hands"
+        },
+        {
+          "name": "Red velvet CTA"
+        }
+      ]
     }
   ]
 }

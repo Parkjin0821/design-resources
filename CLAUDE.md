@@ -18,6 +18,8 @@ findings here over time; Claude should read the relevant category before design 
 
 - `textures/` — index `textures/README.md`, data `textures/data.json`
 
+- `trends/` — index `trends/README.md`, data `trends/data.json`
+
 ## Rules
 - Prefer free alternatives when suggesting or implementing typography.
 - Listed fonts are Latin-only; pair with Pretendard or Noto Sans KR for Korean text.

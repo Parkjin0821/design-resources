@@ -15,3 +15,4 @@ design posts. Each collection keeps the source post and what it lists.
 1. Copy `TEMPLATE.md` to `collections/YYYY-MM-DD-<slug>.md` and fill it in.
 2. Append the same data to `data.json` under `collections`.
 3. Add the collection link to the list above.
+- [2026-12-02 · UI skills for Claude](collections/2026-12-02-ui-skills-claude-robin.md) (@ux.robin)

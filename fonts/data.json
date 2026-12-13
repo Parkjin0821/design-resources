@@ -736,6 +736,203 @@
           "style": "Low-vision legibility; free"
         }
       ]
+    },
+    {
+      "id": "2026-11-20-condensed-fonts-lumiere",
+      "title": "Condensed fonts (Lumiere Sign)",
+      "source": "https://www.instagram.com/p/Df9qX0RkkL-/",
+      "author": "@lumieresign",
+      "posted": "2026-11-20",
+      "added": "2026-12-13",
+      "note": "Names only; paid/free unknown.",
+      "items": [
+        {
+          "name": "SERIOUS",
+          "price_usd": null,
+          "style": "condensed",
+          "free_alternative": null
+        },
+        {
+          "name": "HIGED",
+          "price_usd": null,
+          "style": "condensed",
+          "free_alternative": null
+        },
+        {
+          "name": "INGROVIA",
+          "price_usd": null,
+          "style": "condensed",
+          "free_alternative": null
+        },
+        {
+          "name": "MAGNU",
+          "price_usd": null,
+          "style": "condensed",
+          "free_alternative": null
+        },
+        {
+          "name": "ROBERN",
+          "price_usd": null,
+          "style": "condensed",
+          "free_alternative": null
+        },
+        {
+          "name": "iNSANE",
+          "price_usd": null,
+          "style": "condensed",
+          "free_alternative": null
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-tall-fonts-oshea",
+      "title": "Tall fonts (OSHEA)",
+      "source": "https://www.instagram.com/p/DgdGaMkGxmh/",
+      "author": "@osheacreations",
+      "posted": "2026-12-02",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "DRUK X CONDENSED",
+          "price_usd": null,
+          "style": "tall condensed",
+          "free_alternative": null
+        },
+        {
+          "name": "EXTENDA",
+          "price_usd": null,
+          "style": "tall condensed",
+          "free_alternative": null
+        },
+        {
+          "name": "THE NATIONAL",
+          "price_usd": null,
+          "style": "tall condensed",
+          "free_alternative": null
+        },
+        {
+          "name": "CALCIO SUPER COND.",
+          "price_usd": null,
+          "style": "tall condensed",
+          "free_alternative": null
+        },
+        {
+          "name": "NEXUS BOLD",
+          "price_usd": null,
+          "style": "tall condensed",
+          "free_alternative": null
+        }
+      ]
+    },
+    {
+      "id": "2026-11-02-logo-fonts-part2-lumiere",
+      "title": "Logo fonts Part 2",
+      "source": "https://www.instagram.com/p/DfRQO9fkiTc/",
+      "author": "@lumieresign",
+      "posted": "2026-11-02",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "Signord",
+          "price_usd": null,
+          "free_alternative": null
+        },
+        {
+          "name": "Reaga",
+          "price_usd": null,
+          "free_alternative": null
+        },
+        {
+          "name": "Agency Fonts",
+          "price_usd": null,
+          "free_alternative": null
+        },
+        {
+          "name": "Qurova",
+          "price_usd": null,
+          "free_alternative": null
+        },
+        {
+          "name": "Ngetic",
+          "price_usd": null,
+          "free_alternative": null
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-christmas-fonts",
+      "title": "Christmas fonts",
+      "source": "https://www.instagram.com/p/DgkLl3CkTuZ/",
+      "author": "@justdesigner.ai",
+      "posted": "2026-12-05",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "JDR-SweatKnitted",
+          "price_usd": null,
+          "free_alternative": null
+        },
+        {
+          "name": "Christmas Calling",
+          "price_usd": null,
+          "free_alternative": null
+        },
+        {
+          "name": "Frosty Christmas",
+          "price_usd": null,
+          "free_alternative": null
+        },
+        {
+          "name": "Christmas Mallow",
+          "price_usd": null,
+          "free_alternative": null
+        },
+        {
+          "name": "Amore Christmas",
+          "price_usd": null,
+          "free_alternative": null
+        },
+        {
+          "name": "Last Christmas",
+          "price_usd": null,
+          "free_alternative": null
+        }
+      ]
+    },
+    {
+      "id": "2026-11-28-favorite-fonts-november",
+      "title": "Favorite fonts of November",
+      "source": "https://www.instagram.com/p/DgTWGTgm30H/",
+      "author": "@osheacreations",
+      "posted": "2026-11-28",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "THE ACRES SERIF",
+          "price_usd": null,
+          "free_alternative": null
+        },
+        {
+          "name": "VEROLAND",
+          "price_usd": null,
+          "free_alternative": null
+        },
+        {
+          "name": "NABIRE 1943",
+          "price_usd": null,
+          "free_alternative": null
+        },
+        {
+          "name": "DOKANI",
+          "price_usd": null,
+          "free_alternative": null
+        },
+        {
+          "name": "KURVAN",
+          "price_usd": null,
+          "free_alternative": null
+        }
+      ]
     }
   ]
 }

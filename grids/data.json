@@ -34,6 +34,34 @@
           "best_for": "Posters, editorial, typography"
         }
       ]
+    },
+    {
+      "id": "2026-12-01-mastering-grid-system",
+      "title": "Mastering grid system",
+      "source": "https://www.instagram.com/p/DgZ_WOBAshY/",
+      "author": "@ankitgraphic",
+      "posted": "2026-12-01",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "Axial Grid"
+        },
+        {
+          "name": "Baseline Grid"
+        },
+        {
+          "name": "Column Grid"
+        },
+        {
+          "name": "Hierarchical Grid"
+        },
+        {
+          "name": "Modular Grid"
+        },
+        {
+          "name": "Radial Grid"
+        }
+      ]
     }
   ]
 }
