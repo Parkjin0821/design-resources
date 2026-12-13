@@ -17,3 +17,4 @@ from Instagram / design posts.
 - [2026-11-18 · Motion 3D Polish skills](collections/2026-11-18-motion-3d-polish-skills.md) (@thebotfather.ai)
 - [2026-11-22 · Claude Code design skills](collections/2026-11-22-claude-code-design-skills-robin.md) (@ux.robin)
 - [2026-11-22 · Design Skills Part 03](collections/2026-11-22-design-skills-part03.md) (@thebotfather.ai)
+- [2026-11-03 · Visual hierarchy](collections/2026-11-03-visual-hierarchy-6-ways.md) (@gg.designhub)

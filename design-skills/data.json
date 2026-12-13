@@ -225,6 +225,34 @@
           "what": "Hand-drawn diagrams"
         }
       ]
+    },
+    {
+      "id": "2026-11-03-visual-hierarchy-6-ways",
+      "title": "Visual hierarchy 6 ways",
+      "source": "https://www.instagram.com/p/DfTr86vkwrr/",
+      "author": "@gg.designhub",
+      "posted": "2026-11-03",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "Clear visual hierarchy"
+        },
+        {
+          "name": "Contrast"
+        },
+        {
+          "name": "Typography works harder"
+        },
+        {
+          "name": "Spacing"
+        },
+        {
+          "name": "Break predictable layouts"
+        },
+        {
+          "name": "Visuals support message"
+        }
+      ]
     }
   ]
 }
