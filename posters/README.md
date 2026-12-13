@@ -34,3 +34,5 @@
 - [2026-10-27 · Best Color Combos](collections/2026-10-27-best-color-combos.md) (@branzonedesignschool, 5 items)
 - [2026-12-06 · 5 graphic design styles that feel like cheating](collections/2026-12-06-5-graphic-design-styles.md) (@tombell.designs, 5 items)
 - [2026-12-08 · PosterLad geometric collection](collections/2026-12-08-posterlad-geometric-collection.md) (@posterlad, 18 items)
+- [2026-12-09-design-is-manipulating-you](collections/2026-12-09-design-is-manipulating-you.md) — Design Is Manipulating You (10)
+- [2026-11-29-tendencias-2027-holastudio](collections/2026-11-29-tendencias-2027-holastudio.md) — Tendencias 2027 (8)
