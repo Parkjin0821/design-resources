@@ -27,3 +27,4 @@
 - [2026-12-03 · ChatGPT product poster designs](collections/2026-12-03-chatgpt-product-posters.md) (@meenalgraphics, 7 items)
 - [2026-11-15 · INTL international poster competition](collections/2026-11-15-intl-poster-competition.md) (@nofol.mag, 11 items)
 - [2026-11-26 · Brad Mead poster series](collections/2026-11-26-brad-mead-posters.md) (@_bradmead, 10 items)
+- [2026-11-24 · NAWZEDESIGN experimental typography](collections/2026-11-24-nawzedesign-experimental-typography.md) (@nawzedesign, 20 items)
