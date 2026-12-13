@@ -25,6 +25,7 @@ https://github.com/Parkjin0821/design-resources
 답변 첫 줄에 읽은 파일을 밝힌다.
 예: 읽은 파일: START-HERE.md, DESIGN-TRANSLATION.md, fonts/USABLE.md, posters/data.json
 파일을 열 수 없으면 추측하지 말고, 열 수 없다고 말하고 필요한 파일을 요청한다.
+레퍼런스는 collections/*.md 설명만 보고 쓰지 않는다. 쓰려는 컬렉션의 Source 게시물을 직접 열어 슬라이드 끝까지 이미지를 보고 원칙을 뽑는다(인스타그램은 가입 안내 창을 닫으면 로그인 없이 보인다). 못 열면 추측하지 말고 못 열었다고 적는다. 원본 이미지·로고·문구는 결과물에 옮기지 않는다.
 최신 버전 확인 (2026-12-13): 컬렉션 65개, 항목 505개, USABLE.md 무료 폰트 57종.
 이 숫자와 다르면 옛날 버전을 읽고 있는 것이니 git pull 하거나 다시 읽는다.
 
