@@ -8,10 +8,11 @@
 1. `START-HERE.md` (지금 이 파일)
 2. `README.md` — 전체 구조와 카테고리
 3. `CLAUDE.md` — 제작 규칙
+4. `DESIGN-TRANSLATION.md` — 자료를 디자인으로 바꾸는 법 (필수)
 4. `manifest.json` — 카테고리 목록과 파일 위치
 5. 작업에 맞는 카테고리의 `data.json`
 6. 필요한 `collections/*.md`
-7. 폰트 작업이면 폰트를 고르기 전에 `fonts/INDEX.md`
+8. 폰트 작업이면 폰트를 고르기 전에 `fonts/USABLE.md` (여기 있는 무료 폰트만 후보)
 
 ## 확인 절차
 
@@ -22,7 +23,7 @@
 
 ## 폰트 규칙 (요약)
 
-- `paid` → 원본 금지, `free_alternative` 사용
+- 유료 원본은 후보에 넣지 않는다. 무료 대체재만 `fonts/USABLE.md`에 들어간다
 - `unknown` / `free_claimed_unverified` / `free_personal_only` → 제작 사용 금지
 - `free_ofl` → 원본 사용 가능
 - 한글은 Pretendard 또는 Noto Sans KR과 조합
