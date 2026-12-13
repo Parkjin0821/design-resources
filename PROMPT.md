@@ -97,3 +97,5 @@ https://github.com/Parkjin0821/design-resources
 - 수치 없는 감상평으로 제작을 대신하기
 
 ---
+
+이미지 규칙: [`IMAGES.md`](IMAGES.md) — 컬렉션마다 대표 이미지 3~6장, 설명과 짝지어 넣고, 제작 전에 이미지를 열어본다.

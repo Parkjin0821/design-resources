@@ -52,3 +52,5 @@
 레퍼런스를 작업물에 녹이는 전체 프롬프트: [`PROMPT.md`](PROMPT.md)
 
 창의성 장치: [`CREATIVITY.md`](CREATIVITY.md) — 충돌 조합, 제약, 과장, 감정 단어 3개.
+
+이미지 규칙: [`IMAGES.md`](IMAGES.md) — 컬렉션마다 대표 이미지 3~6장, 설명과 짝지어 넣고, 제작 전에 이미지를 열어본다.
