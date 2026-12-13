@@ -5,19 +5,26 @@
 
 ## 읽는 순서 (필수)
 
-1. `START-HERE.md` (지금 이 파일)
-2. `README.md` — 전체 구조와 카테고리
-3. `CLAUDE.md` — 제작 규칙
-4. `DESIGN-TRANSLATION.md` — 자료를 디자인으로 바꾸는 법 (필수)
-4. `manifest.json` — 카테고리 목록과 파일 위치
-5. 작업에 맞는 카테고리의 `data.json`
-6. 필요한 `collections/*.md`
-8. 폰트 작업이면 폰트를 고르기 전에 `fonts/USABLE.md` (여기 있는 무료 폰트만 후보)
+1. `START-HERE.md`
+2. `README.md`
+3. `CLAUDE.md`
+4. `DESIGN-TRANSLATION.md`
+5. `CREATIVITY.md`
+6. `manifest.json`
+7. 작업에 맞는 카테고리의 `data.json`
+8. 필요한 `collections/*.md`
+9. 폰트 작업이면 폰트를 고르기 전에 `fonts/USABLE.md` (여기 있는 무료 폰트만 후보. `fonts/INDEX.md`는 검수 기록일 뿐 후보 목록이 아니다)
 
 ## 확인 절차
 
 답변을 시작할 때, 어떤 파일을 읽었는지 한 줄로 밝힌다.
-예: `읽은 파일: START-HERE.md, fonts/INDEX.md, fonts/data.json`
+예: `읽은 파일: START-HERE.md, DESIGN-TRANSLATION.md, CREATIVITY.md, fonts/USABLE.md, posters/data.json`
+
+## 최신 버전 확인 (2026-12-13 기준)
+
+- 전체: 카테고리 11개, 컬렉션 65개, 항목 505개
+- `fonts/USABLE.md`의 무료 폰트: 57종
+- 이 숫자와 다르면 옛날 버전을 읽고 있는 것이다. `git pull` 하거나 파일을 다시 읽는다.
 
 파일을 열 수 없으면 추측하지 말고, 열 수 없다고 말하고 필요한 파일을 요청한다.
 
@@ -31,11 +38,11 @@
 ## 카테고리
 
 - `design-skills/` — 컬렉션 5개, 항목 43개
-- `fonts/` — 컬렉션 21개, 항목 142개
+- `fonts/` — 컬렉션 24개, 항목 156개
 - `grids/` — 컬렉션 2개, 항목 11개
 - `icons/` — 컬렉션 1개, 항목 5개
 - `motion-graphics/` — 컬렉션 4개, 항목 16개
-- `posters/` — 컬렉션 6개, 항목 45개
+- `posters/` — 컬렉션 9개, 항목 73개
 - `templates/` — 컬렉션 2개, 항목 110개
 - `textures/` — 컬렉션 4개, 항목 15개
 - `trends/` — 컬렉션 1개, 항목 5개

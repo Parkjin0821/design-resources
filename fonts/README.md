@@ -31,7 +31,8 @@
 - `data.json` — 기계가 읽는 전체 인덱스. 제작 시 이 파일을 먼저 읽는다.
 - `collections/*.md` — 컬렉션별 상세 설명.
 - `TEMPLATE.md` — 새 컬렉션 양식.
-- `INDEX.md` — 전체 폰트 라이선스 표. 폰트 선택 시 최우선으로 본다.
+- `USABLE.md` — 제작 후보인 무료 폰트 57종. 폰트 선택 시 최우선으로 본다. 여기 없는 폰트는 후보에 넣지 않는다.
+- `INDEX.md` — 전체 폰트 라이선스 검수 표. 후보 목록이 아니다.
 - `specimen.html` — 무료 대체 폰트 미리보기.
 
 
@@ -43,7 +44,8 @@
 4. 각 폰트마다 유료/무료를 확인해 `license_status` 기록 (paid / free_ofl / free_personal_only / free_claimed_unverified / unknown)
 5. 유료면 비슷한 무료 대체 폰트(Google Fonts, SIL OFL 우선)를 `free_alternative`에 기록하고 specimen.html에 추가
 6. 무료면 라이선스와 출처 URL 기록, `use_in_production: original`
-7. `INDEX.md` 표 갱신
+7. `INDEX.md` 표 갱신, 무료로 확인된 것만 `USABLE.md`에 추가
+8. 루트 `manifest.json`과 `START-HERE.md`의 컬렉션/항목/USABLE 숫자 갱신
 - [2026-11-18 · Brand fonts Part 3](collections/2026-11-18-brand-fonts-part3.md) (@osheacreations, 5 items)
 - [2026-12-01 · 자주 쓰는 폰트 4가지](collections/2026-12-01-frequent-fonts-kangjunh2e.md) (@kangjunh2e, 4 items)
 - [2026-12-10 · Best Bold Fonts](collections/2026-12-10-bold-fonts-uxintace.md) (@uxintace, 5 items)

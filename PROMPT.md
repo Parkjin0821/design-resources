@@ -17,15 +17,16 @@ https://github.com/Parkjin0821/design-resources
 3. CLAUDE.md
 4. DESIGN-TRANSLATION.md
 5. CREATIVITY.md
-5. manifest.json
-6. 작업에 맞는 카테고리의 data.json
-7. 필요한 collections/*.md
-8. 폰트 작업이면 fonts/USABLE.md
+6. manifest.json
+7. 작업에 맞는 카테고리의 data.json
+8. 필요한 collections/*.md
+9. 폰트 작업이면 fonts/USABLE.md (INDEX.md는 검수 기록일 뿐 후보 목록이 아니다)
 
 답변 첫 줄에 읽은 파일을 밝힌다.
 예: 읽은 파일: START-HERE.md, DESIGN-TRANSLATION.md, fonts/USABLE.md, posters/data.json
 파일을 열 수 없으면 추측하지 말고, 열 수 없다고 말하고 필요한 파일을 요청한다.
-USABLE.md의 무료 폰트가 57종이 아니면 옛날 버전을 읽고 있는 것이니 다시 읽는다.
+최신 버전 확인 (2026-12-13): 컬렉션 65개, 항목 505개, USABLE.md 무료 폰트 57종.
+이 숫자와 다르면 옛날 버전을 읽고 있는 것이니 git pull 하거나 다시 읽는다.
 
 ## 1. 작업 이해
 먼저 적는다:

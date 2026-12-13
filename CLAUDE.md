@@ -4,11 +4,18 @@
 
 인스타그램 등에서 모은 디자인 레퍼런스 라이브러리. Claude가 디자인 제작 시 참고하는 저장소다.
 
-## 먼저 읽을 것
-1. 작업 종류에 맞는 카테고리 폴더를 고른다.
-2. 그 폴더의 `data.json`을 읽는다. 전체 목록과 항목별 정보가 들어 있다.
-3. 필요한 컬렉션의 `collections/*.md`를 읽어 상세 맥락을 확인한다.
-4. 폰트 작업이면 `fonts/INDEX.md`를 반드시 먼저 본다.
+## 먼저 읽을 것 (순서 고정)
+1. `START-HERE.md`
+2. `README.md`
+3. `CLAUDE.md`
+4. `DESIGN-TRANSLATION.md`
+5. `CREATIVITY.md`
+6. `manifest.json`
+7. 작업에 맞는 카테고리의 `data.json`
+8. 필요한 `collections/*.md`
+9. 폰트 작업이면 폰트를 고르기 전에 `fonts/USABLE.md` (여기 있는 무료 폰트만 후보. `fonts/INDEX.md`는 검수 기록일 뿐 후보 목록이 아니다)
+
+최신 버전 확인 (2026-12-13): 컬렉션 65개, 항목 505개, `fonts/USABLE.md` 무료 폰트 57종. 다르면 옛날 버전이다.
 
 ## 카테고리
 - [`fonts/`](fonts/README.md) — 폰트. 유료 원본과 무료 대체 폰트, 라이선스 상태

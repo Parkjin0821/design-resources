@@ -3,9 +3,12 @@
     "START-HERE.md",
     "README.md",
     "CLAUDE.md",
+    "DESIGN-TRANSLATION.md",
+    "CREATIVITY.md",
+    "manifest.json",
     "<category>/data.json",
     "<category>/collections/*.md",
-    "fonts/INDEX.md (fonts only, before choosing a font)"
+    "fonts/USABLE.md (fonts only, before choosing a font; fonts/INDEX.md is an audit record, not a candidate list)"
   ],
   "categories": [
     {
@@ -47,8 +50,8 @@
       "category": "posters",
       "index": "posters/data.json",
       "readme": "posters/README.md",
-      "collections": 8,
-      "items": 63
+      "collections": 9,
+      "items": 73
     },
     {
       "category": "templates",
@@ -86,5 +89,12 @@
       "items": 52
     }
   ],
-  "font_rule": "paid -> free_alternative; unknown/unverified/personal-only -> do not use; free_ofl -> original"
+  "font_rule": "Only fonts in fonts/USABLE.md are production candidates. Paid originals, personal-use-only, and unverified fonts are never candidates; use the free alternative in USABLE.md. Korean text pairs with Pretendard or Noto Sans KR.",
+  "updated": "2026-12-13",
+  "totals": {
+    "categories": 11,
+    "collections": 65,
+    "items": 505,
+    "usable_free_fonts": 57
+  }
 }
