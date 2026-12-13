@@ -186,24 +186,24 @@
         {
           "name": "Banuk",
           "price_usd": null,
-          "style": "Techno, slanted accents, rounded edges",
+          "style": "techno display sans, rounded edges, slanted accents",
           "free_alternative": "Audiowide",
-          "license_status": "unknown",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
+          "source_url": "https://www.grontype.com/product/banuk-font/",
           "alternative_license": "SIL OFL (Google Fonts)",
-          "use_in_production": "do_not_use_until_verified"
+          "use_in_production": "alternative"
         },
         {
           "name": "Futurik",
           "price_usd": null,
-          "style": "Futuristic all-caps display",
+          "style": "bold futuristic all-caps display sans",
           "free_alternative": "Michroma",
-          "license_status": "unknown",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
+          "source_url": "https://www.grontype.com/product/futurik-display-font/",
           "alternative_license": "SIL OFL (Google Fonts)",
-          "use_in_production": "do_not_use_until_verified"
+          "use_in_production": "alternative"
         },
         {
           "name": "Thurkle",
@@ -252,123 +252,123 @@
         {
           "name": "Ransom Note",
           "price_usd": null,
-          "style": null,
-          "free_alternative": null,
+          "style": "ransom-note cut-out collage display",
+          "free_alternative": "Rubik Glitch",
           "license_status": "unknown",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.fonts4free.net/ransom-note-font.html",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "PIONARE",
           "price_usd": null,
-          "style": null,
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "all-caps futuristic extended sans",
+          "free_alternative": "Michroma",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://arcs.creativemarket.com/tammami/292434363-Pionare-%E2%80%93-Futuristic-Extended",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "CHAERIN",
           "price_usd": null,
-          "style": null,
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "modern condensed sans-serif display",
+          "free_alternative": "Oswald",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.creativefabrica.com/product/chaerin/view/report/",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "Garside",
           "price_usd": null,
-          "style": null,
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "luxury high-contrast ligature serif",
+          "free_alternative": "Cormorant Garamond",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://fontliner.com/garside/",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "Ghellis",
           "price_usd": null,
-          "style": null,
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "sophisticated monoline script / calligraphy",
+          "free_alternative": "Parisienne",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.fontspace.com/ghellis-font-f154446",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "Meloki",
           "price_usd": null,
-          "style": null,
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "bold rounded inflated playful display",
+          "free_alternative": "Baloo 2",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.fontspace.com/meloki-font-f173030",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "Dood",
           "price_usd": null,
-          "style": null,
+          "style": "hand-drawn doodle comic display",
           "free_alternative": null,
-          "license_status": "unknown",
+          "license_status": "free_ofl",
           "license": null,
-          "source_url": null,
+          "source_url": "https://fonts2u.com/thedood-regular.font",
           "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "use_in_production": "original"
         },
         {
           "name": "pixelr",
           "price_usd": null,
-          "style": null,
-          "free_alternative": null,
+          "style": "pixel / bitmap display",
+          "free_alternative": "VT323",
           "license_status": "unknown",
           "license": null,
           "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "azmeon",
           "price_usd": null,
-          "style": null,
-          "free_alternative": null,
+          "style": "futuristic display sans (slide sample read as AZMEAN)",
+          "free_alternative": "Orbitron",
           "license_status": "unknown",
           "license": null,
           "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "Spanik",
           "price_usd": null,
-          "style": null,
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "contemporary display sans superfamily, multiple widths/weights",
+          "free_alternative": "Archivo",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://typeberry.co/products/spanik",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "LEAFY JOY",
           "price_usd": null,
-          "style": null,
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "playful handcrafted bold organic display",
+          "free_alternative": "Chewy",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.creativefabrica.com/product/leafyjoy-2/ref/1589113/",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         }
       ]
     },
@@ -384,57 +384,57 @@
         {
           "name": "Sunny Chunk",
           "price_usd": null,
-          "style": "bold display",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "chunky retro groovy display",
+          "free_alternative": "Shrikhand",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://befonts.com/sunny-chunk-modern-bold-groovy.html",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "Cantry",
           "price_usd": null,
-          "style": "bold display",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "bold wide uppercase sans",
+          "free_alternative": "Archivo Black",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.fontspace.com/cantry-font-f142062",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "Hisyam",
           "price_usd": null,
-          "style": "bold display",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "elegant calligraphy script",
+          "free_alternative": "Parisienne",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.1001fonts.com/hisyam-personal-use-only-font.html",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "Balgin",
           "price_usd": null,
-          "style": "bold display",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "retro 90s display sans, expanded widths",
+          "free_alternative": "Archivo Black",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://befonts.com/balgin-font-family.html",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "Wosker",
           "price_usd": null,
-          "style": "bold display",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "bold modern friendly display sans",
+          "free_alternative": "Montserrat",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.dafont.com/wosker.font",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         }
       ]
     },
@@ -449,57 +449,57 @@
         {
           "name": "King",
           "price_usd": null,
-          "style": "logo type",
-          "free_alternative": null,
+          "style": "logo display (exact font identity ambiguous in search results)",
+          "free_alternative": "Anton",
           "license_status": "unknown",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.fontsgallery.com/fonts/king",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "Rugis",
           "price_usd": null,
-          "style": "logo type",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "modern rounded sans for logos",
+          "free_alternative": "Quicksand",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.grontype.com/product/rugis-typeface/",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "NOTCHE",
           "price_usd": null,
-          "style": "logo type",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "futuristic sharp-edged display sans",
+          "free_alternative": "Chakra Petch",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.fontspace.com/notche-font-f113078",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "BURNODS",
           "price_usd": null,
-          "style": "logo type",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "heavy geometric bold display sans",
+          "free_alternative": "Archivo Black",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.dafont.com/burnods.font",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "BAMZER",
           "price_usd": null,
-          "style": "logo type",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "geometric logo sans with curved details",
+          "free_alternative": "Montserrat",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.fontspace.com/bamzer-font-f99634",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         }
       ]
     },
@@ -514,57 +514,57 @@
         {
           "name": "DALTOWN",
           "price_usd": null,
-          "style": "display",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "bold condensed tall display sans",
+          "free_alternative": "Anton",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.fontspace.com/daltown-font-f167667",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "BURGER PRO",
           "price_usd": null,
-          "style": "display",
-          "free_alternative": null,
+          "style": "bold display (no exact match found in search)",
+          "free_alternative": "Luckiest Guy",
           "license_status": "unknown",
           "license": null,
           "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "COMPARISON DISPLAY",
           "price_usd": null,
-          "style": "display",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "mix of condensed and expanded display sans",
+          "free_alternative": "Archivo",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://prioritypeco.com/product/comparison-display-font/",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "TURNKEY CONDENSED",
           "price_usd": null,
-          "style": "display",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "bold condensed modern sans",
+          "free_alternative": "Oswald",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.whatfontis.com/CR_TURNKEY-CONDENSED-Semi-Bold-otf-600.font",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "NOS",
           "price_usd": null,
-          "style": "display",
-          "free_alternative": null,
+          "style": "futuristic bold display sans",
+          "free_alternative": "Audiowide",
           "license_status": "unknown",
           "license": null,
           "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         }
       ]
     },
@@ -580,101 +580,101 @@
         {
           "name": "SAVAGE ROSES",
           "price_usd": null,
-          "style": "display",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "tall high-contrast romantic serif with ligatures/swashes",
+          "free_alternative": "Playfair Display",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.creativefabrica.com/product/savage-roses/",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "Qaisar",
           "price_usd": null,
-          "style": "display",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "elegant serif display",
+          "free_alternative": "Playfair Display",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://befonts.com/qaisar-font.html",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "AROME",
           "price_usd": null,
-          "style": "display",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "refined elegant serif display",
+          "free_alternative": "Cormorant Garamond",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.dafont.com/arome.font",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "PRAISE",
           "price_usd": null,
-          "style": "display",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "elegant stylish branding serif with ligatures; not Google Fonts Praise script",
+          "free_alternative": "Cinzel",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://typebae.com/product/praise/",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "AMSIO",
           "price_usd": null,
-          "style": "display",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "elegant luxury serif",
+          "free_alternative": "Cormorant Garamond",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://creativemarket.com/Perfectype/291557043-Amsio-Elegant-Serif-Font",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "ENTERS GEORGE",
           "price_usd": null,
-          "style": "display",
-          "free_alternative": null,
+          "style": "display serif (exact font not verified)",
+          "free_alternative": "Playfair Display",
           "license_status": "unknown",
           "license": null,
           "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "CARONA",
           "price_usd": null,
-          "style": "display",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "elegant luxury serif",
+          "free_alternative": "Cormorant Garamond",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.1001fonts.com/carona-font.html",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "Roken",
           "price_usd": null,
-          "style": "display",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "refined elegant luxury serif",
+          "free_alternative": "Cormorant Garamond",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.1001fonts.com/roken-font.html",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "Bulgash",
           "price_usd": null,
-          "style": "display",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "high-contrast elegant serif display",
+          "free_alternative": "Playfair Display",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://befonts.com/bulgash-font.html",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         }
       ]
     },
@@ -690,57 +690,57 @@
         {
           "name": "MONR PRO",
           "price_usd": null,
-          "style": "modern display",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "sport-bold display sans with smooth curves",
+          "free_alternative": "Montserrat",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://creativefonts.org/monr-font/",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "TT BACKWARDS",
           "price_usd": null,
-          "style": "modern display",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "retro Soviet-inspired grotesque/script",
+          "free_alternative": "Russo One",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.fontspring.com/fonts/typetype/tt-backwards-script-regular",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "DIRTY STAINS",
           "price_usd": null,
-          "style": "modern display",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "ink-bleed grunge display",
+          "free_alternative": "Rubik Wet Paint",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://ikiiko.com/b/dirty-stains-ink-bleed-font",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "EDITION",
           "price_usd": null,
-          "style": "modern display",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "bold condensed tall sans display",
+          "free_alternative": "Anton",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://freefontsvault.com/font/edition/",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "THE MEZIRANE",
           "price_usd": null,
-          "style": "modern display",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "sports display sans",
+          "free_alternative": "Racing Sans One",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.fontspace.com/the-mezirane-font-f59721",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         }
       ]
     },
@@ -756,68 +756,68 @@
         {
           "name": "Instrument Serif",
           "price_usd": null,
-          "style": "Editorial & expressive",
+          "style": "condensed editorial Scotch serif, regular + italic",
           "free_alternative": null,
-          "license_status": "unknown",
+          "license_status": "free_ofl",
           "license": null,
-          "source_url": null,
+          "source_url": "https://fontsource.org/fonts/instrument-serif/about",
           "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "use_in_production": "original"
         },
         {
           "name": "MEGION DEMO",
           "price_usd": null,
-          "style": "Bold & sharp",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "bold modern powerful display sans",
+          "free_alternative": "Archivo Black",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.fontspace.com/megion-font-f164702",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "Jakarta Sans",
           "price_usd": null,
-          "style": "Friendly & versatile",
+          "style": "modern geometric sans (Plus Jakarta Sans)",
           "free_alternative": null,
-          "license_status": "unknown",
+          "license_status": "free_ofl",
           "license": null,
-          "source_url": null,
+          "source_url": "https://fontsource.org/fonts/plus-jakarta-sans/about",
           "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "use_in_production": "original"
         },
         {
           "name": "Brixela",
           "price_usd": null,
-          "style": "Energetic & expressive",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "modern monospace sans",
+          "free_alternative": "Space Mono",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://sayfont.com/product/brixela-font/",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "nexover",
           "price_usd": null,
-          "style": "Modern & geometric",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "ultra-wide futuristic sans-serif",
+          "free_alternative": "Michroma",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://befonts.com/nexover-font.html",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "Mediate",
           "price_usd": null,
-          "style": "Minimal & refined",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "elegant refined luxury sans",
+          "free_alternative": "Jost",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.behance.net/gallery/252984259/Mediate-Font-Download-Free-Font",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         }
       ]
     },
@@ -833,79 +833,79 @@
         {
           "name": "BENSOON",
           "price_usd": null,
-          "style": "logo",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "refined corporate sans-serif",
+          "free_alternative": "Plus Jakarta Sans",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://freedafonts.com/bensoon-font/",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "ATEROZ",
           "price_usd": null,
-          "style": "logo",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "modern elegant high-contrast serif for branding",
+          "free_alternative": "Cormorant Garamond",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.1001fonts.com/ateroz-font.html",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "BITHO",
           "price_usd": null,
-          "style": "logo",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "modern luxury serif logo",
+          "free_alternative": "Cinzel",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.fontspace.com/bitho-luxury-font-f149305",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "MARTINA",
           "price_usd": null,
-          "style": "logo",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "elegant display serif",
+          "free_alternative": "Cormorant Garamond",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.cufonfonts.com/font/martina-2",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "CLOTH",
           "price_usd": null,
-          "style": "logo",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "refined minimal logotype sans-serif",
+          "free_alternative": "Jost",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://fontsources.com/product/cloth/",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "CHOGA",
           "price_usd": null,
-          "style": "logo",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "modern logo slab serif",
+          "free_alternative": "Zilla Slab",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.fontspace.com/choga-font-f149526",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "GEONOVA",
           "price_usd": null,
-          "style": "logo",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "minimal modern geometric sans-serif, 8 weights",
+          "free_alternative": "Jost",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://craftwork.design/author/rasio-std",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         }
       ]
     },
@@ -921,101 +921,101 @@
         {
           "name": "Twinkle Boots",
           "price_usd": null,
-          "style": "handmade display",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "lowercase western cosmic handwritten",
+          "free_alternative": "Caveat",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.emmarodriguezstudio.com/shop-Tp0Ho-RarDZ/p/twinkle-boots-font-western-cosmic-handwritten-type",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "They Ruined Arial",
           "price_usd": null,
-          "style": "handmade display",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "inky stamped distorted sans",
+          "free_alternative": "Archivo Black",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.emmarodriguezstudio.com/shop-Tp0Ho-RarDZ/p/plump-riot-thick-bubbly-fun-font-zzew3",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "Stardust Jam",
           "price_usd": null,
-          "style": "handmade display",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "bold cosmic bubbly retro display",
+          "free_alternative": "Fredoka",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.emmarodriguezstudio.com/shop-Tp0Ho-RarDZ/p/groggy-font-regular-outlined-duo-emjbs-z4rcx-ag25r-xpgd4-hefny",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "Uncle Naive",
           "price_usd": null,
-          "style": "handmade display",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "quirky hand-drawn naive display, filled + outline duo",
+          "free_alternative": "Gaegu",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.emmarodriguezstudio.com/shop-Tp0Ho-RarDZ/p/uncle-naive-illustrative-creative-font-bundle-png",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "Simple Bert",
           "price_usd": null,
-          "style": "handmade display",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "tall narrow hand-drawn uppercase display",
+          "free_alternative": "Amatic SC",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.emmarodriguezstudio.com/shop-Tp0Ho-RarDZ/p/simple-bert-font-quirky-thin-type",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "Too Ghoul for School",
           "price_usd": null,
-          "style": "handmade display",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "creepy hand-drawn wobbly Halloween display",
+          "free_alternative": "Creepster",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.emmarodriguezstudio.com/shop-Tp0Ho-RarDZ/p/too-ghoul-for-school-creepy-creative-font",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "Plump Riot",
           "price_usd": null,
-          "style": "handmade display",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "thick bubbly inflated lowercase display",
+          "free_alternative": "Baloo 2",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.emmarodriguezstudio.com/fonts-branding-logos-creatives",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "Butter Club",
           "price_usd": null,
-          "style": "handmade display",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "soft rounded playful 70s display",
+          "free_alternative": "Fredoka",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.emmarodriguezstudio.com/thedraftmode/12-fun-font-bundle-for-designers-artists",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "Diabolish",
           "price_usd": null,
-          "style": "handmade display",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "chunky hand-drawn naive display, uppercase",
+          "free_alternative": "Chewy",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.emmarodriguezstudio.com/shop-Tp0Ho-RarDZ/p/diabolish-font-chunky-bold-type",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         }
       ]
     },
@@ -1030,90 +1030,90 @@
         {
           "name": "MORBAUT",
           "price_usd": null,
-          "style": "logo",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "modern brutalist bold geometric display",
+          "free_alternative": "Archivo Black",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://fontlot.com/morbaut-brutalist-variable-display-font/",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "ENRITCH BINGO",
           "price_usd": null,
-          "style": "logo",
-          "free_alternative": null,
+          "style": "geometric sans (exact match unverified; only aggregator listing found under Enrich Bingo)",
+          "free_alternative": "Poppins",
           "license_status": "unknown",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://freefontdl.com/enrich-bingo-font/",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "CATHOR",
           "price_usd": null,
-          "style": "logo",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "modern minimalist geometric sans-serif",
+          "free_alternative": "Jost",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://creativemarket.com/roomspace/292518227-Modern-Minimalist-Font-Cathor",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "Frigtal Sans",
           "price_usd": null,
-          "style": "logo",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "neo-grotesque Scandinavian sans, round bowls square corners",
+          "free_alternative": "Inter",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.tabojastudio.com/catalog/tbj-frigtal-sans",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "VIREON",
           "price_usd": null,
-          "style": "logo",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "modern geometric logo sans",
+          "free_alternative": "Jost",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.1001fonts.com/vireon-font.html",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "SCATER",
           "price_usd": null,
-          "style": "logo",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "bold tall condensed geometric sans",
+          "free_alternative": "Oswald",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://creativemarket.com/Font_Liner/291575816-Scater-Bold-Sans-Font",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "Moga",
           "price_usd": null,
-          "style": "logo",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "modern wide geometric grotesque, techy/futuristic",
+          "free_alternative": "Space Grotesk",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.1001fonts.com/moga-font.html",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "Vegna",
           "price_usd": null,
-          "style": "logo",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "groovy chunky inktrap bold display",
+          "free_alternative": "Fredoka",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.fontspace.com/vegna-font-f175299",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         }
       ]
     },
@@ -1129,121 +1129,121 @@
           "rank": 1,
           "name": "Söhne",
           "foundry": "Klim Type Foundry",
-          "style": "Clean grotesque sans, versatile",
-          "license_status": "unknown",
+          "style": "grotesque sans-serif (Klim Type Foundry)",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "free_alternative": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://typecase.dev/fonts/soehne/",
+          "free_alternative": "Inter",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "rank": 2,
           "name": "Eiko",
           "foundry": "Pangram Pangram",
-          "style": "Elegant high-contrast serif",
-          "license_status": "unknown",
+          "style": "high-contrast elegant editorial serif",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "free_alternative": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://pangrampangram.com/products/eiko?_fid=_removed_&_pos=_removed_&_ss=_removed_",
+          "free_alternative": "Playfair Display",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "rank": 3,
           "name": "Season",
           "foundry": "Displaay",
-          "style": "Serif/sans mix styles",
-          "license_status": "unknown",
+          "style": "sans/serif hybrid editorial family",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "free_alternative": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://displaay.net/typeface/season?mc_cid=76e2a4b918&mc_eid=faaa4ceba3",
+          "free_alternative": "Fraunces",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "rank": 4,
           "name": "Arole",
           "foundry": "Serpentype",
-          "style": "Playful natural lines",
-          "license_status": "unknown",
+          "style": "organic hand-drawn grotesque sans",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "free_alternative": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.serpentype.com/fonts/arole",
+          "free_alternative": "Bricolage Grotesque",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "rank": 5,
           "name": "Agna",
           "foundry": "DSType",
-          "style": "Classical serif from 18th-c French type",
-          "license_status": "unknown",
+          "style": "editorial serif inspired by 18th-century French typography (Fournier)",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "free_alternative": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.myfonts.com/collections/agna-font-dstype?tab=licensing",
+          "free_alternative": "EB Garamond",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "rank": 6,
           "name": "Epic",
           "foundry": "Fuego Fonts",
-          "style": "Round curves vs sharp terminals",
-          "license_status": "unknown",
+          "style": "wedge/glyphic serif display, ancient-meets-future",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "free_alternative": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.fuegofonts.com/all-fonts/epic",
+          "free_alternative": "Cinzel",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "rank": 7,
           "name": "Signifier",
           "foundry": "Klim Type Foundry",
-          "style": "Classical serif, sharp",
-          "license_status": "unknown",
+          "style": "modern old-style serif, Fell Types inspired (Klim)",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "free_alternative": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://typecase.dev/fonts/signifier/",
+          "free_alternative": "EB Garamond",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "rank": 8,
           "name": "Sleight",
           "foundry": "Plattner Type",
-          "style": "High contrast, old-signage curves",
-          "license_status": "unknown",
+          "style": "high-contrast titling sans, sharp terminals, multiple widths",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "free_alternative": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://plattnertype.com/fonts/sleight",
+          "free_alternative": "Marcellus",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "rank": 9,
           "name": "FH 1089",
           "foundry": "Typografische",
-          "style": "Sharp-soft serif, screen+print",
-          "license_status": "unknown",
+          "style": "18th-century punchcutting transitional serif",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "free_alternative": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.typografische.com/typefaces/fh-1089",
+          "free_alternative": "Playfair Display",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "rank": 10,
           "name": "Atkinson Hyperlegible Next",
           "foundry": "Braille Institute",
-          "style": "Low-vision legibility; free",
-          "license_status": "unknown",
+          "style": "high-legibility sans for low vision",
+          "license_status": "free_ofl",
           "license": null,
-          "source_url": null,
+          "source_url": "https://github.com/googlefonts/atkinson-hyperlegible-next",
           "free_alternative": null,
           "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "use_in_production": "original"
         }
       ]
     },
@@ -1259,68 +1259,68 @@
         {
           "name": "SERIOUS",
           "price_usd": null,
-          "style": "condensed",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "bold condensed modern sans-serif",
+          "free_alternative": "Oswald",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://befonts.com/serious-font.html",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "HIGED",
           "price_usd": null,
-          "style": "condensed",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "bold condensed display sans",
+          "free_alternative": "Oswald",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://befonts.com/higed-sans-serif-font.html",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "INGROVIA",
           "price_usd": null,
-          "style": "condensed",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "sophisticated sans-serif, many weights and widths",
+          "free_alternative": "Archivo",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://rndifoundry.com/product/ingrovia/",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "MAGNU",
           "price_usd": null,
-          "style": "condensed",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "inktrap condensed modern sans",
+          "free_alternative": "Oswald",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://pixelsurplus.com/products/gc-magnu-inktrap-condensed?variant=45062579781679&utm_medium=feed&utm_campaign=meta_catalog&utm_content=product_card",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "ROBERN",
           "price_usd": null,
-          "style": "condensed",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "tall condensed serif",
+          "free_alternative": "Bodoni Moda",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.cufonfonts.com/font/robern",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "iNSANE",
           "price_usd": null,
-          "style": "condensed",
-          "free_alternative": null,
+          "style": "condensed display sans",
+          "free_alternative": "Bebas Neue",
           "license_status": "unknown",
           "license": null,
           "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         }
       ]
     },
@@ -1335,57 +1335,57 @@
         {
           "name": "DRUK X CONDENSED",
           "price_usd": null,
-          "style": "tall condensed",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "very heavy extra-condensed grotesque display (Super weight)",
+          "free_alternative": "Anton",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://type.today/en/druk_cond",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "EXTENDA",
           "price_usd": null,
-          "style": "tall condensed",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "variable-width sans, condensed to expanded",
+          "free_alternative": "Archivo",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.dafont.com/extenda.font",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "THE NATIONAL",
           "price_usd": null,
-          "style": "tall condensed",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "ultra-condensed all-caps sans (Hustle Supply Co.)",
+          "free_alternative": "Oswald",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.retrosupply.co/products/the-bestseller-font-bundle-by-hsco?utm_content=Facebook_UA&utm_source=facebook&variant=15470185578583",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "CALCIO SUPER COND.",
           "price_usd": null,
-          "style": "tall condensed",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "ultra-condensed minimalist sport sans",
+          "free_alternative": "Anton",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://pixelsurplus.com/products/calcio-free-ultra-condensed-font?utm_content=Facebook_UA&utm_source=facebook&variant=39309804535855",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         },
         {
           "name": "NEXUS BOLD",
           "price_usd": null,
-          "style": "tall condensed",
-          "free_alternative": null,
-          "license_status": "unknown",
+          "style": "bold condensed sans",
+          "free_alternative": "Oswald",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.cufonfonts.com/font/nexusbold",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative"
         }
       ]
     },
@@ -1400,52 +1400,57 @@
         {
           "name": "Signord",
           "price_usd": null,
-          "free_alternative": null,
+          "free_alternative": "Archivo Black",
           "license_status": "unknown",
           "license": null,
           "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "bold sport display sans"
         },
         {
           "name": "Reaga",
           "price_usd": null,
-          "free_alternative": null,
-          "license_status": "unknown",
+          "free_alternative": "Cinzel",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.myfonts.com/products/regular-reaga-vintage-956009",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "vintage branding serif logotype"
         },
         {
           "name": "Agency Fonts",
           "price_usd": null,
-          "free_alternative": null,
+          "free_alternative": "Barlow Condensed",
           "license_status": "unknown",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://learn.microsoft.com/pl-pl/typography/font-list/agency-fb",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "narrow square condensed sans (name ambiguous; closest match Agency FB, proprietary)"
         },
         {
           "name": "Qurova",
           "price_usd": null,
-          "free_alternative": null,
-          "license_status": "unknown",
+          "free_alternative": "Poppins",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.fontspace.com/qurova-font-f135860",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "modern logo sans-serif, thin to bold"
         },
         {
           "name": "Ngetic",
           "price_usd": null,
-          "free_alternative": null,
-          "license_status": "unknown",
+          "free_alternative": "Cormorant Garamond",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.fontspace.com/ngetic-modern-font-f122203",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "contemporary elegant serif display for branding"
         }
       ]
     },
@@ -1460,62 +1465,68 @@
         {
           "name": "JDR-SweatKnitted",
           "price_usd": null,
-          "free_alternative": null,
-          "license_status": "unknown",
+          "free_alternative": "Mountains of Christmas",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.dafont.com/jdr-sweatknitted.font",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "knitted ugly-sweater Christmas display"
         },
         {
           "name": "Christmas Calling",
           "price_usd": null,
-          "free_alternative": null,
-          "license_status": "unknown",
+          "free_alternative": "Mountains of Christmas",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.dafont.com/christmas-calling.font",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "playful Christmas display"
         },
         {
           "name": "Frosty Christmas",
           "price_usd": null,
-          "free_alternative": null,
-          "license_status": "unknown",
+          "free_alternative": "Mountains of Christmas",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.dafont.com/frosty-christmas.font?psize=l&text=coraz%F3n",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "decorative festive serif with curled details"
         },
         {
           "name": "Christmas Mallow",
           "price_usd": null,
-          "free_alternative": null,
-          "license_status": "unknown",
+          "free_alternative": "Baloo 2",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.dafont.com/christmas-mallow.font",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "plump rounded Christmas display"
         },
         {
           "name": "Amore Christmas",
           "price_usd": null,
-          "free_alternative": null,
-          "license_status": "unknown",
+          "free_alternative": "Cinzel Decorative",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.dafont.com/amore-christmas.font",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "festive decorative elegant serif"
         },
         {
           "name": "Last Christmas",
           "price_usd": null,
-          "free_alternative": null,
-          "license_status": "unknown",
+          "free_alternative": "Great Vibes",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.dafont.com/last-christmas.font",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "graceful festive calligraphic script"
         }
       ]
     },
@@ -1530,52 +1541,57 @@
         {
           "name": "THE ACRES SERIF",
           "price_usd": null,
-          "free_alternative": null,
-          "license_status": "unknown",
+          "free_alternative": "Cinzel",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://setsailstudios.com/downloads/the-acres-font-duo/",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "wide high-contrast luxury all-caps serif"
         },
         {
           "name": "VEROLAND",
           "price_usd": null,
-          "free_alternative": null,
-          "license_status": "unknown",
+          "free_alternative": "Oswald",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.fontspace.com/veroland-font-f173974",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "bold modern condensed display, tall narrow"
         },
         {
           "name": "NABIRE 1943",
           "price_usd": null,
-          "free_alternative": null,
-          "license_status": "unknown",
+          "free_alternative": "Poppins",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.fontspring.com/fonts/xdcreative/nabire-1943",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "clean geometric grotesque sans, thin to heavy with italics"
         },
         {
           "name": "DOKANI",
           "price_usd": null,
-          "free_alternative": null,
+          "free_alternative": "Playfair Display",
           "license_status": "unknown",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://freefontdl.com/dokani-font/",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "elegant luxury serif (only aggregator listings; license unverified)"
         },
         {
           "name": "KURVAN",
           "price_usd": null,
-          "free_alternative": null,
-          "license_status": "unknown",
+          "free_alternative": "Roboto Slab",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://befonts.com/kurvan-slab-serif-display-font.html",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "bold slab serif display, vintage-modern"
         }
       ]
     },
@@ -1650,52 +1666,57 @@
         {
           "name": "ZETAN",
           "price_usd": null,
-          "free_alternative": null,
-          "license_status": "unknown",
+          "free_alternative": "Cinzel Decorative",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.myfonts.com/products/regular-zetan-926457",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "futuristic brutal death-metal display"
         },
         {
           "name": "NEXUSBOLD",
           "price_usd": null,
-          "free_alternative": null,
-          "license_status": "unknown",
+          "free_alternative": "Oswald",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.dafont.com/nexusbold.font",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "bold modern condensed sans"
         },
         {
           "name": "THE YOUTH",
           "price_usd": null,
-          "free_alternative": null,
+          "free_alternative": "Great Vibes",
           "license_status": "unknown",
           "license": null,
           "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "elegant script / hybrid poster display"
         },
         {
           "name": "DOPE",
           "price_usd": null,
-          "free_alternative": null,
-          "license_status": "unknown",
+          "free_alternative": "Unbounded",
+          "license_status": "paid",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://payhip.com/b/Sg1yk",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "unique bold display typeface for headlines/logotypes, 3 weights + italics"
         },
         {
           "name": "CALCIO",
           "price_usd": null,
-          "free_alternative": null,
-          "license_status": "unknown",
+          "free_alternative": "Bebas Neue",
+          "license_status": "free_personal_only",
           "license": null,
-          "source_url": null,
-          "alternative_license": null,
-          "use_in_production": "do_not_use_until_verified"
+          "source_url": "https://www.fontmirror.com/calcio",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "ultra-condensed tall display sans"
         }
       ]
     },
@@ -1716,7 +1737,7 @@
           "free_alternative": "Playfair Display",
           "alternative_license": "SIL OFL (Google Fonts)",
           "use_in_production": "alternative",
-          "style": "high-contrast elegant serif"
+          "style": "high-contrast elegant serif display, flared serifs (no exact match found in search)"
         },
         {
           "name": "KORCA",
@@ -1731,14 +1752,14 @@
         },
         {
           "name": "ROCPAR",
-          "license_status": "unknown",
+          "license_status": "paid",
           "price_usd": null,
           "license": null,
-          "source_url": null,
+          "source_url": "https://www.creativefabrica.com/product/rocpar/",
           "free_alternative": "Audiowide",
           "alternative_license": "SIL OFL (Google Fonts)",
           "use_in_production": "alternative",
-          "style": "wide geometric sans"
+          "style": "wide minimal modern futuristic geometric sans"
         },
         {
           "name": "ASTORISA",
@@ -1761,6 +1782,190 @@
           "alternative_license": "SIL OFL (Google Fonts)",
           "use_in_production": "alternative",
           "style": "block geometric sans"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-frequent-fonts-kangjunh2e",
+      "title": "자주 쓰는 폰트 4가지",
+      "source": "https://www.instagram.com/p/DgadYkvH1QP/",
+      "author": "@kangjunh2e",
+      "posted": "2026-12-01",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "Instrument Serif",
+          "license_status": "free_ofl",
+          "price_usd": null,
+          "license": null,
+          "source_url": null,
+          "free_alternative": null,
+          "alternative_license": null,
+          "use_in_production": "original",
+          "style": "narrow elegant serif"
+        },
+        {
+          "name": "Neue Haas Grotesk",
+          "license_status": "paid",
+          "price_usd": null,
+          "license": null,
+          "source_url": null,
+          "free_alternative": "Inter",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "refined grotesque sans"
+        },
+        {
+          "name": "Altesse Std",
+          "license_status": "paid",
+          "price_usd": null,
+          "license": null,
+          "source_url": null,
+          "free_alternative": "Pinyon Script",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "thin flowing script"
+        },
+        {
+          "name": "Amador",
+          "license_status": "paid",
+          "price_usd": null,
+          "license": null,
+          "source_url": null,
+          "free_alternative": "Pirata One",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "clean modern blackletter"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-bold-fonts-uxintace",
+      "title": "Best Bold Fonts",
+      "source": "https://www.instagram.com/p/DgxTa1HEnr7/",
+      "author": "@uxintace",
+      "posted": "2026-12-10",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "Ezra",
+          "license_status": "unknown",
+          "price_usd": null,
+          "license": null,
+          "source_url": null,
+          "free_alternative": "Archivo Black",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "very bold wide display sans"
+        },
+        {
+          "name": "RIKING",
+          "license_status": "unknown",
+          "price_usd": null,
+          "license": null,
+          "source_url": null,
+          "free_alternative": "Anton",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "condensed bold sans"
+        },
+        {
+          "name": "Futura Black",
+          "license_status": "paid",
+          "price_usd": null,
+          "license": null,
+          "source_url": null,
+          "free_alternative": "Jost",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "geometric black sans"
+        },
+        {
+          "name": "TT Travels Pro",
+          "license_status": "paid",
+          "price_usd": null,
+          "license": null,
+          "source_url": null,
+          "free_alternative": "Montserrat",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "wide bold sans"
+        },
+        {
+          "name": "Construction",
+          "license_status": "unknown",
+          "price_usd": null,
+          "license": null,
+          "source_url": null,
+          "free_alternative": "Oswald",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "narrow poster display sans"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-20-premium-serif-oshea",
+      "title": "Premium Serif Fonts",
+      "source": "https://www.instagram.com/p/Df-bP9DmzG4/",
+      "author": "@osheacreations",
+      "posted": "2026-11-20",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "ALBRA DISPLAY",
+          "license_status": "paid",
+          "price_usd": null,
+          "license": null,
+          "source_url": null,
+          "free_alternative": "Playfair Display",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "high-contrast flared display serif"
+        },
+        {
+          "name": "PERFECTLY NINETIES",
+          "license_status": "paid",
+          "price_usd": null,
+          "license": null,
+          "source_url": null,
+          "free_alternative": "Fraunces",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "soft retro editorial serif"
+        },
+        {
+          "name": "PIPER",
+          "license_status": "paid",
+          "price_usd": null,
+          "license": null,
+          "source_url": null,
+          "free_alternative": "Cormorant Garamond",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "refined modern high-contrast serif"
+        },
+        {
+          "name": "THE PICNIC CLUB",
+          "license_status": "paid",
+          "price_usd": null,
+          "license": null,
+          "source_url": null,
+          "free_alternative": "Bodoni Moda",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "condensed classic editorial serif"
+        },
+        {
+          "name": "KULFA",
+          "license_status": "paid",
+          "price_usd": null,
+          "license": null,
+          "source_url": null,
+          "free_alternative": "Cinzel Decorative",
+          "alternative_license": "SIL OFL (Google Fonts)",
+          "use_in_production": "alternative",
+          "style": "bold wedge display serif"
         }
       ]
     }

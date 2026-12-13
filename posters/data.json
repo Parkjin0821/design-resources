@@ -234,6 +234,98 @@
           "name": "Red velvet CTA"
         }
       ]
+    },
+    {
+      "id": "2026-12-03-chatgpt-product-posters",
+      "title": "ChatGPT product poster designs",
+      "source": "https://www.instagram.com/p/DgfHanDk5LO/",
+      "author": "@meenalgraphics",
+      "posted": "2026-12-03",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "Coca-Cola",
+          "description": "red background, leaf shadows, bottle and glass with ice, ORIGINAL TASTE"
+        },
+        {
+          "name": "H&M",
+          "description": "beige minimal fashion, THE ART OF Everyday Style"
+        },
+        {
+          "name": "GIVA",
+          "description": "arch window, sunset sea, silver necklace, A LITTLE PIECE OF ELEGANCE"
+        },
+        {
+          "name": "boAt",
+          "description": "warm brown/orange, red ribbon curve, earbuds on stone, Sound That Moves You"
+        },
+        {
+          "name": "lenskart",
+          "description": "cafe table, glasses on book, Frames for Your Every Mood"
+        },
+        {
+          "name": "mokobara",
+          "description": "yellow cabin luggage, arch window sea view, Built for Your Next Escape"
+        },
+        {
+          "name": "dyson",
+          "description": "beige pink, Airwrap on stone, cherry blossom, Engineered for Beauty"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-15-intl-poster-competition",
+      "title": "INTL international poster competition",
+      "source": "https://www.instagram.com/p/DfyVRl4DZAv/",
+      "author": "@nofol.mag",
+      "posted": "2026-11-15",
+      "added": "2026-12-13",
+      "items": [
+        {
+          "name": "Parallèle 16",
+          "description": "photo collage, ear close-up, red abstract forms, festival poster"
+        },
+        {
+          "name": "Brez Zemljevida Za Bodočnost",
+          "description": "surreal flower landscape, geometric patterns, saturated illustration"
+        },
+        {
+          "name": "Parallèle (glitch)",
+          "description": "blurred glitch photo fragments of body/face/hands"
+        },
+        {
+          "name": "Shan Gao Shui Chang 山高水长",
+          "description": "ink mountains on beige, B/W stage photo below, lots of empty space"
+        },
+        {
+          "name": "The Night Has a Thousand Eyes",
+          "description": "dark background, pink/purple organic forms, dreamy"
+        },
+        {
+          "name": "ZORA",
+          "description": "pop collage, taegeuk, Statue of Liberty, stamps, big type"
+        },
+        {
+          "name": "Red curtain / sword",
+          "description": "minimal, red curtain triangle, vertical sword center, white credits both sides"
+        },
+        {
+          "name": "Map collage",
+          "description": "topographic abstract lines and color fields, dotted route"
+        },
+        {
+          "name": "Pink graffiti",
+          "description": "pink background, black graffiti doodles, hearts and stars"
+        },
+        {
+          "name": "Disko Nº7",
+          "description": "stamp/print collage, huge curved black 7"
+        },
+        {
+          "name": "Songs from prisons",
+          "description": "red/white stripes top, green/yellow stripes bottom, big black calligraphy"
+        }
+      ]
     }
   ]
 }

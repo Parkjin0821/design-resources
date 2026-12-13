@@ -19,8 +19,8 @@
       "category": "fonts",
       "index": "fonts/data.json",
       "readme": "fonts/README.md",
-      "collections": 21,
-      "items": 142
+      "collections": 24,
+      "items": 156
     },
     {
       "category": "grids",
@@ -47,8 +47,8 @@
       "category": "posters",
       "index": "posters/data.json",
       "readme": "posters/README.md",
-      "collections": 6,
-      "items": 45
+      "collections": 8,
+      "items": 63
     },
     {
       "category": "templates",

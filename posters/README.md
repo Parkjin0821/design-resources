@@ -24,3 +24,5 @@
 1. `collections/YYYY-MM-DD-<slug>.md` 생성
 2. `data.json`에 같은 내용 추가
 3. 이 README 목록에 링크 추가
+- [2026-12-03 · ChatGPT product poster designs](collections/2026-12-03-chatgpt-product-posters.md) (@meenalgraphics, 7 items)
+- [2026-11-15 · INTL international poster competition](collections/2026-11-15-intl-poster-competition.md) (@nofol.mag, 11 items)

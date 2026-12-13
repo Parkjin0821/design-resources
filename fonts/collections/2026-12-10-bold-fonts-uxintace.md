@@ -1,0 +1,15 @@
+# Best Bold Fonts
+
+- Source: https://www.instagram.com/p/DgxTa1HEnr7/
+- Author: @uxintace
+- Posted: 2026-12-10 · Added: 2026-12-13
+
+유료/미검증 원본은 후보에 넣지 않는다. 무료 대체재만 USABLE에 들어간다.
+
+| Font | License status | Free alternative | Style |
+|---|---|---|---|
+| Ezra | unknown | Archivo Black | very bold wide display sans |
+| RIKING | unknown | Anton | condensed bold sans |
+| Futura Black | paid | Jost | geometric black sans |
+| TT Travels Pro | paid | Montserrat | wide bold sans |
+| Construction | unknown | Oswald | narrow poster display sans |
