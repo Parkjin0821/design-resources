@@ -22,3 +22,4 @@
 2. `data.json`에 같은 내용 추가
 3. 이 README 목록에 링크 추가
 - [2026-11-28 · Swinging-logo hero](collections/2026-11-28-swinging-logo-hero.md) (@smartduke_technologies, 1 items)
+- [2026-11-29-movo-video-aartstock](collections/2026-11-29-movo-video-aartstock.md) — Movo.video — free motion templates (1)

@@ -133,6 +133,20 @@
           "url": "https://smartduke.studio/templates/pendulum"
         }
       ]
+    },
+    {
+      "id": "2026-11-29-movo-video-aartstock",
+      "title": "Movo.video — free motion templates",
+      "source_url": "https://www.instagram.com/reel/DgVOe8RRzN_/",
+      "author": "@aartstock",
+      "posted": "2026-11-29",
+      "items": [
+        {
+          "name": "Movo.video",
+          "url": "https://movo.video"
+        }
+      ],
+      "notes": "Free template tool: pick Perspective/Ticker/Grid/Frames/Paper Carousel template, drag-drop images, adjust color/scale/rotation/duration, export HD free. Techniques: 3D perspective rotation, card fan/carousel, grid collage, repeated typography, laptop mockup showcase. After Effects alternative positioning."
     }
   ]
 }
