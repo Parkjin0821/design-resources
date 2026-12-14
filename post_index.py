@@ -41,7 +41,7 @@ def build(root):
         status = fields.get("상태")
         if key in notes or path.stem != key or status not in {"대기", "확인"}:
             raise ValueError(f"Check ID/status: {path}")
-        for name in ["확인일", "확인 범위"] + (["캡션", "링크", "관찰", "적용"] if status == "확인" else []):
+        for name in ["확인일", "확인 범위"] + (["캡션", "링크", "관찰", "수치", "적용", "맞는 작업", "규칙 대조", "피할 것"] if status == "확인" else []):
             value = fields.get(name, "").strip()
             if not value or (status == "확인" and name != "링크" and value in {"미확인", "대기", "접근 실패"}):
                 raise ValueError(f"{path}: {name}")

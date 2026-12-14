@@ -22,7 +22,7 @@ class IntakeTest(unittest.TestCase):
             note.write_text(text, encoding="utf8")
             self.assertRaises(ValueError, build, root)
             note.write_text(text.replace("공유 주소만 접수, 원본 미열람", "1/1")
-                            .replace("미확인", "테스트").replace("적용: 대기", "적용: 표지 60%"),
+                            .replace("미확인", "테스트").replace(": 대기", ": 테스트"),
                             encoding="utf8")
             self.assertRaises(ValueError, build, root)
             category = root / "icons"
