@@ -1,0 +1,43 @@
+name: check
+
+# Runs on every push to main. Refreshes verified/posts.md and manifest.json,
+# then runs the integrity check and tests. A red X on a commit means a rule broke.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: check-main
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Refresh index and counts
+        run: python check.py --update
+      - name: Commit refreshed index
+        run: |
+          if git diff --quiet -- verified/posts.md manifest.json; then
+            echo "Index already up to date"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add verified/posts.md manifest.json
+            git commit -m "Refresh post index and counts"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - name: Check
+        run: python check.py
+      - name: Tests
+        run: python -m unittest test_intake
