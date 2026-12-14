@@ -5,7 +5,7 @@
 기존 기록은 간접 근거다. 원본 기록 완료도 외부 사이트 조작이나 자산 사용 허가를 보증하지 않는다.
 대기 건수는 신규·부분 확인·영상 재확인·주소 오류를 센다. 기존 자료는 선택할 때 다시 연다.
 
-## 분석 대기 (10)
+## 분석 대기 (12)
 
 - 영상 재확인 · 장면 3컷만 기록 · [Dg2NmJItmaI](https://www.instagram.com/reel/Dg2NmJItmaI/) · [motion-graphics/collections/2026-12-12-oddmentslab.md](../motion-graphics/collections/2026-12-12-oddmentslab.md)
 - 영상 재확인 · 정지 화면만 확인 · [DgCbnhtiCzI](https://www.instagram.com/p/DgCbnhtiCzI/) · [design-skills/collections/2026-11-22-claude-code-design-skills-robin.md](../design-skills/collections/2026-11-22-claude-code-design-skills-robin.md)
@@ -13,10 +13,12 @@
 - 부분 확인 · 2/7장 · 영상 0/0 · [DgIQT2MCIrD](https://www.instagram.com/p/DgIQT2MCIrD/) · [verified/reviews/DgIQT2MCIrD.json](../verified/reviews/DgIQT2MCIrD.json)
 - 부분 확인 · 2/9장 · 영상 0/5 · [DgIzvLpkVAE](https://www.instagram.com/p/DgIzvLpkVAE/) · [verified/reviews/DgIzvLpkVAE.json](../verified/reviews/DgIzvLpkVAE.json)
 - 영상 재확인 · 장면 3컷만 기록 · [DgT5eRKT9SR](https://www.instagram.com/reel/DgT5eRKT9SR/) · [motion-graphics/collections/2026-11-28-swinging-logo-hero.md](../motion-graphics/collections/2026-11-28-swinging-logo-hero.md)
+- 미분석 · [DgUhUxYknTW](https://www.instagram.com/p/DgUhUxYknTW/) · [ui-design/collections/2026-11-29-sites-for-design-engineers-kalypsodesigns.md](../ui-design/collections/2026-11-29-sites-for-design-engineers-kalypsodesigns.md)
 - 영상 재확인 · 녹화 2~9장을 정지 화면으로 확인 · [DgUq4wjF199](https://www.instagram.com/p/DgUq4wjF199/) · [design-skills/collections/2026-11-29-design-skills-claude-noah.md](../design-skills/collections/2026-11-29-design-skills-claude-noah.md)
 - 영상 재확인 · 장면 3컷만 기록 · [DgVOe8RRzN_](https://www.instagram.com/reel/DgVOe8RRzN_/) · [motion-graphics/collections/2026-11-29-movo-video-aartstock.md](../motion-graphics/collections/2026-11-29-movo-video-aartstock.md)
 - 부분 확인 · 2/5장 · 영상 0/0 · [DgWuqpxFR2F](https://www.instagram.com/p/DgWuqpxFR2F/) · [verified/reviews/DgWuqpxFR2F.json](../verified/reviews/DgWuqpxFR2F.json)
 - 영상 재확인 · 녹화 장면을 멈춰서 확인 · [DgasK1njUq6](https://www.instagram.com/p/DgasK1njUq6/) · [ui-design/collections/2026-12-01-ui-libraries.md](../ui-design/collections/2026-12-01-ui-libraries.md)
+- 미분석 · [DgfRH4skWuL](https://www.instagram.com/p/DgfRH4skWuL/) · [portfolios/collections/2026-12-03-killer-portfolios-uxui-heroes.md](../portfolios/collections/2026-12-03-killer-portfolios-uxui-heroes.md)
 
 ## 전체
 
@@ -65,6 +67,7 @@
 | DgfHanDk5LO | [posters](../posters/collections/2026-12-03-chatgpt-product-posters.md) | [기존 기록](05-posters.md#ig-DgfHanDk5LO) |
 | DgfpSAmEaxv | [posters](../posters/collections/2026-12-03-graphic-design-textures-tombell.md) | [기존 기록](05-posters.md#ig-DgfpSAmEaxv) |
 | DgfqKGYG2YQ | [fonts](../fonts/collections/2026-12-03-cinematic-fonts-oshea.md) | [기존 기록](03-fonts-posts.md#ig-DgfqKGYG2YQ) |
+| DgfRH4skWuL | [portfolios](../portfolios/collections/2026-12-03-killer-portfolios-uxui-heroes.md) | 미분석 |
 | DgGa266FC-i | [posters](../posters/collections/2026-11-23-leonora-sports-moodboard.md) | [영상 재확인 · 2장 영상 프레임 3장만 기록](05-posters.md#ig-DgGa266FC-i) |
 | DgH8EZOErc9 | [posters](../posters/collections/2026-11-24-nawzedesign-experimental-typography.md) | [기존 기록](05-posters.md#ig-DgH8EZOErc9) |
 | DgHHNKbEyZO | [grids](../grids/collections/2026-11-23-logo-grid-system-gg.md) | [기존 기록](06-motion-templates-grids-colors-textures-trends.md#ig-DgHHNKbEyZO) |
@@ -105,6 +108,7 @@
 | Dgts3n5EoSP | [posters](../posters/collections/2026-12-09-design-is-manipulating-you.md) | [기존 기록](05-posters.md#ig-Dgts3n5EoSP) |
 | DgTWGTgm30H | [fonts](../fonts/collections/2026-11-28-favorite-fonts-november.md) | [기존 기록](03-fonts-posts.md#ig-DgTWGTgm30H) |
 | DgU3Q8Tjhk7 | [fonts](../fonts/collections/2026-11-29-super-fonts-yash.md) | [기존 기록](03-fonts-posts.md#ig-DgU3Q8Tjhk7) |
+| DgUhUxYknTW | [ui-design](../ui-design/collections/2026-11-29-sites-for-design-engineers-kalypsodesigns.md) | 미분석 |
 | DgUq4wjF199 | [design-skills](../design-skills/collections/2026-11-29-design-skills-claude-noah.md) | [영상 재확인 · 녹화 2~9장을 정지 화면으로 확인](01-design-skills-icons.md#ig-DgUq4wjF199) |
 | Dgv82Cho2QJ | [ui-design](../ui-design/collections/2026-12-09-21st-gallery-components.md) | [기존 기록](02-websites-ui-design.md#ig-Dgv82Cho2QJ) |
 | DgvC2aogByP | [textures](../textures/collections/2026-12-09-printed-paper-textures.md) | [기존 기록](06-motion-templates-grids-colors-textures-trends.md#ig-DgvC2aogByP) |

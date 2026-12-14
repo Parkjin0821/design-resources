@@ -28,8 +28,8 @@
       "items": 17
     },
     "portfolios": {
-      "collections": 1,
-      "items": 6
+      "collections": 2,
+      "items": 11
     },
     "posters": {
       "collections": 19,
@@ -48,23 +48,23 @@
       "items": 14
     },
     "ui-design": {
-      "collections": 3,
-      "items": 19
+      "collections": 4,
+      "items": 24
     },
     "websites": {
       "collections": 14,
       "items": 70
     }
   },
-  "total_collections": 103,
-  "total_items": 793,
+  "total_collections": 105,
+  "total_items": 803,
   "usable_fonts": 62,
   "catalog": {
     "groups": 30,
     "subgroups": 190,
-    "posts": 103,
-    "pending": 10,
-    "unclassified": 0,
+    "posts": 105,
+    "pending": 12,
+    "unclassified": 2,
     "structured": 3,
     "historical_only": 93
   }
