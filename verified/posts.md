@@ -3,9 +3,10 @@
 `python check.py --update`가 만드는 파일이다. 손으로 고치지 않는다.
 대기·미분석·주소 확인 필요는 제작 근거에서 제외한다. 기존 기록은 수집 당시의 확인 내용이다.
 
-## 분석 대기 (1)
+## 분석 대기 (2)
 
 - 대기 · DgIQT2MCIrD · [icons/collections/2026-11-24-free-icon-resources-suraj.md](../icons/collections/2026-11-24-free-icon-resources-suraj.md)
+- 미분석 · DgIzvLpkVAE · [websites/collections/2026-11-24-viral-website-prompts-18.md](../websites/collections/2026-11-24-viral-website-prompts-18.md)
 
 ## 전체
 
@@ -34,7 +35,7 @@
 | Dg2QoTFkodF | [fonts](../fonts/collections/2026-12-12-logo-fonts-lumiere.md) | [기존 기록](03-fonts-posts.md#ig-Dg2QoTFkodF) |
 | Dg33atzoyNV | [motion-graphics](../motion-graphics/collections/2026-12-12-motion-keywords-yeonsidesign.md) | [기존 기록](06-motion-templates-grids-colors-textures-trends.md#ig-Dg33atzoyNV) |
 | Dg59y9CmK54 | [design-skills](../design-skills/collections/2026-12-14-figma-design-skills-nowb.md) | [기존 기록](01-design-skills-icons.md#ig-Dg59y9CmK54) |
-| Dg5u-T8DJMM | [websites](../websites/collections/2026-12-13-portfolio-websites-shiv.md) | [기존 기록](02-websites-ui-design.md#ig-Dg5u-T8DJMM) |
+| Dg5u-T8DJMM | [portfolios](../portfolios/collections/2026-12-13-portfolio-websites-shiv.md) | [기존 기록](02-websites-ui-design.md#ig-Dg5u-T8DJMM) |
 | DgadoeWEqeW | [fonts](../fonts/collections/2026-12-01-cinematic-fonts-adarsh.md) | [기존 기록](03-fonts-posts.md#ig-DgadoeWEqeW) |
 | DgadYkvH1QP | [fonts](../fonts/collections/2026-12-01-frequent-fonts-kangjunh2e.md) | [기존 기록](03-fonts-posts.md#ig-DgadYkvH1QP) |
 | DgasK1njUq6 | [ui-design](../ui-design/collections/2026-12-01-ui-libraries.md) | [기존 기록](02-websites-ui-design.md#ig-DgasK1njUq6) |
@@ -62,6 +63,7 @@
 | Dgil4WykT7b | [websites](../websites/collections/2026-12-04-textura-award-picks-part6.md) | [기존 기록](02-websites-ui-design.md#ig-Dgil4WykT7b) |
 | DgIQT2MCIrD | [icons](../icons/collections/2026-11-24-free-icon-resources-suraj.md) | [대기](posts/DgIQT2MCIrD.md) |
 | DgiX1pzk25V | [fonts](../fonts/collections/2026-12-04-poster-design-fonts.md) | [기존 기록](03-fonts-posts.md#ig-DgiX1pzk25V) |
+| DgIzvLpkVAE | [websites](../websites/collections/2026-11-24-viral-website-prompts-18.md) | 미분석 |
 | Dgk3BljDYuX | [websites](../websites/collections/2026-12-05-textura-sections-components.md) | [기존 기록](02-websites-ui-design.md#ig-Dgk3BljDYuX) |
 | Dgk4kPykuXQ | [posters](../posters/collections/2026-12-06-5-graphic-design-styles.md) | [기존 기록](05-posters.md#ig-Dgk4kPykuXQ) |
 | DgkLl3CkTuZ | [fonts](../fonts/collections/2026-12-05-christmas-fonts.md) | [기존 기록](03-fonts-posts.md#ig-DgkLl3CkTuZ) |

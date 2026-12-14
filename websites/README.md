@@ -4,6 +4,10 @@
 
 ## Collections
 
+- [2026-11-24 · Viral Website Prompts Part 18](collections/2026-11-24-viral-website-prompts-18.md) (@textura.us, 5 items)
+- [2026-12-02 · Viral Website Prompts Part 14](collections/2026-12-02-viral-website-prompts-part14.md) (@thedzianis, 5 items)
+- [2026-12-04 · Textura Award Picks Part 6](collections/2026-12-04-textura-award-picks-part6.md) (@textura.eu, 4 items)
+- [2026-12-12 · Textura Logos & Identity Part 10](collections/2026-12-12-textura-logos-identity-part10.md) (@textura.us, 4 items)
 - [2026-11-27 · Five website prompts (Textura)](collections/2026-11-27-textura-website-prompts.md) (@textura.eu, 5 items)
 - [2026-12-07 · Sections & pages references (Textura Part 7)](collections/2026-12-07-textura-sections-pages.md) (@textura.eu, 4 items)
 - [2026-12-08 · Real sites, fresh picks (Textura Part 9)](collections/2026-12-08-textura-real-sites.md) (@textura.us, 4 items)
@@ -22,14 +26,11 @@
 - `collections/*.md` — 컬렉션별 상세 설명.
 - `TEMPLATE.md` — 새 컬렉션 양식.
 
-
 ## How to add a new collection
+
+[수집 및 검증 절차](../INTAKE.md)를 적용한 뒤 아래 분야별 항목을 확인한다.
+
 
 1. `collections/YYYY-MM-DD-<slug>.md` 생성
 2. `data.json`에 같은 내용 추가
 3. 이 README 목록에 링크 추가
-- [2026-12-02 · Viral Website Prompts Part 14](collections/2026-12-02-viral-website-prompts-part14.md) (@thedzianis, 5 items)
-- [2026-12-04 · Textura Award Picks Part 6](collections/2026-12-04-textura-award-picks-part6.md) (@textura.eu, 4 items)
-- [2026-12-12 · Textura Logos & Identity Part 10](collections/2026-12-12-textura-logos-identity-part10.md) (@textura.us, 4 items)
-- [2026-12-13-portfolio-websites-shiv](collections/2026-12-13-portfolio-websites-shiv.md) — 10 portfolio websites — designbyshiv (6)
-- [2026-11-24-viral-website-prompts-18](collections/2026-11-24-viral-website-prompts-18.md) — Viral Website Prompts Part 18 — Textura (5)

@@ -1,12 +1,6 @@
 {
   "read_order": [
-    "START-HERE.md",
-    "README.md",
-    "CLAUDE.md",
-    "DESIGN-TRANSLATION.md",
-    "CREATIVITY.md",
-    "IMAGES.md",
-    "manifest.json"
+    "AGENTS.md"
   ],
   "categories": {
     "colors": {
@@ -33,6 +27,10 @@
       "collections": 5,
       "items": 17
     },
+    "portfolios": {
+      "collections": 1,
+      "items": 6
+    },
     "posters": {
       "collections": 19,
       "items": 207
@@ -54,8 +52,8 @@
       "items": 19
     },
     "websites": {
-      "collections": 15,
-      "items": 76
+      "collections": 14,
+      "items": 70
     }
   },
   "total_collections": 102,
