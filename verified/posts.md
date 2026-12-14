@@ -3,10 +3,9 @@
 `python check.py --update`가 만드는 파일이다. 손으로 고치지 않는다.
 대기·미분석·주소 확인 필요는 제작 근거에서 제외한다. 기존 기록은 수집 당시의 확인 내용이다.
 
-## 분석 대기 (2)
+## 분석 대기 (0)
 
-- 대기 · DgIQT2MCIrD · [icons/collections/2026-11-24-free-icon-resources-suraj.md](../icons/collections/2026-11-24-free-icon-resources-suraj.md)
-- 미분석 · DgIzvLpkVAE · [websites/collections/2026-11-24-viral-website-prompts-18.md](../websites/collections/2026-11-24-viral-website-prompts-18.md)
+없음
 
 ## 전체
 
@@ -61,9 +60,9 @@
 | DghOckVIXad | [websites](../websites/collections/2026-12-04-reference-sites-curation-club.md) | [기존 기록](02-websites-ui-design.md#ig-DghOckVIXad) |
 | DghW9QHkZdS | [templates](../templates/collections/2026-12-04-korean-design-studios-100.md) | [기존 기록](06-motion-templates-grids-colors-textures-trends.md#ig-DghW9QHkZdS) |
 | Dgil4WykT7b | [websites](../websites/collections/2026-12-04-textura-award-picks-part6.md) | [기존 기록](02-websites-ui-design.md#ig-Dgil4WykT7b) |
-| DgIQT2MCIrD | [icons](../icons/collections/2026-11-24-free-icon-resources-suraj.md) | [대기](posts/DgIQT2MCIrD.md) |
+| DgIQT2MCIrD | [icons](../icons/collections/2026-11-24-free-icon-resources-suraj.md) | [확인](posts/DgIQT2MCIrD.md) |
 | DgiX1pzk25V | [fonts](../fonts/collections/2026-12-04-poster-design-fonts.md) | [기존 기록](03-fonts-posts.md#ig-DgiX1pzk25V) |
-| DgIzvLpkVAE | [websites](../websites/collections/2026-11-24-viral-website-prompts-18.md) | 미분석 |
+| DgIzvLpkVAE | [websites](../websites/collections/2026-11-24-viral-website-prompts-18.md) | [확인](posts/DgIzvLpkVAE.md) |
 | Dgk3BljDYuX | [websites](../websites/collections/2026-12-05-textura-sections-components.md) | [기존 기록](02-websites-ui-design.md#ig-Dgk3BljDYuX) |
 | Dgk4kPykuXQ | [posters](../posters/collections/2026-12-06-5-graphic-design-styles.md) | [기존 기록](05-posters.md#ig-Dgk4kPykuXQ) |
 | DgkLl3CkTuZ | [fonts](../fonts/collections/2026-12-05-christmas-fonts.md) | [기존 기록](03-fonts-posts.md#ig-DgkLl3CkTuZ) |

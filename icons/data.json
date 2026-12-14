@@ -33,22 +33,38 @@
       "posted": "2026-11-24",
       "items": [
         {
-          "name": "Khushmeen Icons — doodle/hand-drawn"
+          "name": "Doodle Icons (Khushmeen)",
+          "url": "https://khushmeen.com/icons",
+          "what": "400+ hand-drawn icons in 15 categories; PNG, SVG, Figma",
+          "license": "CC0, no attribution (site, 2026-12-14)"
         },
         {
-          "name": "Unicode Arrows — copy-paste arrow glyphs"
+          "name": "Unicode Arrows",
+          "url": "https://unicodearrows.com/",
+          "what": "Copy-paste Unicode arrow characters; the site also sells merchandise",
+          "license": "Unicode characters; the look depends on the font used"
         },
         {
-          "name": "OpenMoji — open-source emoji"
+          "name": "OpenMoji",
+          "url": "https://openmoji.org/",
+          "what": "4,495 open-source emoji",
+          "license": "CC BY-SA 4.0 (site, 2026-12-14)"
         },
         {
-          "name": "Humbleicons — minimal icon set"
+          "name": "Humbleicons",
+          "url": "https://www.humbleicons.com/",
+          "what": "284 simple, neutral SVG icons",
+          "license": "MIT (GitHub zraly/humbleicons, 2026-12-14)"
         },
         {
-          "name": "Flowbite Icons — open-source SVG"
+          "name": "Flowbite Icons",
+          "url": "https://flowbite.com/icons/",
+          "what": "751 solid and outline SVG icons for Tailwind, React, Figma",
+          "license": "MIT with attribution (site, 2026-12-14)"
         }
       ],
-      "notes": "No URLs in post (DM-gated, comment Icons, not done). Search names to find sites."
+      "notes": "7 slides: cover, one screenshot slide per library, comment CTA. The post has no URLs; official sites were found by name and opened on 2026-12-14.",
+      "added": "2026-12-14"
     }
   ]
 }
