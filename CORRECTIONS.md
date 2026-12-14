@@ -1,5 +1,9 @@
 # CORRECTIONS — 원본 확인으로 찾은 정정 목록 (2026-12-14)
 
+## 2026-12-14 원본 대조
+
+[아이콘 게시물](https://www.instagram.com/p/DgIQT2MCIrD/) 1·2장의 브라우저 이미지 크기는 1440×1920이다. [기존 기록](verified/posts/DgIQT2MCIrD.md)의 눈대중 4:5를 이 두 장에 한해 3:4로 바로잡았다. 저장된 대표 이미지 01은 마무리, 02는 표지, 03은 OpenMoji 소개다. [재확인 범위](verified/reviews/DgIQT2MCIrD.json)를 우선한다.
+
 > **반영 현황 (2026-12-14 기준)** — 아래 표는 검증 당시 기록이다. 반영한 것은 여기에 적고, 적히지 않은 줄은 아직 미반영이므로 이 파일이 우선한다.
 > - 1절 라이선스·가격: 폰트 24종의 `license_status`·`price_usd`를 fonts/data.json과 INDEX.md에 반영. USABLE.md 네 서체(Apache 2.0) 표기 반영. Mea Culpa·Garet Heavy·Havock Sans·Emma Rodriguez·Joshua md·Adobe Fonts 3종·Albra와 MCP·도구 가격 줄은 미반영.
 > - 2절 대체 폰트: 반영. 각 원본을 표의 첫 후보로 바꿨다(검증 노트의 생김새 설명 기준). FRANDY는 맞는 단선 필기체가 없어 대체 없이 사용 보류, NOS는 Space Grotesk로 통일. ZETAN·DOPE·BITHO·BURGER PRO·THE MEZIRANE은 후보가 없어 그대로다. 실제로 쓰기 전에는 원본과 나란히 놓고 본다.

@@ -1,43 +1,60 @@
 name: check
-
-# Runs on every push to main. Refreshes verified/posts.md and manifest.json,
-# then runs the integrity check and tests. A red X on a commit means a rule broke.
 on:
   push:
+    branches: [main]
+  pull_request:
     branches: [main]
   workflow_dispatch:
 
 permissions:
-  contents: write
-
-concurrency:
-  group: check-main
-  cancel-in-progress: false
+  contents: read
 
 jobs:
-  check:
+  validate:
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check incoming changes
+        if: github.event_name != 'workflow_dispatch'
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: python -B guard.py "$BASE"
+      - run: python -B check.py --update
+      - run: python -B check.py
+      - run: python -B -m unittest discover -v
+
+  publish:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    concurrency:
+      group: check-main
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Refresh index and counts
-        run: python check.py --update
-      - name: Commit refreshed index
+      - name: Publish only the validated snapshot
         run: |
-          if git diff --quiet -- verified/posts.md manifest.json; then
-            echo "Index already up to date"
-          else
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add verified/posts.md manifest.json
-            git commit -m "Refresh post index and counts"
-            git pull --rebase origin main
-            git push origin HEAD:main
+          python -B check.py --update
+          git add -- verified/posts.md manifest.json catalog/README.md
+          if git diff --cached --quiet; then exit 0; fi
+          if [ "$(git ls-remote origin refs/heads/main | cut -f1)" != "$GITHUB_SHA" ]; then
+            echo "A newer push owns the next refresh"
+            exit 0
           fi
-      - name: Check
-        run: python check.py
-      - name: Tests
-        run: python -m unittest test_intake
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh post index, catalog and counts"
+          git push origin HEAD:main

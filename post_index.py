@@ -1,7 +1,6 @@
 """Connect Instagram shortcodes to saved evidence. No network access."""
-import json
 import re
-from pathlib import Path
+from evidence import load, require, review, valid_labels
 from urllib.parse import urlsplit
 
 HOSTS = {"instagram.com", "www.instagram.com", "m.instagram.com", "instagr.am", "www.instagr.am"}
@@ -22,7 +21,23 @@ def shortcode(url):
     return match[1]
 
 
-def build(root):
+# These three narrative reports predate structured reviews. Keep them as historical notes.
+HISTORY = {"DgIQT2MCIrD": (7, 0), "DgIzvLpkVAE": (9, 5), "DgWuqpxFR2F": (5, 0)}
+
+
+def canonical(url):
+    key = shortcode(url)
+    kind = urlsplit(url).path.rstrip("/").split("/")[-2]
+    if kind == "reels":
+        kind = "reel"
+    return f"https://www.instagram.com/{kind}/{key}/"
+
+
+def records(root):
+    taxonomy = load(root / "catalog/taxonomy.json") if (root / "catalog").exists() else {}
+    labels = load(root / "catalog/labels.json") if taxonomy else {}
+    result = {}
+
     def read(p):
         return p.read_text(encoding="utf-8")
 
@@ -45,16 +60,27 @@ def build(root):
             value = fields.get(name, "").strip()
             if not value or (status == "확인" and name != "링크" and value in {"미확인", "대기", "접근 실패"}):
                 raise ValueError(f"{path}: {name}")
+        if status == "확인":
+            require(key in HISTORY, f"{key}: 새 분석은 verified/reviews/<ID>.json 사용")
+            count, videos = HISTORY[key]
+            scope = fields["확인 범위"]
+            require(scope.startswith(f"{count}/{count}장") and
+                    (not videos or (f"영상 {videos}개" in scope and "끝까지 재생" in scope))
+                    and not re.search("미재생|미열람|일부만", scope), f"{key}: 기존 기록 범위 충돌")
+            status = "기존 개별 기록"
         notes[key] = (status, f"posts/{path.name}")
 
     # A collection saved without any evidence note (the collector's usual save) is "미분석":
     # it stays usable as a lead, never as a design basis, until Claude or Codex analyses it.
     docs, unread = {}, []
+    expected_docs = set()
     for path in sorted(root.glob("*/data.json")):
-        for row in json.loads(read(path))["collections"]:
+        for row in load(path)["collections"]:
             source = row.get("source_url") or row.get("source") or ""
             doc = path.parent / "collections" / (row["id"] + ".md")
             rel = doc.relative_to(root).as_posix()
+            require(doc.is_file(), f"Missing {doc}")
+            expected_docs.add(doc)
             if f"(collections/{doc.name})" not in read(path.parent / "README.md"):
                 raise ValueError(f"Missing README entry: {doc}")
             try:
@@ -65,36 +91,102 @@ def build(root):
             if key in docs:
                 raise ValueError(f"Duplicate post {key}: {docs[key]} and {rel}")
             docs[key] = rel
+            result[key] = dict(doc=rel, url=canonical(source), title=row.get("title") or row["id"],
+                               items=row["items"], folder=path.parent.name)
             if key not in notes:
-                unread.append((key, rel, "미분석"))
-            elif key not in read(doc) or f"(../../verified/{notes[key][1]})" not in read(doc):
+                continue
+            if key not in read(doc) or f"(../../verified/{notes[key][1]})" not in read(doc):
                 raise ValueError(f"Missing evidence link: {doc}")
             elif notes[key][0] != "대기" and not row["items"]:
                 # Only analysed posts must list what they show; a bare saved address is fine.
                 raise ValueError(f"Empty items on an analysed post: {doc}")
 
+
+    extra = set(root.glob("*/collections/*.md")) - expected_docs
+    require(not extra, f"data.json에 없는 컬렉션: {extra}")
+    for key, (status, link) in notes.items():
+        if key not in docs:
+            require(status == "대기", f"Missing collection: {key}")
+            result[key] = dict(url=canonical(next(line[7:].strip() for line in
+                read(root / "verified" / link).splitlines() if line.startswith("- URL: "))),
+                title=key, doc=None, items=[], folder="분류 전")
+
+    for path in sorted((root / "inbox").glob("*.json")):
+        entry = load(path)
+        key = shortcode(entry["url"])
+        require(path.stem == key and key not in result, f"중복 또는 ID 불일치: {path}")
+        require(set(entry) <= {"url", "labels"} and canonical(entry["url"]) == entry["url"],
+                f"{path}: 공개 게시물 표준 주소와 선택적 분류만 허용")
+        if "labels" in entry:
+            valid_labels(entry["labels"], taxonomy)
+        result[key] = dict(url=entry["url"], title=key, doc=path.relative_to(root).as_posix(),
+                           items=[], folder="수집함", labels=entry.get("labels", []))
+
+    require(not (labels.keys() - result.keys()), f"게시물 누락: {labels.keys() - result.keys()}")
+    for key, row in result.items():
+        status, link = notes.get(key, ("미분석", None))
+        row.update(status=status, link=link, pending=status in {"대기", "미분석"})
+        row.setdefault("labels", [])
+        if key in labels:
+            valid_labels(labels[key], taxonomy)
+            row["labels"] = labels[key]
+
+    reasons = load(root / "catalog/recheck.json") if taxonomy else {}
+    for key, reason in reasons.items():
+        require(key in notes, f"재검토 대상 누락: {key}")
+        result[key].update(status=f"영상 재확인 · {reason}", pending=True)
+
+    for path in sorted((root / "verified/reviews").glob("*.json")):
+        key = path.stem
+        require(key in result, f"미등록 게시물: {key}")
+        data = load(path)
+        try:
+            status = review(data, taxonomy)
+        except (ValueError, KeyError, TypeError) as exc:
+            raise ValueError(f"{path}: {exc}") from exc
+        if key in HISTORY:
+            require((data["total"], data["videos"]) == HISTORY[key], f"{key}: 기존 장수와 불일치")
+        if key in reasons or "/reel/" in result[key]["url"]:
+            require(data["videos"] > 0, f"{key}: 영상 수 누락")
+        result[key].update(status=status, pending=bool(data["remaining"].strip()),
+                           labels=data["labels"], title=data["title"],
+                           review=f"reviews/{key}.json", analysis=data)
+    return result, unread
+
+
+def build(root, snapshot=None):
+    result, unread = snapshot or records(root)
+    unread = list(unread)
     rows = []
-    for key, (status, link) in sorted(notes.items()):
-        if key not in docs and status != "대기":
-            raise ValueError(f"Missing collection: {key}")
-        doc = docs.get(key)
-        item = f"[{doc.split('/')[0]}](../{doc})" if doc else "분류 전"
-        rows.append(f"| {key} | {item} | [{status}]({link}) |")
-        if status == "대기":
-            unread.append((key, doc, "대기"))
+    for key, row in result.items():
+        doc, status = row["doc"], row["status"]
+        item = f"[{row['folder']}](../{doc})" if doc else "분류 전"
+        if row["pending"]:
+            unread.append((key, doc, status))
+        if "review" in row:
+            status = f"[{status}]({row['review']})"
+        if row["link"]:
+            if "review" in row:
+                status += f" · [이전 기록]({row['link']})"
+            else:
+                status = f"[{status}]({row['link']})"
+        rows.append(f"| {key} | {item} | {status} |")
     for key, doc, status in unread:
-        if status != "대기":
+        if status == "주소 확인 필요":
             rows.append(f"| {key} | [{doc.split('/')[0]}](../{doc}) | {status} |")
 
     lines = ["# 게시물별 확인 기록", "",
-             "`python check.py --update`가 만드는 파일이다. 손으로 고치지 않는다.",
-             "대기·미분석·주소 확인 필요는 제작 근거에서 제외한다. 기존 기록은 수집 당시의 확인 내용이다.", "",
+             "[분류별 검색](../catalog/README.md) · [분석 방법](../INTAKE.md) · 자동 생성", "",
+             "기존 기록은 간접 근거다. 원본 기록 완료도 외부 사이트 조작이나 자산 사용 허가를 보증하지 않는다.",
+             "대기 건수는 신규·부분 확인·영상 재확인·주소 오류를 센다. 기존 자료는 선택할 때 다시 연다.", "",
              f"## 분석 대기 ({len(unread)})", ""]
-    if unread:
-        lines += [f"- {status} · {key} · " + (f"[{doc}](../{doc})" if doc else "분류 전")
-                  for key, doc, status in sorted(unread, key=lambda u: (u[2], u[0]))]
-    else:
+    for key, doc, status in sorted(unread, key=lambda item: item[0]):
+        target = result.get(key, {}).get("url")
+        if key in result and result[key].get("review"):
+            doc = "verified/" + result[key]["review"]
+        text = f"[{key}]({target})" if target else key
+        lines.append(f"- {status} · {text} · " + (f"[{doc}](../{doc})" if doc else "분류 전"))
+    if not unread:
         lines.append("없음")
     lines += ["", "## 전체", "", "| 게시물 ID | 분야 및 상세 | 확인 근거 |", "|---|---|---|"]
-    lines += sorted(rows, key=str.lower)
-    return "\n".join(lines) + "\n"
+    return "\n".join(lines + sorted(rows, key=str.lower)) + "\n"

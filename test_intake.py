@@ -13,18 +13,10 @@ class IntakeTest(unittest.TestCase):
             root = Path(folder)
             url = "https://www.instagram.com/reel/Test_A1/"
             receive(root, url + "?igsh=PRIVATE")
-            self.assertIn("대기", receive(root, "https://instagram.com/p/Test_A1/"))
-            note = root / "verified/posts/Test_A1.md"
-            text = note.read_text(encoding="utf8")
-            self.assertNotIn("PRIVATE", text)
-            self.assertEqual(len(list(note.parent.glob("*.md"))), 1)
-            text = text.replace("상태: 대기", "상태: 확인")
-            note.write_text(text, encoding="utf8")
-            self.assertRaises(ValueError, build, root)
-            note.write_text(text.replace("공유 주소만 접수, 원본 미열람", "1/1")
-                            .replace("미확인", "테스트").replace(": 대기", ": 테스트"),
-                            encoding="utf8")
-            self.assertRaises(ValueError, build, root)
+            self.assertIn("이미 저장됨", receive(root, "https://instagram.com/p/Test_A1/"))
+            note = root / "inbox/Test_A1.json"
+            self.assertEqual(json.loads(note.read_text(encoding="utf8")), {"url": url})
+            self.assertIn("미분석 · [Test_A1]", build(root))
             category = root / "icons"
             (category / "collections").mkdir(parents=True)
             row = dict(id="test", source_url=url, items=[dict(name="test")])
@@ -33,12 +25,19 @@ class IntakeTest(unittest.TestCase):
             (category / "README.md").write_text("[test](collections/test.md)")
             doc = category / "collections/test.md"
             doc.write_text("Test_A1 [note](../../verified/posts/Test_A1.md)")
-            self.assertIn("[확인]", build(root))
-            data.write_text(json.dumps(dict(collections=[dict(row, items=[])])))
-            self.assertRaises(ValueError, build, root)  # analysed posts must list items
+            self.assertRaises(ValueError, build, root)  # duplicate across inbox and collections
+            note.unlink()
+            self.assertIn("미분석", build(root))
             data.write_text(json.dumps(dict(collections=[row, row])))
             self.assertRaises(ValueError, build, root)
+            data.write_text(json.dumps(dict(collections=[])))
+            self.assertRaises(ValueError, build, root)  # orphan collection
             data.write_text(json.dumps(dict(collections=[row])))
+            notes = root / "verified/posts"
+            notes.mkdir(parents=True)
+            legacy = notes / "Test_A1.md"
+            legacy.write_text(f"- URL: {url}\n- 상태: 대기\n- 확인일: 2026-12-14\n- 확인 범위: 미열람", encoding="utf8")
+            self.assertIn("대기", build(root))
             doc.write_text("")
             self.assertRaises(ValueError, build, root)
 
@@ -65,7 +64,7 @@ class IntakeTest(unittest.TestCase):
             (category / "collections/new.md").write_text("# new")
             (category / "collections/site.md").write_text("# site")
             index = build(root)
-            self.assertIn("미분석 · New_1", index)
+            self.assertIn("미분석 · [New_1]", index)
             self.assertIn("주소 확인 필요 · site", index)
             self.assertIn("## 분석 대기 (2)", index)
 

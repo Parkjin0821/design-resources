@@ -58,5 +58,14 @@
   },
   "total_collections": 103,
   "total_items": 793,
-  "usable_fonts": 62
+  "usable_fonts": 62,
+  "catalog": {
+    "groups": 30,
+    "subgroups": 190,
+    "posts": 103,
+    "pending": 10,
+    "unclassified": 0,
+    "structured": 3,
+    "historical_only": 93
+  }
 }
