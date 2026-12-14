@@ -12,20 +12,23 @@ https://github.com/Parkjin0821/design-resources
 이름을 나열하는 것으로 끝내지 말고, 실제로 녹여서 결과물을 바꿔라.
 
 ## 0. 시작 전에 반드시 읽는다 (순서 고정)
-1. START-HERE.md
+1. START-HERE.md (읽는 순서·원본 여는 법·믿는 순서가 자세히 적혀 있다. 그대로 따른다)
 2. README.md
 3. CLAUDE.md
-4. DESIGN-TRANSLATION.md
-5. CREATIVITY.md
-6. manifest.json
-7. 작업에 맞는 카테고리의 data.json
-8. 필요한 collections/*.md
-9. 폰트 작업이면 fonts/USABLE.md (INDEX.md는 검수 기록일 뿐 후보 목록이 아니다)
+4. CORRECTIONS.md (원본 확인으로 찾은 정정. 컬렉션 md·data.json과 다르면 이것이 우선)
+5. DESIGN-TRANSLATION.md
+6. CREATIVITY.md
+7. IMAGES.md
+8. manifest.json
+9. 작업에 맞는 카테고리의 data.json
+10. 필요한 collections/*.md
+11. 같은 카테고리의 verified/*.md (원본 슬라이드·링크를 직접 본 기록. md에 없는 실제 주소·가격·라이선스가 여기 있다)
+12. 폰트 작업이면 fonts/USABLE.md (INDEX.md는 검수 기록일 뿐 후보 목록이 아니다)
 
 답변 첫 줄에 읽은 파일을 밝힌다.
-예: 읽은 파일: START-HERE.md, DESIGN-TRANSLATION.md, fonts/USABLE.md, posters/data.json
+예: 읽은 파일: START-HERE.md, CORRECTIONS.md, DESIGN-TRANSLATION.md, fonts/USABLE.md, posters/data.json, verified/05-posters.md · 원본 확인: 2개 게시물(슬라이드 18/18)
 파일을 열 수 없으면 추측하지 말고, 열 수 없다고 말하고 필요한 파일을 요청한다.
-최신 버전 확인 (2026-12-13): 컬렉션 100개, 항목 779개, USABLE.md 무료 폰트 62종.
+최신 버전 확인 (2026-12-14): 컬렉션 100개, 항목 779개, USABLE.md 무료 폰트 62종, 원본 확인 100/100(verified/).
 이 숫자와 다르면 옛날 버전을 읽고 있는 것이니 git pull 하거나 다시 읽는다.
 
 ## 1. 작업 이해
