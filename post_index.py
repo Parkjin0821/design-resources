@@ -55,8 +55,6 @@ def build(root):
             source = row.get("source_url") or row.get("source") or ""
             doc = path.parent / "collections" / (row["id"] + ".md")
             rel = doc.relative_to(root).as_posix()
-            if not row["items"]:
-                raise ValueError(f"Empty items: {doc}")
             if f"(collections/{doc.name})" not in read(path.parent / "README.md"):
                 raise ValueError(f"Missing README entry: {doc}")
             try:
@@ -71,6 +69,9 @@ def build(root):
                 unread.append((key, rel, "미분석"))
             elif key not in read(doc) or f"(../../verified/{notes[key][1]})" not in read(doc):
                 raise ValueError(f"Missing evidence link: {doc}")
+            elif notes[key][0] != "대기" and not row["items"]:
+                # Only analysed posts must list what they show; a bare saved address is fine.
+                raise ValueError(f"Empty items on an analysed post: {doc}")
 
     rows = []
     for key, (status, link) in sorted(notes.items()):

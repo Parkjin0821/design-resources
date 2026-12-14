@@ -154,7 +154,7 @@
           "name": "Mochi Riot",
           "price_usd": 30,
           "style": "Playful bubble, soft rounded curves",
-          "free_alternative": "Baloo 2",
+          "free_alternative": "Fraunces",
           "license_status": "paid",
           "license": null,
           "source_url": null,
@@ -209,7 +209,7 @@
           "name": "Thurkle",
           "price_usd": 18,
           "style": "Bold sharp serif, semi-condensed",
-          "free_alternative": "Cinzel",
+          "free_alternative": "Space Grotesk",
           "license_status": "paid",
           "license": null,
           "source_url": null,
@@ -278,9 +278,10 @@
           "free_alternative": "Oswald",
           "license_status": "paid",
           "license": null,
-          "source_url": "https://www.creativefabrica.com/product/chaerin/view/report/",
+          "source_url": null,
           "alternative_license": "SIL OFL (Google Fonts)",
-          "use_in_production": "alternative"
+          "use_in_production": "alternative",
+          "source_note": "기존 주소가 상품 페이지가 아님(CORRECTIONS 3절). 확인된 판매 페이지 없음"
         },
         {
           "name": "Garside",
@@ -407,7 +408,7 @@
           "name": "Hisyam",
           "price_usd": null,
           "style": "elegant calligraphy script",
-          "free_alternative": "Parisienne",
+          "free_alternative": "Archivo",
           "license_status": "free_personal_only",
           "license": null,
           "source_url": "https://www.1001fonts.com/hisyam-personal-use-only-font.html",
@@ -559,7 +560,7 @@
           "name": "NOS",
           "price_usd": null,
           "style": "futuristic bold display sans",
-          "free_alternative": "Audiowide",
+          "free_alternative": "Space Grotesk",
           "license_status": "unknown",
           "license": null,
           "source_url": null,
@@ -724,7 +725,7 @@
           "name": "EDITION",
           "price_usd": null,
           "style": "bold condensed tall sans display",
-          "free_alternative": "Anton",
+          "free_alternative": "Playfair Display",
           "license_status": "free_personal_only",
           "license": null,
           "source_url": "https://freefontsvault.com/font/edition/",
@@ -790,7 +791,7 @@
           "name": "Brixela",
           "price_usd": null,
           "style": "modern monospace sans",
-          "free_alternative": "Space Mono",
+          "free_alternative": "Roboto Slab",
           "license_status": "paid",
           "license": null,
           "source_url": "https://sayfont.com/product/brixela-font/",
@@ -812,12 +813,13 @@
           "name": "Mediate",
           "price_usd": null,
           "style": "elegant refined luxury sans",
-          "free_alternative": "Jost",
+          "free_alternative": "Playfair Display",
           "license_status": "free_personal_only",
           "license": null,
-          "source_url": "https://www.behance.net/gallery/252984259/Mediate-Font-Download-Free-Font",
+          "source_url": null,
           "alternative_license": "SIL OFL (Google Fonts)",
-          "use_in_production": "alternative"
+          "use_in_production": "alternative",
+          "source_note": "기존 주소가 상품 페이지가 아님(CORRECTIONS 3절). 확인된 판매 페이지 없음"
         }
       ]
     },
@@ -889,7 +891,7 @@
           "name": "CHOGA",
           "price_usd": null,
           "style": "modern logo slab serif",
-          "free_alternative": "Zilla Slab",
+          "free_alternative": "Playfair Display",
           "license_status": "free_personal_only",
           "license": null,
           "source_url": "https://www.fontspace.com/choga-font-f149526",
@@ -991,9 +993,10 @@
           "free_alternative": "Baloo 2",
           "license_status": "paid",
           "license": null,
-          "source_url": "https://www.emmarodriguezstudio.com/fonts-branding-logos-creatives",
+          "source_url": null,
           "alternative_license": "SIL OFL (Google Fonts)",
-          "use_in_production": "alternative"
+          "use_in_production": "alternative",
+          "source_note": "기존 주소가 상품 페이지가 아님(CORRECTIONS 3절). 확인된 판매 페이지 없음"
         },
         {
           "name": "Butter Club",
@@ -1132,7 +1135,7 @@
           "style": "grotesque sans-serif (Klim Type Foundry)",
           "license_status": "paid",
           "license": null,
-          "source_url": "https://typecase.dev/fonts/soehne/",
+          "source_url": "https://klim.co.nz/fonts/soehne/",
           "free_alternative": "Inter",
           "alternative_license": "SIL OFL (Google Fonts)",
           "use_in_production": "alternative"
@@ -1204,7 +1207,7 @@
           "style": "modern old-style serif, Fell Types inspired (Klim)",
           "license_status": "paid",
           "license": null,
-          "source_url": "https://typecase.dev/fonts/signifier/",
+          "source_url": "https://klim.co.nz/fonts/signifier/",
           "free_alternative": "EB Garamond",
           "alternative_license": "SIL OFL (Google Fonts)",
           "use_in_production": "alternative"
@@ -1304,7 +1307,7 @@
           "name": "ROBERN",
           "price_usd": null,
           "style": "tall condensed serif",
-          "free_alternative": "Bodoni Moda",
+          "free_alternative": "Roboto Slab",
           "license_status": "free_personal_only",
           "license": null,
           "source_url": "https://www.cufonfonts.com/font/robern",
@@ -1552,7 +1555,7 @@
         {
           "name": "VEROLAND",
           "price_usd": null,
-          "free_alternative": "Oswald",
+          "free_alternative": "Michroma",
           "license_status": "free_personal_only",
           "license": null,
           "source_url": "https://www.fontspace.com/veroland-font-f173974",
@@ -1585,7 +1588,7 @@
         {
           "name": "KURVAN",
           "price_usd": null,
-          "free_alternative": "Roboto Slab",
+          "free_alternative": "Bebas Neue",
           "license_status": "free_personal_only",
           "license": null,
           "source_url": "https://befonts.com/kurvan-slab-serif-display-font.html",
@@ -1669,10 +1672,11 @@
           "free_alternative": "Cinzel Decorative",
           "license_status": "paid",
           "license": null,
-          "source_url": "https://www.myfonts.com/products/regular-zetan-926457",
+          "source_url": null,
           "alternative_license": "SIL OFL (Google Fonts)",
           "use_in_production": "alternative",
-          "style": "futuristic brutal death-metal display"
+          "style": "futuristic brutal death-metal display",
+          "source_note": "기존 주소가 상품 페이지가 아님(CORRECTIONS 3절). 확인된 판매 페이지 없음"
         },
         {
           "name": "NEXUSBOLD",
@@ -1864,7 +1868,7 @@
           "price_usd": null,
           "license": null,
           "source_url": null,
-          "free_alternative": "Anton",
+          "free_alternative": "Archivo Black",
           "alternative_license": "SIL OFL (Google Fonts)",
           "use_in_production": "alternative",
           "style": "condensed bold sans"
@@ -1881,7 +1885,7 @@
           "style": "geometric black sans"
         },
         {
-          "name": "TT Travels Pro",
+          "name": "TT Travels Next",
           "license_status": "paid",
           "price_usd": null,
           "license": null,
@@ -1897,7 +1901,7 @@
           "price_usd": null,
           "license": null,
           "source_url": null,
-          "free_alternative": "Oswald",
+          "free_alternative": "Archivo Black",
           "alternative_license": "SIL OFL (Google Fonts)",
           "use_in_production": "alternative",
           "style": "narrow poster display sans"
@@ -1962,7 +1966,7 @@
           "price_usd": null,
           "license": null,
           "source_url": null,
-          "free_alternative": "Cinzel Decorative",
+          "free_alternative": "Fraunces",
           "alternative_license": "SIL OFL (Google Fonts)",
           "use_in_production": "alternative",
           "style": "bold wedge display serif"
@@ -2287,9 +2291,9 @@
           "price_usd": null,
           "license": "unverified",
           "source_url": "",
-          "free_alternative": "Great Vibes",
-          "alternative_license": "SIL OFL (Google Fonts)",
-          "use_in_production": "alternative",
+          "free_alternative": null,
+          "alternative_license": null,
+          "use_in_production": "do_not_use_until_verified",
           "style": "brush script"
         }
       ],
@@ -2384,7 +2388,7 @@
           "price_usd": null,
           "license": "unverified",
           "source_url": "",
-          "free_alternative": "Anton",
+          "free_alternative": "Archivo Black",
           "alternative_license": "SIL OFL (Google Fonts)",
           "use_in_production": "alternative",
           "style": "narrow block display"

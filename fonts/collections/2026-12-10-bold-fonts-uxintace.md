@@ -8,10 +8,10 @@
 
 | Font | License status | Free alternative | Style |
 |---|---|---|---|
-| Ezra | unknown | Archivo Black | very bold wide display sans |
-| RIKING | unknown | Anton | condensed bold sans |
+| Ezra | paid | Archivo Black | very bold wide display sans |
+| RIKING | paid | Archivo Black | wide bold sans (정정: condensed 아님) |
 | Futura Black | paid | Jost | geometric black sans |
-| TT Travels Pro | paid | Montserrat | wide bold sans |
-| Construction | unknown | Oswald | narrow poster display sans |
+| TT Travels Next | paid | Montserrat | wide bold sans |
+| Construction | unknown | Archivo Black | wide bold poster display sans (정정: narrow 아님) |
 
 [기존 검증 기록](../../verified/03-fonts-posts.md#ig-DgxTa1HEnr7)

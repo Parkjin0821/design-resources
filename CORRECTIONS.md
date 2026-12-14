@@ -2,8 +2,8 @@
 
 > **반영 현황 (2026-12-14 기준)** — 아래 표는 검증 당시 기록이다. 반영한 것은 여기에 적고, 적히지 않은 줄은 아직 미반영이므로 이 파일이 우선한다.
 > - 1절 라이선스·가격: 폰트 24종의 `license_status`·`price_usd`를 fonts/data.json과 INDEX.md에 반영. USABLE.md 네 서체(Apache 2.0) 표기 반영. Mea Culpa·Garet Heavy·Havock Sans·Emma Rodriguez·Joshua md·Adobe Fonts 3종·Albra와 MCP·도구 가격 줄은 미반영.
-> - 2절 대체 폰트: 미반영. 쓰기 전에 이 표의 '더 가까운 후보'와 생김새를 비교한다.
-> - 3절 링크·주소: 미반영.
+> - 2절 대체 폰트: 반영. 각 원본을 표의 첫 후보로 바꿨다(검증 노트의 생김새 설명 기준). FRANDY는 맞는 단선 필기체가 없어 대체 없이 사용 보류, NOS는 Space Grotesk로 통일. ZETAN·DOPE·BITHO·BURGER PRO·THE MEZIRANE은 후보가 없어 그대로다. 실제로 쓰기 전에는 원본과 나란히 놓고 본다.
+> - 3절 링크·주소: 반영. Emil 설치 명령·주소, Framer Gallery, Pryzm·Ascii Magic 주소, Söhne·Signifier(Klim 공식), TT Travels Next, 최중호스튜디오, 웹사이트 100곳의 바뀐 이름·닫힘 표시. CHAERIN·Plump Riot·Mediate·ZETAN은 잘못된 source_url을 비우고 사유를 적었다. hugeicons·dooicons는 이미 맞았고 lagataperdida는 자료에 없다.
 > - 4절 내용 설명: 졸업전시 다섯 항목 반영. 얇던 컬렉션 문서 25개에는 검증 노트 요약을 붙였다. 나머지 설명 오류는 각 문서의 검증 노트 링크로 확인한다.
 > - 5절 저장소 구조: USABLE.md 빈 줄, README의 57종 표기, NOWB 문서 누락, data.json `source`/`source_url` 혼용(모두 `source_url`로 통일), 남은 작업 메모 반영. templates 주소 채우기와 specimen.html은 미반영.
 

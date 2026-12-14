@@ -9,7 +9,7 @@
 |---|---|---|
 | GSAP ScrollTrigger | gsap.com/scroll | Scroll pinning, timeline scrubbing, clean teardown |
 | Diagram Design | diagramdesign.dev | 44 editorial diagram layouts, HTML+inline SVG |
-| Design Engineering | emilkowal.ski/skill | Emil Kowalski spring physics, easing, micro-timing; npx skills add emilkowalski/skill |
+| Design Engineering | aiforui.dev/skills | Emil Kowalski spring physics, easing, micro-timing; npx skills@latest add emilkowalski/skills |
 | Three.js Scroll Worlds | github.com/MengTo/Skills | Continuous 3D camera scenes driven by native scroll |
 | Refactoring UI | skills.wondel.ai | Audit hierarchy/spacing/contrast/depth; free MIT; npx skills add wondelai/skills/refactoring-ui --global |
 | Motion Design | github.com/LottieFiles/motion-design-skill | LottieFiles choreography/duration/easing tables |

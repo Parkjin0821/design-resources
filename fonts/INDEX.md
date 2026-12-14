@@ -16,12 +16,12 @@
 | Vyreliq | paid | 10 | Plus Jakarta Sans | alternative | 2026-11-18-craftwork-sans |
 | GC Nozzle | paid | 54 | Orbitron | alternative | 2026-12-08-craftwork-new-fonts |
 | VT NORIOUS | paid | 20 | Rye | alternative | 2026-12-08-craftwork-new-fonts |
-| Mochi Riot | paid | 30 | Baloo 2 | alternative | 2026-12-08-craftwork-new-fonts |
+| Mochi Riot | paid | 30 | Fraunces | alternative | 2026-12-08-craftwork-new-fonts |
 | VT Golera Boldies | paid | 19 | Patrick Hand | alternative | 2026-12-08-craftwork-new-fonts |
 | Havock Sans | free_claimed_unverified |  | Anton | do_not_use_until_verified | 2026-12-08-craftwork-new-fonts |
 | Banuk | paid |  | Audiowide | alternative | 2026-12-08-craftwork-new-fonts |
 | Futurik | paid | 10 | Michroma | alternative | 2026-12-08-craftwork-new-fonts |
-| Thurkle | paid | 18 | Cinzel | alternative | 2026-12-08-craftwork-new-fonts |
+| Thurkle | paid | 18 | Space Grotesk | alternative | 2026-12-08-craftwork-new-fonts |
 | Grifalo | paid | 49 | Playfair Display | alternative | 2026-12-08-craftwork-new-fonts |
 | Moreblanc | paid | 22 | IM Fell English | alternative | 2026-12-08-craftwork-new-fonts |
 | Ransom Note | unknown |  | Rubik Glitch | alternative | 2026-11-02-modern-fonts-graphix-vicky |
@@ -37,7 +37,7 @@
 | LEAFY JOY | paid |  | Chewy | alternative | 2026-11-02-modern-fonts-graphix-vicky |
 | Sunny Chunk | free_personal_only |  | Shrikhand | alternative | 2026-11-13-cool-bold-fonts |
 | Cantry | free_personal_only |  | Archivo Black | alternative | 2026-11-13-cool-bold-fonts |
-| Hisyam | free_personal_only |  | Parisienne | alternative | 2026-11-13-cool-bold-fonts |
+| Hisyam | free_personal_only |  | Archivo | alternative | 2026-11-13-cool-bold-fonts |
 | Balgin | free_personal_only |  | Archivo Black | alternative | 2026-11-13-cool-bold-fonts |
 | Wosker | free_personal_only |  | Montserrat | alternative | 2026-11-13-cool-bold-fonts |
 | King | unknown |  | Anton | alternative | 2026-11-01-logo-type-fonts |
@@ -49,7 +49,7 @@
 | BURGER PRO | unknown |  | Luckiest Guy | alternative | 2026-11-22-best-fonts-oshea |
 | COMPARISON DISPLAY | paid | 21 | Archivo | alternative | 2026-11-22-best-fonts-oshea |
 | TURNKEY CONDENSED | paid |  | Oswald | alternative | 2026-11-22-best-fonts-oshea |
-| NOS | unknown |  | Audiowide | alternative | 2026-11-22-best-fonts-oshea |
+| NOS | unknown |  | Space Grotesk | alternative | 2026-11-22-best-fonts-oshea |
 | SAVAGE ROSES | paid |  | Playfair Display | alternative | 2026-12-07-favourite-fonts-joshua |
 | Qaisar | free_personal_only |  | Playfair Display | alternative | 2026-12-07-favourite-fonts-joshua |
 | AROME | free_personal_only |  | Cormorant Garamond | alternative | 2026-12-07-favourite-fonts-joshua |
@@ -62,20 +62,20 @@
 | MONR PRO | free_personal_only |  | Montserrat | alternative | 2026-11-03-modern-fonts-oshea |
 | TT BACKWARDS | paid |  | Russo One | alternative | 2026-11-03-modern-fonts-oshea |
 | DIRTY STAINS | paid |  | Rubik Wet Paint | alternative | 2026-11-03-modern-fonts-oshea |
-| EDITION | free_personal_only |  | Anton | alternative | 2026-11-03-modern-fonts-oshea |
+| EDITION | free_personal_only |  | Playfair Display | alternative | 2026-11-03-modern-fonts-oshea |
 | THE MEZIRANE | free_personal_only |  | Racing Sans One | alternative | 2026-11-03-modern-fonts-oshea |
 | Instrument Serif | free_ofl |  |  | original | 2026-12-01-cinematic-fonts-adarsh |
 | MEGION DEMO | free_personal_only |  | Archivo Black | alternative | 2026-12-01-cinematic-fonts-adarsh |
 | Jakarta Sans | free_ofl |  |  | original | 2026-12-01-cinematic-fonts-adarsh |
-| Brixela | paid |  | Space Mono | alternative | 2026-12-01-cinematic-fonts-adarsh |
+| Brixela | paid |  | Roboto Slab | alternative | 2026-12-01-cinematic-fonts-adarsh |
 | nexover | free_personal_only |  | Michroma | alternative | 2026-12-01-cinematic-fonts-adarsh |
-| Mediate | free_personal_only |  | Jost | alternative | 2026-12-01-cinematic-fonts-adarsh |
+| Mediate | free_personal_only |  | Playfair Display | alternative | 2026-12-01-cinematic-fonts-adarsh |
 | BENSOON | free_personal_only |  | Plus Jakarta Sans | alternative | 2026-12-12-logo-fonts-lumiere |
 | ATEROZ | free_personal_only |  | Cormorant Garamond | alternative | 2026-12-12-logo-fonts-lumiere |
 | BITHO | free_personal_only |  | Cinzel | alternative | 2026-12-12-logo-fonts-lumiere |
 | MARTINA | free_personal_only |  | Cormorant Garamond | alternative | 2026-12-12-logo-fonts-lumiere |
 | CLOTH | paid |  | Jost | alternative | 2026-12-12-logo-fonts-lumiere |
-| CHOGA | free_personal_only |  | Zilla Slab | alternative | 2026-12-12-logo-fonts-lumiere |
+| CHOGA | free_personal_only |  | Playfair Display | alternative | 2026-12-12-logo-fonts-lumiere |
 | GEONOVA | paid |  | Jost | alternative | 2026-12-12-logo-fonts-lumiere |
 | Twinkle Boots | paid |  | Caveat | alternative | 2026-11-23-logo-fonts-emma-part10 |
 | They Ruined Arial | paid |  | Archivo Black | alternative | 2026-11-23-logo-fonts-emma-part10 |
@@ -108,7 +108,7 @@
 | HIGED | free_personal_only |  | Oswald | alternative | 2026-11-20-condensed-fonts-lumiere |
 | INGROVIA | paid |  | Archivo | alternative | 2026-11-20-condensed-fonts-lumiere |
 | MAGNU | paid |  | Oswald | alternative | 2026-11-20-condensed-fonts-lumiere |
-| ROBERN | free_personal_only |  | Bodoni Moda | alternative | 2026-11-20-condensed-fonts-lumiere |
+| ROBERN | free_personal_only |  | Roboto Slab | alternative | 2026-11-20-condensed-fonts-lumiere |
 | iNSANE | unknown |  | Bebas Neue | alternative | 2026-11-20-condensed-fonts-lumiere |
 | DRUK X CONDENSED | paid |  | Anton | alternative | 2026-12-02-tall-fonts-oshea |
 | EXTENDA | free_personal_only |  | Archivo | alternative | 2026-12-02-tall-fonts-oshea |
@@ -127,10 +127,10 @@
 | Amore Christmas | free_personal_only |  | Cinzel Decorative | alternative | 2026-12-05-christmas-fonts |
 | Last Christmas | free_personal_only |  | Great Vibes | alternative | 2026-12-05-christmas-fonts |
 | THE ACRES SERIF | paid |  | Cinzel | alternative | 2026-11-28-favorite-fonts-november |
-| VEROLAND | free_personal_only |  | Oswald | alternative | 2026-11-28-favorite-fonts-november |
+| VEROLAND | free_personal_only |  | Michroma | alternative | 2026-11-28-favorite-fonts-november |
 | NABIRE 1943 | paid |  | Poppins | alternative | 2026-11-28-favorite-fonts-november |
 | DOKANI | unknown |  | Playfair Display | alternative | 2026-11-28-favorite-fonts-november |
-| KURVAN | free_personal_only |  | Roboto Slab | alternative | 2026-11-28-favorite-fonts-november |
+| KURVAN | free_personal_only |  | Bebas Neue | alternative | 2026-11-28-favorite-fonts-november |
 | Head Turner | free_personal_only |  |  | do_not_use_until_verified | 2026-11-26-free-fonts-part25 |
 | Gembiras | free_personal_only |  |  | do_not_use_until_verified | 2026-11-26-free-fonts-part25 |
 | Bacaghi | free_personal_only |  |  | do_not_use_until_verified | 2026-11-26-free-fonts-part25 |
@@ -151,15 +151,15 @@
 | Altesse Std | paid |  | Pinyon Script | alternative | 2026-12-01-frequent-fonts-kangjunh2e |
 | Amador | paid |  | Pirata One | alternative | 2026-12-01-frequent-fonts-kangjunh2e |
 | Ezra | paid |  | Archivo Black | alternative | 2026-12-10-bold-fonts-uxintace |
-| RIKING | paid |  | Anton | alternative | 2026-12-10-bold-fonts-uxintace |
+| RIKING | paid |  | Archivo Black | alternative | 2026-12-10-bold-fonts-uxintace |
 | Futura Black | paid |  | Jost | alternative | 2026-12-10-bold-fonts-uxintace |
-| TT Travels Pro | paid |  | Montserrat | alternative | 2026-12-10-bold-fonts-uxintace |
-| Construction | unknown |  | Oswald | alternative | 2026-12-10-bold-fonts-uxintace |
+| TT Travels Next | paid |  | Montserrat | alternative | 2026-12-10-bold-fonts-uxintace |
+| Construction | unknown |  | Archivo Black | alternative | 2026-12-10-bold-fonts-uxintace |
 | ALBRA DISPLAY | paid |  | Playfair Display | alternative | 2026-11-20-premium-serif-oshea |
 | PERFECTLY NINETIES | paid |  | Fraunces | alternative | 2026-11-20-premium-serif-oshea |
 | PIPER | paid |  | Cormorant Garamond | alternative | 2026-11-20-premium-serif-oshea |
 | THE PICNIC CLUB | paid |  | Bodoni Moda | alternative | 2026-11-20-premium-serif-oshea |
-| KULFA | paid |  | Cinzel Decorative | alternative | 2026-11-20-premium-serif-oshea |
+| KULFA | paid |  | Fraunces | alternative | 2026-11-20-premium-serif-oshea |
 | NOIRDEN | paid |  | Archivo | alternative | 2026-11-25-font-pairings-part3 |
 | BICKHAM SCRIPT | paid |  | Pinyon Script | alternative | 2026-11-25-font-pairings-part3 |
 | THE ZONDAYA | paid |  | Playfair Display | alternative | 2026-11-25-font-pairings-part3 |
@@ -183,11 +183,11 @@
 | DRUK TEXT WIDE | paid |  | Archivo Black | alternative | 2026-12-03-cinematic-fonts-oshea |
 | BLUE COSMIC | paid |  | Cormorant Garamond | alternative | 2026-12-03-cinematic-fonts-oshea |
 | THUNDER FAMILY | unknown |  | Oswald | alternative | 2026-12-03-cinematic-fonts-oshea |
-| FRANDY SCRIPT | paid |  | Great Vibes | alternative | 2026-12-03-cinematic-fonts-oshea |
+| FRANDY SCRIPT | paid |  |  | do_not_use_until_verified | 2026-12-03-cinematic-fonts-oshea |
 | Teko | free_ofl |  | Teko | original | 2026-12-01-futuristic-fonts-orbix |
 | Exo 2 | free_ofl |  | Exo 2 | original | 2026-12-01-futuristic-fonts-orbix |
 | Gebuk | paid |  | Quicksand | alternative | 2026-12-01-logo-type-fonts-deb |
-| King Sky | paid |  | Anton | alternative | 2026-12-01-logo-type-fonts-deb |
+| King Sky | paid |  | Archivo Black | alternative | 2026-12-01-logo-type-fonts-deb |
 | ROBA | paid |  | Orbitron | alternative | 2026-12-01-logo-type-fonts-deb |
 | Sogen | free_personal_only |  | Comfortaa | alternative | 2026-12-01-logo-type-fonts-deb |
 | kagsto | unknown |  | Baloo 2 | alternative | 2026-12-01-logo-type-fonts-deb |

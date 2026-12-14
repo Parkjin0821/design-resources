@@ -209,12 +209,12 @@
       "items": [
         {
           "name": "Pryzm",
-          "url": null,
+          "url": "pryzm.design",
           "what": "Custom gradient, glass, grain backgrounds with animated effects"
         },
         {
           "name": "Ascii Magic",
-          "url": null,
+          "url": "ascii-magic.com",
           "what": "Images/videos into ASCII art, pixel and other styles"
         },
         {
@@ -363,7 +363,7 @@
         },
         {
           "name": "Framer Gallery",
-          "url": "framer.com/gallery",
+          "url": "framer.com/community/gallery/",
           "what": "Real Framer sites by industry"
         },
         {

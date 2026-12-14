@@ -34,6 +34,8 @@ class IntakeTest(unittest.TestCase):
             doc = category / "collections/test.md"
             doc.write_text("Test_A1 [note](../../verified/posts/Test_A1.md)")
             self.assertIn("[확인]", build(root))
+            data.write_text(json.dumps(dict(collections=[dict(row, items=[])])))
+            self.assertRaises(ValueError, build, root)  # analysed posts must list items
             data.write_text(json.dumps(dict(collections=[row, row])))
             self.assertRaises(ValueError, build, root)
             data.write_text(json.dumps(dict(collections=[row])))
@@ -56,8 +58,8 @@ class IntakeTest(unittest.TestCase):
             (root / "verified").mkdir()
             category = root / "posters"
             (category / "collections").mkdir(parents=True)
-            rows = [dict(id="new", source="https://www.instagram.com/p/New_1/", items=[dict(name="a")]),
-                    dict(id="site", source_url="https://example.com/x", items=[dict(name="b")])]
+            rows = [dict(id="new", source="https://www.instagram.com/p/New_1/", items=[]),
+                    dict(id="site", source_url="https://example.com/x", items=[])]
             (category / "data.json").write_text(json.dumps(dict(collections=rows)))
             (category / "README.md").write_text("[n](collections/new.md) [s](collections/site.md)")
             (category / "collections/new.md").write_text("# new")
