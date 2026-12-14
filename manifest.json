@@ -3,10 +3,12 @@
     "START-HERE.md",
     "README.md",
     "CLAUDE.md",
+    "CORRECTIONS.md",
     "DESIGN-TRANSLATION.md",
     "CREATIVITY.md",
     "IMAGES.md",
-    "manifest.json"
+    "manifest.json",
+    "verified/README.md"
   ],
   "categories": {
     "colors": {

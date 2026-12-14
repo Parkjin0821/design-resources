@@ -8,12 +8,14 @@
 1. `START-HERE.md`
 2. `README.md`
 3. `CLAUDE.md`
-4. `DESIGN-TRANSLATION.md`
-5. `CREATIVITY.md`
-6. `manifest.json`
-7. 작업에 맞는 카테고리의 `data.json`
-8. 필요한 `collections/*.md`
-9. 폰트 작업이면 폰트를 고르기 전에 `fonts/USABLE.md` (여기 있는 무료 폰트만 후보. `fonts/INDEX.md`는 검수 기록일 뿐 후보 목록이 아니다)
+4. `CORRECTIONS.md` (원본 확인으로 찾은 정정. 컬렉션 md·data.json과 다르면 이것이 우선)
+5. `DESIGN-TRANSLATION.md`
+6. `CREATIVITY.md`
+7. `manifest.json`
+8. 작업에 맞는 카테고리의 `data.json`
+9. 필요한 `collections/*.md`
+10. 같은 카테고리의 `verified/*.md` (원본 슬라이드·링크를 직접 본 기록. md에 없는 실제 주소·가격·라이선스가 여기 있다)
+11. 폰트 작업이면 폰트를 고르기 전에 `fonts/USABLE.md` (여기 있는 무료 폰트만 후보. `fonts/INDEX.md`는 검수 기록일 뿐 후보 목록이 아니다)
 
 최신 버전 확인 (2026-12-13): 컬렉션 101개, 항목 784개, `fonts/USABLE.md` 무료 폰트 62종. 다르면 옛날 버전이다.
 
