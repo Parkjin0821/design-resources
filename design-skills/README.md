@@ -4,6 +4,8 @@ AI 디자인 스킬과 도구
 
 ## Collections
 
+- [Claude x Figma design skills — NOWB](collections/2026-12-14-figma-design-skills-nowb.md)
+
 - [2026-11-27 · Make it move — 10 design skills](collections/2026-11-27-make-it-move-skills.md) (@thebotfather.ai, 10 items)
 - [2026-11-18 · Motion, 3D & Polish skills Part 02](collections/2026-11-18-motion-3d-polish-skills.md) (@thebotfather.ai, 10 items)
 - [2026-11-22 · 7 Claude Code design skills](collections/2026-11-22-claude-code-design-skills-robin.md) (@ux.robin, 7 items)

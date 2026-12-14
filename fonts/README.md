@@ -45,7 +45,7 @@
 5. 유료면 비슷한 무료 대체 폰트(Google Fonts, SIL OFL 우선)를 `free_alternative`에 기록하고 specimen.html에 추가
 6. 무료면 라이선스와 출처 URL 기록, `use_in_production: original`
 7. `INDEX.md` 표 갱신, 무료로 확인된 것만 `USABLE.md`에 추가
-8. 루트 `manifest.json`과 `START-HERE.md`의 컬렉션/항목/USABLE 숫자 갱신
+8. 루트에서 `python check.py --update` 실행
 - [2026-11-18 · Brand fonts Part 3](collections/2026-11-18-brand-fonts-part3.md) (@osheacreations, 5 items)
 - [2026-12-01 · 자주 쓰는 폰트 4가지](collections/2026-12-01-frequent-fonts-kangjunh2e.md) (@kangjunh2e, 4 items)
 - [2026-12-10 · Best Bold Fonts](collections/2026-12-10-bold-fonts-uxintace.md) (@uxintace, 5 items)

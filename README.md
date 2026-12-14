@@ -1,28 +1,11 @@
-> **먼저 [`START-HERE.md`](START-HERE.md)를 읽고 그 순서를 따른다.**
-
 # Design Resources
 
-인스타그램 등에서 모은 디자인 레퍼런스 라이브러리. Claude가 디자인 제작 시 참고하는 저장소다.
+**[공통 제작 지침 열기](AGENTS.md)** · [역할표](roles.md) · [검수](quality.md) · [자료 현황](manifest.json)
 
-## 먼저 읽을 것 (순서 고정)
-1. `START-HERE.md`
-2. `README.md`
-3. `CLAUDE.md`
-4. `CORRECTIONS.md` (원본 확인으로 찾은 정정. 컬렉션 md·data.json과 다르면 이것이 우선)
-5. `DESIGN-TRANSLATION.md`
-6. `CREATIVITY.md`
-7. `manifest.json`
-8. 작업에 맞는 카테고리의 `data.json`
-9. 필요한 `collections/*.md`
-10. 같은 카테고리의 `verified/*.md` (원본 슬라이드·링크를 직접 본 기록. md에 없는 실제 주소·가격·라이선스가 여기 있다)
-11. 폰트 작업이면 폰트를 고르기 전에 `fonts/USABLE.md` (여기 있는 무료 폰트만 후보. `fonts/INDEX.md`는 검수 기록일 뿐 후보 목록이 아니다)
-
-최신 버전 확인 (2026-12-13): 컬렉션 101개, 항목 784개, `fonts/USABLE.md` 무료 폰트 62종. 다르면 옛날 버전이다.
-
-## 다른 AI에게 적용하기
-[`USAGE-PROMPT.md`](USAGE-PROMPT.md)의 프롬프트를 복사해 프로젝트 지침에 붙여넣는다. 저장소 링크만 주는 것으로는 부족하다.
+포스터, 웹페이지, 카드뉴스, 포트폴리오, 대시보드를 위한 레퍼런스 라이브러리다. 제작 규칙과 읽는 순서는 AGENTS.md 한 곳에서 관리한다. Claude는 같은 파일을 가져온다. 다른 도구에는 이 저장소와 공통 지침 경로를 함께 제공한다.
 
 ## 카테고리
+- [colors/](colors/README.md) — 색 조합과 팔레트
 - [`fonts/`](fonts/README.md) — 폰트. 유료 원본과 무료 대체 폰트, 라이선스 상태
 - [`motion-graphics/`](motion-graphics/README.md) — 모션 디자인 도구와 레퍼런스
 - [`websites/`](websites/README.md) — 웹사이트 레퍼런스와 프롬프트
@@ -35,13 +18,6 @@
 - [`textures/`](textures/README.md) — 텍스처 팩과 레퍼런스
 - [`trends/`](trends/README.md) — 디자인 트렌드 리포트
 
-## 폰트 규칙 (중요)
-- `license_status: paid`인 원본 폰트는 제작에 쓰지 않는다. `free_alternative`에 적힌 무료 대체 폰트를 쓴다.
-- `free_ofl` / `original`로 표시된 폰트만 원본을 바로 써도 된다.
-- `unknown`, `free_claimed_unverified`, `free_personal_only`는 상업 제작에 쓰지 않는다. 확인 전까지 보류한다.
-- 대체 폰트는 스타일 매칭이지 동일 폰트가 아니다.
-- 대부분 라틴 전용이다. 한글은 Pretendard 또는 Noto Sans KR과 조합한다.
-
 ## 데이터 구조
 각 카테고리:
 - `README.md` — 카테고리 설명과 컬렉션 목록
@@ -53,6 +29,6 @@
 - 카테고리 README의 "How to add a new collection"을 따른다.
 - 폰트는 유료/무료를 확인하고, 유료면 무료 대체 폰트를, 무료면 라이선스와 출처를 기록한다.
 
-## 원본 게시물 확인 (필수)
 
-레퍼런스를 쓰기 전에 컬렉션의 Source 게시물을 직접 열어 모든 슬라이드를 본다. `collections/*.md` 설명만으로 판단하지 않는다. 열지 못한 게시물은 보지 못했다고 밝힌다. 원본 이미지, 로고, 문구를 작업물에 그대로 가져오지 않는다.
+- 정정할 때는 [정정 이력](CORRECTIONS.md)에 근거를 남기고 JSON과 상세 문서도 함께 고친다.
+- 자료 변경 후 저장소 루트에서 `python check.py --update`로 집계를 갱신하고 `python check.py`로 검사한다. 외부 원본이나 라이선스의 현재 상태는 별도로 확인한다.

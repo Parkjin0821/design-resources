@@ -1,7 +1,1 @@
-# 다른 AI에게 이 저장소를 쓰게 하는 프롬프트
-
-이 파일은 더 이상 별도 프롬프트를 담지 않는다.
-프롬프트가 두 개면 서로 다른 지시가 섞여서 AI가 좁게 읽는다.
-
-복사해서 쓸 프롬프트는 [`PROMPT.md`](PROMPT.md) 하나만 쓴다.
-저장소를 폴더로 열어 작업할 때는 [`START-HERE.md`](START-HERE.md)의 순서를 따른다.
+디자인 작업은 [공통 지침](AGENTS.md)을 따른다. 다른 AI에는 저장소 https://github.com/Parkjin0821/design-resources 의 AGENTS.md를 열어 적용하라고 요청한다.

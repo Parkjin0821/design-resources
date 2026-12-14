@@ -1,14 +1,6 @@
 {
   "read_order": [
-    "START-HERE.md",
-    "README.md",
-    "CLAUDE.md",
-    "CORRECTIONS.md",
-    "DESIGN-TRANSLATION.md",
-    "CREATIVITY.md",
-    "IMAGES.md",
-    "manifest.json",
-    "verified/README.md"
+    "AGENTS.md"
   ],
   "categories": {
     "colors": {

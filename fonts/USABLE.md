@@ -18,7 +18,7 @@
 | Bricolage Grotesque | SIL OFL (Google Fonts) | GC Skywrath | Variable sans, eight weights, inktrap details |
 | Caveat | SIL OFL (Google Fonts) | Twinkle Boots | lowercase western cosmic handwritten |
 | Chakra Petch | SIL OFL (Google Fonts) | Magnuvo | Bold geometric display, sharp angular cuts |
-| Chewy | SIL OFL (Google Fonts) | LEAFY JOY | playful handcrafted bold organic display |
+| Chewy | Apache 2.0 (Google Fonts) | LEAFY JOY | playful handcrafted bold organic display |
 | Cinzel | SIL OFL (Google Fonts) | Thurkle | Bold sharp serif, semi-condensed |
 | Cinzel Decorative | SIL OFL (Google Fonts) | Amore Christmas | festive decorative elegant serif |
 | Comfortaa | SIL OFL (Google Fonts) | Nuvorqa | Rounded unicase, five weights |
@@ -35,12 +35,12 @@
 | Inter | SIL OFL (Google Fonts) | Xipta Sans | Neo-grotesk, three weights |
 | Jakarta Sans | SIL OFL | (original) | modern geometric sans (Plus Jakarta Sans) |
 | Jost | SIL OFL (Google Fonts) | Oklean | Elegant sans for logos and brand marks |
-| Luckiest Guy | SIL OFL (Google Fonts) | BURGER PRO | bold display (no exact match found in search) |
+| Luckiest Guy | Apache 2.0 (Google Fonts) | BURGER PRO | bold display (no exact match found in search) |
 | Marcellus | SIL OFL (Google Fonts) | Sleight | high-contrast titling sans, sharp terminals, multiple widths |
 | Michroma | SIL OFL (Google Fonts) | Futurik | bold futuristic all-caps display sans |
 | Monsieur La Doulaise | SIL OFL (Google Fonts) | NAUTICA | delicate high-contrast script, big swash N |
 | Montserrat | SIL OFL (Google Fonts) | Wosker | bold modern friendly display sans |
-| Mountains of Christmas | SIL OFL (Google Fonts) | JDR-SweatKnitted | knitted ugly-sweater Christmas display |
+| Mountains of Christmas | Apache 2.0 (Google Fonts) | JDR-SweatKnitted | knitted ugly-sweater Christmas display |
 | Orbitron | SIL OFL (Google Fonts) | GC Nozzle | Futuristic geometric, sharp angles |
 | Oswald | SIL OFL (Google Fonts) | Artocle | Sharp condensed display, tall narrow letterforms |
 | Parisienne | SIL OFL (Google Fonts) | Ghellis | sophisticated monoline script / calligraphy |
@@ -52,7 +52,7 @@
 | Poppins | SIL OFL (Google Fonts) | ENRITCH BINGO | geometric sans (exact match unverified; only aggregator listing found under Enrich Bingo) |
 | Quicksand | SIL OFL (Google Fonts) | Rugis | modern rounded sans for logos |
 | Racing Sans One | SIL OFL (Google Fonts) | THE MEZIRANE | sports display sans |
-| Roboto Slab | SIL OFL (Google Fonts) | KURVAN | bold slab serif display, vintage-modern |
+| Roboto Slab | Apache 2.0 (Google Fonts) | KURVAN | bold slab serif display, vintage-modern |
 | Rubik Glitch | SIL OFL (Google Fonts) | Ransom Note | ransom-note cut-out collage display |
 | Rubik Wet Paint | SIL OFL (Google Fonts) | DIRTY STAINS | ink-bleed grunge display |
 | Russo One | SIL OFL (Google Fonts) | TT BACKWARDS | retro Soviet-inspired grotesque/script |
@@ -63,13 +63,9 @@
 | Unbounded | SIL OFL (Google Fonts) | DOPE | unique bold display typeface for headlines/logotypes, 3 weights + italics |
 | VT323 | SIL OFL (Google Fonts) | pixelr | pixel / bitmap display |
 | Zilla Slab | SIL OFL (Google Fonts) | CHOGA | modern logo slab serif |
-
 | Teko | SIL OFL (Google Fonts) | Teko | tall condensed headline |
-
 | Exo 2 | SIL OFL (Google Fonts) | Exo 2 | geometric tech sans |
-
 | Unbounded Bold | SIL OFL (Google Fonts) | Unbounded Bold | bold display sans |
-
 | Instrument Serif Italic | SIL OFL (Google Fonts) | Instrument Serif Italic | italic serif |
 
 한글은 Pretendard 또는 Noto Sans KR과 조합한다.

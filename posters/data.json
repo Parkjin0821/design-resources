@@ -633,15 +633,15 @@
         },
         {
           "name": "한양대 ERICA 우리들은 양을 센다",
-          "description": "sheep jumping over diagonal book, red ticket bands repeating, cream bg"
+          "description": "black background, white book, print-style sheep and stacked red ticket strips on the left"
         },
         {
           "name": "서울대 무주소 無住所",
-          "description": "minimal black hanja/hangul lettering on white, wide empty space, type as image"
+          "description": "gray and black wireframe polyhedron on white paper, small type in four corners"
         },
         {
           "name": "가천대 우주달걀이론",
-          "description": "egg cracking in dark blue space, radial light burst, center focus"
+          "description": "pale blue to cream gradient, white radial burst and cracked title lettering"
         },
         {
           "name": "홍익대 FIELD TEST",
@@ -653,7 +653,7 @@
         },
         {
           "name": "동덕여대 0수종:零數",
-          "description": "wireframe diamond line structure floating on dark bg, cold precise"
+          "description": "black-and-white photo collage on white, barcode, large zero and radial labels"
         },
         {
           "name": "경희대 깊이를 만들고 단단해지는 것들",
@@ -665,7 +665,7 @@
         },
         {
           "name": "이화여대 OFFSTAGE",
-          "description": "green bg, ant-like character with laptop illustration"
+          "description": "green background, photograph of a person in an ant costume with a laptop, trail of small text pills"
         }
       ]
     },
