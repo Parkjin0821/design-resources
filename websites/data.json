@@ -478,30 +478,41 @@
         {
           "name": "Dantora",
           "url": "https://getlayers.ai/layer/dantora",
-          "lines": "+1,072"
+          "lines": "+1,072",
+          "what": "Health/science clinic site: green ink double helix shedding plumes, cursor parts it",
+          "access": "Premium (prompt locked, 2026-12-14)"
         },
         {
           "name": "Forma",
           "url": "https://getlayers.ai/layer/forma",
-          "lines": "+594"
+          "lines": "+594",
+          "what": "Studio contact page: lavender 3D valley, form and cards settle in one by one",
+          "access": "Premium (prompt locked, 2026-12-14)"
         },
         {
           "name": "Lumea",
           "url": "https://getlayers.ai/layer/lumea",
-          "lines": "+637"
+          "lines": "+637",
+          "what": "Near-black void, stone figure on a floating rock, amber orbit rings",
+          "access": "Premium (prompt locked, 2026-12-14)"
         },
         {
           "name": "Stackside",
           "url": "https://getlayers.ai/layer/stackside",
-          "lines": "+574"
+          "lines": "+574",
+          "what": "Fintech hero: grayscale portrait in halftone dots turning under the pointer",
+          "access": "Premium (prompt locked, 2026-12-14)"
         },
         {
           "name": "Stride",
           "url": "https://getlayers.ai/layer/stride",
-          "lines": "+1,227"
+          "lines": "+1,227",
+          "what": "Fintech landing: deep blue, light filament in the hero, stat row and four cards",
+          "access": "Premium (prompt locked, 2026-12-14)"
         }
       ],
-      "notes": "Copy prompt -> rebuild single HTML -> remix brand/copy/motion -> ship. Lumea/Stride overlap earlier Textura Part 21."
+      "notes": "9 slides: cover, five screen-recording slides (number tag, site name, browser card, first line of the prompt), how-to, recap, comment CTA. All five prompts are Premium and locked on getlayers.ai; only the one-line description is public.",
+      "added": "2026-12-14"
     }
   ]
 }
