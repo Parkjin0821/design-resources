@@ -4,7 +4,7 @@ import tempfile
 import unittest
 
 from receive import receive
-from post_index import build
+from post_index import build, shortcode
 
 
 class IntakeTest(unittest.TestCase):
@@ -39,6 +39,33 @@ class IntakeTest(unittest.TestCase):
             data.write_text(json.dumps(dict(collections=[row])))
             doc.write_text("")
             self.assertRaises(ValueError, build, root)
+
+    def test_url_forms(self):
+        for url in ["https://www.instagram.com/p/Ab_1-/?igsh=x", "http://instagram.com/reel/Ab_1-",
+                    "https://www.instagram.com/reels/Ab_1-/", "https://www.instagram.com/some.user/p/Ab_1-/",
+                    "https://instagr.am/p/Ab_1-/", "https://m.instagram.com/tv/Ab_1-/?img_index=3"]:
+            self.assertEqual(shortcode(url), "Ab_1-", url)
+        for url in ["https://www.instagram.com/share/p/BAbc/", "https://example.com/p/Ab_1-/",
+                    "https://www.instagram.com/stories/user/123/"]:
+            self.assertRaises(ValueError, shortcode, url)
+
+    def test_collector_save_is_unread(self):
+        """A collection saved the usual way, with no evidence note, is listed for analysis."""
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root / "verified").mkdir()
+            category = root / "posters"
+            (category / "collections").mkdir(parents=True)
+            rows = [dict(id="new", source="https://www.instagram.com/p/New_1/", items=[dict(name="a")]),
+                    dict(id="site", source_url="https://example.com/x", items=[dict(name="b")])]
+            (category / "data.json").write_text(json.dumps(dict(collections=rows)))
+            (category / "README.md").write_text("[n](collections/new.md) [s](collections/site.md)")
+            (category / "collections/new.md").write_text("# new")
+            (category / "collections/site.md").write_text("# site")
+            index = build(root)
+            self.assertIn("미분석 · New_1", index)
+            self.assertIn("주소 확인 필요 · site", index)
+            self.assertIn("## 분석 대기 (2)", index)
 
 
 if __name__ == "__main__":

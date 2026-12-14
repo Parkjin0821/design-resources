@@ -1,6 +1,6 @@
 # Design Resources
 
-[뮤즈 수집 절차](INTAKE.md) · [게시물별 확인 기록](verified/posts.md)
+[수집과 분석 절차](INTAKE.md) · [게시물별 확인 기록](verified/posts.md) · [취향 기록](TASTE.md)
 
 **[공통 제작 지침 열기](AGENTS.md)** · [역할표](roles.md) · [검수](quality.md) · [자료 현황](manifest.json)
 

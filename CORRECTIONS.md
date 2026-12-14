@@ -1,6 +1,11 @@
 # CORRECTIONS — 원본 확인으로 찾은 정정 목록 (2026-12-14)
 
-> 반영 이력 (2026-12-14) — 아래는 검증 당시 기록이다. 03에 근거해 USABLE 표의 네 서체 표기를, 05에 근거해 졸업전시 다섯 항목의 JSON과 상세 설명을 수정했다. NOWB 상세 문서도 추가했다.
+> **반영 현황 (2026-12-14 기준)** — 아래 표는 검증 당시 기록이다. 반영한 것은 여기에 적고, 적히지 않은 줄은 아직 미반영이므로 이 파일이 우선한다.
+> - 1절 라이선스·가격: 폰트 24종의 `license_status`·`price_usd`를 fonts/data.json과 INDEX.md에 반영. USABLE.md 네 서체(Apache 2.0) 표기 반영. Mea Culpa·Garet Heavy·Havock Sans·Emma Rodriguez·Joshua md·Adobe Fonts 3종·Albra와 MCP·도구 가격 줄은 미반영.
+> - 2절 대체 폰트: 미반영. 쓰기 전에 이 표의 '더 가까운 후보'와 생김새를 비교한다.
+> - 3절 링크·주소: 미반영.
+> - 4절 내용 설명: 졸업전시 다섯 항목 반영. 얇던 컬렉션 문서 25개에는 검증 노트 요약을 붙였다. 나머지 설명 오류는 각 문서의 검증 노트 링크로 확인한다.
+> - 5절 저장소 구조: USABLE.md 빈 줄, README의 57종 표기, NOWB 문서 누락, data.json `source`/`source_url` 혼용(모두 `source_url`로 통일), 남은 작업 메모 반영. templates 주소 채우기와 specimen.html은 미반영.
 
 컬렉션 md·data.json의 기록과, 원본 게시물·링크를 직접 열어 본 결과가 **다른 곳만** 모았다.
 **컬렉션 md·data.json과 이 파일이 다르면 이 파일을 따른다.** 단, 원본 페이지를 지금 다시 열어 본 값이 있으면 그것이 가장 우선이다.

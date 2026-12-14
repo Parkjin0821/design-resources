@@ -3,7 +3,7 @@
     {
       "id": "2026-11-18-craftwork-sans",
       "title": "Craftwork — Ten sans faces",
-      "source": "https://www.instagram.com/p/Df438jtDUl9/",
+      "source_url": "https://www.instagram.com/p/Df438jtDUl9/",
       "author": "@craftwork.design",
       "posted": "2026-11-18",
       "added": "2026-12-13",
@@ -43,7 +43,7 @@
         },
         {
           "name": "Forten Crush",
-          "price_usd": 30,
+          "price_usd": 45,
           "style": "Retro sans, softly rounded corners",
           "free_alternative": "Fredoka",
           "license_status": "paid",
@@ -65,7 +65,7 @@
         },
         {
           "name": "Artocle",
-          "price_usd": 31,
+          "price_usd": 25,
           "style": "Sharp condensed display, tall narrow letterforms",
           "free_alternative": "Oswald",
           "license_status": "paid",
@@ -87,7 +87,7 @@
         },
         {
           "name": "Oklean",
-          "price_usd": 35,
+          "price_usd": 19,
           "style": "Elegant sans for logos and brand marks",
           "free_alternative": "Jost",
           "license_status": "paid",
@@ -123,7 +123,7 @@
     {
       "id": "2026-12-08-craftwork-new-fonts",
       "title": "Craftwork — 10 new fonts",
-      "source": "https://www.instagram.com/p/Dgs2LrkDfmE/",
+      "source_url": "https://www.instagram.com/p/Dgs2LrkDfmE/",
       "author": "@craftwork.design",
       "posted": "2026-12-08",
       "added": "2026-12-13",
@@ -196,10 +196,10 @@
         },
         {
           "name": "Futurik",
-          "price_usd": null,
+          "price_usd": 10,
           "style": "bold futuristic all-caps display sans",
           "free_alternative": "Michroma",
-          "license_status": "free_personal_only",
+          "license_status": "paid",
           "license": null,
           "source_url": "https://www.grontype.com/product/futurik-display-font/",
           "alternative_license": "SIL OFL (Google Fonts)",
@@ -207,7 +207,7 @@
         },
         {
           "name": "Thurkle",
-          "price_usd": 12,
+          "price_usd": 18,
           "style": "Bold sharp serif, semi-condensed",
           "free_alternative": "Cinzel",
           "license_status": "paid",
@@ -243,7 +243,7 @@
     {
       "id": "2026-11-02-modern-fonts-graphix-vicky",
       "title": "Modern fonts for your design",
-      "source": "https://www.instagram.com/p/DfP2OjXk2_Q/",
+      "source_url": "https://www.instagram.com/p/DfP2OjXk2_Q/",
       "author": "@graphix_vicky",
       "posted": "2026-11-02",
       "added": "2026-12-13",
@@ -375,7 +375,7 @@
     {
       "id": "2026-11-13-cool-bold-fonts",
       "title": "Cool bold fonts",
-      "source": "https://www.instagram.com/p/DfrazlwGVaY/",
+      "source_url": "https://www.instagram.com/p/DfrazlwGVaY/",
       "author": "@raktimcreates",
       "posted": "2026-11-13",
       "added": "2026-12-13",
@@ -441,7 +441,7 @@
     {
       "id": "2026-11-01-logo-type-fonts",
       "title": "Logo type fonts (Part 06)",
-      "source": "https://www.instagram.com/p/DfOUg5akwR3/",
+      "source_url": "https://www.instagram.com/p/DfOUg5akwR3/",
       "author": "@design.deb",
       "posted": "2026-11-01",
       "added": "2026-12-13",
@@ -506,7 +506,7 @@
     {
       "id": "2026-11-22-best-fonts-oshea",
       "title": "The best fonts (OSHEA)",
-      "source": "https://www.instagram.com/p/DgDaQHjG8bw/",
+      "source_url": "https://www.instagram.com/p/DgDaQHjG8bw/",
       "author": "@osheacreations",
       "posted": "2026-11-22",
       "added": "2026-12-13",
@@ -535,10 +535,10 @@
         },
         {
           "name": "COMPARISON DISPLAY",
-          "price_usd": null,
+          "price_usd": 21,
           "style": "mix of condensed and expanded display sans",
           "free_alternative": "Archivo",
-          "license_status": "free_personal_only",
+          "license_status": "paid",
           "license": null,
           "source_url": "https://prioritypeco.com/product/comparison-display-font/",
           "alternative_license": "SIL OFL (Google Fonts)",
@@ -571,7 +571,7 @@
     {
       "id": "2026-12-07-favourite-fonts-joshua",
       "title": "Favourite fonts (Joshua Samuel)",
-      "source": "https://www.instagram.com/p/DgpbxSxGrx6/",
+      "source_url": "https://www.instagram.com/p/DgpbxSxGrx6/",
       "author": "@joshuasamuelb",
       "posted": "2026-12-07",
       "added": "2026-12-13",
@@ -681,7 +681,7 @@
     {
       "id": "2026-11-03-modern-fonts-oshea",
       "title": "Modern fonts (OSHEA)",
-      "source": "https://www.instagram.com/p/DfS7p_-mxxZ/",
+      "source_url": "https://www.instagram.com/p/DfS7p_-mxxZ/",
       "author": "@osheacreations",
       "posted": "2026-11-03",
       "added": "2026-12-13",
@@ -747,7 +747,7 @@
     {
       "id": "2026-12-01-cinematic-fonts-adarsh",
       "title": "Cinematic fonts (Adarsh)",
-      "source": "https://www.instagram.com/p/DgadoeWEqeW/",
+      "source_url": "https://www.instagram.com/p/DgadoeWEqeW/",
       "author": "@adarshxdesign",
       "posted": "2026-12-01",
       "added": "2026-12-13",
@@ -824,7 +824,7 @@
     {
       "id": "2026-12-12-logo-fonts-lumiere",
       "title": "Logo fonts Part 3 (Lumiere Sign)",
-      "source": "https://www.instagram.com/p/Dg2QoTFkodF/",
+      "source_url": "https://www.instagram.com/p/Dg2QoTFkodF/",
       "author": "@lumieresign",
       "posted": "2026-12-12",
       "added": "2026-12-13",
@@ -912,7 +912,7 @@
     {
       "id": "2026-11-23-logo-fonts-emma-part10",
       "title": "Fonts that look like logos Part 10",
-      "source": "https://www.instagram.com/p/DgF_PxNCBSJ/",
+      "source_url": "https://www.instagram.com/p/DgF_PxNCBSJ/",
       "author": "@emmarstudio",
       "posted": "2026-11-23",
       "added": "2026-12-13",
@@ -1022,7 +1022,7 @@
     {
       "id": "2026-12-07-logo-fonts-yash",
       "title": "New logo fonts (Yash)",
-      "source": "https://www.instagram.com/p/DgpZudDDUrM/",
+      "source_url": "https://www.instagram.com/p/DgpZudDDUrM/",
       "author": "@designeryash_",
       "posted": "2026-12-07",
       "added": "2026-12-13",
@@ -1043,7 +1043,7 @@
           "price_usd": null,
           "style": "geometric sans (exact match unverified; only aggregator listing found under Enrich Bingo)",
           "free_alternative": "Poppins",
-          "license_status": "unknown",
+          "license_status": "free_personal_only",
           "license": null,
           "source_url": "https://freefontdl.com/enrich-bingo-font/",
           "alternative_license": "SIL OFL (Google Fonts)",
@@ -1062,10 +1062,10 @@
         },
         {
           "name": "Frigtal Sans",
-          "price_usd": null,
+          "price_usd": 249,
           "style": "neo-grotesque Scandinavian sans, round bowls square corners",
           "free_alternative": "Inter",
-          "license_status": "free_personal_only",
+          "license_status": "paid",
           "license": null,
           "source_url": "https://www.tabojastudio.com/catalog/tbj-frigtal-sans",
           "alternative_license": "SIL OFL (Google Fonts)",
@@ -1120,7 +1120,7 @@
     {
       "id": "2026-12-07-2027-font-trends-top10",
       "title": "2027 font trends TOP 10",
-      "source": "https://www.instagram.com/p/DgrTUa0GNPy/",
+      "source_url": "https://www.instagram.com/p/DgrTUa0GNPy/",
       "author": "@nofol.mag",
       "posted": "2026-12-07",
       "added": "2026-12-13",
@@ -1250,7 +1250,7 @@
     {
       "id": "2026-11-20-condensed-fonts-lumiere",
       "title": "Condensed fonts (Lumiere Sign)",
-      "source": "https://www.instagram.com/p/Df9qX0RkkL-/",
+      "source_url": "https://www.instagram.com/p/Df9qX0RkkL-/",
       "author": "@lumieresign",
       "posted": "2026-11-20",
       "added": "2026-12-13",
@@ -1327,7 +1327,7 @@
     {
       "id": "2026-12-02-tall-fonts-oshea",
       "title": "Tall fonts (OSHEA)",
-      "source": "https://www.instagram.com/p/DgdGaMkGxmh/",
+      "source_url": "https://www.instagram.com/p/DgdGaMkGxmh/",
       "author": "@osheacreations",
       "posted": "2026-12-02",
       "added": "2026-12-13",
@@ -1392,7 +1392,7 @@
     {
       "id": "2026-11-02-logo-fonts-part2-lumiere",
       "title": "Logo fonts Part 2",
-      "source": "https://www.instagram.com/p/DfRQO9fkiTc/",
+      "source_url": "https://www.instagram.com/p/DfRQO9fkiTc/",
       "author": "@lumieresign",
       "posted": "2026-11-02",
       "added": "2026-12-13",
@@ -1457,7 +1457,7 @@
     {
       "id": "2026-12-05-christmas-fonts",
       "title": "Christmas fonts",
-      "source": "https://www.instagram.com/p/DgkLl3CkTuZ/",
+      "source_url": "https://www.instagram.com/p/DgkLl3CkTuZ/",
       "author": "@justdesigner.ai",
       "posted": "2026-12-05",
       "added": "2026-12-13",
@@ -1533,7 +1533,7 @@
     {
       "id": "2026-11-28-favorite-fonts-november",
       "title": "Favorite fonts of November",
-      "source": "https://www.instagram.com/p/DgTWGTgm30H/",
+      "source_url": "https://www.instagram.com/p/DgTWGTgm30H/",
       "author": "@osheacreations",
       "posted": "2026-11-28",
       "added": "2026-12-13",
@@ -1598,7 +1598,7 @@
     {
       "id": "2026-11-26-free-fonts-part25",
       "title": "Free fonts Part 25",
-      "source": "https://www.instagram.com/p/DgNQu9XjXiQ/",
+      "source_url": "https://www.instagram.com/p/DgNQu9XjXiQ/",
       "author": "@yel.creative",
       "posted": "2026-11-26",
       "added": "2026-12-13",
@@ -1607,7 +1607,7 @@
           "name": "Head Turner",
           "price_usd": 0,
           "free_alternative": null,
-          "license_status": "free_claimed_unverified",
+          "license_status": "free_personal_only",
           "license": null,
           "source_url": null,
           "alternative_license": null,
@@ -1617,7 +1617,7 @@
           "name": "Gembiras",
           "price_usd": 0,
           "free_alternative": null,
-          "license_status": "free_claimed_unverified",
+          "license_status": "free_personal_only",
           "license": null,
           "source_url": null,
           "alternative_license": null,
@@ -1627,7 +1627,7 @@
           "name": "Bacaghi",
           "price_usd": 0,
           "free_alternative": null,
-          "license_status": "free_claimed_unverified",
+          "license_status": "free_personal_only",
           "license": null,
           "source_url": null,
           "alternative_license": null,
@@ -1637,7 +1637,7 @@
           "name": "Cave Stone",
           "price_usd": 0,
           "free_alternative": null,
-          "license_status": "free_claimed_unverified",
+          "license_status": "free_personal_only",
           "license": null,
           "source_url": null,
           "alternative_license": null,
@@ -1658,7 +1658,7 @@
     {
       "id": "2026-12-04-poster-design-fonts",
       "title": "Poster design fonts",
-      "source": "https://www.instagram.com/p/DgiX1pzk25V/",
+      "source_url": "https://www.instagram.com/p/DgiX1pzk25V/",
       "author": "@illustrator.blog_artist",
       "posted": "2026-12-04",
       "added": "2026-12-13",
@@ -1723,7 +1723,7 @@
     {
       "id": "2026-11-18-brand-fonts-part3",
       "title": "Brand fonts Part 3",
-      "source": "https://www.instagram.com/p/Df5ifegmwZu/",
+      "source_url": "https://www.instagram.com/p/Df5ifegmwZu/",
       "author": "@osheacreations",
       "posted": "2026-11-18",
       "added": "2026-12-13",
@@ -1788,7 +1788,7 @@
     {
       "id": "2026-12-01-frequent-fonts-kangjunh2e",
       "title": "자주 쓰는 폰트 4가지",
-      "source": "https://www.instagram.com/p/DgadYkvH1QP/",
+      "source_url": "https://www.instagram.com/p/DgadYkvH1QP/",
       "author": "@kangjunh2e",
       "posted": "2026-12-01",
       "added": "2026-12-13",
@@ -1842,14 +1842,14 @@
     {
       "id": "2026-12-10-bold-fonts-uxintace",
       "title": "Best Bold Fonts",
-      "source": "https://www.instagram.com/p/DgxTa1HEnr7/",
+      "source_url": "https://www.instagram.com/p/DgxTa1HEnr7/",
       "author": "@uxintace",
       "posted": "2026-12-10",
       "added": "2026-12-13",
       "items": [
         {
           "name": "Ezra",
-          "license_status": "unknown",
+          "license_status": "paid",
           "price_usd": null,
           "license": null,
           "source_url": null,
@@ -1860,7 +1860,7 @@
         },
         {
           "name": "RIKING",
-          "license_status": "unknown",
+          "license_status": "paid",
           "price_usd": null,
           "license": null,
           "source_url": null,
@@ -1907,7 +1907,7 @@
     {
       "id": "2026-11-20-premium-serif-oshea",
       "title": "Premium Serif Fonts",
-      "source": "https://www.instagram.com/p/Df-bP9DmzG4/",
+      "source_url": "https://www.instagram.com/p/Df-bP9DmzG4/",
       "author": "@osheacreations",
       "posted": "2026-11-20",
       "added": "2026-12-13",
@@ -1972,7 +1972,7 @@
     {
       "id": "2026-11-25-font-pairings-part3",
       "title": "Font Pairings Part 3",
-      "source": "https://www.instagram.com/p/DgKqYgzEs-f/",
+      "source_url": "https://www.instagram.com/p/DgKqYgzEs-f/",
       "author": "@uxintace",
       "posted": "2026-11-25",
       "added": "2026-12-13",
@@ -2045,7 +2045,7 @@
         },
         {
           "name": "MORGANITE",
-          "license_status": "paid",
+          "license_status": "free_personal_only",
           "price_usd": null,
           "license": null,
           "source_url": null,
@@ -2261,7 +2261,7 @@
         },
         {
           "name": "BLUE COSMIC",
-          "license_status": "unknown",
+          "license_status": "paid",
           "price_usd": null,
           "license": "unverified",
           "source_url": "",
@@ -2283,7 +2283,7 @@
         },
         {
           "name": "FRANDY SCRIPT",
-          "license_status": "unknown",
+          "license_status": "paid",
           "price_usd": null,
           "license": "unverified",
           "source_url": "",
@@ -2369,7 +2369,7 @@
       "items": [
         {
           "name": "Gebuk",
-          "license_status": "unknown",
+          "license_status": "paid",
           "price_usd": null,
           "license": "unverified",
           "source_url": "",
@@ -2380,7 +2380,7 @@
         },
         {
           "name": "King Sky",
-          "license_status": "unknown",
+          "license_status": "paid",
           "price_usd": null,
           "license": "unverified",
           "source_url": "",
@@ -2391,7 +2391,7 @@
         },
         {
           "name": "ROBA",
-          "license_status": "unknown",
+          "license_status": "paid",
           "price_usd": null,
           "license": "unverified",
           "source_url": "",
@@ -2402,7 +2402,7 @@
         },
         {
           "name": "Sogen",
-          "license_status": "unknown",
+          "license_status": "free_personal_only",
           "price_usd": null,
           "license": "unverified",
           "source_url": "",
@@ -2500,7 +2500,7 @@
         },
         {
           "name": "Belgan Aesthetic",
-          "license_status": "unknown",
+          "license_status": "paid",
           "price_usd": null,
           "license": "unverified",
           "source_url": "",
@@ -2511,7 +2511,7 @@
         },
         {
           "name": "Nympha",
-          "license_status": "unknown",
+          "license_status": "paid",
           "price_usd": null,
           "license": "unverified",
           "source_url": "",
@@ -2533,7 +2533,7 @@
         },
         {
           "name": "Slight",
-          "license_status": "unknown",
+          "license_status": "paid",
           "price_usd": null,
           "license": "unverified",
           "source_url": "",
