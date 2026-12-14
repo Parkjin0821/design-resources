@@ -71,7 +71,7 @@ def records(root):
         notes[key] = (status, f"posts/{path.name}")
 
     # A collection saved without any evidence note (the collector's usual save) is "미분석":
-    # it stays usable as a lead, never as a design basis, until Claude or Codex analyses it.
+    # it stays usable as a lead, never as a design basis, until the original has been reviewed.
     docs, unread = {}, []
     expected_docs = set()
     for path in sorted(root.glob("*/data.json")):

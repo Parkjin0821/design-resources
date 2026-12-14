@@ -2,7 +2,7 @@
 
 [분야별 탐색](catalog/README.md) · [분석 대기](verified/posts.md) · [뮤즈 접수](inbox/README.md) · [작업 시작](AGENTS.md) · [분석 양식](INTAKE.md) · [집계](manifest.json)
 
-**Claude, GPT, Codex로 디자인할 때는 [공통 지침](AGENTS.md)을 먼저 읽는다.** 작업과 관련된 대기 자료를 찾아 원본을 열고, 실제로 관찰한 원칙을 시안과 비교한다. GitHub의 자동 검사는 문서와 데이터의 일관성을 확인한다. AI를 별도로 실행하거나 원본을 열람하지 않는다.
+**Claude Code·GPT·Codex·듀엣은 모두 [공통 지침](AGENTS.md)을 먼저 읽는다.** 작업과 관련된 대기 자료를 찾아 원본을 열고, 실제로 관찰한 원칙을 시안과 비교한다. GitHub의 자동 검사는 문서와 데이터의 일관성을 확인한다. AI를 별도로 실행하거나 원본을 열람하지 않는다.
 
 ## 필요한 자료 찾기
 
@@ -21,7 +21,7 @@ python find.py "Instrument Serif"
 ## 저장과 분석
 
 - 뮤즈는 [주소 한 건](inbox/README.md)을 추가한다. 접수 파일은 유지하고 AI가 별도 분석 기록을 연결한다.
-- Claude·GPT·Codex는 다음 작업에서 [분석 절차](INTAKE.md)에 따라 대기 자료와 선택한 기존 자료를 확인한다. 듀엣도 같은 형식으로 보완할 수 있다. 별도 서버나 API 키가 필요하지 않다.
+- 네 도구 중 요청받은 하나가 [원본 확인과 분류](INTAKE.md), 디자인 해석, 기획, 제작·구현, 검수·수정, 기록을 끝까지 담당한다. 어느 도구에서 시작해도 같은 [작업 기준](AGENTS.md)과 완료 조건을 적용한다.
 - 기존 폴더의 집계와 전체 게시물 집계는 [현황](manifest.json)의 `categories`와 `catalog`에서 구분한다. 새 접수는 전체 게시물 집계부터 반영된다.
 - [역할표](roles.md) · [원칙을 구현으로 옮기기](DESIGN-TRANSLATION.md) · [검수](quality.md)
 
