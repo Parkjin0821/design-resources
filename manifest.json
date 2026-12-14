@@ -44,8 +44,8 @@
       "items": 15
     },
     "trends": {
-      "collections": 2,
-      "items": 10
+      "collections": 3,
+      "items": 14
     },
     "ui-design": {
       "collections": 3,
@@ -56,7 +56,7 @@
       "items": 70
     }
   },
-  "total_collections": 102,
-  "total_items": 789,
+  "total_collections": 103,
+  "total_items": 793,
   "usable_fonts": 62
 }
