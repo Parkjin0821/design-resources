@@ -3,12 +3,10 @@
     "START-HERE.md",
     "README.md",
     "CLAUDE.md",
-    "CORRECTIONS.md",
     "DESIGN-TRANSLATION.md",
     "CREATIVITY.md",
     "IMAGES.md",
-    "manifest.json",
-    "verified/README.md"
+    "manifest.json"
   ],
   "categories": {
     "colors": {
@@ -28,8 +26,8 @@
       "items": 27
     },
     "icons": {
-      "collections": 1,
-      "items": 5
+      "collections": 2,
+      "items": 10
     },
     "motion-graphics": {
       "collections": 5,
@@ -60,18 +58,7 @@
       "items": 71
     }
   },
-  "total_collections": 100,
-  "total_items": 779,
-  "usable_fonts": 62,
-  "verified": {
-    "date": "2026-12-14",
-    "collections_checked": 100,
-    "source_posts_opened": 101,
-    "slides_seen": 838,
-    "videos_seen": 4,
-    "links_tried": 682,
-    "links_opened": 646,
-    "corrections": "CORRECTIONS.md",
-    "notes": "verified/"
-  }
+  "total_collections": 101,
+  "total_items": 784,
+  "usable_fonts": 62
 }

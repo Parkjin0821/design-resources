@@ -5,20 +5,17 @@
 인스타그램 등에서 모은 디자인 레퍼런스 라이브러리. Claude가 디자인 제작 시 참고하는 저장소다.
 
 ## 먼저 읽을 것 (순서 고정)
-1. `START-HERE.md` (읽는 순서·원본 여는 법·믿는 순서를 자세히 설명)
+1. `START-HERE.md`
 2. `README.md`
 3. `CLAUDE.md`
-4. `CORRECTIONS.md` (원본 확인으로 찾은 정정. 컬렉션 md와 다르면 이것이 우선)
-5. `DESIGN-TRANSLATION.md`
-6. `CREATIVITY.md`
-7. `IMAGES.md`
-8. `manifest.json`
-9. 작업에 맞는 카테고리의 `data.json`
-10. 필요한 `collections/*.md`
-11. 같은 카테고리의 `verified/*.md` (원본 슬라이드·링크를 직접 본 기록)
-12. 폰트 작업이면 폰트를 고르기 전에 `fonts/USABLE.md` (여기 있는 무료 폰트만 후보. `fonts/INDEX.md`는 검수 기록일 뿐 후보 목록이 아니다)
+4. `DESIGN-TRANSLATION.md`
+5. `CREATIVITY.md`
+6. `manifest.json`
+7. 작업에 맞는 카테고리의 `data.json`
+8. 필요한 `collections/*.md`
+9. 폰트 작업이면 폰트를 고르기 전에 `fonts/USABLE.md` (여기 있는 무료 폰트만 후보. `fonts/INDEX.md`는 검수 기록일 뿐 후보 목록이 아니다)
 
-최신 버전 확인 (2026-12-14): 컬렉션 100개, 항목 779개, `fonts/USABLE.md` 무료 폰트 62종, 원본 확인 100/100(`verified/`). 다르면 옛날 버전이다.
+최신 버전 확인 (2026-12-13): 컬렉션 101개, 항목 784개, `fonts/USABLE.md` 무료 폰트 62종. 다르면 옛날 버전이다.
 
 ## 카테고리
 - [`fonts/`](fonts/README.md) — 폰트. 유료 원본과 무료 대체 폰트, 라이선스 상태

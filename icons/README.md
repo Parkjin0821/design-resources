@@ -19,3 +19,4 @@
 1. `collections/YYYY-MM-DD-<slug>.md` 생성
 2. `data.json`에 같은 내용 추가
 3. 이 README 목록에 링크 추가
+- [2026-11-24-free-icon-resources-suraj](collections/2026-11-24-free-icon-resources-suraj.md) — Free Icon Resources — suraj.dsgn (5)
