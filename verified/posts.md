@@ -3,11 +3,10 @@
 `python check.py --update`가 만드는 파일이다. 손으로 고치지 않는다.
 대기·미분석·주소 확인 필요는 제작 근거에서 제외한다. 기존 기록은 수집 당시의 확인 내용이다.
 
-## 분석 대기 (3)
+## 분석 대기 (2)
 
 - 대기 · DgIQT2MCIrD · [icons/collections/2026-11-24-free-icon-resources-suraj.md](../icons/collections/2026-11-24-free-icon-resources-suraj.md)
 - 미분석 · DgIzvLpkVAE · [websites/collections/2026-11-24-viral-website-prompts-18.md](../websites/collections/2026-11-24-viral-website-prompts-18.md)
-- 미분석 · DgWuqpxFR2F · [trends/collections/2026-11-29-graphic-design-trends-2027-alenrogash.md](../trends/collections/2026-11-29-graphic-design-trends-2027-alenrogash.md)
 
 ## 전체
 
@@ -102,7 +101,7 @@
 | DgVOe8RRzN_ | [motion-graphics](../motion-graphics/collections/2026-11-29-movo-video-aartstock.md) | [기존 기록](06-motion-templates-grids-colors-textures-trends.md#ig-DgVOe8RRzN_) |
 | DgVoIr0DpEA | [posters](../posters/collections/2026-11-29-tendencias-2027-holastudio.md) | [기존 기록](05-posters.md#ig-DgVoIr0DpEA) |
 | Dgwi4OLkXsw | [posters](../posters/collections/2026-12-09-visual-trends-2026.md) | [기존 기록](05-posters.md#ig-Dgwi4OLkXsw) |
-| DgWuqpxFR2F | [trends](../trends/collections/2026-11-29-graphic-design-trends-2027-alenrogash.md) | 미분석 |
+| DgWuqpxFR2F | [trends](../trends/collections/2026-11-29-graphic-design-trends-2027-alenrogash.md) | [확인](posts/DgWuqpxFR2F.md) |
 | Dgwz6gZCEch | [icons](../icons/collections/2026-12-10-icon-mcps.md) | [기존 기록](01-design-skills-icons.md#ig-Dgwz6gZCEch) |
 | DgX3SyDEWBE | [posters](../posters/collections/2026-11-30-rimatelier-poster-shop.md) | [기존 기록](05-posters.md#ig-DgX3SyDEWBE) |
 | DgX5_UYFHzl | [fonts](../fonts/collections/2026-12-01-futuristic-fonts-orbix.md) | [기존 기록](03-fonts-posts.md#ig-DgX5_UYFHzl) |
