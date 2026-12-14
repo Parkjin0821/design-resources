@@ -112,6 +112,36 @@
           "what": "Accessibility audit"
         }
       ]
+    },
+    {
+      "id": "2026-11-29-sites-for-design-engineers-kalypsodesigns",
+      "title": "Sites for Design Engineers — kalypsodesigns",
+      "source_url": "https://www.instagram.com/p/DgUhUxYknTW/",
+      "author": "@kalypsodesigns",
+      "posted": "2026-11-29",
+      "items": [
+        {
+          "name": "Stageshow",
+          "url": "https://benji.org/stageshow"
+        },
+        {
+          "name": "Libraries",
+          "url": "https://libraries.dev"
+        },
+        {
+          "name": "SPEC-01/HARDWARE",
+          "url": "https://spec-01.vercel.app"
+        },
+        {
+          "name": "Canvas",
+          "url": "https://getcanvas.cc"
+        },
+        {
+          "name": "HUMAN.md",
+          "url": "https://www.human-md.ai"
+        }
+      ],
+      "notes": "Stageshow, Libraries, SPEC-01, Canvas, HUMAN.md."
     }
   ]
 }

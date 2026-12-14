@@ -7,6 +7,7 @@ UI 라이브러리와 인터페이스 레퍼런스
 - [2026-12-01 · 6 more UI libraries worth bookmarking](collections/2026-12-01-ui-libraries.md) (@griffinwooldridge1, 6 items)
 - [2026-12-09 · Gallery components (21st)](collections/2026-12-09-21st-gallery-components.md) (@21st_dev, 6 items)
 - [2026-12-02 · 7 UI skills for Claude](collections/2026-12-02-ui-skills-claude-robin.md) (@ux.robin, 7 items)
+- [2026-11-29-sites-for-design-engineers-kalypsodesigns](collections/2026-11-29-sites-for-design-engineers-kalypsodesigns.md) — Sites for Design Engineers — kalypsodesigns (5)
 
 
 ## Files
