@@ -12,3 +12,5 @@
 | Screens Design | App screens and user flows for mobile UI references |
 | CTA Gallery | Call-to-action designs from real websites |
 | Supahero | Real website hero sections library |
+
+[기존 검증 기록](../../verified/02-websites-ui-design.md#ig-Dg2mV0TCMlO)

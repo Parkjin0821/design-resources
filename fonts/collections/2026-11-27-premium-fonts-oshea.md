@@ -20,3 +20,5 @@ Premium = paid, originals excluded from USABLE; alternatives only.
 ![02](../images/2026-11-27-premium-fonts-oshea/02.svg) — representative slide 2
 
 ![03](../images/2026-11-27-premium-fonts-oshea/03.svg) — representative slide 3
+
+[기존 검증 기록](../../verified/03-fonts-posts.md#ig-DgQ6XYtm32G)

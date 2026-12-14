@@ -16,8 +16,10 @@
 - `collections/*.md` — 컬렉션별 상세 설명.
 - `TEMPLATE.md` — 새 컬렉션 양식.
 
-
 ## How to add a new collection
+
+[수집 및 검증 절차](../INTAKE.md)를 적용한 뒤 아래 분야별 항목을 확인한다.
+
 
 1. `collections/YYYY-MM-DD-<slug>.md` 생성
 2. `data.json`에 같은 내용 추가

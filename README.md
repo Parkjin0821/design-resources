@@ -1,5 +1,7 @@
 # Design Resources
 
+[뮤즈 수집 절차](INTAKE.md) · [게시물별 확인 기록](verified/posts.md)
+
 **[공통 제작 지침 열기](AGENTS.md)** · [역할표](roles.md) · [검수](quality.md) · [자료 현황](manifest.json)
 
 포스터, 웹페이지, 카드뉴스, 포트폴리오, 대시보드를 위한 레퍼런스 라이브러리다. 제작 규칙과 읽는 순서는 AGENTS.md 한 곳에서 관리한다. Claude는 같은 파일을 가져온다. 다른 도구에는 이 저장소와 공통 지침 경로를 함께 제공한다.

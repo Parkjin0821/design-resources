@@ -11,3 +11,5 @@
 - Christmas Mallow
 - Amore Christmas
 - Last Christmas
+
+[기존 검증 기록](../../verified/03-fonts-posts.md#ig-DgkLl3CkTuZ)

@@ -16,3 +16,5 @@
 | Thurkle | $12 | Bold sharp serif, semi-condensed | Cinzel |
 | Grifalo | $49 | High-contrast transitional serif | Playfair Display |
 | Moreblanc | $22 | Handcrafted serif, rough ink vintage | IM Fell English |
+
+[기존 검증 기록](../../verified/03-fonts-posts.md#ig-Dgs2LrkDfmE)

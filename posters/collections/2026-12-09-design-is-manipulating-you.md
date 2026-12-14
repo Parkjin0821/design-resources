@@ -30,3 +30,5 @@ Editorial poster series on design psychology. Cream background, black/red bold t
 ![02](../images/2026-12-09-design-is-manipulating-you/02.svg) — infinite scroll slide
 
 ![03](../images/2026-12-09-design-is-manipulating-you/03.svg) — limited edition slide
+
+[기존 검증 기록](../../verified/05-posters.md#ig-Dgts3n5EoSP)

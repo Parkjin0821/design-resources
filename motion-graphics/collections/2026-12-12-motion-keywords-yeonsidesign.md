@@ -13,3 +13,5 @@
 | Stagger | 스태거 | Showing several photos/cards; everything appearing at once | 9 photos fly in one by one and stack with stagger |
 | Mask Reveal | 마스크 리빌 | First reveal of photos/products; plain fades | Photo mask-reveals from center up and down |
 | Kinetic Typography | 키네틱 타이포 | Brand names and short phrases; static text that doesn't read | Words cut-transition on the beat |
+
+[기존 검증 기록](../../verified/06-motion-templates-grids-colors-textures-trends.md#ig-Dg33atzoyNV)

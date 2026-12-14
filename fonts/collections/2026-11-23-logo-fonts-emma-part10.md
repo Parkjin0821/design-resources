@@ -14,3 +14,5 @@
 - Plump Riot
 - Butter Club
 - Diabolish
+
+[기존 검증 기록](../../verified/03-fonts-posts.md#ig-DgF_PxNCBSJ)

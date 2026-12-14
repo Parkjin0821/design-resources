@@ -40,3 +40,5 @@ Panorama 3-row grid across slides, Bauhaus/Swiss geometry, rainbow gradients, bl
 ![02](../images/2026-11-30-posterlad-favourites/02.svg) — representative slide 2
 
 ![03](../images/2026-11-30-posterlad-favourites/03.svg) — representative slide 3
+
+[기존 검증 기록](../../verified/05-posters.md#ig-DgXWOZ6jeIp)

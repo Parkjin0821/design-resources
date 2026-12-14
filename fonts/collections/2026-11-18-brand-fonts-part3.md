@@ -13,3 +13,5 @@
 | VEMANEM PRO | paid | Michroma | block geometric sans |
 
 License check 2026-12-13: KORCA, ASTORISA, VEMANEM PRO found as commercial/paid listings. DOUGLAS THOMSON PRO and ROCPAR not verified as free, so treated as do-not-use; use alternatives.
+
+[기존 검증 기록](../../verified/03-fonts-posts.md#ig-Df5ifegmwZu)

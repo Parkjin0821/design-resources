@@ -9,3 +9,5 @@
 - Liquid Chrome
 - Fractal Haze
 - Foggy Glass
+
+[기존 검증 기록](../../verified/05-posters.md#ig-DgfpSAmEaxv)

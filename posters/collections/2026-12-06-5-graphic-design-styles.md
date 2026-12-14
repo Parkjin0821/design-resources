@@ -11,3 +11,5 @@ Style menu for collision combinations: pick two that clash.
 - **Asian Store** — kanji/kana, red-yellow signage, dense convenience-store typography
 - **Ethereal** — pastel iridescent gradients, soft blur, chrome, delicate serif
 - **Flat Design** — flat color fields, simple geometry, minimal illustration, no shadow
+
+[기존 검증 기록](../../verified/05-posters.md#ig-Dgk4kPykuXQ)

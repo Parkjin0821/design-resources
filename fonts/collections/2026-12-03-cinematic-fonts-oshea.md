@@ -20,3 +20,5 @@ Cream type over sunset photos, light green/red cover system.
 ![02](../images/2026-12-03-cinematic-fonts-oshea/02.svg) — representative slide 2
 
 ![03](../images/2026-12-03-cinematic-fonts-oshea/03.svg) — representative slide 3
+
+[기존 검증 기록](../../verified/03-fonts-posts.md#ig-DgfqKGYG2YQ)

@@ -16,3 +16,5 @@ Premium pairings: NOIRDEN+BICKHAM SCRIPT, ZONDAYA+GROTESKA, FANILING+TRADE GOTHI
 - **BLESSED** — bold elegant script · free alternative: Great Vibes
 - **NAUTICA** — delicate high-contrast script, big swash N · free alternative: Monsieur La Doulaise
 - **RADIO GROTESK** — clean grotesque sans caps · free alternative: Space Grotesk
+
+[기존 검증 기록](../../verified/03-fonts-posts.md#ig-DgKqYgzEs-f)

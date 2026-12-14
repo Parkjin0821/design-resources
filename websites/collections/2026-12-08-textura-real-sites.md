@@ -11,3 +11,5 @@
 | Made in Webflow | webflow.com/made-in-webflow | Sites from the Webflow community; filter cloneable ones and open them up | Best for seeing how it's built |
 | Curated | curated.design | Websites and their sections, picked by hand, ready to hand to your coding agent | Best for real, live references |
 | GetLayers | getlayers.ai/templates | Immersive templates each with rebuilding prompt; 65 templates, new weekly | Looking turns into building |
+
+[기존 검증 기록](../../verified/02-websites-ui-design.md#ig-Dgsq1p0EXOY)

@@ -8,3 +8,5 @@
 - Holographic Foil Texture
 - Brushed Metal
 - Iridescent Foil Close Up
+
+[기존 검증 기록](../../verified/06-motion-templates-grids-colors-textures-trends.md#ig-DgXCvW3Go5a)

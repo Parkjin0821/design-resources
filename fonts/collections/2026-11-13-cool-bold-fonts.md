@@ -12,3 +12,5 @@
 | Hisyam | unknown | bold display | — |
 | Balgin | unknown | bold display | — |
 | Wosker | unknown | bold display | — |
+
+[기존 검증 기록](../../verified/03-fonts-posts.md#ig-DfrazlwGVaY)

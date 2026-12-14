@@ -21,3 +21,5 @@ Only 6 domains printed; other 4 are DM-gated thumbnails (Olivier Larose etc.), n
 ![02](../images/2026-12-13-portfolio-websites-shiv/02.svg) — representative slide 2
 
 ![03](../images/2026-12-13-portfolio-websites-shiv/03.svg) — representative slide 3
+
+[기존 검증 기록](../../verified/02-websites-ui-design.md#ig-Dg5u-T8DJMM)

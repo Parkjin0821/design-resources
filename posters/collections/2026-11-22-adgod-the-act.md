@@ -15,3 +15,5 @@
 - Espresso tray
 - Suit hands
 - Red velvet CTA
+
+[기존 검증 기록](../../verified/05-posters.md#ig-DgC1QIIE3t4)

@@ -26,3 +26,5 @@ System: vertical photo poster, tiny uppercase sans + ALL RIGHTS RESERVED top cor
 - **PEACE** — long compressed serif across frame, red vs blue
 - **MEMORIES** — arched western serif curve, sun/shadow profile
 - **CALM UNTIL THE SILENCE BREAKS** — stippled scattered type over grass
+
+[기존 검증 기록](../../verified/05-posters.md#ig-DgH8EZOErc9)

@@ -13,3 +13,5 @@
 | Flipping Website Screenshot Deck | Kedhareswer Naidu |
 | Works Wheel | Crafter UI |
 | 3D Curved Carousel | Kedhareswer Naidu |
+
+[기존 검증 기록](../../verified/02-websites-ui-design.md#ig-Dgv82Cho2QJ)

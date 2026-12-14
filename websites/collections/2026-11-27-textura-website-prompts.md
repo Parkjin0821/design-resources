@@ -12,3 +12,5 @@
 | Flora | getlayers.ai/layer/flora | SEND FIRST. BE SEEN LATER. | Dark; site name STEMLINE, private relay for transactions | +8,175 |
 | Aerra | getlayers.ai/layer/aerra | Where the road ends and the quiet begins. | A-frame house photo, large outline type; booking site | +1,151 |
 | Stride | getlayers.ai/layer/stride | Turn balance into momentum | Blue/black radial background; stats 4.9 / 30k / 15k | +1,227 |
+
+[기존 검증 기록](../../verified/02-websites-ui-design.md#ig-DgQhgrKDohc)

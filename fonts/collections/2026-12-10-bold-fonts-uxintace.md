@@ -13,3 +13,5 @@
 | Futura Black | paid | Jost | geometric black sans |
 | TT Travels Pro | paid | Montserrat | wide bold sans |
 | Construction | unknown | Oswald | narrow poster display sans |
+
+[기존 검증 기록](../../verified/03-fonts-posts.md#ig-DgxTa1HEnr7)

@@ -15,3 +15,5 @@
 | MotionSites | motionsites.ai | Animated site designs with the prompts behind them |
 | DesignBookmark | designbookmark.com | All design tools and sites in one place |
 | DjectStudio | djectstudio.com | UI kits and templates for sale |
+
+[기존 검증 기록](../../verified/02-websites-ui-design.md#ig-DgE2u_KjiC_)

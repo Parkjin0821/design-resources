@@ -12,3 +12,5 @@ AI-generated product posters. Common formula: one hero product centered, arch wi
 - **lenskart** — cafe table, glasses on book, Frames for Your Every Mood
 - **mokobara** — yellow cabin luggage, arch window sea view, Built for Your Next Escape
 - **dyson** — beige pink, Airwrap on stone, cherry blossom, Engineered for Beauty
+
+[기존 검증 기록](../../verified/05-posters.md#ig-DgfHanDk5LO)

@@ -32,3 +32,5 @@ Panorama carousel over a 2-row geometric poster grid. Bauhaus shapes, rainbow gr
 ![02](../images/2026-12-08-posterlad-geometric-collection/02.svg) — Gradience bars, Juggle blobs, Cosmic Flower arches, Bauhaus eye
 
 ![03](../images/2026-12-08-posterlad-geometric-collection/03.svg) — BAUHAUS EYE circles/capsules, THE ROOSTER geometric
+
+[기존 검증 기록](../../verified/05-posters.md#ig-Dgr4UTzDaoS)

@@ -19,3 +19,5 @@ Two-row poster grid on black, each slide crops the grid so edges are cut. Vertic
 - **Amsterdam satellite map** — map as texture
 - **Black hole** — red, formulas r=2GM/c2
 - **Two laws one universe** — Einstein/Heisenberg/Schrodinger science poster
+
+[기존 검증 기록](../../verified/05-posters.md#ig-DgDSKqZjqnh)

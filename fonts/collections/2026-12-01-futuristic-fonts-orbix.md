@@ -20,3 +20,5 @@ All five are Google Fonts OFL — originals usable directly.
 ![02](../images/2026-12-01-futuristic-fonts-orbix/02.svg) — representative slide 2
 
 ![03](../images/2026-12-01-futuristic-fonts-orbix/03.svg) — representative slide 3
+
+[기존 검증 기록](../../verified/03-fonts-posts.md#ig-DgX5_UYFHzl)

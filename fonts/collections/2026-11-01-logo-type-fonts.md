@@ -12,3 +12,5 @@
 | NOTCHE | unknown | logo type | — |
 | BURNODS | unknown | logo type | — |
 | BAMZER | unknown | logo type | — |
+
+[기존 검증 기록](../../verified/03-fonts-posts.md#ig-DfOUg5akwR3)

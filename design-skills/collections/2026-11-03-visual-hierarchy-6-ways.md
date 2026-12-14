@@ -10,3 +10,5 @@
 - Spacing
 - Break predictable layouts
 - Visuals support message
+
+[기존 검증 기록](../../verified/01-design-skills-icons.md#ig-DfTr86vkwrr)

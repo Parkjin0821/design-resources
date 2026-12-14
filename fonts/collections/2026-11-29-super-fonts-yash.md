@@ -21,3 +21,5 @@ License unverified (DM download, not commented); originals excluded, alternative
 ![02](../images/2026-11-29-super-fonts-yash/02.svg) — representative slide 2
 
 ![03](../images/2026-11-29-super-fonts-yash/03.svg) — representative slide 3
+
+[기존 검증 기록](../../verified/03-fonts-posts.md#ig-DgU3Q8Tjhk7)

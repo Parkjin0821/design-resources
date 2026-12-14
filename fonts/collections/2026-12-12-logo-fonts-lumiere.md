@@ -12,3 +12,5 @@
 - CLOTH
 - CHOGA
 - GEONOVA
+
+[기존 검증 기록](../../verified/03-fonts-posts.md#ig-Dg2QoTFkodF)

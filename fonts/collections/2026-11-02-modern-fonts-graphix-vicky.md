@@ -18,3 +18,5 @@
 | azmeon | unknown | — | — |
 | Spanik | unknown | — | — |
 | LEAFY JOY | unknown | — | — |
+
+[기존 검증 기록](../../verified/03-fonts-posts.md#ig-DfP2OjXk2_Q)

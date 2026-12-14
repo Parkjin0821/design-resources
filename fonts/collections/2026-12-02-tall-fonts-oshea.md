@@ -10,3 +10,5 @@
 - THE NATIONAL
 - CALCIO SUPER COND.
 - NEXUS BOLD
+
+[기존 검증 기록](../../verified/03-fonts-posts.md#ig-DgdGaMkGxmh)

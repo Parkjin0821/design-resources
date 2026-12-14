@@ -26,3 +26,5 @@
 | JE NE RÊVE PLUS LA NUIT | Purple/red silhouette | purple, red |
 | Douce Fleur | Green flowers on black | green, black |
 | BREAK | B/W eye/face, yellow outline, Japanese text | black, white, yellow |
+
+[기존 검증 기록](../../verified/05-posters.md#ig-DgX3SyDEWBE)

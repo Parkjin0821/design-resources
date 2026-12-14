@@ -15,3 +15,5 @@
 | anime.js | animejs.com | Fast, versatile, lightweight JavaScript animation engine for the web | not shown |
 | ShaderGradient | shadergradient.co | Animated gradients for Figma, Framer and React components | not shown |
 | GSAP | gsap.com | Professional JavaScript animation library for anything JavaScript can touch | not shown |
+
+[기존 검증 기록](../../verified/06-motion-templates-grids-colors-textures-trends.md#ig-Dgenm_Qlzvc)

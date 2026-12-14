@@ -22,3 +22,5 @@ AQUA SPLASH #85CED1 (Pantone 14-4812 TCX) paired 7 ways. HEX/RGB/CMYK verified c
 ![02](../images/2026-12-07-aqua-splash-pairs/02.svg) — representative slide 2
 
 ![03](../images/2026-12-07-aqua-splash-pairs/03.svg) — representative slide 3
+
+[기존 검증 기록](../../verified/06-motion-templates-grids-colors-textures-trends.md#ig-Dgppa3swK3_)

@@ -9,3 +9,5 @@
 - THE YOUTH
 - DOPE
 - CALCIO
+
+[기존 검증 기록](../../verified/03-fonts-posts.md#ig-DgiX1pzk25V)

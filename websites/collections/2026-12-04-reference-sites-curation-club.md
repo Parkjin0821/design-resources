@@ -16,3 +16,5 @@
 | Fonts In Use | Fonts used in real design |
 | Are.na | Images/text/links connected by theme |
 | It's Nice That | London creative magazine |
+
+[기존 검증 기록](../../verified/02-websites-ui-design.md#ig-DghOckVIXad)

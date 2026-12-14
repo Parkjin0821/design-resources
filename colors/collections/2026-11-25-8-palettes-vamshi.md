@@ -23,3 +23,5 @@ UI palette scales 50-900 (missing 200/400/600/800). Ocean Teal 100 is saturated,
 ![02](../images/2026-11-25-8-palettes-vamshi/02.svg) — representative slide 2
 
 ![03](../images/2026-11-25-8-palettes-vamshi/03.svg) — representative slide 3
+
+[기존 검증 기록](../../verified/06-motion-templates-grids-colors-textures-trends.md#ig-DgKtHZenw0Z)

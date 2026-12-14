@@ -26,3 +26,5 @@ Same system as 2026-11-24 series: vertical photo, huge experimental white type, 
 - **Elegant** — elegant script, white flowers, bright bg
 - **IMPOSTER SYNDROME** — rough brushed caps, old man by sea
 - **DAMN I LOOK GOOD** — huge brush DAMN filling frame, red fur coat
+
+[기존 검증 기록](../../verified/05-posters.md#ig-DfpH0rREqDC)

@@ -12,3 +12,5 @@
 | Neue Haas Grotesk | paid | Inter | refined grotesque sans |
 | Altesse Std | paid | Pinyon Script | thin flowing script |
 | Amador | paid | Pirata One | clean modern blackletter |
+
+[기존 검증 기록](../../verified/03-fonts-posts.md#ig-DgadYkvH1QP)

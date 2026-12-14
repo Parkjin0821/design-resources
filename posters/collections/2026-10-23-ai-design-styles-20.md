@@ -12,3 +12,5 @@
 - Surreal Design
 
 (5 of 20 named in caption)
+
+[기존 검증 기록](../../verified/05-posters.md#ig-De1g24PjT0-)

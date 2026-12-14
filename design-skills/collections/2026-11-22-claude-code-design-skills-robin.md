@@ -13,3 +13,5 @@
 | Taste Skill | github.com/Leonxlnx/taste-skill | Layout/motion/density dials |
 | Brand Identity | github.com/fatihaydost/brand-identity-skill | Logo+type+color as one system |
 | Awwwards MCP | awwwards-mcp.vercel.app | Pull award-site references before building |
+
+[기존 검증 기록](../../verified/01-design-skills-icons.md#ig-DgCbnhtiCzI)

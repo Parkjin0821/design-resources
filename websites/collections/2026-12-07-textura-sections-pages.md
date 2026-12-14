@@ -11,3 +11,5 @@
 | Pricing Pages | pricingpages.design | Real pricing pages filterable by component: tier cards, comparison tables, monthly/annual switches, usage calculators | Best for the page that sells |
 | CTA Gallery | cta.gallery | Calls to action from real sites sorted by type: buttons, forms, pop-ups, newsletters, pricing | Best for the moment someone decides |
 | GetLayers | getlayers.ai/templates | Immersive website templates each with the prompt that rebuilds it; 65 templates, new ones weekly | Looking turns into building |
+
+[기존 검증 기록](../../verified/02-websites-ui-design.md#ig-DgqLITNkYC1)

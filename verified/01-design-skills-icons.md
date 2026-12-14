@@ -9,6 +9,8 @@
 
 ---
 
+<a id="ig-DfTr86vkwrr"></a>
+
 ## 6 ways to improve graphic design — @gg.designhub (게시 2026-11-03)
 - 원본: https://www.instagram.com/p/DfTr86vkwrr/ · 확인: 슬라이드 8장 모두 봄
 - 한 줄 요약: 밋밋한 디자인을 살리는 6가지 위계 원칙을 실제 브랜드 광고의 전/후 비교로 보여 주는 캐러셀.
@@ -25,6 +27,8 @@
 - 링크 확인표: 링크 없음
 - md와 다른 점: 없음(md는 6개 제목만 적음. 슬라이드 제목은 md 표현과 조금 다름: 대비=Stop Playing It Too Safe, 시각물=Give People Something to Look At)
 
+<a id="ig-DfXiVmvkmAP"></a>
+
 ## 5 Claude Skills for UI/UX — @nishakumari.design (게시 2026-11-05)
 - 원본: https://www.instagram.com/p/DfXiVmvkmAP/ · 확인: 슬라이드 7장 모두 봄
 - 한 줄 요약: 디자이너용 Claude 슬래시 스킬 5개를 한 장에 하나씩 "언제 쓰나"와 함께 소개.
@@ -39,6 +43,8 @@
 - 본문에서 얻은 정보: 본문은 "CLAUDE"라고 댓글 달면 문서를 DM으로 보내 준다는 내용뿐. 설치 주소·링크 없음(댓글에도 없음). 좋아요 1.3천, 댓글 476.
 - 링크 확인표: 링크 없음
 - md와 다른 점: md의 "Spacing audit 8/12/20→8/16/24"는 /rad-spacing이 아니라 /audit-design-system 장의 예시다. /rad-spacing 장의 실제 예시는 10/18/12px → 16px로 통일.
+
+<a id="ig-Df4kU6KD4ft"></a>
 
 ## Motion, 3D & Polish design skills (Part 02) — @thebotfather.ai (게시 2026-11-18)
 - 원본: https://www.instagram.com/p/Df4kU6KD4ft/ · 확인: 슬라이드 13장 모두 봄
@@ -80,6 +86,8 @@
   - gsap.com/scroll은 스킬 페이지가 아니라 GSAP 제품 페이지.
   - md에 CTA(Agent Design Kit·Anti-Slop PDF)와 마지막 인용 장 기록 없음.
 
+<a id="ig-DgCbnhtiCzI"></a>
+
 ## 7 Claude Code design skills — @ux.robin (게시 2026-11-22)
 - 원본: https://www.instagram.com/p/DgCbnhtiCzI/ · 확인: 슬라이드 9장 모두 봄(각 장이 짧은 영상 형식, 정지 화면으로 확인)
 - 한 줄 요약: 모션·취향·브랜딩·레퍼런스용 Claude Code 디자인 스킬 7개(마지막은 MCP).
@@ -110,6 +118,8 @@
   - Taste Skill "Layout/motion/density dials": 슬라이드 문구와는 맞지만 현재 저장소(2.5.1) 설명에는 다이얼 표현이 없음.
   - Awwwards MCP는 Awwwards 공식이 아니며 비상업 용도 제한이 있다는 점이 md에 없음.
   - Oil UI는 오픈소스판 + Pro판 구조.
+
+<a id="ig-DgCfkfij01Y"></a>
 
 ## Design Skills Part 03 — 3D, video & canvas — @thebotfather.ai (게시 2026-11-22)
 - 원본: https://www.instagram.com/p/DgCfkfij01Y/ · 확인: 슬라이드 13장 모두 봄
@@ -150,6 +160,8 @@
   - pen.dev: md "Design canvas in code editor" → 실제로는 별도 앱/웹 캔버스이고 MCP·CLI로 에디터와 연결.
   - stitch·remotion 주소는 새 주소로 넘어감(stitch.google.com, remotion.dev/docs/agents/skills).
 
+<a id="ig-DgRw-OnkTab"></a>
+
 ## Make it move — Motion & 3D design skills (Part 05) — @thebotfather.ai (게시 2026-11-27)
 - 원본: https://www.instagram.com/p/DgRw-OnkTab/ · 확인: 슬라이드 13장 모두 봄
 - 한 줄 요약: 사이트를 "비싸 보이게" 움직이는 셰이더·3D·모션 도구 10개(Part 05).
@@ -189,6 +201,8 @@
   - MCP for Blender에 Premium 요금제가 따로 있음.
   - data.json의 note에 "Slide contents being read."가 남아 있음(정리 안 된 메모).
 
+<a id="ig-DgUq4wjF199"></a>
+
 ## Design Skills for Claude — @noahelhadedy (게시 2026-11-29)
 - 원본: https://www.instagram.com/p/DgUq4wjF199/ · 확인: 슬라이드 10장 모두 봄(2~9장은 각 사이트 화면 녹화 영상, 정지 화면으로 확인)
 - 한 줄 요약: Claude의 "AI 티 나는 UI"를 고치는 디자인 스킬 8개와 설치 페이지 주소.
@@ -219,6 +233,8 @@
 
 - md와 다른 점: 없음(링크·수치 일치). 보충: better-ui 자체는 표면·아이콘 마감이고 간격·타이포는 자매 스킬 몫. refero-design은 Snyk 검사 WARN. 마지막 장의 designbookmark.com(무료 디자인 도구 디렉터리 2,933개·59분류, 열림 확인)은 md에 없음.
 
+<a id="ig-Dgwz6gZCEch"></a>
+
 ## Icon MCPs for AI agents — @ux.robin (게시 2026-12-10)
 - 원본: https://www.instagram.com/p/Dgwz6gZCEch/ · 확인: 슬라이드 7장 모두 봄(표지는 영상)
 - 한 줄 요약: 에이전트가 아이콘을 지어내지 말고 실제 아이콘 라이브러리 MCP 5곳에 연결하라는 게시물.
@@ -244,6 +260,8 @@
 - md와 다른 점: md 게시일 2026-12-10, 인스타 표시는 확인일 기준 "3일 전"(정확한 날짜는 표시되지 않아 확인 못 함). "5개 모두 무료"는 "연결이 무료"라는 뜻이고, Icons8 SVG·Streamline Pro·IconScout 프리미엄·Hugeicons Pro 자산은 유료.
 
 ---
+
+<a id="ig-Dg59y9CmK54"></a>
 
 ## (참고) data.json에만 있는 항목 — Claude x Figma design skills — @designer.nowb (게시 2026-12-14)
 - 원본: https://www.instagram.com/p/Dg59y9CmK54/ · 확인: 슬라이드 6장 모두 봄

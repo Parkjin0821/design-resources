@@ -20,3 +20,5 @@ Poster left, grid overlay right. Cheat sheet: column=text+image, modular=many eq
 ![02](../images/2026-12-10-grid-systems-yel/02.svg) — representative slide 2
 
 ![03](../images/2026-12-10-grid-systems-yel/03.svg) — representative slide 3
+
+[기존 검증 기록](../../verified/06-motion-templates-grids-colors-textures-trends.md#ig-DgxVRCjjVcY)

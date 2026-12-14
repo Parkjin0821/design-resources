@@ -20,3 +20,5 @@ Each trend: effect + best-for. Hide part of photo to hold attention; blur leaves
 ![02](../images/2026-12-09-2027-trends-basedgrid/02.svg) — representative slide 2
 
 ![03](../images/2026-12-09-2027-trends-basedgrid/03.svg) — representative slide 3
+
+[기존 검증 기록](../../verified/06-motion-templates-grids-colors-textures-trends.md#ig-Dgs0DQXGytB)

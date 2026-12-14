@@ -20,3 +20,5 @@ No install URLs in post (DM-gated, not commented). Spacing audit 8/12/20→8/16/
 ![02](../images/2026-11-05-claude-skills-uiux-nisha/02.svg) — representative slide 2
 
 ![03](../images/2026-11-05-claude-skills-uiux-nisha/03.svg) — representative slide 3
+
+[기존 검증 기록](../../verified/01-design-skills-icons.md#ig-DfXiVmvkmAP)

@@ -19,3 +19,5 @@ Design principles to steal: collage density vs one huge element, empty beige spa
 - **Pink graffiti** — pink background, black graffiti doodles, hearts and stars
 - **Disko Nº7** — stamp/print collage, huge curved black 7
 - **Songs from prisons** — red/white stripes top, green/yellow stripes bottom, big black calligraphy
+
+[기존 검증 기록](../../verified/05-posters.md#ig-DfyVRl4DZAv)

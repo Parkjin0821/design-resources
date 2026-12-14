@@ -21,3 +21,5 @@ Start frontend-design, clean with Impeccable, motion with Emil. UI/UX Pro Max: 5
 ![01](../images/2026-11-29-design-skills-claude-noah/01.svg) — representative slide 1
 
 ![02](../images/2026-11-29-design-skills-claude-noah/02.svg) — representative slide 2
+
+[기존 검증 기록](../../verified/01-design-skills-icons.md#ig-DgUq4wjF199)

@@ -23,3 +23,5 @@ Cream editorial system, thin black sans with one script letter, collage grid, he
 ![02](../images/2026-11-29-tendencias-2027-holastudio/02.svg) — color slide
 
 ![03](../images/2026-11-29-tendencias-2027-holastudio/03.svg) — closing black slide
+
+[기존 검증 기록](../../verified/05-posters.md#ig-DgVoIr0DpEA)

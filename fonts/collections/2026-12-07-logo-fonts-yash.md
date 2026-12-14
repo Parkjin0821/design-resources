@@ -13,3 +13,5 @@
 - SCATER
 - Moga
 - Vegna
+
+[기존 검증 기록](../../verified/03-fonts-posts.md#ig-DgpZudDDUrM)

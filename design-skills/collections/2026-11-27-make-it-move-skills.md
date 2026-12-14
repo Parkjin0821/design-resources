@@ -17,3 +17,5 @@
 | fffuel | fffuel.co | Free gradient/blob/texture/pattern generators; SVG straight into build |
 | Haikei | haikei.app | SVG waves, blobs, blurry gradient backgrounds; free, no signup |
 | COBE | cobe.vercel.app | 5KB WebGL globe with markers in a few lines |
+
+[기존 검증 기록](../../verified/01-design-skills-icons.md#ig-DgRw-OnkTab)

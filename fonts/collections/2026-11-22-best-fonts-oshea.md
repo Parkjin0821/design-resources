@@ -12,3 +12,5 @@
 | COMPARISON DISPLAY | unknown | display | — |
 | TURNKEY CONDENSED | unknown | display | — |
 | NOS | unknown | display | — |
+
+[기존 검증 기록](../../verified/03-fonts-posts.md#ig-DgDaQHjG8bw)

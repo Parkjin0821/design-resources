@@ -17,3 +17,5 @@
 | Shader Dev | github.com/MiniMax-AI/skills | 36 ShaderToy techniques |
 | Web Interface Guidelines | vercel.com/design/guidelines | Vercel UI/interaction review, file+line issues |
 | Craftwork Skill | craftwork.design/skill | Replace AI placeholders with curated fonts/icons/layouts |
+
+[기존 검증 기록](../../verified/01-design-skills-icons.md#ig-Df4kU6KD4ft)

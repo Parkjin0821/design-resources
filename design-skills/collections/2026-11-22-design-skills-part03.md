@@ -17,3 +17,5 @@
 | Google Stitch | stitch.withgoogle.com | AI design to Claude Code via MCP |
 | Mobbin MCP | mobbin.com/mcp | 600k+ real app screens |
 | Excalidraw MCP | github.com/excalidraw/excalidraw-mcp | Hand-drawn diagrams |
+
+[기존 검증 기록](../../verified/01-design-skills-icons.md#ig-DgCfkfij01Y)

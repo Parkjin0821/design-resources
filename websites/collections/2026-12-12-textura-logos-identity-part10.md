@@ -10,3 +10,5 @@ Logo work starts by studying how strong marks are built, not adjectives + Pinter
 - **Logosystem** — curated current logos/wordmarks/animated, credited, 1,600+ · https://logosystem.co
 - **Brand New** — identity reviews with before/after reasoning · https://underconsideration.com/brandnew
 - **GetLayers** — 65 templates with prompts · https://getlayers.ai/templates
+
+[기존 검증 기록](../../verified/02-websites-ui-design.md#ig-Dg0hGY0kVHk)

@@ -20,3 +20,5 @@ Two-color split slides, name printed in opposite color. HEX verified against bac
 ![02](../images/2026-11-21-best-color-combo-346eur/02.svg) — representative slide 2
 
 ![03](../images/2026-11-21-best-color-combo-346eur/03.svg) — representative slide 3
+
+[기존 검증 기록](../../verified/06-motion-templates-grids-colors-textures-trends.md#ig-DgAW3lVEREJ)

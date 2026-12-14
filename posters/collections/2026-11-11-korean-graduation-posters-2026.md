@@ -16,3 +16,5 @@
 - **경희대 깊이를 만들고 단단해지는 것들** — teal/cyan bg, rock/mineral mass center, rough texture
 - **홍익대 디자인컨버전스 Que!** — orange concentric circles repeating, radial rhythm, short huge title
 - **이화여대 OFFSTAGE** — green background, photograph of a person in an ant costume with a laptop, trail of small text pills
+
+[기존 검증 기록](../../verified/05-posters.md#ig-DfmKZOemKsJ)

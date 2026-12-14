@@ -20,3 +20,5 @@
 ![02](../images/2026-12-10-brand-style-guide-gg/02.svg) — representative slide 2
 
 ![03](../images/2026-12-10-brand-style-guide-gg/03.svg) — representative slide 3
+
+[기존 검증 기록](../../verified/06-motion-templates-grids-colors-textures-trends.md#ig-DgxZlS_E5kc)

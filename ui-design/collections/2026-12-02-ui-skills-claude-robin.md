@@ -13,3 +13,5 @@
 | Impeccable | github.com/pbakaus/impeccable | Design audit /audit |
 | Break UI | aiforui.dev/skills/break-ui | Stress test UI |
 | Web Design Guidelines | github.com/vercel-labs/agent-skills | Accessibility audit |
+
+[기존 검증 기록](../../verified/02-websites-ui-design.md#ig-DgcKnFDCHDc)

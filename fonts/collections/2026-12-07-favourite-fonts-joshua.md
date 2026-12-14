@@ -16,3 +16,5 @@
 | CARONA | personal-use free | display | — |
 | Roken | personal-use free | display | — |
 | Bulgash | personal-use free | display | — |
+
+[기존 검증 기록](../../verified/03-fonts-posts.md#ig-DgpbxSxGrx6)

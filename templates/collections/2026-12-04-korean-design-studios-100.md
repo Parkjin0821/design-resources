@@ -113,3 +113,5 @@
 - 파운드파운디드
 - 포에티스크
 - USEFUL WORKSHOP
+
+[기존 검증 기록](../../verified/06-motion-templates-grids-colors-textures-trends.md#ig-DghW9QHkZdS)

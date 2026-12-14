@@ -1,5 +1,8 @@
 """Check local reference integrity. Use --update to refresh counts."""
 import argparse
+import sys
+sys.dont_write_bytecode = True
+from post_index import build
 import json
 import re
 from pathlib import Path
@@ -39,6 +42,11 @@ workflows = sorted(root.glob("workflows/*.md"))
 require(len(workflows) >= 5, "Missing workflows")
 for doc in workflows:
     require(f"(workflows/{doc.name})" in read("AGENTS.md"), doc.name)
+index = build(root)
+if args.update:
+    (root / "verified/posts.md").write_text(index, encoding="utf-8")
+else:
+    require(index == read("verified/posts.md"), "Run python check.py --update")
 for doc in [*root.glob("*.md"), *workflows, root / "verified/README.md",
             *root.glob("*/README.md")]:
     for link in re.findall(r"\]\(([^)]+)\)", read(doc)):

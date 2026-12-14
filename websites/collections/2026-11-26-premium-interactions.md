@@ -13,3 +13,5 @@
 | Hover distortion | Images tactile | Costs performance |
 | Scroll-driven scenes | Whole screen | Heaviest to build |
 | Full-screen showreels | Whole screen | Heaviest to build |
+
+[기존 검증 기록](../../verified/02-websites-ui-design.md#ig-DgNTvDZCMNX)

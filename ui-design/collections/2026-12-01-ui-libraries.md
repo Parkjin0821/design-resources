@@ -13,3 +13,5 @@
 | Animate UI | Smooth motion for tabs, toggles, popovers and inputs |
 | Skiper UI | One-off showpiece components you can copy and paste |
 | affectUI | UI for AI agents (autonomy controls, approvals, checkpoints) |
+
+[기존 검증 기록](../../verified/02-websites-ui-design.md#ig-DgasK1njUq6)

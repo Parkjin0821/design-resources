@@ -20,3 +20,5 @@ WARNING: no HEX in post; codes are DM-gated (comment COLOR, not done). Names/moo
 ![02](../images/2026-12-08-color-combos-raktim/02.svg) — representative slide 2
 
 ![03](../images/2026-12-08-color-combos-raktim/03.svg) — representative slide 3
+
+[기존 검증 기록](../../verified/06-motion-templates-grids-colors-textures-trends.md#ig-DgsAOoEk7Ne)

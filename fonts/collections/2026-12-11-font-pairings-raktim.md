@@ -25,3 +25,5 @@ Pairs: DETAILS matter (Monument Extended+Garet Heavy); Trust TIMING (Mea Culpa+D
 ![02](../images/2026-12-11-font-pairings-raktim/02.svg) — representative slide 2
 
 ![03](../images/2026-12-11-font-pairings-raktim/03.svg) — representative slide 3
+
+[기존 검증 기록](../../verified/03-fonts-posts.md#ig-DgzpoB6ka-W)

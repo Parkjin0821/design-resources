@@ -11,3 +11,5 @@
 - MAGNU
 - ROBERN
 - iNSANE
+
+[기존 검증 기록](../../verified/03-fonts-posts.md#ig-Df9qX0RkkL-)

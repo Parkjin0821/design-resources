@@ -10,3 +10,5 @@
 | Checklist Design | checklist.design | Checklists per page/component/flow |
 | Framer Gallery | framer.com/gallery | Real Framer sites by industry |
 | GetLayers | getlayers.ai/templates | Templates with rebuild prompts |
+
+[기존 검증 기록](../../verified/02-websites-ui-design.md#ig-DgxtN6TEQC6)

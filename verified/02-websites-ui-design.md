@@ -34,6 +34,8 @@
 
 # A. websites/collections (14개)
 
+<a id="ig-DgE2u_KjiC_"></a>
+
 ## Websites for designers that I actually use — @noahelhadedy (게시 2026-11-22)
 - 원본: https://www.instagram.com/p/DgE2u_KjiC_/ · 확인: 슬라이드 10장 모두 봄 (1장 이미지 + 9장 짧은 화면녹화 동영상)
 - 한 줄 요약: 디자이너가 실제로 쓰는 사이트 8개. 그중 5개(Slidshift·Shotreel·Neat Icons·DesignBookmark·DjectStudio)는 작성자 본인 제품.
@@ -52,6 +54,8 @@
 | DjectStudio | https://djectstudio.com | 열림 | 흰 바탕 + 검정 굵은 산세리프 "Design assets, made by humans.", 상품 카드 격자(Figma·Framer 템플릿, 발표 키트, 3D 아이콘) | 일부 무료 템플릿 / 대부분 유료, All-Access $149/년 |
 - md와 다른 점: Neat Icons는 md(본문 당시) "1,209개·4스타일"이지만 지금 사이트는 1,434개×6스타일(8,604개)로 늘었다(DjectStudio 상품명에는 아직 1,209/4 Styles). Shotreel 슬라이드는 "131 ways", 지금 사이트는 174개 템플릿. 나머지 설명은 일치.
 
+<a id="ig-DgNTvDZCMNX"></a>
+
 ## Seven premium website interactions (Part 4) — @thedesignshop.tds (게시 2026-11-26)
 - 원본: https://www.instagram.com/p/DgNTvDZCMNX/ · 확인: 슬라이드 10장 모두 봄 (표지·저장 유도·CTA 3장 이미지 + 예시 7장은 모니터 목업 속 화면녹화)
 - 한 줄 요약: 웹사이트를 "프리미엄"하게 보이게 하는 인터랙션 7가지와 각각의 장단점, 실제 사이트 예시.
@@ -69,6 +73,8 @@
 | Background shift 예시 | https://designmuseum.dk | 열림 | 덴마크 디자인 박물관. 빨강 섹션 + 진녹색 패턴, 굵은 대문자 산세리프. 쿠키 설정 창 뜸(누르지 않음) | 무료 열람 |
 - md와 다른 점: md는 표만 있고 예시 사이트 주소가 빠져 있다(위 7개). md 표에서 "Cursor trail"은 슬라이드 제목이 "Cursor Image Trail", "Footer reveal"은 "Footer Takeover", "Scroll-driven scenes"는 "Scroll Moves the Scene". 슬라이드 순서도 md 표 순서와 다르다(쇼릴→푸터→스포트라이트→스크롤→호버→커서 트레일→배경 전환).
 
+<a id="ig-DgQhgrKDohc"></a>
+
 ## Five website prompts (Textura, Part 21) — @textura.eu (게시 2026-11-27)
 - 원본: https://www.instagram.com/p/DgQhgrKDohc/ · 확인: 슬라이드 9장 모두 봄 (2~6장은 사이트 첫 화면 녹화가 든 카드)
 - 한 줄 요약: GetLayers(textura 운영)의 몰입형 사이트 5개와, 각 사이트를 index.html 한 파일로 다시 만들게 하는 프롬프트 소개.
@@ -84,6 +90,8 @@
 | Stride | https://getlayers.ai/layer/stride | 열림 | "모멘텀으로서의 은행": 진파랑 핀테크 랜딩, 히어로 중앙에서 빛 필라멘트가 맥박처럼 뜀, 하단에 크롬 하트 3D("Have questions? Let's talk"). Fintech | Premium |
 - md와 다른 점: md에 적힌 프롬프트 줄 수·헤드라인은 슬라이드와 일치. 다만 프롬프트 다섯 개 모두 지금은 Premium(유료)이라 무료로 복사할 수 없다. GetLayers 템플릿 수는 지금 70개(md·다른 게시물의 "65개"보다 늘어남), 사이트 상단에 "Early Access Sale $499→$249" 띠. Flora 첫 화면 설명(md "STEMLINE, private relay")은 사이트 설명 "private-relay protocol"과 맞는다.
 
+<a id="ig-Dgc923ojSof"></a>
+
 ## Viral Website Prompts Part 14 — @thedzianis (게시 2026-12-02)
 - 원본: https://www.instagram.com/p/Dgc923ojSof/ · 확인: 슬라이드 9장 모두 봄
 - 한 줄 요약: textura.agency 형식 그대로인 GetLayers 프롬프트 5개 소개(Part 14). 같은 회사 계열 계정(@thedzianis, 표지에 textura.agency 로고).
@@ -98,6 +106,8 @@
 | Flora | https://getlayers.ai/layer/flora | 열림 | (Part 21 항목과 같음) 빛으로 그린 민들레 속 카메라 이동 | Premium |
 | Halcyon | https://getlayers.ai/layer/halcyon | 열림 | 끝없는 바다 위 회중시계, 하늘이 새벽→황혼→달밤으로 바뀜. 썸네일 제목 "Time, Cast In Gold"(블랙레터풍 세리프) | Premium |
 - md와 다른 점: 줄 수·설명은 슬라이드와 일치. md의 Aerra "dark modern mountain house at dusk, warm beige/brown"은 사이트 설명(해질녘 산비탈 집)과 맞지만, 슬라이드 첫 화면은 파란 하늘 톤이다. 다섯 프롬프트 모두 지금은 Premium(유료).
+
+<a id="ig-DghOckVIXad"></a>
 
 ## Reference sites beyond Pinterest (10) — @curation_club (게시 2026-12-04)
 - 원본: https://www.instagram.com/p/DghOckVIXad/ · 확인: 슬라이드 11장 모두 봄
@@ -119,6 +129,8 @@
 | It's Nice That | https://www.itsnicethat.com | 열림 | 연한 아이보리 바탕 세리프 로고, 기사 카드(그래픽 디자인·필름·사진). 쿠키 동의 창 뜸(누르지 않음) | 무료 |
 - md와 다른 점: 없음(md에도 URL이 없음). 참고로 Typographic Posters의 실제 사이트 표기는 "typo/graphic posters".
 
+<a id="ig-Dgil4WykT7b"></a>
+
 ## Textura Award Picks Part 6 — @textura.eu (게시 2026-12-04)
 - 원본: https://www.instagram.com/p/Dgil4WykT7b/ · 확인: 슬라이드 7장 모두 봄
 - 한 줄 요약: 수상작 중심 레퍼런스 사이트 3곳 + 프롬프트 템플릿(GetLayers) 1곳.
@@ -132,6 +144,8 @@
 | Best Website Gallery | https://bestwebsite.gallery | 열림 | 연회색 바탕 중앙 정렬, 고대비 세리프 대형 제목(예: "Stan Hema"), 모노체 날짜 라벨, 아래 Latest links 목록. 운영 @davidhellmann | 무료 |
 | GetLayers | https://getlayers.ai/templates | 열림 | 검정 바탕 카드 격자, "Immersive website prompts", 톤(Dark 40/Light 30)·업종 필터, 무료 5개(Soda·Kimi·Lumora·Laocoon·Baseline) 외 대부분 Premium. 요금: Unlimited 평생 $139, Unlimited Plus $199, Full Stack $499→$249(할인 중) | 일부 무료 / 대부분 유료 |
 - md와 다른 점: GetLayers 템플릿 수가 md·슬라이드의 65개에서 지금 70개로 늘었다. 나머지는 일치.
+
+<a id="ig-Dgk3BljDYuX"></a>
 
 ## Sections & components (Textura Part 8) — @textura.us (게시 2026-12-05)
 - 원본: https://www.instagram.com/p/Dgk3BljDYuX/ · 확인: 슬라이드 7장 모두 봄
@@ -147,6 +161,8 @@
 | GetLayers | https://getlayers.ai/templates | 열림 | (Part 6 항목과 같음) 지금 70개 템플릿, 대부분 Premium | 일부 무료 / 유료 |
 - md와 다른 점: md 작성자 @textura.us, 표지는 "Part 8"(md 제목과 일치). GetLayers 65→70개. Unsection 슬라이드 "830+ hero sections", 지금 사이트 표기는 전체 섹션 6,046개.
 
+<a id="ig-DgqLITNkYC1"></a>
+
 ## Sections & pages references (Textura Part 7) — @textura.eu (게시 2026-12-07)
 - 원본: https://www.instagram.com/p/DgqLITNkYC1/ · 확인: 슬라이드 7장 모두 봄
 - 한 줄 요약: 히어로·가격 페이지·CTA처럼 "부분"만 모아 보는 갤러리 3곳 + GetLayers.
@@ -161,6 +177,8 @@
 | GetLayers | https://getlayers.ai/templates | 열림 | (앞 항목과 같음) 70개, 대부분 Premium | 일부 무료 / 유료 |
 - md와 다른 점: Supahero가 지금 screensdesign에 합쳐졌다는 안내가 있다(사이트는 그대로 열림). GetLayers 65→70개.
 
+<a id="ig-Dgt1Lw9kfS9"></a>
+
 ## Obsydian (OBS) prompt library — @danielsnows (게시 2026-12-08)
 - 원본: https://www.instagram.com/p/Dgt1Lw9kfS9/ · 확인: 슬라이드 9장 모두 봄 (2~7장은 프롬프트 카드 + 사이트 미리보기 녹화)
 - 한 줄 요약: 작성자가 만든 AI 웹사이트 프롬프트 라이브러리 "Obsydian(OBS)" 출시 홍보. 컴포넌트·전체 사이트 프롬프트, 무료 프롬프트 포함.
@@ -172,6 +190,8 @@
 | Obsydian 공식 페이지 | (md·본문·슬라이드에 주소 없음) | 열지 못함 | 링크가 DM으로만 전달됨. obsydian.com(무관한 컨설팅사), obsydian.design(폴란드어 준비 중 페이지), obsydian.ai(금융자문 IT 회사)는 모두 다른 회사라 해당 없음 | 알 수 없음(본문상 무료 프롬프트 + 유료 추정, 확인 못 함) |
 | 작성자 프로필 링크 | https://figmaformotion.com | 열림 | 작성자 Daniel Snows의 다른 상품 "FIGMA FOR MOTION" — 검정 바탕, 큰 대문자 산세리프, Figma 애니메이션 템플릿(Fedex advanced scroll, Neon Automotive, The Brain - Neural Health 등) + AI 프롬프트 12개. Obsydian 언급은 없음 | 유료(Get access) |
 - md와 다른 점: md에 URL이 없는 것은 실제와 같다(DM 게이트). md에 없는 정보: 공개 프롬프트 수 "+50", 슬라이드 예시 6종(Navigation·Formae·Scroll Me·Liquid Button·Bloomwave·Lena Moreau)과 줄 수.
+
+<a id="ig-Dgsq1p0EXOY"></a>
 
 ## Real sites, fresh picks (Textura Part 9) — @textura.us (게시 2026-12-08)
 - 원본: https://www.instagram.com/p/Dgsq1p0EXOY/ · 확인: 슬라이드 7장 모두 봄
@@ -187,6 +207,8 @@
 | GetLayers | https://getlayers.ai/templates | 열림 | (앞 항목과 같음) 70개 | 일부 무료 / 유료 |
 - md와 다른 점: 없음(GetLayers 65→70개만 다름).
 
+<a id="ig-DgxtN6TEQC6"></a>
+
 ## UX & real sites — Textura Part 8 — @textura.eu (게시 2026-12-10)
 - 원본: https://www.instagram.com/p/DgxtN6TEQC6/ · 확인: 슬라이드 1장 모두 봄 (이 게시물은 넘기는 슬라이드가 없는 단일 이미지. "다음" 버튼·점 표시 없음. 표지에는 "SWIPE >" 문구가 있지만 실제 추가 장은 없음)
 - 한 줄 요약: UX 세부(빈 상태·다운그레이드·오류 메시지) 레퍼런스 3곳 + GetLayers.
@@ -200,6 +222,8 @@
 | Framer Gallery | https://www.framer.com/gallery (→ /community/gallery/) | 열림 | 검정 바탕, 업종 분류 목록(Business·Agency·Software·Ecommerce·Portfolio·Organizations·Places·Health 등) 아래 사이트 카드 격자. 쿠키 안내 띠(누르지 않음) | 무료 열람 |
 | GetLayers | https://getlayers.ai/templates | 열림 | (앞 항목과 같음) 70개 | 일부 무료 / 유료 |
 - md와 다른 점: md는 다른 Textura 게시물처럼 표만 있으나, 실제 게시물은 표지 1장뿐인 단일 이미지다. Framer Gallery 주소는 /community/gallery/로 넘어간다. 인스타 시간 표기는 2026-12-11(시간대 차이로 보임).
+
+<a id="ig-Dg2mV0TCMlO"></a>
 
 ## Best websites every designer should bookmark — @suraj.dsgn (게시 2026-12-12)
 - 원본: https://www.instagram.com/p/Dg2mV0TCMlO/ · 확인: 슬라이드 7장 모두 봄
@@ -218,6 +242,8 @@
 | Supahero | https://supahero.io | 열림(8번 게시물에서 확인) | 히어로 섹션 모음, screensdesign 산하로 표시 | 무료 열람 |
 - md와 다른 점: md에는 Pryzm·Ascii Magic·Screens Design의 주소가 없다. 실제 주소는 pryzm.design, ascii-magic.com(하이픈), screensdesign.com이다. 비슷한 주소 pryzm.app(도메인 판매)와 asciimagic.com(빈 도메인)은 엉뚱한 곳이다. 7번째 슬라이드는 작성자 eBook 광고다.
 
+<a id="ig-Dg0hGY0kVHk"></a>
+
 ## Logos & identity — Textura Part 10 — @textura.us (게시 2026-12-12)
 - 원본: https://www.instagram.com/p/Dg0hGY0kVHk/ · 확인: 슬라이드 7장 모두 봄
 - 한 줄 요약: 로고·아이덴티티 연구용 사이트 3곳 + GetLayers.
@@ -231,6 +257,8 @@
 | Brand New | https://www.underconsideration.com/brandnew/ | 열림 | 흰 바탕에 굵은 검정 로고, 날짜별 기사 목록이다. "New Logo and Identity for New York Philharmonic by JKR"처럼 BEFORE/AFTER를 함께 보여 준다. 2027 컨퍼런스 광고가 있다. | 기사 무료 / 일부 구독 유료 |
 | GetLayers | https://getlayers.ai/templates | 열림 | (앞 항목과 같음) 70개 | 일부 무료 / 유료 |
 - md와 다른 점: 없음(GetLayers 65→70개만 다름).
+
+<a id="ig-Dg5u-T8DJMM"></a>
 
 ## 10 portfolio websites I love this week — @designbyshiv._ (게시 2026-12-13)
 - 원본: https://www.instagram.com/p/Dg5u-T8DJMM/ · 확인: 슬라이드 8장 모두 봄
@@ -253,6 +281,8 @@
 
 # B. ui-design/collections (3개)
 
+<a id="ig-DgasK1njUq6"></a>
+
 ## 6 more UI libraries worth bookmarking — @griffinwooldridge1 (게시 2026-12-01)
 - 원본: https://www.instagram.com/p/DgasK1njUq6/ · 확인: 슬라이드 7장 모두 봄 (각 장은 라이브러리 화면을 녹화한 움직이는 장면. 멈춘 화면으로 확인)
 - 한 줄 요약: React UI 라이브러리 6개를 소개한다(대시보드·인터랙션·애니메이션·쇼피스·AI 에이전트 UI).
@@ -268,6 +298,8 @@
 | Skiper UI | https://skiper-ui.com | 열림 | 제목은 "Un-common Components for shadcn/ui". 큰 글자가 쌓이며 움직이는 히어로가 있고, 컴포넌트는 106개 이상이며 `npx shadcn add @skiper-ui`로 설치한다. | 일부 무료 / Pro 있음 |
 | affectUI | https://www.affectui.com | 열림 | "UI for AI agents". 에이전트 실행·도구 호출·승인·채팅용 React 컴포넌트다. 컴포넌트 185, 화면 60, 블록 16, 일러스트 31, 모션 11개이며 이 중 75개가 무료다. | 75개 무료 / 나머지 유료 |
 - md와 다른 점: md에는 URL이 없다. 실제로는 BoardUI가 "100+ components"가 아니라 105개(차트 19개)이고, Bencho·BoardUI·affectUI 모두 지금은 "AI 에이전트용"으로 소개된다. affectUI는 전체 300개 이상 중 75개가 무료다.
+
+<a id="ig-DgcKnFDCHDc"></a>
 
 ## 7 UI Skills for Claude — @ux.robin (게시 2026-12-02)
 - 원본: https://www.instagram.com/p/DgcKnFDCHDc/ · 확인: 슬라이드 8장 모두 봄
@@ -293,6 +325,8 @@
 | Break UI | https://aiforui.dev/skills/break-ui | 열림 | 작성자는 Emil Kowalski다(`npx skills@latest add emilkowalski/skills --skill break-ui`). 화면의 모든 필드 길이를 파악하고 최악 데이터(아주 긴·짧은·빈 값, 큰 수, 비라틴 문자, 이모지)를 만든다. "Demo data / Worst case" 토글로 전후를 비교하고 원인과 수정(min-width: 0, Intl.PluralRules 등)을 보고한다. | 무료 |
 | Web Design Guidelines | https://github.com/vercel-labs/agent-skills | 열림 | Vercel 공식 에이전트 스킬 모음이다. 저장소 안에 web-design-guidelines 항목이 있는 것을 확인했다. | 무료 |
 - md와 다른 점: (1) Transitions.dev는 본문의 7개 이름에는 있지만 슬라이드에는 따로 장이 없다. 슬라이드는 6개 스킬과 표지, 마무리 장으로 모두 8장이다. 반대로 Web Design Guidelines는 슬라이드에 장이 있다. (2) Break UI의 실제 제작자는 Emil Kowalski이고, aiforui.dev는 그 소개 페이지다. (3) Antislop은 슬라이드에서 "Copy" 담당으로 나오지만, 실제 저장소는 UI·문구·코드 전체를 거르는 규칙집이다.
+
+<a id="ig-Dgv82Cho2QJ"></a>
 
 ## 6 premium galleries for your website — @21st_dev (게시 2026-12-09)
 - 원본: https://www.instagram.com/p/Dgv82Cho2QJ/ · 확인: 슬라이드 9장 모두 봄

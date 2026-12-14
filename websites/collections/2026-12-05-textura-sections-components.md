@@ -11,3 +11,5 @@
 | Unsection | unsection.com | Heroes, features, pricing, FAQs and footers from real sites, filtered by style and layout | Best for one section at a time |
 | Footer | footer.design | Curated gallery of website footers, sorted by type and style | Best for the part everyone forgets |
 | GetLayers | getlayers.ai/templates | Immersive templates each with rebuilding prompt; 65 templates, new weekly | Looking turns into building |
+
+[기존 검증 기록](../../verified/02-websites-ui-design.md#ig-Dgk3BljDYuX)

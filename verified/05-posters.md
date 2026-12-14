@@ -19,6 +19,8 @@
 
 ---
 
+<a id="ig-De1g24PjT0-"></a>
+
 ## 20 AI design styles — @sebintel (게시 2026-10-23)
 - 원본: https://www.instagram.com/reel/De1g24PjT0-/ · 확인: 릴(영상). 캡션을 읽고 영상을 끝까지 재생했다. 목록 20개를 모두 확인했고 프레임 약 6장을 캡처했다.
 - 한 줄 요약: 그래픽 스타일 20개를 번호 목록으로 보여 주면서 스타일마다 예시 포스터를 바꿔 끼우는 릴.
@@ -32,6 +34,8 @@
 - 뽑은 디자인 원칙(수치로): 목록형 화면은 목록 40% / 예시 60%로 나누고 틀은 끝까지 바꾸지 않는다. 미니멀은 색면 60% + 사진 40%, 글자는 화면의 3% 이하.
 - 본문에서 얻은 정보: 좋아요 약 2.1만. "Art"라고 댓글을 달면 자료를 보내 준다는 유도형 게시물. 외부 링크는 없다.
 - md와 다른 점: md에는 캡션에 나온 5개(Minimalism, Cyberpunk, Glassmorphism, Y2K, Surreal)만 있다. 영상에는 20개가 모두 나온다: Minimalism, Maximalism, Futuristic, Vector Art, Collage Art, Retro, Cyberpunk, Pop Art, Glassmorphism, Clay Style, Pixel Art, Editorial, Y2K, Swiss Design, Surreal design, Bohemian, Victorian Style, Graffiti, Aurora, Handwritten.
+
+<a id="ig-DfAADt9DSct"></a>
 
 ## Best Color Combos — @branzonedesignschool (게시 2026-10-27)
 - 원본: https://www.instagram.com/p/DfAADt9DSct/ · 확인: 슬라이드 7장 모두 봄
@@ -48,6 +52,8 @@
 - 뽑은 디자인 원칙(수치로): 두 색 조합은 명도 차가 크게(진한 색 1 : 밝은 색 1). 글자색은 상대 견본의 색을 써서 두 색만으로 끝낸다. 견본 하나는 화면의 약 30%.
 - 본문에서 얻은 정보: 좋아요 약 2.3천. 캡션은 일반적인 저장 유도 문구. 링크는 없다.
 - md와 다른 점: md의 "반으로 나눈 원(split circles)"과 달리 실제는 위아래로 쌓은 둥근 사각형이다. 3·5·6번은 색 이름이나 hex 코드가 실제 색과 맞지 않으므로 이 게시물의 코드를 그대로 가져다 쓰면 안 된다.
+
+<a id="ig-DfmKZOemKsJ"></a>
 
 ## 2026 시각디자인과 졸업전시 포스터 — @openit.official (게시 2026-11-11)
 - 원본: https://www.instagram.com/p/DfmKZOemKsJ/ · 확인: 슬라이드 12장 모두 봄(표지 격자 1 + 포스터 10 + 마무리 격자 1. 서울대와 홍익 Que!는 영상)
@@ -68,6 +74,8 @@
 - 뽑은 디자인 원칙(수치로): 바탕 1색 + 강조 1색(서울과기 파랑, 시립 노랑/빨강, 경희 하늘색)으로 전체의 80% 이상을 처리한다. 정보 글자는 화면의 5% 이하로 구석이나 띠에 모으고, 그림이나 형상에 60~70%를 준다.
 - 본문에서 얻은 정보: 좋아요 약 2.5천. 캡션에 10개 학교 졸업전시 계정이 태그돼 있다(편집자 영서). 외부 링크는 없다.
 - md와 다른 점: 서울대(와이어프레임)와 동덕(콜라주) 설명이 서로 바뀌어 있다. md는 동덕을 "어두운 바탕 와이어프레임", 서울대를 "검은 한자 글자"로 적었다. ERICA는 크림이 아니라 검정 바탕이다. 가천은 어두운 우주색이 아니라 연파랑이다. 이화는 일러스트가 아니라 사진이다.
+
+<a id="ig-DfpH0rREqDC"></a>
 
 ## NAWZEDESIGN archive — Medusa — @nawzedesign (게시 2026-11-12)
 - 원본: https://www.instagram.com/p/DfpH0rREqDC/ · 확인: 슬라이드 20장 모두 봄
@@ -97,6 +105,8 @@
 - 본문에서 얻은 정보: 좋아요 839. ©2026, 무료 배경화면 팩과 굿즈는 바이오 링크(게시물에 URL은 없음), DM 열림. 댓글에 글꼴 이름을 묻는 질문이 있지만 답은 없다.
 - md와 다른 점: LOWKEY는 거칠게 칠한 대문자가 아니라 맞물린 고대비 세리프다. 13번 핵심 단어는 SOFTNESS가 아니라 YOURSELF다. HONOUR는 세리프가 아니라 압축 산세리프다. HEART는 손글씨가 아니라 확장 산세리프다. Elegant는 손글씨·밝은 바탕이 아니라 디돈 세리프·짙은 초록 바탕이다. DOA가 의뢰 작업이라는 점이 md에 빠져 있다.
 
+<a id="ig-DfyVRl4DZAv"></a>
+
 ## INTL international poster competition — @nofol.mag (게시 2026-11-15)
 - 원본: https://www.instagram.com/p/DfyVRl4DZAv/ · 확인: 슬라이드 12장 모두 봄
 - 한 줄 요약: 영국 플랫폼이 운영하는 국제 포스터 공모전 수상작을 한국 매거진이 소개하는 캐러셀.
@@ -117,6 +127,8 @@
 - 본문에서 얻은 정보: INTL은 영국 디자인 플랫폼(@intl.international)이 2014년부터 운영한다. 110개국, 출품작 6만 점 이상. 심사 기준은 미적 완성도, 창의성, 사회적 메시지, 매체 활용의 혁신. 올해 수상작은 192점이고 형식 제한은 없다(그래픽, 타이포, 애니메이션 포스터). 사진 출처는 intl.international. 링크는 없다.
 - md와 다른 점: md의 "The Night Has a Thousand Eyes(어두운 바탕, 분홍/보라)"는 캐러셀에 없다. 6번은 흰 바탕의 "NO.2 The Interspecies Issue"다. md가 "ZORA"라 적은 7번의 실제 제목은 HONEY MOON / Effie Kim "Extra Small"이다. 8번 크레딧은 양쪽 배치가 아니라 가운데 쌓기다.
 
+<a id="ig-DgC1QIIE3t4"></a>
+
 ## adgod x the act — AI visual campaign — @adgod.ai (게시 2026-11-22)
 - 원본: https://www.instagram.com/p/DgC1QIIE3t4/ · 확인: 슬라이드 10장 모두 봄
 - 한 줄 요약: 튜브형 제품 "the act"를 AI로 연출한 제품 사진 캠페인. 인스타그램 "AI 콘텐츠" 표시가 붙어 있다.
@@ -135,6 +147,8 @@
 - 본문에서 얻은 정보: 좋아요 806, 댓글 947개(대부분 "Prompt"). 캡션은 한 줄뿐이다. 프롬프트를 주겠다는 유도는 10번 슬라이드에 있다. 링크는 없다.
 - md와 다른 점: md의 "dark editorial luxury"는 일부만 맞다. 대부분 밝고 깔끔한 제품 스튜디오 톤이다. "Comment PROMPT"는 캡션이 아니라 10번 슬라이드에 있다.
 
+<a id="ig-DgDSKqZjqnh"></a>
+
 ## Arte Collective Black Friday collection — @artecollective_ (게시 2026-11-22)
 - 원본: https://www.instagram.com/p/DgDSKqZjqnh/ · 확인: 슬라이드 7장 모두 봄(한 장의 긴 파노라마를 7장으로 나눔)
 - 한 줄 요약: 전투기·로켓·과학 주제 포스터를 2단 격자 파노라마로 보여 주는 블랙프라이데이 컬렉션 예고.
@@ -142,6 +156,8 @@
 - 뽑은 디자인 원칙(수치로): 주제물 뒤에 연회색 큰 숫자나 글자를 높이 70%로 깔아 깊이를 만든다. 색 제목은 화면의 3% 이하로 작게 해서 강조색 1개를 10% 이하로 쓴다. 같은 포스터를 흰 판과 검정 판 두 가지로 만든다.
 - 본문에서 얻은 정보: 좋아요 약 2.9천. 11월 24일 공개, 한정판 3종, 새 전투기 포함. 타이포 격자의 비결을 묻는 댓글이 있지만 답은 없다. 링크는 없다.
 - md와 다른 점: "The scale of everything"은 검정이 아니라 파랑이다. INFRARED FLORA는 빨간 적외선 사진이 아니라 검정 바탕에 빛나는 백합이다. 블랙홀 포스터는 빨강이 아니라 연회색이다. Eurofighter 제목은 회색이 아니라 파랑이다. "The edge of spacetime"이 md에 빠져 있다.
+
+<a id="ig-DgGa266FC-i"></a>
 
 ## Sports culture moodboard (Leonora Estudio) — @leonoraestudio (게시 2026-11-23)
 - 원본: https://www.instagram.com/p/DgGa266FC-i/ · 확인: 슬라이드 4장 모두 봄(2번은 영상, 프레임 3장)
@@ -154,6 +170,8 @@
 - 뽑은 디자인 원칙(수치로): 무드보드는 4x4 격자에서 글자 칸을 25%(4칸)로 고정하고 나머지 75%를 이미지에 준다. 머리말은 2% 크기의 고정폭 대문자와 가는 선 하나. 강조색은 라임 하나.
 - 본문에서 얻은 정보: 좋아요 약 1.5천. 캡션: 현대 스포츠 문화의 움직임과 에너지 탐구, 새 아이덴티티 준비 중(#MeetLeonora). 댓글에서 타일 일부가 다른 작업자의 것으로 확인된다(@mauro__lencinas 디자인, 사진 @jakew.png, @butcherwebstudio). 링크는 없다.
 - md와 다른 점: 없음. 덧붙이자면 타일은 남의 작업을 모은 것이다(댓글로 확인).
+
+<a id="ig-DgH8EZOErc9"></a>
 
 ## NAWZEDESIGN experimental typography — @nawzedesign (게시 2026-11-24)
 - 원본: https://www.instagram.com/p/DgH8EZOErc9/ · 확인: 슬라이드 20장 모두 봄
@@ -183,6 +201,8 @@
 - 본문에서 얻은 정보: 좋아요 약 1천. ©2026, 무료 배경화면은 바이오 링크(URL은 게시물에 없음), DM 열림. 글꼴 이름 질문에는 답이 없다.
 - md와 다른 점: SERENE은 가는 세리프가 아니라 압축 산세리프이고, 인물은 빨간 드레스가 아니라 빨간 가운이다. DOA는 부푼 둥근 글자가 아니라 세리프 + 가사 줄이다(크레딧은 TUJU, Medusa 쪽에는 TULUS로 표기). CALM은 흩뿌린 점묘가 아니라 도트 매트릭스다. IMPOSTER와 CALM은 Medusa 게시물과 같은 이미지다(중복).
 
+<a id="ig-DgORAxJAG2w"></a>
+
 ## Brad Mead poster series — @_bradmead (게시 2026-11-26)
 - 원본: https://www.instagram.com/p/DgORAxJAG2w/ · 확인: 슬라이드 11장 모두 봄(포스터 10 + 마지막 카드)
 - 한 줄 요약: 문구 하나와 그림 하나로 만든 스위스풍 메시지 포스터 10장. 인쇄물 할인 홍보를 겸한다.
@@ -201,6 +221,8 @@
 - 뽑은 디자인 원칙(수치로): 바탕 1색 + 글자 1색 + 그림 1개(3요소)로 끝낸다. 문구 글자는 높이 45~75%. 쪼개기, 잘림, 반전 같은 장치는 한 장에 하나만 쓴다.
 - 본문에서 얻은 정보: 좋아요 약 4.7천. 오래된 인기작 모음, 지금 인쇄물 대폭 할인, 새 작업 예고. 인쇄물은 Drool에서 판매한다(마지막 카드. 게시물에 URL은 없음).
 - md와 다른 점: 1번은 큰 글자로 "NO IDEA"만 읽힌다. md의 "NO IDEA IS A BAD IDEA"는 작은 글자라 확인할 수 없었다. 판매처가 Drool이라는 점이 md에 없다.
+
+<a id="ig-DgVoIr0DpEA"></a>
 
 ## Tendencias de Diseño 2027 — StudioC — @holastudio.c (게시 2026-11-29)
 - 원본: https://www.instagram.com/p/DgVoIr0DpEA/ · 확인: 슬라이드 11장 모두 봄
@@ -221,6 +243,8 @@
 - 본문에서 얻은 정보: 좋아요 약 1.1천. 트렌드는 참고일 뿐이며 브랜드 성격에 맞는 1~2개를 골라 꾸준히 유지하라고 한다. 전략 없는 트렌드는 몇 달이면 낡는다. 만들기 쉬워질수록 사람이 만든 흔적과 기준이 신뢰를 준다. 출처: WGSN x Coloro, Brandemia, Jukebox Print, Klingit. 이미지는 인터넷에서 모은 것이다(자기 작업 아님). 링크는 없다.
 - md와 다른 점: 2번 "LO PERFECTO ABURRE" 선언 슬라이드가 md에 없다. md에 Added 날짜가 없다. 이미지가 자기 작업이 아니라는 점도 md에 없다.
 
+<a id="ig-DgXWOZ6jeIp"></a>
+
 ## PosterLad personal favourites — @posterlad (게시 2026-11-30)
 - 원본: https://www.instagram.com/p/DgXWOZ6jeIp/ · 확인: 슬라이드 10장 모두 봄(격자 9 + 검정 마지막 카드). 처음엔 썸네일이 작아 일부 제목을 못 읽어, 원본 이미지(1800px)를 키워 다시 읽었다.
 - 한 줄 요약: 작가가 개인적으로 아끼는 기하 포스터(최근작부터 8년 전 작품까지)를 3단 파노라마 격자로 보여 줌.
@@ -228,6 +252,8 @@
 - 뽑은 디자인 원칙(수치로): 색은 원색 3개(빨강 #e8412c, 파랑 #1f5fbf, 노랑 #f6c21c) + 검정, 또는 무지개 그라데이션 하나만 쓴다. 형태는 원, 반원, 캡슐, 아치만 쓴다. 그림은 종이의 75~80%, 여백은 6% 안팎, 캡션은 1줄.
 - 본문에서 얻은 정보: 좋아요 약 1.3천. 인기작이 아니라 개인적으로 좋아하는 작품. 인쇄물은 바이오 링크에서 팔고 해외 배송은 무료(URL은 게시물에 없음).
 - md와 다른 점 (12-14 원본 고해상도 이미지로 재확인): md의 제목 9개는 모두 실제로 있다. 번호가 틀린 것 4개 — TREES 036→**076**, BAUHAUS NEUE 095→**015**, GALACTIC 038→**139**, BOLD SWELL 047→**BOLD SHELL 007**. FRAGMENTS는 099, EPSILON 020·SPIRAL 013은 맞음. md에 없는 작품이 훨씬 많다(약 100점): SEGMENT 030, SEGMENT II 015, ARIAL 072, NOTATIONS 010, BALLOONS 023, BAUHAUS EYE 046, WAVES 092, UNITED 032, BE YOU 042, YEAH! 106, WOODLAND 155, CONNECTIONS 040, SEASHELL 015, BENE 065, SPIRALA 014, INDIAN SUMMER 115, MINOR PLUS EST 등. 슬라이드 10장은 하나의 파노라마를 잘라 놓은 것이다.
+
+<a id="ig-DgX3SyDEWBE"></a>
 
 ## Rīm poster shop — @rimatelier_ (게시 2026-11-30)
 - 원본: https://www.instagram.com/p/DgX3SyDEWBE/ · 확인: 슬라이드 10장 모두 봄(3x3 격자 2, 모자이크 1, 단일 포스터 6, 마지막은 모자이크 영상)
@@ -246,6 +272,8 @@
 - 본문에서 얻은 정보: 좋아요 약 2.2천. 상점 개점, 액자·무액자, 해외 배송, 상점에 특별 기능이 있음. 할인 코드 NEWRIM10(10%, "6일 일요일"까지 — 이미 지난 기한)이 있다. 상점은 바이오 링크(게시물에 URL 없음). 댓글: 한글 글자가 시리즈 전체를 하나로 묶어 준다는 평.
 - md와 다른 점: 거의 일치한다. ROMANCE의 바탕은 md의 "검정"이 아니라 분홍-흰 그라데이션이다(검정은 사진 창 안). 할인 코드는 md에 없다(기한이 지나 의미 없음).
 
+<a id="ig-DgfHanDk5LO"></a>
+
 ## ChatGPT product poster designs — @meenalgraphics (게시 2026-12-03)
 - 원본: https://www.instagram.com/p/DgfHanDk5LO/ · 확인: 슬라이드 9장 모두 봄
 - 한 줄 요약: ChatGPT 프롬프트로 만든 브랜드 제품 광고 포스터 7장 + 표지·CTA.
@@ -263,6 +291,8 @@
 - 본문에서 얻은 정보: 좋아요 약 3.5천, @aiwithmeenal과 공동 게시. 캡션은 "ChatGPT"라고 댓글을 달라고 하는데 9번 슬라이드는 "PROMPT"라고 해서 키워드가 서로 다르다. 링크는 없다. 브랜드 로고를 쓴 AI 생성물이다(공식 광고 아님).
 - md와 다른 점: md의 공통 공식 "위 짧은 헤드라인, 아래 특징 3개"는 일부만 맞다. 특징이 있는 것은 GIVA·boAt 2장뿐이고 위치도 아래가 아니라 왼쪽 열이다. Coca-Cola의 "ORIGINAL TASTE"는 헤드라인이 아니라 병 라벨 글자다. lenskart의 안경은 책이 아니라 돌판 위에 있다.
 
+<a id="ig-DgfpSAmEaxv"></a>
+
 ## 5 graphic design textures — @tombell.designs (게시 2026-12-03)
 - 원본: https://www.instagram.com/p/DgfpSAmEaxv/ · 확인: 슬라이드 7장 모두 봄(표지 + 질감 5 + 마무리)
 - 한 줄 요약: 포스터에 바로 쓸 수 있는 그래픽 질감 5가지를 예시 5장씩 보여 줌.
@@ -277,6 +307,8 @@
 - 뽑은 디자인 원칙(수치로): 질감은 한 장에 하나만 쓰고 나머지는 평평하게 둔다(댓글에서도 "주변을 아주 단순하게 둘 때 가장 잘 산다"는 평). 질감 영역은 화면의 50~70%, 정보 글자는 작게.
 - 본문에서 얻은 정보: 좋아요 약 1.1천. 캡션은 저장 유도 + 키워드 목록(fractal glass, fogged glass, liquid chrome 등). 링크는 없다.
 - md와 다른 점: 없음(5개 이름 일치). md에는 각 질감의 설명이 없다.
+
+<a id="ig-Dgk4kPykuXQ"></a>
 
 ## 5 graphic design styles that feel like cheating — @tombell.designs (게시 2026-12-06)
 - 원본: https://www.instagram.com/p/Dgk4kPykuXQ/ · 확인: 슬라이드 7장 모두 봄(표지 + 스타일 5 + 마무리. 5번 질감 게시물과 같은 틀)
@@ -293,6 +325,8 @@
 - 본문에서 얻은 정보: 좋아요 약 1천. 화면에 뜬 게시일은 12월 5일. 캡션은 저장 유도와 "가장 좋은 것은?" 질문. 댓글: 브루탈리즘은 일부러 만든 "실수"를 미리 고객과 합의해야 한다는 조언이 있다. 유튜브 홍보 링크 댓글은 무관한 스팸이라 열지 않았다.
 - md와 다른 점: md의 "부딪치는 두 스타일을 골라 섞는 메뉴"라는 설명은 원문에 없다(md의 해석). Neo Brutalism은 md 설명(검은 외곽선, 진한 그림자, 스티커 모양)과 달리 이중톤 사진 + 거대 압축체 포스터다. Asian Store에는 한자·가나뿐 아니라 한글이 있다. Ethereal에서 크롬은 보이지 않았다. 게시일은 화면상 12-05(md는 12-06).
 
+<a id="ig-Dgr4UTzDaoS"></a>
+
 ## PosterLad geometric collection — @posterlad (게시 2026-12-08)
 - 원본: https://www.instagram.com/p/Dgr4UTzDaoS/ · 확인: 슬라이드 10장 모두 봄(2단 파노라마. 슬라이드 하나에 약 1.5열)
 - 한 줄 요약: 기하 포스터 약 30점을 2단으로 길게 이어 붙인 "업데이트된 기하 컬렉션".
@@ -300,6 +334,8 @@
 - 뽑은 디자인 원칙(수치로): 색은 빨강주황 #e8452a, 노랑 #f6b81c, 파랑 #1f5fbf, 분홍 #f2a6c4, 초록 #128a5a, 검정에서 한 장에 3~4개만 쓴다. 여백은 사방 약 6%, 캡션 블록은 아래 왼쪽 한 곳.
 - 본문에서 얻은 정보: 좋아요 약 1.2천. 화면 표시는 "5일 전"(확인일 기준 12-09). 캡션은 "업데이트된 기하 컬렉션", 인쇄물은 바이오 링크(URL 없음). 댓글에서 Horizons와 Ještěd Tower를 좋아한다는 의견이 있다.
 - md와 다른 점: Horizons는 "가로 그라데이션 띠"가 아니라 만화경 같은 다이아몬드·별 무늬다. Gelato는 쌓은 반원보다는 아이스크림 콘 형상에 가깝다. Serpent는 고리가 아니라 S자 뱀 몸이다. Vibes는 md 목록에 없다. 이름표가 작아 CRYSTAL·Gradience는 추정으로만 매칭했다. 격자는 2단 x 약 16열이다.
+
+<a id="ig-Dgts3n5EoSP"></a>
 
 ## Design Is Manipulating You — @desizncircle (게시 2026-12-09)
 - 원본: https://www.instagram.com/p/Dgts3n5EoSP/ · 확인: 슬라이드 12장 모두 봄(표지 2 + 01~10)
@@ -311,6 +347,8 @@
 - 뽑은 디자인 원칙(수치로): 강조색은 노랑 1개, 헤드라인 3줄 중 1구절에만 쓴다. 번호를 화면 너비의 약 18%로 키워 시리즈 위치를 보여 준다. 아래 3칸 요약으로 끝낸다(주장 → 원리 → 효과).
 - 본문에서 얻은 정보: 좋아요 약 1.1천. 화면 표시는 "4일 전". @desizn_circle_international_과 공동 게시. 캡션: 10부작 시리즈로 디자인·심리·행동의 관계를 다루며 디자인은 지각·설득·영향이라고 말한다. 댓글에 반론이 있다("조종하는 건 디자인이 아니라 마케팅", "카트는 오히려 작아지는 중"). 링크는 없다.
 - md와 다른 점: md의 "크림 바탕, 검정/빨강 굵은 글씨"는 표지 A에만 해당한다. 시리즈 본편은 흰 바탕 + 검정 + 노랑이고 빨강이 없다. 석상·바코드·카트·진열대 콜라주도 표지 A에만 있다. "AI 콘텐츠" 표시와 공동 게시가 md에 없다. 01~10 항목은 일치한다.
+
+<a id="ig-Dgwi4OLkXsw"></a>
 
 ## Visual trends on our radar (2026) — @itsdesignare (게시 2026-12-09)
 - 원본: https://www.instagram.com/p/Dgwi4OLkXsw/ · 확인: 슬라이드 8장 모두 봄(표지 + 트렌드 6 + CTA)

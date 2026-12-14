@@ -16,3 +16,5 @@ Formula: one sentence, oversized bold sans filling the width, 2-3 colors max (cr
 - **PLAY MORE WORRY LESS** — cream, black type frame top/bottom, tilted yellow smiley cube center; static frame vs diagonal object
 - **TOKYO 東京タワー** — cream, huge red circle, black skyline silhouette, white car, symmetry, vintage travel poster
 - **NOT IN THE MOOD.** — red bg, black oversized type left, cropped cow head right; absurd unrelated image as joke
+
+[기존 검증 기록](../../verified/05-posters.md#ig-DgORAxJAG2w)

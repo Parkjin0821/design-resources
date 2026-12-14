@@ -15,6 +15,8 @@
 
 # 모션그래픽 (motion-graphics)
 
+<a id="ig-DgT5eRKT9SR"></a>
+
 ## Swinging-logo hero (pendulum) — @smartduke_technologies (게시 2026-11-28)
 - 원본: https://www.instagram.com/reel/DgT5eRKT9SR/ · 확인: 릴스 영상. 장면 3컷 캡처, 캡션 전문 읽음
 - 한 줄 요약: 로고 타일이 줄에 매달려 흔들리며 질문 문구를 답 문구로 바꾸는 웹 히어로 섹션. Claude Code용 프롬프트로 배포한다.
@@ -33,6 +35,8 @@
 | Smartduke Pendulum | https://smartduke.studio/templates/pendulum | 열림 | Next.js/TS/Tailwind/Three.js 판, 일반 HTML 판, Shopify 섹션 판. 3D 로고 타일이 줄에 매달려 흔들리며 질문을 답으로 지움. 방문자가 던질 수 있음. 외형 8종 | 혼합: 첫 섹션 코드는 Claude Code 프롬프트로 무료. 템플릿 1개 $9(1개 프로젝트), Full Access $199(70개 템플릿, 상업 무제한), WordPress 플러그인 별도 $9 |
 
 - md와 다른 점: 없음
+
+<a id="ig-Dgenm_Qlzvc"></a>
 
 ## 8 tools for motion designers — @noahelhadedy (게시 2026-12-03, 페이지 표시)
 - 원본: https://www.instagram.com/p/Dgenm_Qlzvc/ · 확인: 슬라이드 10장 모두 봄(대부분 영상 슬라이드)
@@ -68,6 +72,8 @@
   - md 가격 칸이 실제와 다르다. md는 Swash·Shotreel을 "not shown"으로 적었지만, 실제로는 Swash에 무료 체험이 있고 Shotreel은 무료/Pro $9/평생 $149 요금이 보인다.
   - md의 Swash 프리셋 예(Cylinder, Helix 등)는 이번에 본 홈 화면의 프리셋 목록과 표기가 다르다. 사이트 개편일 수 있다.
 
+<a id="ig-Dg33atzoyNV"></a>
+
 ## Motion keywords 6 (yeonsidesign) — @yeonsidesign (게시 약 2026-12-13, 페이지 '21시간 전')
 - 원본: https://www.instagram.com/p/Dg33atzoyNV/ · 확인: 슬라이드 9장 모두 봄(영상 슬라이드)
 - 한 줄 요약: 모션 키워드 6개를 "어디에 쓰나 / 언제 쓰나"로 정리한 한국어 캐러셀.
@@ -86,6 +92,8 @@
 - md와 다른 점:
   - md의 프롬프트 예시 문장은 원본에서 볼 수 없었다. 영상 속 입력창은 비어 있었고 원문은 DM 전용이다. 따라서 md 예시는 원본으로 검증되지 않는다.
   - 게시일: md는 12-12, 페이지는 약 12-13이다.
+
+<a id="ig-Dg2NmJItmaI"></a>
 
 ## OddmentsLab — @oddmentslab (게시 약 2026-12-13, 페이지 '1일 전')
 - 원본: https://www.instagram.com/reel/Dg2NmJItmaI/ · 확인: 릴스 영상. 장면 3컷 캡처(도구 격자 "ODS TOOLS"), 캡션 읽음
@@ -106,6 +114,8 @@
 
 # 템플릿 (templates)
 
+<a id="ig-DgNTAGXiLew"></a>
+
 ## Top 100 websites every designer must know — @uxintace (by @uiux.build) (게시 2026-11-26)
 - 원본: https://www.instagram.com/p/DgNTAGXiLew/ · 확인: 슬라이드 11장 모두 봄
 - 한 줄 요약: 디자이너가 알아야 할 웹사이트 100곳을 분류별 이름 목록으로 정리한 캐러셀.
@@ -114,6 +124,8 @@
   2)~11) 분류별 사이트 이름 목록. 첫 분류 Design Inspiration … 마지막 분류 3D Design Resources. 이름만 있고 URL은 없음
 - 본문에서 얻은 정보: 저장·공유 안내. 링크 없음. 댓글에 다른 도구 추천("Simply Kanban Online", 링크 없음)이 하나 있다.
 - md와 다른 점: 없음(분류·이름 목록 일치)
+
+<a id="ig-DghW9QHkZdS"></a>
 
 ## 국내 디자인 스튜디오 100곳 — @nodd_mag (게시 2026-12-04)
 - 원본: https://www.instagram.com/p/DghW9QHkZdS/ · 확인: 슬라이드 14장 모두 봄
@@ -124,6 +136,8 @@
   14) nodd 로고
 - 본문에서 얻은 정보: 스튜디오 계정 약 20곳을 태그했다. 나머지 계정은 슬라이드에 적혀 있다. 외부 링크 없음.
 - md와 다른 점: 분야별 개수는 일치한다. 표기만 조금 다르다. 슬라이드 표기는 "스튜디오 산 Studio San", "청춘 Chung Choon", "LTH(임태희 디자인 스튜디오)", "푸하하프렌즈" 등이다.
+
+<a id="ig-DgxIU4yI1Lr"></a>
 
 ## 2027 design styles — @nidzzify (게시 약 2026-12-11, 페이지 '수정됨·3일 전')
 - 원본: https://www.instagram.com/p/DgxIU4yI1Lr/ · 확인: 슬라이드 9장 모두 봄
@@ -140,6 +154,8 @@
   9) "FOLLOW FOR MORE — Comment STYLES"
 - 본문에서 얻은 정보: 댓글 STYLES를 남기면 30개 이상 스타일 목록을 DM으로 준다. 링크 없음.
 - md와 다른 점: 게시일(md 12-10, 페이지 약 12-11). 내용은 일치
+
+<a id="ig-DgxZlS_E5kc"></a>
 
 ## Brand Style Guide template — @gg.designhub (게시 약 2026-12-11, 페이지 '3일 전')
 - 원본: https://www.instagram.com/p/DgxZlS_E5kc/ · 확인: 슬라이드 7장 모두 봄
@@ -177,6 +193,8 @@
 
 # 그리드 (grids)
 
+<a id="ig-DgHHNKbEyZO"></a>
+
 ## Logo grid system — @gg.designhub (게시 2026-11-23)
 - 원본: https://www.instagram.com/p/DgHHNKbEyZO/ · 확인: 슬라이드 8장 모두 봄
 - 한 줄 요약: 로고를 단위 격자·원 격자·각도 규칙으로 설계하는 방법.
@@ -192,6 +210,8 @@
 - 본문에서 얻은 정보: 댓글 BRAND 안내. 링크 없음.
 - md와 다른 점: 마지막 장의 댓글 키워드 BRAND가 md에 없다. 나머지는 일치
 
+<a id="ig-DgMmMXQlfAx"></a>
+
 ## Grid systems every designer should know — @thedesignchutney (게시 2026-11-25)
 - 원본: https://www.instagram.com/p/DgMmMXQlfAx/ · 확인: 슬라이드 7장 모두 봄
 - 한 줄 요약: 그리드 5종을 포스터 예시로 보여 줌.
@@ -205,6 +225,8 @@
   7) Design Chutney Bootcamp 광고("From sketch to system")
 - 본문에서 얻은 정보: 그리드 종류 설명과 부트캠프 홍보. 외부 링크 없음.
 - md와 다른 점: 없음. md의 "SUPRA" 표기는 화면의 빨간 스포츠카 포스터에 해당한다.
+
+<a id="ig-DgSD-l1iNrU"></a>
 
 ## Grid systems every designer should know — @nidzzify (게시 2026-11-28)
 - 원본: https://www.instagram.com/p/DgSD-l1iNrU/ · 확인: 슬라이드 7장 모두 봄
@@ -220,6 +242,8 @@
 - 본문에서 얻은 정보: 댓글 GRID를 남기면 파일 링크를 준다. 링크 없음.
 - md와 다른 점: 없음
 
+<a id="ig-DgZ_WOBAshY"></a>
+
 ## Mastering grid system — @ankitgraphic (게시 2026-12-01)
 - 원본: https://www.instagram.com/p/DgZ_WOBAshY/ · 확인: 슬라이드 8장 모두 봄
 - 한 줄 요약: 그리드 6종을 한 장씩 예시로 보여 줌.
@@ -234,6 +258,8 @@
   8) "comment GRID — complete Grid Guide"
 - 본문에서 얻은 정보: 캡션은 '스토리텔링 원칙 9가지' 이야기라서 슬라이드 내용과 맞지 않는다. 링크 없음.
 - md와 다른 점: 없음(캡션 불일치는 md에도 적혀 있음)
+
+<a id="ig-DgxVRCjjVcY"></a>
 
 ## Grid systems — @yel.creative (게시 약 2026-12-11, 페이지 '3일 전')
 - 원본: https://www.instagram.com/p/DgxVRCjjVcY/ · 확인: 슬라이드 8장 모두 봄
@@ -261,6 +287,8 @@
 
 # 색 (colors)
 
+<a id="ig-DgAW3lVEREJ"></a>
+
 ## Best Color Combo Part 15 — @346eur (게시 2026-11-21)
 - 원본: https://www.instagram.com/p/DgAW3lVEREJ/ · 확인: 슬라이드 7장 모두 봄
 - 한 줄 요약: 두 색 조합 5쌍을 이름·HEX와 함께 보여 줌.
@@ -274,6 +302,8 @@
   7) 전자책 "Colors for Designers" 광고
 - 본문에서 얻은 정보: 저장 안내와 전자책 홍보. 외부 링크 없음.
 - md와 다른 점: 없음(HEX 모두 일치. 글자가 작아 해상도 한계에서 읽음)
+
+<a id="ig-DgKtHZenw0Z"></a>
 
 ## 8 Color Palettes, 48 HEX — @vamshi.work (게시 2026-11-25)
 - 원본: https://www.instagram.com/p/DgKtHZenw0Z/ · 확인: 슬라이드 10장 모두 봄
@@ -292,6 +322,8 @@
   10) "Thanks for swiping"
 - 본문에서 얻은 정보: 저장 안내. 링크 없음.
 - md와 다른 점: HEX 48개는 md와 모두 일치한다. 다만 팔레트별 추천 용도 문장이 md에 없다.
+
+<a id="ig-Dgppa3swK3_"></a>
 
 ## Color Pairs — Aqua Splash edition — @thedesignchutney (게시 약 2026-12-08, 페이지 '6일 전')
 - 원본: https://www.instagram.com/p/Dgppa3swK3_/ · 확인: 슬라이드 9장 모두 봄
@@ -316,6 +348,8 @@
   - md는 CMYK가 "검증됨"이라 적었지만, 원본은 CMYK를 근사치라고 밝힌다. 작은 글씨라 CMYK 숫자는 정확히 옮기지 않았다.
   - 게시일: md 12-07, 페이지 약 12-08
 
+<a id="ig-DgsAOoEk7Ne"></a>
+
 ## Color Combos — brand personality palettes — @raktimcreates (게시 약 2026-12-09, 페이지 '5일 전', 'AI 콘텐츠' 표시)
 - 원본: https://www.instagram.com/p/DgsAOoEk7Ne/ · 확인: 슬라이드 7장 모두 봄
 - 한 줄 요약: 세 색 띠 팔레트 5개를 색 이름과 분위기 단어로만 보여 줌. HEX는 없음.
@@ -334,6 +368,8 @@
 
 # 텍스처 (textures)
 
+<a id="ig-DgXCvW3Go5a"></a>
+
 ## Textures (Olivar) — @olivar.dsgn (게시 2026-11-30)
 - 원본: https://www.instagram.com/p/DgXCvW3Go5a/ · 확인: 슬라이드 6장 모두 봄
 - 한 줄 요약: 포스터 디자인에 쓸 텍스처 4종 예시(포르투갈어 게시물).
@@ -346,6 +382,8 @@
   6) "E aí, curtiu o conteúdo?" 저장 권유
 - 본문에서 얻은 정보: 좋은 텍스처가 디자인에 깊이를 준다는 짧은 글. 저장 권유. 링크·배포 없음.
 - md와 다른 점: 없음
+
+<a id="ig-DgprusDE6jd"></a>
 
 ## Texture overlays — @prachis_designs (게시 약 2026-12-08, 페이지 '6일 전')
 - 원본: https://www.instagram.com/p/DgprusDE6jd/ · 확인: 슬라이드 8장 모두 봄
@@ -362,6 +400,8 @@
 - 본문에서 얻은 정보: 댓글 TEXTURE를 남기면 파일을 준다. 쓰는 법은 혼합 모드를 바꾸고 불투명도를 조절하는 것. 링크 없음.
 - md와 다른 점: 게시일(md 12-07, 페이지 약 12-08). 내용 일치
 
+<a id="ig-DgvC2aogByP"></a>
+
 ## 300+ printed-paper textures — @zuliassets (게시 약 2026-12-10, 페이지 '4일 전')
 - 원본: https://www.instagram.com/p/DgvC2aogByP/ · 확인: 슬라이드 5장 모두 봄
 - 한 줄 요약: 인쇄 종이 질감 300개 이상 묶음 홍보.
@@ -375,6 +415,8 @@
 - md와 다른 점:
   - md에 없는 정보: 색 계열 3종(검정·회색·빈티지)
   - 게시일: md 12-09, 페이지 약 12-10
+
+<a id="ig-Dgy-7nIDdmE"></a>
 
 ## Textures to steal for 2027 — @itsdesignare (게시 약 2026-12-12, 페이지 '2일 전')
 - 원본: https://www.instagram.com/p/Dgy-7nIDdmE/ · 확인: 슬라이드 8장 모두 봄
@@ -397,6 +439,8 @@
 
 # 트렌드 (trends)
 
+<a id="ig-Dgogy9PEUzT"></a>
+
 ## Canva 2027 design trends — @nofol.mag (게시 2026-12-07, 페이지 표시 · 수정됨)
 - 원본: https://www.instagram.com/p/Dgogy9PEUzT/ · 확인: 슬라이드 7장 모두 봄(영상 슬라이드)
 - 한 줄 요약: Canva가 검색 데이터로 예측한 2027 디자인 트렌드 5가지를 한국어로 소개.
@@ -414,6 +458,8 @@
   - 출처는 Canva(📷Canva)로 표기돼 있다. 외부 링크는 없다.
 - md와 다른 점: 게시일(md 12-06, 페이지 12-07). 내용 일치
 
+<a id="ig-Dgs0DQXGytB"></a>
+
 ## 5 design trends for 2027 — @basedgrid (게시 2026-12-09)
 - 원본: https://www.instagram.com/p/Dgs0DQXGytB/ · 확인: 슬라이드 7장 모두 봄
 - 한 줄 요약: 2027 디자인 트렌드 5가지를 효과와 맞는 분야로 정리.
@@ -430,6 +476,8 @@
 
 
 ---
+
+<a id="ig-DgVOe8RRzN_"></a>
 
 ## Movo.video — free motion templates — @aartstock (게시 2026-11-29) · 2026-12-14 추가 확인
 - 원본: https://www.instagram.com/reel/DgVOe8RRzN_/ · 확인: 릴(영상). 캡션 전체를 읽고 장면 3컷을 봤다(템플릿 탐색 화면, 카드 묶음 미리보기).

@@ -11,3 +11,5 @@ Five sites reproducible from one prompt each at getlayers.ai. Copy prompt, paste
 - **Halden** — minimal furniture shop, beige, zoom intro, red band, +1,203 lines · https://getlayers.ai/layer/halden
 - **Flora** — dandelion seeds and star particles, dreamy abstract, +8,175 lines · https://getlayers.ai/layer/flora
 - **Halcyon** — pocket watch over sea, serif chapters, narrative site, +855 lines · https://getlayers.ai/layer/halcyon
+
+[기존 검증 기록](../../verified/02-websites-ui-design.md#ig-Dgc923ojSof)

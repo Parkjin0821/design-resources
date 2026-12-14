@@ -20,3 +20,5 @@ License unverified (DM download, not commented); alternatives only.
 ![02](../images/2026-12-01-logo-type-fonts-deb/02.svg) — representative slide 2
 
 ![03](../images/2026-12-01-logo-type-fonts-deb/03.svg) — representative slide 3
+
+[기존 검증 기록](../../verified/03-fonts-posts.md#ig-DgbokuBk4mO)

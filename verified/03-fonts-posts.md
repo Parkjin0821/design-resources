@@ -5,6 +5,8 @@
 - 보는 법: "라이선스(저장소 기록)"은 data.json 값, "대체 폰트 페이지 확인"은 이번에 Google Fonts 라이선스 페이지를 직접 연 결과다. 인스타그램 화면 날짜는 한국 시간이라 md 게시일보다 하루 늦게 보이는 경우가 많다.
 - 원본 폰트는 모두 유료·개인용·미확인이라 업무용으로 쓰지 않는다. 쓸 수 있는 건 맨 아래 무료 폰트뿐이다.
 
+<a id="ig-DfOUg5akwR3"></a>
+
 ## Logo type fonts (Part 06) — @design.deb (게시 2026-11-01)
 - 원본: https://www.instagram.com/p/DfOUg5akwR3/ · 확인: 슬라이드 7장 모두 봄 (표지 1 + 폰트 5 + 끝장 1)
 - 한 줄 요약: 자동차 사진 위에 로고처럼 보이는 폰트 이름 5개를 하나씩 크게 보여 주는 묶음.
@@ -22,6 +24,8 @@
   - 저장소 출처 링크 확인: King https://www.fontsgallery.com/fonts/king → **고정폭(monospace) 'King', 개인용**으로 나옴(슬라이드의 둥근 로고체와 다른 폰트로 보임) · Rugis https://www.grontype.com/product/rugis-typeface/ → Grontype 판매 상품 페이지 · NOTCHE https://www.fontspace.com/notche-font-f113078 → Indotype, 개인용만(상업은 creatifontstudios 구매) · BURNODS https://www.dafont.com/burnods.font → 개인용 무료, 일부 글자만 · BAMZER https://www.fontspace.com/bamzer-font-f99634 → Typebae, 개인용 데모(상업은 typebae.com)
 - md와 다른 점: 슬라이드 순서가 King·BURNODS·BAMZER·NOTCHE·Rugis (md는 King·Rugis·NOTCHE·BURNODS·BAMZER). King 출처 링크가 고정폭 폰트라 이름만 같은 다른 폰트일 가능성이 큼. King의 대체 Anton(좁은 굵은 대문자)은 둥근 소문자 원본과 거리가 멀다 → Fredoka·Quicksand Bold가 더 가깝다. md 폰트표의 Free alternative 칸이 모두 "—"인데 data.json에는 대체 폰트가 적혀 있음.
 
+<a id="ig-DfRQO9fkiTc"></a>
+
 ## Logo fonts Part 2 — @lumieresign (게시 2026-11-02)
 - 원본: https://www.instagram.com/p/DfRQO9fkiTc/ · 확인: 슬라이드 7장 모두 봄 (표지 + 폰트 5 + 끝장)
 - 한 줄 요약: 어두운 청록 격자 배경에 로고용 폰트 5개를 "Font: 이름"과 함께 보여 줌.
@@ -38,6 +42,8 @@
 - 본문에서 얻은 정보: 캡션 앞부분은 "FONT 댓글 → DM으로 파일", 나머지는 간판 회사 광고(서비스 목록·전화번호). 폰트 정보는 없음. 화면 날짜 11월 3일.
   - 저장소 출처 링크 확인: Reaga https://www.myfonts.com/products/regular-reaga-vintage-956009 → 'Reaga Vintage'(Nirmana Visual) $24부터 · Agency https://learn.microsoft.com/pl-pl/typography/font-list/agency-fb → Font Bureau의 좁고 각진 Agency FB 설명 · Qurova https://www.fontspace.com/qurova-font-f135860 → Prioritype 데모, 개인용만(정식은 prioritypeco) · Ngetic https://www.fontspace.com/ngetic-modern-font-f122203 → 'Ngetic Modern'(Nirmana Visual) 개인용 데모
 - md와 다른 점: **"Agency Fonts"는 슬라이드에서 둥근 기하 소문자**인데 저장소는 Agency FB(좁은 사각체)로 보고 Barlow Condensed를 대체로 둠 → 대체가 틀림. Fredoka·Quicksand Bold가 맞다. 게시일 화면 표시는 11월 3일(md 11-02, 시차 가능).
+
+<a id="ig-DfP2OjXk2_Q"></a>
 
 ## Modern fonts for your design — @graphix_vicky (게시 2026-11-02)
 - 원본: https://www.instagram.com/p/DfP2OjXk2_Q/ · 확인: 슬라이드 12장 모두 봄 (표지 + 폰트 11, 끝장 없음)
@@ -62,6 +68,8 @@
   - 저장소 출처 링크 확인: Ransom Note https://www.fonts4free.net/ransom-note-font.html → Divide by Zero 제작, "Free"로 표기(모음 사이트) · PIONARE https://arcs.creativemarket.com/tammami/292434363-Pionare-%E2%80%93-Futuristic-Extended → Tammami, 데스크톱 $20 · CHAERIN https://www.creativefabrica.com/product/chaerin/view/report/ → **상품 페이지가 아니라 '문제 신고' 양식 페이지**(제목만 Chaerin by Funtype Co.) · Garside https://fontliner.com/garside/ → 데스크톱 $21 · Ghellis https://www.fontspace.com/ghellis-font-f154446 → Freeware, Non-Commercial · Meloki https://www.fontspace.com/meloki-font-f173030 → Freeware, Non-Commercial · Dood https://fonts2u.com/thedood-regular.font → theDood(Adi Ben-Hur), SIL OFL 1.1 · Spanik https://typeberry.co/products/spanik → Typeberry $25부터 · LEAFY JOY https://www.creativefabrica.com/product/leafyjoy-2/ref/1589113/ → TypeFactory, 구독 전용
 - md와 다른 점: md에는 대체 폰트·라이선스가 비어 있으나 data.json엔 채워져 있음. azmeon 철자는 슬라이드에서 "azmean"에 가깝게 보임. CHAERIN 출처 링크가 신고 양식 주소. Chewy는 USABLE에 OFL로 적혀 있으나 실제 Google Fonts 라이선스는 Apache 2.0.
 
+<a id="ig-DfS7p_-mxxZ"></a>
+
 ## Modern fonts (OSHEA) — @osheacreations (게시 2026-11-03)
 - 원본: https://www.instagram.com/p/DfS7p_-mxxZ/ · 확인: 슬라이드 8장 모두 봄 (표지 + 폰트 5 + 저장 안내 1 + 끝장 1)
 - 한 줄 요약: 크림색 바탕에 빨간 글자로 폰트 5개를 한 장씩 크게 보여 주는 OSHEA 양식.
@@ -78,6 +86,8 @@
 - 본문에서 얻은 정보: 캡션은 "LET'S GO!"와 해시태그뿐. 5번은 "Save for later", 끝장은 팔로우·바이오 링크 안내. 댓글에 "어디서 구하냐" 질문만 있고 링크 없음. 화면 날짜 11월 4일.
   - 저장소 출처 링크 확인: MONR https://creativefonts.org/monr-font/ → 스포츠용 굵은 디스플레이, Personal Use Only · TT Backwards https://www.fontspring.com/fonts/typetype/tt-backwards-script-regular → Typetype, Script+Grotesque 두 갈래 10종, $169부터 · DIRTY STAINS https://ikiiko.com/b/dirty-stains-ink-bleed-font → 데스크톱 US$17 · EDITION https://freefontsvault.com/font/edition/ → Nurinto/Funtype, 개인용, **굵은 좁은 산세리프로 설명**(슬라이드의 디돈 세리프와 다름) · THE MEZIRANE https://www.fontspace.com/the-mezirane-font-f59721 → Freeware, Non-Commercial
 - md와 다른 점: EDITION은 슬라이드에서 고대비 세리프인데 저장소는 산세리프로 적고 Anton을 대체로 둠 → Bodoni Moda가 맞다(출처 링크도 다른 폰트일 가능성). TT BACKWARDS는 Script가 아니라 Grotesque 쪽이 실렸으므로 Russo One보다 Archivo(좁은 폭)·Anton이 가깝다. THE MEZIRANE 대체 Racing Sans One은 기울어진 레이싱체라 거리가 있고 Anton·Oswald가 가깝다.
+
+<a id="ig-DfrazlwGVaY"></a>
 
 ## Cool bold fonts — @raktimcreates (게시 2026-11-13)
 - 원본: https://www.instagram.com/p/DfrazlwGVaY/ · 확인: 슬라이드 7장 모두 봄 (표지 + 폰트 5 + 끝장)
@@ -96,6 +106,8 @@
   - 저장소 출처 링크 확인: Sunny Chunk https://befonts.com/sunny-chunk-modern-bold-groovy.html → 데모, 개인용 · Cantry https://www.fontspace.com/cantry-font-f142062 → Freeware, Non-Commercial · Hisyam https://www.1001fonts.com/hisyam-personal-use-only-font.html → FallenGraphic Studio, 개인용 · Balgin https://befonts.com/balgin-font-family.html → 데모, 개인용 · Wosker https://www.dafont.com/wosker.font → 개인용 무료
 - md와 다른 점: **Hisyam은 슬라이드에서 굵은 산세리프**인데 data.json은 "우아한 캘리그래피 필기체"로 적고 Parisienne를 대체로 둠 → 대체가 틀림. Archivo Black·Shrikhand 쪽이 맞다.
 
+<a id="ig-Df5ifegmwZu"></a>
+
 ## Brand fonts Part 3 — @osheacreations (게시 2026-11-18)
 - 원본: https://www.instagram.com/p/Df5ifegmwZu/ · 확인: 슬라이드 8장 모두 봄 (표지 + 폰트 5 + 저장 안내 + 끝장). 중간에 창이 가려져 5~7장은 다시 열어 확인함
 - 한 줄 요약: 폰트 이름 대신 예시 단어(KAORI·DOREN 등)를 크게 쓰고 아래 작은 글씨로 폰트 이름을 단 브랜드용 폰트 5개.
@@ -112,6 +124,8 @@
 - 본문에서 얻은 정보: 캡션 "LET'S GO!"+해시태그뿐. 화면 날짜 11월 19일.
   - 저장소 출처 링크 확인: ROCPAR https://www.creativefabrica.com/product/rocpar/ → Letterna 제작, Creative Fabrica 구독 전용
 - md와 다른 점: ROCPAR 라이선스가 md "unknown", data.json "paid"로 서로 다름(실제 구독 전용이라 paid가 맞음). 표본 단어가 폰트 이름이 아님을 md가 적지 않음. ASTORISA는 Jost보다 훨씬 좁고 키가 크다(Jost는 느낌만 비슷).
+
+<a id="ig-Df438jtDUl9"></a>
 
 ## Craftwork — Ten sans faces — @craftwork.design (게시 2026-11-18)
 - 원본: https://www.instagram.com/p/Df438jtDUl9/ · 확인: 슬라이드 14장 모두 봄 (표지 + 폰트 10 + 할인 광고 + 댓글 안내 + 인용문). 중간에 창이 가려져 5장부터 다시 열어 확인함
@@ -134,6 +148,8 @@
 - 본문에서 얻은 정보: 캡션에 10종 이름·가격·한 줄 설명이 md와 똑같이 있음. 10종 모두 Craftwork Pro Access에 포함, 11월 30일까지 반값. 12장은 블랙프라이데이 -50% 광고(연 $224), 13장은 "FONTS 댓글 → DM 링크". 외부 링크 없음. 화면 날짜 11월 19일.
 - md와 다른 점: 내용은 일치. Hook은 슬라이드에서 좁은 헤드라인체라 Archivo를 쓸 땐 Condensed 폭을 골라야 비슷하다. Zunero Club 대체 Baloo 2(둥근 꼴)는 블록형 원본과 거리가 있다.
 
+<a id="ig-Df9qX0RkkL-"></a>
+
 ## Condensed fonts (Lumiere Sign) — @lumieresign (게시 2026-11-20)
 - 원본: https://www.instagram.com/p/Df9qX0RkkL-/ · 확인: 슬라이드 8장 모두 봄 (표지 + 폰트 6 + 끝장)
 - 한 줄 요약: 금빛 연기 배경에 좁은(condensed) 제목용 폰트 6개를 은색 글자로 보여 줌.
@@ -152,6 +168,8 @@
   - 저장소 출처 링크 확인: SERIOUS https://befonts.com/serious-font.html → 개인용 · HIGED https://befonts.com/higed-sans-serif-font.html → 정식판이지만 개인용만 · INGROVIA https://rndifoundry.com/product/ingrovia/ → RNDI, 127종 가변, $199부터 · MAGNU https://pixelsurplus.com/products/gc-magnu-inktrap-condensed?... → 제목은 'GC Magnu - Inktrap Condensed'이나 본문은 "보안상 개발자 도구 사용 불가" 문구로 막혀 내용 확인 못 함 · ROBERN https://www.cufonfonts.com/font/robern → Ermedia Studio, 개인용 무료, "tall condensed serif"라 설명
 - md와 다른 점: ROBERN은 슬라이드에서 굵은 슬랩 세리프라 고대비 디돈인 Bodoni Moda와 맞지 않음 → Roboto Slab(Apache 2.0)·Zilla Slab가 가깝다. MAGNU 정식 이름은 'GC Magnu'.
 
+<a id="ig-Df-bP9DmzG4"></a>
+
 ## Premium Serif Fonts — @osheacreations (게시 2026-11-20)
 - 원본: https://www.instagram.com/p/Df-bP9DmzG4/ · 확인: 슬라이드 8장 모두 봄 (표지 + 폰트 5 + 저장 안내 + 끝장). 창이 자주 가려져 한 장씩 기다리며 확인함
 - 한 줄 요약: 크림색 바탕 빨간 글자로 고급 세리프 5종을 보여 주는 OSHEA 양식.
@@ -167,6 +185,8 @@
 
 - 본문에서 얻은 정보: 캡션 "LET'S GO!"+해시태그. 댓글 하나는 비슷한 폰트를 판다는 홍보(링크 없음). 화면 날짜 11월 21일.
 - md와 다른 점: 바탕은 연녹색이라기보다 크림/아주 옅은 연두. KULFA 대체 Cinzel Decorative는 대문자 장식체라 소문자 굵은 세리프인 원본과 거리가 멀다 → Playfair Display Black이 가깝다.
+
+<a id="ig-DgDaQHjG8bw"></a>
 
 ## The best fonts (OSHEA) — @osheacreations (게시 2026-11-22)
 - 원본: https://www.instagram.com/p/DgDaQHjG8bw/ · 확인: 슬라이드 8장 모두 봄 (표지 + 폰트 5 + 저장 안내 + 끝장)
@@ -184,6 +204,8 @@
 - 본문에서 얻은 정보: 캡션 "LET'S GO!"+해시태그. 댓글에 "BURGER PRO 어디서 구하나" 질문만 있음. 화면 날짜 11월 22일.
   - 저장소 출처 링크 확인: DALTOWN https://www.fontspace.com/daltown-font-f167667 → limitype, Freeware, Non-Commercial(상업용은 Behance 안내) · COMPARISON DISPLAY https://prioritypeco.com/product/comparison-display-font/ → **표준 라이선스 $21 판매 페이지** · TURNKEY https://www.whatfontis.com/CR_TURNKEY-CONDENSED-Semi-Bold-otf-600.font → CreativeMarket, "$ Commercial"
 - md와 다른 점: COMPARISON DISPLAY는 data.json에 free_personal_only지만 출처 링크는 유료 판매 페이지. BURGER PRO 대체 Luckiest Guy(만화체, Apache 2.0)는 원본과 꼴이 다르다 → Archivo Black이 가깝다. NOS는 11-27 Premium Fonts에도 다시 나오고 거기서는 대체가 Space Grotesk로 서로 다름.
+
+<a id="ig-DgF_PxNCBSJ"></a>
 
 ## Fonts that look like logos, Part 10 — @emmarstudio (게시 2026-11-23)
 - 원본: https://www.instagram.com/p/DgF_PxNCBSJ/ · 확인: 슬라이드 8장 모두 봄 (표지 + 폰트 6 + 끝장)
@@ -204,6 +226,8 @@
   - 저장소 출처 링크 확인(emmarodriguezstudio.com, 9개 모두 열림): 개별 폰트 £2.99, Uncle Naive는 폰트 2종+PNG 묶음 £6.98, Diabolish £2.99. They Ruined Arial 링크 주소는 'plump-riot', Stardust Jam 링크 주소는 'groggy'로 끝나 주소와 상품이 어긋나 보임(열면 해당 상품이 나옴). Plump Riot은 폰트 목록 페이지, Butter Club은 블로그 글('12 fun fonts')로만 연결됨.
 - md와 다른 점: md는 9종을 같은 비중으로 나열하지만 **실제 단독 슬라이드는 6종**, Plump Riot·Butter Club·Diabolish는 끝장 썸네일뿐. md는 "유료/무료 모름"이라 적었으나 상점 확인 결과 모두 유료(data.json의 paid가 맞음).
 
+<a id="ig-DgKqYgzEs-f"></a>
+
 ## Font Pairings Part 3 — @uxintace (게시 2026-11-25)
 - 원본: https://www.instagram.com/p/DgKqYgzEs-f/ · 확인: 슬라이드 7장 모두 봄 (표지 + 짝 5 + 저장 안내). 중간에 페이지가 아래로 밀려 3장부터 다시 열어 확인함
 - 한 줄 요약: 빨간 표현형 글꼴 + 검은 담백한 산세리프를 한 장에 겹쳐 보여 주는 짝 맞춤 예시 5개. 모든 장에 "OSHEA ©" 표시.
@@ -219,6 +243,8 @@
 
 - 본문에서 얻은 정보: 캡션 "LET'S GO!" + "By @osheacreations"(퍼온 글 표시). 표지에 짝 맞춤 설명 짧은 글. 끝장 없이 7장 "Save for later"로 끝남. 화면 날짜 11월 25일.
 - md와 다른 점: **작성자 @uxintace는 퍼온 계정이고 원작은 @osheacreations**(캡션·모든 장의 OSHEA ©). GROTESKA·TRADE GOTHIC·RADIO GROTESK는 슬라이드에서 굵은 체가 아니라 보통 굵기 대문자로 쓰임("sturdy bold"와 다름).
+
+<a id="ig-DgNQu9XjXiQ"></a>
 
 ## Free fonts Part 25 — @yel.creative (게시 2026-11-26)
 - 원본: https://www.instagram.com/p/DgNQu9XjXiQ/ · 확인: 슬라이드 7장 모두 봄 (표지 + 폰트 5 + 끝장)
@@ -236,6 +262,8 @@
 - 본문에서 얻은 정보: 각 장에 "Free Fonts"와 "Fonts 댓글 → 링크 보내 줌"만 있음. 라이선스·출처 링크 없음(저장소에도 source_url 없음). 화면 날짜 11월 26일.
 - md와 다른 점: 없음(이름 5개 일치). 라이선스는 여전히 확인 불가 → 업무용 쓰지 않음.
 
+<a id="ig-DgQ6XYtm32G"></a>
+
 ## Premium Fonts — @osheacreations (게시 2026-11-27)
 - 원본: https://www.instagram.com/p/DgQ6XYtm32G/ · 확인: 슬라이드 8장 모두 봄 (표지 + 폰트 5 + 저장 안내 + 끝장)
 - 한 줄 요약: 검은 표지에 빨간 상자, 본문은 크림 바탕 빨간 글자로 유료 폰트 5종을 보여 줌.
@@ -251,6 +279,8 @@
 
 - 본문에서 얻은 정보: 캡션 "LET'S GO!"+해시태그. 표지에 유료 서체의 가치를 말하는 짧은 글. 저장소에 출처 링크 없음. 화면 날짜 11월 27일.
 - md와 다른 점: WORKING은 촘촘한 그로테스크라기보다 둥근 기하 산세리프(Poppins·Plus Jakarta Sans가 더 가까움). NOS 대체 Space Grotesk는 평범한 그로테스크라 사선 절단 꼴이 없음 → 11-22 묶음의 Audiowide가 더 가까움(같은 폰트인데 묶음마다 대체가 다름). md 이미지 칸은 svg 예시(실물 아님).
+
+<a id="ig-DgTWGTgm30H"></a>
 
 ## Favorite fonts of November — @osheacreations (게시 2026-11-28)
 - 원본: https://www.instagram.com/p/DgTWGTgm30H/ · 확인: 슬라이드 8장 모두 봄 (표지 + 폰트 5 + 저장 안내 + 끝장)
@@ -268,6 +298,8 @@
 - 본문에서 얻은 정보: 캡션 "LET'S GO!"+해시태그. 화면 날짜 11월 28일.
   - 저장소 출처 링크 확인: THE ACRES https://setsailstudios.com/downloads/the-acres-font-duo/ → 폰트 짝 $26 · VEROLAND https://www.fontspace.com/veroland-font-f173974 → FlawlessAndCo 데모, 개인용만 · NABIRE 1943 https://www.fontspring.com/fonts/xdcreative/nabire-1943 → 18종 $139부터, 잉크트랩 그로테스크 · DOKANI https://freefontdl.com/dokani-font/ → Bayu Suwirya, Regular+Italic, 라이선스 표기 없음 · KURVAN https://befonts.com/kurvan-slab-serif-display-font.html → 데모, 개인용
 - md와 다른 점: **VEROLAND는 data.json에 "좁고 키 큰"으로 적혀 Oswald를 대체로 두었으나 슬라이드는 넓은 아르데코체** → 대체가 맞지 않음(Poiret One·Josefin Sans 쪽이 가깝지만 이번에 확인하지 않음). KURVAN은 슬랩이라기보다 좁은 장식 대문자라 Roboto Slab과 거리가 있음. DOKANI는 Bodoni Moda가 Playfair보다 가깝다. md 폰트표에 라이선스·대체가 비어 있음(data.json에만 있음).
+
+<a id="ig-DgU3Q8Tjhk7"></a>
 
 ## Super Fonts — @designeryash_ (게시 2026-11-29)
 - 원본: https://www.instagram.com/p/DgU3Q8Tjhk7/ · 확인: 슬라이드 8장 모두 봄 (표지 + 폰트 6 + 끝장)
@@ -330,6 +362,8 @@
 
 ---
 
+<a id="ig-DgadoeWEqeW"></a>
+
 ## Cinematic fonts — @adarshxdesign (게시 2026-12-01)
 - 원본: https://www.instagram.com/p/DgadoeWEqeW/ · 확인: 슬라이드 8장 모두 봄 (표지 1 + 폰트 6 + 댓글 유도 1). 인스타 표기 12월 1일.
 - 한 줄 요약: 어두운 영화 포스터풍 사진 위에 폰트 6종을 한 장씩 보여 준다.
@@ -347,6 +381,8 @@
 - 본문에서 얻은 정보: 저장 권유와 계정 홍보뿐이다. 폰트 링크는 마지막 장대로 댓글 "fonts"를 달면 DM으로 준다. 외부 링크 없음.
 - md와 다른 점: md 노트는 "others unknown"인데 data.json에는 6종 상태가 모두 적혀 있다. Brixela→Space Mono, Mediate→Jost 대체는 생김새가 맞지 않는다.
 
+<a id="ig-DgadYkvH1QP"></a>
+
 ## 자주 쓰는 폰트 4가지 — @kangjunh2e (게시 2026-12-01)
 - 원본: https://www.instagram.com/p/DgadYkvH1QP/ · 확인: 슬라이드 6장 모두 봄 (표지 + 폰트 4 + 팔로우 안내). 인스타 표기 12월 2일.
 - 한 줄 요약: 7년 차 디자이너가 실무에서 자주 쓰는 세리프·산세리프·스크립트·블랙레터 4종을 소개한다(한국어).
@@ -361,6 +397,8 @@
 
 - 본문에서 얻은 정보: Instrument Serif는 Google Fonts(무료, 상업 이용 가능)이고, 나머지 3종은 Adobe Fonts(Creative Cloud 구독 시 상업 이용 가능)라고 밝혔다. 링크 없음.
 - md와 다른 점: 캡션은 "Instrumental Serif"로 잘못 썼고 슬라이드는 "Instrument Serif"로 맞게 썼다. md·data.json은 3종을 그냥 `paid`로 적었으나, 원본은 **Adobe Fonts(CC 구독에 포함)**라고 밝혔다. 회사가 CC를 구독 중이면 원본을 그대로 쓸 수 있다. 짝 추천 팁은 md에 없다.
+
+<a id="ig-DgX5_UYFHzl"></a>
 
 ## Futuristic Fonts — @orbix_marketing (게시 2026-12-01)
 - 원본: https://www.instagram.com/p/DgX5_UYFHzl/ · 확인: 슬라이드 8장 모두 봄 (표지 + 폰트 5 + 댓글 "FUTURE" 유도 + 스튜디오 광고). 인스타 표기 11월 30일.
@@ -378,6 +416,8 @@
 - 본문에서 얻은 정보: 캡션에 다섯 폰트 이름을 직접 적었다. 목록은 댓글 "FUTURE"로 받는다. md 링크 https://fonts.google.com/ 을 열어 보니 정상이었다(1,961개 패밀리 목록).
 - md와 다른 점: 내용은 일치한다. 인스타 게시일은 11월 30일로 보인다(md는 12-01). data.json의 `source` 필드가 비어 있다(null).
 
+<a id="ig-DgbokuBk4mO"></a>
+
 ## Logo Type Fonts — @design.deb (게시 2026-12-01)
 - 원본: https://www.instagram.com/p/DgbokuBk4mO/ · 확인: 슬라이드 7장 모두 봄 (표지 + PAGE 01~05 + 팔로우·"FONTS" 댓글 안내). 인스타 표기 12월 2일, @skilll.india와 공동 게시.
 - 한 줄 요약: 풍경 사진 위에 흰 글씨로 "로고처럼 보이는 폰트" 5종을 보여 준다.
@@ -393,6 +433,8 @@
 
 - 본문에서 얻은 정보: "로고처럼 보이는 폰트", 댓글 "FONT"로 받는다. 라이선스 언급이나 링크는 없다.
 - md와 다른 점: md는 King Sky를 "narrow block display"로 적었으나 실제는 넓은 블록체다(Archivo Black 쪽이 더 가깝다). 공동 게시자 @skilll.india가 md에 없다. data.json `source`는 null이다.
+
+<a id="ig-DgdGaMkGxmh"></a>
 
 ## Tall fonts — @osheacreations (게시 2026-12-02)
 - 원본: https://www.instagram.com/p/DgdGaMkGxmh/ · 확인: 슬라이드 8장 모두 봄 (표지 / DRUK / EXTENDA / THE NATIONAL / SAVE FOR LATER / CALCIO / NEXUS / DM 안내). 인스타 표기 12월 2일.
@@ -410,6 +452,8 @@
 - 본문에서 얻은 정보: 포르투갈어 캡션이다. 댓글 "TYPE"을 달면 DM으로 링크를 준다. 링크 없음.
 - md와 다른 점: md는 이름만 적고 "paid/free unknown"이라 했으나, data.json에는 5종 상태가 있다. 이름 철자는 일치한다.
 
+<a id="ig-DgfqKGYG2YQ"></a>
+
 ## Cinematic Fonts — @osheacreations (게시 2026-12-03)
 - 원본: https://www.instagram.com/p/DgfqKGYG2YQ/ · 확인: 슬라이드 8장 모두 봄 (표지 / The Picnic Club / Druk Text Wide / Blue Cosmic / SAVE FOR LATER / Thunder / Frandy / 안내). 인스타 표기 12월 3일.
 - 한 줄 요약: 표지는 크림 배경에 빨간 극압축 제목이고, 폰트 장은 풍경 사진 위에 크림·흰 글씨를 얹었다.
@@ -425,6 +469,8 @@
 
 - 본문에서 얻은 정보: "LET'S GO!"와 해시태그뿐이다. 링크 없음.
 - md와 다른 점: md의 "Cream type over sunset photos, light green/red cover system" 설명은 대체로 맞다. md는 FRANDY를 "brush script"로 적었으나 실제는 붓 느낌이 없는 가는 모노라인 서명체다. data.json `source`는 null이다.
+
+<a id="ig-DgiX1pzk25V"></a>
 
 ## Poster design fonts — @illustrator.blog_artist (게시 2026-12-04)
 - 원본: https://www.instagram.com/p/DgiX1pzk25V/ · 확인: 슬라이드 6장 모두 봄 (표지 + 폰트 5). 인스타 표기 12월 4일.
@@ -442,6 +488,8 @@
 - 본문에서 얻은 정보: 캡션에 "By @akhilgrafix"라고 원작자를 밝혔다. 댓글에 무료냐는 질문이 있지만 답은 없다. 링크 없음.
 - md와 다른 점: 원작자 @akhilgrafix가 md에 없다. THE YOUTH의 제작사(Handpik) 정보도 md에 없다. NEXUSBOLD·CALCIO는 Tall fonts의 NEXUS BOLD·CALCIO SUPER COND.와 같은 계열로 보이는데, 대체 폰트가 컬렉션마다 다르다(Oswald / Anton / Bebas Neue).
 
+<a id="ig-DgkLl3CkTuZ"></a>
+
 ## Christmas fonts — @justdesigner.ai (게시 2026-12-05)
 - 원본: https://www.instagram.com/p/DgkLl3CkTuZ/ · 확인: 슬라이드 8장 모두 봄 (표지 "naughty fonts" + 폰트 6 + "Comment SANTA"). 인스타 표기 12월 5일, 계정 아래 **"AI 콘텐츠" 표시**.
 - 한 줄 요약: 트리 조명 배경 위에 장난스러운 성탄 문구를 폰트 6종으로 적었다.
@@ -458,6 +506,8 @@
 
 - 본문에서 얻은 정보: "naughty" 콘셉트의 성탄 폰트 모음이다. 댓글 "SANTA"를 달면 DM으로 준다. 캡션 키워드에 free와 premium이 함께 있어 무료 여부는 알 수 없다. 링크 없음.
 - md와 다른 점: "AI 콘텐츠" 표시와 표지 콘셉트가 md에 없다. 대체 폰트 Mountains of Christmas의 실제 라이선스는 Apache 2.0이다. 상업 이용은 되지만 USABLE.md의 "SIL OFL" 표기는 틀렸다.
+
+<a id="ig-DgrTUa0GNPy"></a>
 
 ## 2027 font trends TOP 10 — @nofol.mag (게시 2026-12-07)
 - 원본: https://www.instagram.com/p/DgrTUa0GNPy/ · 확인: 슬라이드 12장 모두 봄 (표지 + 1~10위 + 팔로우). 인스타 표기 "5일 전"(≈12-09).
@@ -480,6 +530,8 @@
 - 본문에서 얻은 정보: Creative Boom이 해마다 디자이너 설문으로 서체를 고르고, 올해는 50개를 공개했다. 1위는 Söhne다. 작년보다 장난스러운 세리프가 늘었는데, AI로 만든 타이포가 많아지면서 개성 있는 폰트를 찾는 흐름으로 본다. 출처는 "Creativeboom"으로만 적었고 링크는 없다.
 - md와 다른 점: 순위·제작사가 일치한다. 슬라이드에 Agna 디자이너와 연도 정보가 더 있다.
 
+<a id="ig-DgpbxSxGrx6"></a>
+
 ## Favourite fonts — @joshuasamuelb (게시 2026-12-07)
 - 원본: https://www.instagram.com/p/DgpbxSxGrx6/ · 확인: 슬라이드 10장 모두 봄 (표지 + 폰트 9). 인스타 표기 "6일 전"(≈12-08).
 - 한 줄 요약: 갈색 그라데이션 배경에 크림색 고대비 장식 세리프 9종을 보여 준다.
@@ -500,6 +552,8 @@
 - 본문에서 얻은 정보: 작성자가 직접 "프로필에 보여 주는 폰트는 대부분 개인 사용만 무료이고, 상업용이면 라이선스를 사야 한다"고 적었다. 댓글 "FONT"를 달면 데모 링크를 DM으로 준다.
 - md와 다른 점: md 표는 9종 모두 "personal-use free"·스타일 "display"·대체 "—"이다. data.json은 SAVAGE ROSES·PRAISE·AMSIO를 paid, ENTERS GEORGE를 unknown으로 적고 대체 폰트도 넣었다. md가 갱신되지 않았다. 실제로는 9종 모두 고대비 장식 세리프 계열이다.
 
+<a id="ig-DgpZudDDUrM"></a>
+
 ## New logo fonts — @designeryash_ (게시 2026-12-07)
 - 원본: https://www.instagram.com/p/DgpZudDDUrM/ · 확인: 슬라이드 10장 모두 봄 (표지 + 폰트 8 + "COMMENT FONTS"). 인스타 표기 "6일 전"(≈12-08).
 - 한 줄 요약: 로고용 폰트 8종을 각각 다른 사진·색 배경에 하나씩 보여 준다.
@@ -518,6 +572,8 @@
 
 - 본문에서 얻은 정보: 로고는 좋은 폰트에서 시작하고, 같은 이름도 폰트에 따라 고급·장난·강함·미래 느낌이 달라진다는 내용이다. 댓글 "FONTS"를 달면 8종 다운로드 링크를 준다.
 - md와 다른 점: 이름 철자는 슬라이드와 같다(ENRITCH BINGO 포함). md는 "paid/free unknown"이라 했으나 data.json에는 상태가 있다.
+
+<a id="ig-Dgs2LrkDfmE"></a>
 
 ## Craftwork — 10 new fonts — @craftwork.design (게시 2026-12-08)
 - 원본: https://www.instagram.com/p/Dgs2LrkDfmE/ · 확인: 슬라이드 14장 모두 봄 (표지 + 폰트 카드 10 + Craftwork Pro 광고 + Matthew Carter 인용 + "FONTS" 안내). 인스타 표기 "5일 전"(≈12-09).
@@ -540,6 +596,8 @@
 - 본문에서 얻은 정보: 캡션에 10종 제작사를 모두 적었고, 무료는 Havock Sans 1종뿐이라고 밝혔다. 링크는 댓글 "FONTS"로 DM을 받는다. 마켓 주소는 craftwork.design(슬라이드 표기, 링크 없음).
 - md와 다른 점: (1) md는 Thurkle을 "Bold sharp serif"로 적었으나 카드에는 "Sans Serif"라고 되어 있다. 대체 Cinzel 재검토가 필요하다. (2) Futurik은 md가 `paid`, data.json이 `free_personal_only`로 다르고, 카드에는 $20가 붙어 있다. (3) Mochi Riot는 md가 "bubble"로 적었으나 실제는 세리프다. (4) 제작사 정보가 md에 없다.
 
+<a id="ig-DgxTa1HEnr7"></a>
+
 ## Best Bold Fonts — @uxintace (게시 2026-12-10)
 - 원본: https://www.instagram.com/p/DgxTa1HEnr7/ · 확인: 슬라이드 6장 모두 봄 (OSHEA 표지 + 폰트 5). 인스타 표기 "3일 전"(≈12-11).
 - 한 줄 요약: 검은 배경에 크림색 아주 굵은 폰트 5종을 보여 주는 OSHEA 작업의 재게시다.
@@ -555,6 +613,8 @@
 
 - 본문에서 얻은 정보: 캡션에 "By @osheacreations"라고 원작자를 밝혔다. 댓글 하나가 RIKING은 히어로 제목용으로 좋다고 했다. 링크 없음.
 - md와 다른 점: 원작자 OSHEA가 md에 없다. md는 RIKING을 "condensed", Construction을 "narrow poster display"로 적었으나 둘 다 실제는 넓고 두툼하다. 슬라이드 표기는 "Futura Black Bold", "TT Travels Pro"다.
+
+<a id="ig-DgzpoB6ka-W"></a>
 
 ## Font pairings — @raktimcreates (게시 2026-12-11)
 - 원본: https://www.instagram.com/p/DgzpoB6ka-W/ · 확인: 슬라이드 7장 모두 봄 (표지 + 짝 5장 + "comment fonts"). 인스타 표기 "2일 전"(≈12-12).
@@ -576,6 +636,8 @@
 
 - 본문에서 얻은 정보: 캡션 없이 위치("인도")만 있다. 짝 이름은 슬라이드에 적혀 있다. 링크 없음.
 - md와 다른 점: 짝과 이름이 md와 일치한다. data.json `source`는 null이다.
+
+<a id="ig-Dg2QoTFkodF"></a>
 
 ## Logo fonts Part 3 — @lumieresign (게시 2026-12-12)
 - 원본: https://www.instagram.com/p/Dg2QoTFkodF/ · 확인: 슬라이드 9장 모두 봄 (표지 + 폰트 7 + "COMMENT FONT"). 인스타 표기 "1일 전"(≈12-13).

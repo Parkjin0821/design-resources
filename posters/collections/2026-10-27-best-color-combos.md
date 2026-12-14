@@ -11,3 +11,5 @@ Color pairs shown as split circles. WARNING: several slides have name/HEX mismat
 - **Dark Gray + Vivid Yellow** — #323232 + #fedc00
 - **Muted Blue Green + Fresh Green** — shown olive-black + #ffffcd (code #021f7b mismatched)
 - **Retro Arcade + orange-red** — #190133 + #ff4500 (labeled Pale Yellow, actually orange-red)
+
+[기존 검증 기록](../../verified/05-posters.md#ig-DfAADt9DSct)

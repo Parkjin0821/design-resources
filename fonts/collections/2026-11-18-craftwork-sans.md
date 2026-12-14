@@ -16,3 +16,5 @@
 | Oklean | $35 | Elegant sans for logos and brand marks | Jost |
 | Nuvorqa | $10 | Rounded unicase, five weights | Comfortaa |
 | Vyreliq | $10 | Contemporary sans for identities and editorials | Plus Jakarta Sans |
+
+[기존 검증 기록](../../verified/03-fonts-posts.md#ig-Df438jtDUl9)

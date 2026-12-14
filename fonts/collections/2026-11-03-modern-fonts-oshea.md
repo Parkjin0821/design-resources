@@ -12,3 +12,5 @@
 | DIRTY STAINS | unknown | modern display |
 | EDITION | unknown | modern display |
 | THE MEZIRANE | unknown | modern display |
+
+[기존 검증 기록](../../verified/03-fonts-posts.md#ig-DfS7p_-mxxZ)

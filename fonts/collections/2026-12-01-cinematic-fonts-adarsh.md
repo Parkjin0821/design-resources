@@ -13,3 +13,5 @@
 | Brixela | Energetic & expressive |
 | nexover | Modern & geometric |
 | Mediate | Minimal & refined |
+
+[기존 검증 기록](../../verified/03-fonts-posts.md#ig-DgadoeWEqeW)

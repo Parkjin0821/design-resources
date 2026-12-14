@@ -11,3 +11,5 @@ Good design is structured, not random. Grids give alignment, hierarchy, professi
 - **Hierarchical grid** — by importance not uniformity. Example: SUPRA poster
 - **Modular grid** — columns + rows matrix; structured, repeatable. Example: SKYLINE magazine
 - **Radial grid** — from a focal point outward; balance and flow. Example: BEACON ACADEMY exhibition
+
+[기존 검증 기록](../../verified/06-motion-templates-grids-colors-textures-trends.md#ig-DgMmMXQlfAx)
