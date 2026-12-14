@@ -5,6 +5,7 @@
 ## Collections
 
 - [2026-12-09-2027-trends-basedgrid](collections/2026-12-09-2027-trends-basedgrid.md) — 5 design trends for 2027 — basedgrid (5)
+- [2026-11-29-graphic-design-trends-2027-alenrogash](collections/2026-11-29-graphic-design-trends-2027-alenrogash.md) — Graphic Design Trends 2027 — alenrogash (4)
 
 - [2026-12-06 · Canva 2027 trends](collections/2026-12-06-canva-2027-trends.md) (@nofol.mag, 5 items)
 
