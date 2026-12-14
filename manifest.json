@@ -1,6 +1,12 @@
 {
   "read_order": [
-    "AGENTS.md"
+    "START-HERE.md",
+    "README.md",
+    "CLAUDE.md",
+    "DESIGN-TRANSLATION.md",
+    "CREATIVITY.md",
+    "IMAGES.md",
+    "manifest.json"
   ],
   "categories": {
     "colors": {
@@ -48,11 +54,11 @@
       "items": 19
     },
     "websites": {
-      "collections": 14,
-      "items": 71
+      "collections": 15,
+      "items": 76
     }
   },
-  "total_collections": 101,
-  "total_items": 784,
+  "total_collections": 102,
+  "total_items": 789,
   "usable_fonts": 62
 }
