@@ -5,12 +5,13 @@
 기존 기록은 간접 근거다. 원본 기록 완료도 외부 사이트 조작이나 자산 사용 허가를 보증하지 않는다.
 대기 건수는 신규·부분 확인·영상 재확인·주소 오류를 센다. 기존 자료는 선택할 때 다시 연다.
 
-## 분석 대기 (4)
+## 분석 대기 (5)
 
 - 미분석 · [Df2lu9FDVvQ](https://www.instagram.com/p/Df2lu9FDVvQ/) · [inbox/Df2lu9FDVvQ.json](../inbox/Df2lu9FDVvQ.json)
 - 미분석 · [Dfr0cPuiPKV](https://www.instagram.com/p/Dfr0cPuiPKV/) · [inbox/Dfr0cPuiPKV.json](../inbox/Dfr0cPuiPKV.json)
 - 미분석 · [Dg5wvlcEcvi](https://www.instagram.com/p/Dg5wvlcEcvi/) · [inbox/Dg5wvlcEcvi.json](../inbox/Dg5wvlcEcvi.json)
 - 미분석 · [Dg7x8MgE29e](https://www.instagram.com/p/Dg7x8MgE29e/) · [inbox/Dg7x8MgE29e.json](../inbox/Dg7x8MgE29e.json)
+- 미분석 · [Dg9qp62Bo5E](https://www.instagram.com/reel/Dg9qp62Bo5E/) · [inbox/Dg9qp62Bo5E.json](../inbox/Dg9qp62Bo5E.json)
 
 ## 전체
 
@@ -45,6 +46,7 @@
 | Dg5wvlcEcvi | [수집함](../inbox/Dg5wvlcEcvi.json) | 미분석 |
 | Dg71a12jQsU | [수집함](../inbox/Dg71a12jQsU.json) | [원본 기록 완료 · 14/14장 · 영상 0/0](reviews/Dg71a12jQsU.json) |
 | Dg7x8MgE29e | [수집함](../inbox/Dg7x8MgE29e.json) | 미분석 |
+| Dg9qp62Bo5E | [수집함](../inbox/Dg9qp62Bo5E.json) | 미분석 |
 | DgadoeWEqeW | [fonts](../fonts/collections/2026-12-01-cinematic-fonts-adarsh.md) | [기존 기록](03-fonts-posts.md#ig-DgadoeWEqeW) |
 | DgadYkvH1QP | [fonts](../fonts/collections/2026-12-01-frequent-fonts-kangjunh2e.md) | [기존 기록](03-fonts-posts.md#ig-DgadYkvH1QP) |
 | DgasK1njUq6 | [ui-design](../ui-design/collections/2026-12-01-ui-libraries.md) | [원본 기록 완료 · 7/7장 · 영상 7/7](reviews/DgasK1njUq6.json) · [이전 기록](02-websites-ui-design.md#ig-DgasK1njUq6) |
