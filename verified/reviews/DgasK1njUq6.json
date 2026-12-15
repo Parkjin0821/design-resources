@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-15",
+  "title": "6 more UI libraries worth bookmarking — griffinwooldridge1",
+  "labels": [
+    "UI디자인/컴포넌트",
+    "UI디자인/대시보드",
+    "웹인터랙션/마이크로인터랙션",
+    "데이터시각화/차트",
+    "SNS디자인/카드뉴스"
+  ],
+  "total": 7,
+  "videos": 7,
+  "slides": [
+    {
+      "n": 1,
+      "type": "video",
+      "observed": "검은 판 왼쪽 위 흰 굵은 이름과 회색 한 줄 설명, 아래 어두운 둥근 카드 여러 칸에 컴포넌트 시연, 왼쪽 아래 작은 주소. 로드 영상 1080×1350. 표지 'UI Libraries for Designers', 'Don't make your AI design from scratch'. 카드: 사진 카드 더미, 숫자 카운터와 Replay, 좋아요 하트 1,300, 이메일 입력, 보라 빛 공, 카운트다운 숫자, 아이콘 도구막대.",
+      "duration_ms": 12000,
+      "watched_ms": 12000,
+      "change": "0.7초 카운터 '0.0?4', 하트 빨강 1,301, 입력칸 'hi@exam' 타이핑 중, 도구막대 'Comment' 말풍선 → 6.7초 카운터 숫자가 굴러 바뀌고 하트 1,300으로 돌아옴, 입력칸이 'hi'로 지워지는 중, 보라 빛이 커짐, 말풍선 'Share' → 11.8초 입력칸 비고 빛 공이 오른쪽으로 이동, 말풍선 'Inbox', 카운트다운 02 14 37 01. 여러 칸이 동시에 2~4초 주기로 반복한다."
+    },
+    {
+      "n": 2,
+      "type": "video",
+      "observed": "검은 판 왼쪽 위 흰 굵은 이름과 회색 한 줄 설명, 아래 어두운 둥근 카드 여러 칸에 컴포넌트 시연, 왼쪽 아래 작은 주소. 로드 영상 1080×1350. 01 BoardUI, '19 charts and 100+ dashboard components', boardui.com. 흰 카드: 흐름(깔때기) 차트, 두 달 달력, AI 입력창.",
+      "duration_ms": 12000,
+      "watched_ms": 12000,
+      "change": "0.1초 'Sign-ups funnel 197' 연두·파랑·보라·분홍 깔때기 → 5.9초 'Completion 77'로 값이 바뀌며 띠 굵기와 색이 연해짐, 달력에 날짜 범위 선택(12~16)과 'Apply' 단추 활성, 입력창 'Summarize this' 타이핑 → 11.8초 다시 'Sign-ups' 값과 달력 범위, 입력창 'Summarize this week's churn'. 화면 변화 2~4%씩 꾸준히."
+    },
+    {
+      "n": 3,
+      "type": "video",
+      "observed": "검은 판 왼쪽 위 흰 굵은 이름과 회색 한 줄 설명, 아래 어두운 둥근 카드 여러 칸에 컴포넌트 시연, 왼쪽 아래 작은 주소. 로드 영상 1080×1350. 02 Bencho, 'Interactions you can feel', bencho.dev. 카드: 사진 카드 더미, 원형 돋보기가 지나가는 사진, 'Hold to record' 음성, 하트 1,300, 파형 막대, 토글.",
+      "duration_ms": 12000,
+      "watched_ms": 12000,
+      "change": "0.0초 맨 앞 카드가 무지개 사진, 토글 켜짐 → 6.7초 맨 앞 카드가 흑백 꽃 사진으로 넘어감, 음성 칸이 녹음 중 파형(0:00), 하트 빨강 1,301, 돋보기 원이 사진 오른쪽 아래로 → 12.0초 음성 0:01, 하트 1,300, 토글 꺼짐, 돋보기 왼쪽 아래로. 재생 중 버퍼링으로 실제 걸린 시간은 45.7초였지만 처음부터 끝까지 되감기 없이 이어 재생됐다."
+    },
+    {
+      "n": 4,
+      "type": "video",
+      "observed": "검은 판 왼쪽 위 흰 굵은 이름과 회색 한 줄 설명, 아래 어두운 둥근 카드 여러 칸에 컴포넌트 시연, 왼쪽 아래 작은 주소. 로드 영상 1080×1350. 03 React Bits, 'Animated text, backgrounds and effects', reactbits.dev. 카드: 보라 물결 배경, 사진 캐러셀, 세로로 늘어나는 'HELLO!' 글자.",
+      "duration_ms": 12000,
+      "watched_ms": 12000,
+      "change": "0.0초 'HELLO!' 글자가 가늘게 길쭉한 상태, 캐러셀 가운데 'Pier' 사진 → 5.9초 'LO!'가 굵게 부풀고 앞 글자는 가늘게, 캐러셀이 'Daybreak' 노을 사진으로 회전 → 11.8초 'LLO'가 다시 가늘어지고 캐러셀 'Pier'로 돌아옴. 보라 물결은 계속 흐른다. 화면 변화 15~26%로 7장 중 가장 크다."
+    },
+    {
+      "n": 5,
+      "type": "video",
+      "observed": "검은 판 왼쪽 위 흰 굵은 이름과 회색 한 줄 설명, 아래 어두운 둥근 카드 여러 칸에 컴포넌트 시연, 왼쪽 아래 작은 주소. 로드 영상 1080×1350. 04 Animate UI, 'Motion for everyday components', animate-ui.com. 카드: 탭(Overview·Analytics·Reports·Settings) 패널, 체크박스 목록, 숫자 '2.025'와 Replay.",
+      "duration_ms": 12000,
+      "watched_ms": 12000,
+      "change": "0.0초 Overview 탭 선택, 본문 '12 active projects and 3 pending tasks' → 5.9초 Settings 탭으로 밑판이 미끄러져 이동하고 본문이 바뀜 → 11.8초 Reports 탭 '5 reports are ready to export', 숫자 칸 '1.8?4'로 자릿수가 굴러 바뀌는 중. 체크박스 칸은 체크가 켜졌다 꺼짐."
+    },
+    {
+      "n": 6,
+      "type": "video",
+      "observed": "검은 판 왼쪽 위 흰 굵은 이름과 회색 한 줄 설명, 아래 어두운 둥근 카드 여러 칸에 컴포넌트 시연, 왼쪽 아래 작은 주소. 로드 영상 1080×1350. 05 Skiper UI, 'One-off showpiece components', skiper-ui.com. 흰 카드: 스티커풍 캐릭터 줄, 3D 아이콘 격자, 이메일 입력, 도구막대.",
+      "duration_ms": 12000,
+      "watched_ms": 12000,
+      "change": "0.0초 연두 눈알·파랑 털뭉치 캐릭터 스티커가 왼쪽 아래에 몰려 있고 투구·지팡이 사탕·물고기 아이콘 격자, 입력칸 'yo@gxuri.me' → 5.9초 캐릭터 줄이 오른쪽 위로 휘며 이동, 입력칸 'hello@skiper-ui.co' 타이핑, 말풍선 'Draft Mode' → 11.8초 캐릭터가 가운데로, 아이콘 격자가 사자·급수탑·광대고기로 바뀜, 말풍선 'Inbox'."
+    },
+    {
+      "n": 7,
+      "type": "video",
+      "observed": "검은 판 왼쪽 위 흰 굵은 이름과 회색 한 줄 설명, 아래 어두운 둥근 카드 여러 칸에 컴포넌트 시연, 왼쪽 아래 작은 주소. 로드 영상 1080×1350. 06 affectUI, 'UI for AI agents', affectui.com. 카드: Sales agent 권한 단계(Always ask·If risky·Full auto), 에이전트 연결도(Writer·Researcher·Orchestrator·Coder·Analyst), 체크포인트 목록.",
+      "duration_ms": 12000,
+      "watched_ms": 12000,
+      "change": "0.0초 'Full auto' 선택, 혼자 하는 일 4개(Read files and docs, Draft emails), 체크포인트 'Tests failing 4 of 12' 빨간 표시 → 5.9초 'If risky'로 바뀌며 혼자 하는 일 2개, Coder 노드에 빨간 점, 체크포인트가 위 두 줄로 다시 쌓이기 시작 → 11.8초 'Always ask'로 바뀌며 혼자 하는 일 0개와 'Every action waits for you', 연결도가 옆으로 밀리고 목록이 'Tests failing'까지 다시 쌓임."
+    }
+  ],
+  "caption": "북마크할 만한 UI 라이브러리 6개(BoardUI, Bencho, React Bits, Animate UI, Skiper UI, affectUI)를 한 줄씩 소개하고, 자세한 내용은 유튜브 'UI Libraries' 2편에 있으며 'LIBS' 댓글을 달면 링크를 보내 준다는 영어 캡션.",
+  "links": [
+    {
+      "url": "https://www.boardui.com",
+      "mode": "text",
+      "result": "React 대시보드 디자인 시스템. 고유 컴포넌트 105개(차트 19개), Pro 템플릿 20개, 디자인 토큰 400개 이상, Figma 원본. React 19.2·Tailwind 4·React Aria 1.17·TanStack Table 8.21. 'Start for free'와 'Get Pro', 위 띠에 에이전트용 Canvas 예고."
+    },
+    {
+      "url": "https://bencho.dev",
+      "mode": "text",
+      "result": "'Interactive UI Library for AI Agents'. 18,705명 사용 표기, Asset swap·Rolling counter·Heat map·Signature pad 등 마이크로 인터랙션 목록, 30% 할인 띠와 Pricing, 무료 가입."
+    },
+    {
+      "url": "https://reactbits.dev",
+      "mode": "text",
+      "result": "'Free Animated React Components'. 애니메이션 컴포넌트·배경 221개, 별 54.3K, 유료 React Bits Pro와 새 묶음(Holo Mosaic, Sound Lab 등) 안내."
+    },
+    {
+      "url": "https://animate-ui.com",
+      "mode": "interactive",
+      "action": "첫 화면 'Every primitive, alive.' 시연판에서 Airplane Mode 스위치를 눌렀다.",
+      "before": "검은 판 가운데 흰 삼각 로고 둘레로 카운터 13,198, 체크박스, 탭, 토스트, 업로드 진행 막대 카드가 떠 있고 Airplane Mode 스위치는 꺼짐(aria-checked false), Wi-Fi는 켜짐.",
+      "after": "Airplane Mode 스위치 손잡이가 오른쪽으로 미끄러지며 켜졌고(aria-checked true) 두 스위치가 모두 켜진 상태가 됐다.",
+      "result": "Radix UI·Base UI·React Aria용 애니메이션 기본 부품, shadcn/ui 호환, CLI 설치(npx @animate-ui/cli), React·Vue 지원, 별 5,351."
+    },
+    {
+      "url": "https://skiper-ui.com",
+      "mode": "text",
+      "result": "'Un-common Components for shadcn/ui'. 큰 글자가 쌓이는 히어로, Pricing에 free·pro, 로그인 메뉴."
+    },
+    {
+      "url": "https://www.affectui.com",
+      "mode": "text",
+      "result": "'UI for AI agents'. 에이전트 실행·도구 호출·승인·채팅용 React 컴포넌트, 300개 이상 중 75개 무료, Pro에 230개 이상 추가. 접속 시 분석·광고 쿠키 동의 창이 떠서 누르지 않고 글만 읽었다."
+    }
+  ],
+  "analysis": {
+    "intent": "UI 라이브러리 목록을 북마크·댓글로 모으고 유튜브 영상으로 보내는 카드뉴스로 해석했다. 장마다 실제 컴포넌트가 움직이는 모습을 보여 '써 보고 싶게' 만든다.",
+    "layout": "모든 장이 같은 틀: 왼쪽 위 이름·한 줄 설명, 아래 2열 카드 격자(큰 칸 1~2개 + 작은 칸), 왼쪽 아래 주소. 카드 격자가 판 높이의 약 80%를 채운다.",
+    "type": "굵은 그로테스크 이름(판 폭 약 30%)과 작은 회색 설명. 카드 속 글자는 각 라이브러리 원래 글꼴 그대로다.",
+    "color": "검정 판과 짙은 회색 카드로 통일하고, 색은 컴포넌트(보라 물결, 연두 차트, 빨간 하트)에서만 나온다. BoardUI·Skiper UI 장만 흰 카드라 밝다.",
+    "metrics": "측정: 영상 7개 모두 1080×1350(4:5), 각 12.0초, 7개 모두 처음부터 끝까지 되감기 없이 재생(3장만 버퍼링으로 45.7초 걸림). 프레임 간 화면 변화율 React Bits 15~26%, Skiper UI 9~16%, BoardUI·affectUI 1~4%. 눈대중: 이름 글자 폭 약 30%, 카드 격자 높이 약 80%.",
+    "strength": "여러 칸이 동시에 움직여 라이브러리 성격(대시보드, 촉감 인터랙션, 쇼피스, 에이전트 UI)이 한눈에 구분된다. 검은 판 통일로 7장이 한 묶음으로 보이고 주소를 장마다 적었다.",
+    "weakness": "한 장에 여러 칸이 동시에 움직여 시선이 갈 곳이 없다. 이름 글자가 작아(약 30%) 표지 역할이 약하다. 같은 틀 7장 연속이다. 캡션 링크는 댓글 유도로만 준다.",
+    "apply": "웹·앱 UI를 만들 때 대시보드는 BoardUI의 깔때기 차트·기간 달력, 에이전트 화면은 affectUI의 권한 단계(Always ask·If risky·Full auto) 구성을 참고한다. 탭 전환은 Animate UI처럼 선택 밑판이 미끄러지는 방식으로 짧게 만든다.",
+    "avoid": "유료 Pro 컴포넌트를 라이선스 없이 쓰지 않는다. React Bits·Skiper UI의 과한 쇼피스 효과를 정보 화면에 넣지 않는다. 한 화면에서 여러 요소를 동시에 계속 움직이지 않는다.",
+    "fit": "대시보드·관리자 화면, AI 에이전트 제품 UI, 웹 마이크로인터랙션",
+    "compare": "인터페이스 절차의 '움직임은 상태 변화를 알릴 때만'과 비교하면 Animate UI 탭·BoardUI 값 변경은 맞고, React Bits 'HELLO!'·Skiper 스티커는 장식이다. 카드뉴스 절차의 '세 장 넘게 같은 뼈대 금지'와 부딪친다. 기존 기록(녹화 장면을 멈춰서 확인)에 영상 7개 전체 재생과 Animate UI 직접 조작을 더했고, Bencho 사용자 수가 18,487에서 18,705로 늘어난 것을 확인했다."
+  },
+  "remaining": ""
+}

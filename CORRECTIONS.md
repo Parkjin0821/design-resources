@@ -5,6 +5,11 @@
 - [트렌드 게시물](https://www.instagram.com/p/DgWuqpxFR2F/) 표지 제목의 잉크 폭을 원본 이미지(1080×1350)에서 재니 판 폭의 62.8%다. [기존 기록](verified/posts/DgWuqpxFR2F.md)의 "폭 약 75%(눈대중), 70% 기준과 맞음"은 틀렸다. 표지는 취향의 70% 기준에 모자란다. [재확인 기록](verified/reviews/DgWuqpxFR2F.json)을 우선한다.
 - [아이콘 게시물](https://www.instagram.com/p/DgIQT2MCIrD/) 7장 모두 1440×1920(3:4)이다. 표지 'Free Icon' 잉크 폭은 28.5%(측정). 게시물 캡처 속 OpenMoji는 4,292개·v16.0, Humbleicons는 277개였고 지금 사이트는 4,495개·v17.0, 284개다. [재확인 기록](verified/reviews/DgIQT2MCIrD.json)을 우선한다.
 - [웹사이트 프롬프트 게시물](https://www.instagram.com/p/DgIzvLpkVAE/)의 사진 장은 2160×2880, 영상은 1080×1440(모두 3:4)이다. 기존 기록의 표지 제목 폭 약 85%(눈대중)는 실측 75.6%다. Stackside 설명은 '회색조 하프톤 초상'이지만 녹화 속 상반신은 초록 점묘다. [재확인 기록](verified/reviews/DgIzvLpkVAE.json)을 우선한다.
+- [Movo 게시물](https://www.instagram.com/p/DgVOe8RRzN_/)을 다시 보며 사이트를 열어 보니 템플릿은 11개 분류(Frames·Orbit·Paper·Showcase·Sliders·Sphere·Spinner·Stack·Stickers·Twist·Wheel), 147개다. 아래 모션 항목의 'Orbit·Globe·Stack·Paper·Frames·More, 200+개'는 지금 사이트와 다르다. [재확인 기록](verified/reviews/DgVOe8RRzN_.json)을 우선한다.
+- [Claude 디자인 스킬 7선](https://www.instagram.com/p/DgCbnhtiCzI/)의 5·6·7장(Emil, Taste, Brand Identity)은 영상이지만 끝까지 재생해도 프레임 간 화면 변화가 0.5% 이하인 거의 멈춘 화면이다. Taste Skill 사이트 소개 문구는 게시 뒤 바뀌었다. [재확인 기록](verified/reviews/DgCbnhtiCzI.json)을 우선한다.
+- [Design Skills for Claude](https://www.instagram.com/p/DgUq4wjF199/) 영상 속 better-ui는 설치 52.0K, 첫 등록 Jul 18이었지만 지금 skills.sh는 60.7K, 2026-07-10이다. tasteskill.dev 첫 화면 문구도 영상과 다르다. 표지 제목 잉크 폭은 50.2%(측정)다. [재확인 기록](verified/reviews/DgUq4wjF199.json)을 우선한다.
+- [포트폴리오 5선](https://www.instagram.com/p/DgfRH4skWuL/)의 'Wowww Art'는 실제로 wowww Studio(wowww.art) 사이트다. Two26 Studio 첫 화면 제목은 슬라이드의 'BRANDS PEOPLE REMEMBER'에서 'LOOKING SUSPICIOUSLY GOOD'으로 바뀌었다. Adam Perlis는 슬라이드에 Honorable Mention, 사이트 띠에는 Site of the Day로 표시된다. [재확인 기록](verified/reviews/DgfRH4skWuL.json)을 우선한다.
+- [포스터 무드보드](https://www.instagram.com/p/DgGa266FC-i/)의 그림 대부분은 다른 작가의 작업이며 게시물에 출처가 없다(댓글에서 작가들이 밝힘). 무드보드 그림을 결과물 근거로 쓰지 않는다. [재확인 기록](verified/reviews/DgGa266FC-i.json)을 우선한다.
 
 ## 2026-12-14 원본 대조
 

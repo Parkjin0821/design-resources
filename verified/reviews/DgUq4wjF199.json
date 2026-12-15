@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-15",
+  "title": "Design Skills for Claude — Noah Elhadedy",
+  "labels": [
+    "디자인스킬/Claude",
+    "UI디자인/웹",
+    "SNS디자인/카드뉴스",
+    "#스킬목록"
+  ],
+  "total": 10,
+  "videos": 8,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "검은 둥근 판 가운데 흰 굵은 산세리프 'Design / Skills for / Claude' 세 줄('for'만 회색 그라데이션), 위 작은 'Design Skills', 아래 작성자 원형 사진과 'Noah Elhadedy @noahelhadedy'. 로드 이미지 1080×1440."
+    },
+    {
+      "n": 2,
+      "type": "video",
+      "observed": "검은 둥근 판(3:4) 위 'Design Skills', 가운데 어두운 브라우저 녹화, 아래 회색 알약 속 스킬 이름과 '@noahelhadedy', 'Save for later'. 01 frontend-design.",
+      "duration_ms": 10900,
+      "watched_ms": 10900,
+      "change": "skills.sh의 anthropics/skills/frontend-design 문서 페이지를 위에서 아래(설치 명령, 본문, 하단 목록)까지 내렸다가 다시 첫 화면으로 돌아온다. 오른쪽 열에 설치 수·저장소·GitHub 별·처음 등록일·보안 검사 PASS가 보인다. 0.0초 첫 화면 → 2.2초 'Frontend Design' 본문 → 5.2~7.2초 하단 목록 → 9.3초 다시 위로 → 10.9초 첫 화면."
+    },
+    {
+      "n": 3,
+      "type": "video",
+      "observed": "검은 둥근 판(3:4) 위 'Design Skills', 가운데 어두운 브라우저 녹화, 아래 회색 알약 속 스킬 이름과 '@noahelhadedy', 'Save for later'. 02 Impeccable(impeccable.style).",
+      "duration_ms": 11833,
+      "watched_ms": 11833,
+      "change": "0.1초 'The missing design vocabulary for agents.' 히어로와 전후 비교 카드 → 3.2초 'Beautifully crafted for modern teams' 예시 → 5.2초 'typeset' 글꼴 예시 → 7.2초 짙은 녹색 'Welcome to Our Hotel' 예시 → 10.3~11.8초 명령어 목록 구간. 사이트를 아래로 훑는다."
+    },
+    {
+      "n": 4,
+      "type": "video",
+      "observed": "검은 둥근 판(3:4) 위 'Design Skills', 가운데 어두운 브라우저 녹화, 아래 회색 알약 속 스킬 이름과 '@noahelhadedy', 'Save for later'. 03 Taste Skill(tasteskill.dev).",
+      "duration_ms": 8800,
+      "watched_ms": 8800,
+      "change": "0.2초 주황·검정 히어로 'The design skill for AI coding agents'와 'TWENTY SEATS AND A ROASTER' 예시 → 1.8초 같은 화면 → 3.8초 베이지 'Twenty directions. Three dealt per page.' 아래 주황·회색 목록(The name as a monument, Sentence is the layout 등) → 5.8~8.8초 목록이 위로 흘러 'The quiet stage, The well kept board, The dark room, Type and nothing else'가 보임."
+    },
+    {
+      "n": 5,
+      "type": "video",
+      "observed": "검은 둥근 판(3:4) 위 'Design Skills', 가운데 어두운 브라우저 녹화, 아래 회색 알약 속 스킬 이름과 '@noahelhadedy', 'Save for later'. 04 UI/UX Pro Max(uupm.cc).",
+      "duration_ms": 10567,
+      "watched_ms": 10567,
+      "change": "0.6초 어두운 파랑 히어로와 기능 카드 → 2.5초 'Everything You Need for Beautiful UI' 6칸 → 4.7초 '8 Tech Stacks Supported'와 'How It Works' → 6.6초 '20 Website Demo Gallery' 사진 카드 격자 → 8.6~10.6초 'Other Products' 구간. 아래로 훑는다."
+    },
+    {
+      "n": 6,
+      "type": "video",
+      "observed": "검은 둥근 판(3:4) 위 'Design Skills', 가운데 어두운 브라우저 녹화, 아래 회색 알약 속 스킬 이름과 '@noahelhadedy', 'Save for later'. 05 emil-design-eng.",
+      "duration_ms": 10900,
+      "watched_ms": 10900,
+      "change": "skills.sh의 emilkowalski/skills/emil-design-eng 문서 페이지를 위에서 아래(설치 명령, 본문, 하단 목록)까지 내렸다가 다시 첫 화면으로 돌아온다. 오른쪽 열에 설치 수·저장소·GitHub 별·처음 등록일·보안 검사 PASS가 보인다. 0.2초 'Design Engineering' 본문 → 2.8~6.9초 하단 → 8.9초 위로 → 10.9초 첫 화면."
+    },
+    {
+      "n": 7,
+      "type": "video",
+      "observed": "검은 둥근 판(3:4) 위 'Design Skills', 가운데 어두운 브라우저 녹화, 아래 회색 알약 속 스킬 이름과 '@noahelhadedy', 'Save for later'. 06 web-design-guidelines.",
+      "duration_ms": 10900,
+      "watched_ms": 10900,
+      "change": "skills.sh의 vercel-labs/agent-skills/web-design-guidelines 문서 페이지를 위에서 아래(설치 명령, 본문, 하단 목록)까지 내렸다가 다시 첫 화면으로 돌아온다. 오른쪽 열에 설치 수·저장소·GitHub 별·처음 등록일·보안 검사 PASS가 보인다. 0.6초 'Web Interface Guidelines' → 2.6~6.6초 하단 → 8.7초 위로 → 10.9초 첫 화면."
+    },
+    {
+      "n": 8,
+      "type": "video",
+      "observed": "검은 둥근 판(3:4) 위 'Design Skills', 가운데 어두운 브라우저 녹화, 아래 회색 알약 속 스킬 이름과 '@noahelhadedy', 'Save for later'. 07 better-ui.",
+      "duration_ms": 10900,
+      "watched_ms": 10900,
+      "change": "skills.sh의 jakubkrehel/skills/better-ui 문서 페이지를 위에서 아래(설치 명령, 본문, 하단 목록)까지 내렸다가 다시 첫 화면으로 돌아온다. 오른쪽 열에 설치 수·저장소·GitHub 별·처음 등록일·보안 검사 PASS가 보인다. 영상 속 값은 설치 52.0K, 처음 등록 Jul 18, 2026. 0.1초 'UI polish', 'Exact values, optional polish', 'Outer radius equals inner radius plus padding' → 2.7~8.7초 하단 → 10.8초 첫 화면."
+    },
+    {
+      "n": 9,
+      "type": "video",
+      "observed": "검은 둥근 판(3:4) 위 'Design Skills', 가운데 어두운 브라우저 녹화, 아래 회색 알약 속 스킬 이름과 '@noahelhadedy', 'Save for later'. 08 refero-design.",
+      "duration_ms": 10900,
+      "watched_ms": 10900,
+      "change": "skills.sh의 referodesign/refero_skill/refero-design 문서 페이지를 위에서 아래(설치 명령, 본문, 하단 목록)까지 내렸다가 다시 첫 화면으로 돌아온다. 오른쪽 열에 설치 수·저장소·GitHub 별·처음 등록일·보안 검사 PASS가 보인다. 0.4초 'Refero Design' 본문 → 3.1~7.1초 하단 → 9.1초 위로 → 10.9초 첫 화면."
+    },
+    {
+      "n": 10,
+      "type": "image",
+      "observed": "검은 둥근 판 가운데 흰 'Design Bookmark' 로고(검은 사각 기호)와 회색 큰 문장 'More tools like these, saved in one place', 아래 'Link in bio'와 'designbookmark.com' 알약. 로드 이미지 1080×1440."
+    }
+  ],
+  "caption": "Claude Code UI가 흔한 AI 앱처럼 보이는 문제를 고치는 디자인 스킬 8개를 한 줄씩 소개하는 영어 캡션. frontend-design으로 시작해 Impeccable로 정리하고 Emil 스킬로 움직임을 더하라는 팁, 8개를 한꺼번에 쓸 필요는 없다는 말, 주소 8개 목록을 본문에 직접 적었다.",
+  "links": [
+    {
+      "url": "https://skills.sh/anthropics/skills/frontend-design",
+      "mode": "text",
+      "result": "설치 1.3M, GitHub 별 208.1K, 처음 등록 2026-01-19, 보안 검사 표시 있음."
+    },
+    {
+      "url": "https://impeccable.style",
+      "mode": "text",
+      "result": "'The missing design vocabulary for agents.' Home·Designing·Gallery·Docs·Slop·Live·Pro·Pricing 메뉴, 별 126k. 전후 비교 예시(Side-tab border, AI kicker, Italic serif 같은 AI 티 이름표)가 첫 화면에 있다. 유료 Pro가 따로 있다."
+    },
+    {
+      "url": "https://tasteskill.dev",
+      "mode": "interactive",
+      "action": "첫 화면 아래 예시 탭에서 Pulsefeed를 Saltmarsh로 눌렀다.",
+      "before": "주황 노을 그라데이션 히어로 'The design skill for AI coding agents', 설치 명령 'npx skills add Leonxlnx/taste-skill', 아래 예시 창에 Pulsefeed 'SDKs for JavaScript, Python, Go and Ruby' 개발자 사이트.",
+      "after": "예시 창이 Saltmarsh 게임 사이트로 바뀌어 안개 낀 등대 섬 그림, 큰 세리프 'SALTMARSH', 'Wishlist on Steam'·'Watch trailer' 단추가 보였다.",
+      "result": "별 129.4k. 영상 속 'TWENTY SEATS AND A ROASTER' 예시와 'Twenty directions. Three dealt per page.' 목록은 지금 첫 화면에 없고 예시가 Pulsefeed·Saltmarsh·Architecture·Oriel 네 탭으로 바뀌었다. 설명도 '참고 이미지와 규칙, 브라우저 검사'로 바뀌었다."
+    },
+    {
+      "url": "https://uupm.cc",
+      "mode": "text",
+      "result": "UI 스타일 57, 색 팔레트 95, 글꼴 조합 56, 기술 스택 8, 차트 24, 랜딩 패턴 29. 별 163.9k, 'uipro init' 설치 명령, Claude Code·Cursor·Codex 등 지원, Premium 메뉴 있음."
+    },
+    {
+      "url": "https://skills.sh/emilkowalski/skills/emil-design-eng",
+      "mode": "text",
+      "result": "설치 538.3K, GitHub 별 65.4K, 처음 등록 2026-03-16."
+    },
+    {
+      "url": "https://skills.sh/vercel-labs/agent-skills/web-design-guidelines",
+      "mode": "text",
+      "result": "설치 984.2K, GitHub 별 35.9K, 처음 등록 2026-01-19."
+    },
+    {
+      "url": "https://skills.sh/jakubkrehel/skills/better-ui",
+      "mode": "text",
+      "result": "설치 60.7K, GitHub 별 14.2K, 처음 등록 2026-07-10. 영상 속 값(52.0K, Jul 18)과 다르다."
+    },
+    {
+      "url": "https://skills.sh/referodesign/refero_skill/refero-design",
+      "mode": "text",
+      "result": "설치 15.3K, GitHub 별 393, 처음 등록 2026-02-28."
+    }
+  ],
+  "analysis": {
+    "intent": "Claude로 UI를 만드는 사람에게 'AI 티를 없애는 스킬 묶음'을 저장하게 하는 목록형 카드뉴스로 해석했다. 마지막 장은 작성자의 북마크 사이트로 보낸다.",
+    "layout": "표지 1장, 같은 틀(위 머리말, 가운데 녹화, 아래 이름 알약) 8장, 마무리 1장. 녹화는 판 폭 약 92%, 높이 약 75%로 크게 들어간다.",
+    "type": "표지는 굵은 그로테스크 세 줄 가운데 정렬, 본문 장은 녹화 속 사이트 글자에 맡기고 판 글자는 작은 회색 산세리프뿐이다.",
+    "color": "검정 판과 흰·회색 글자만 쓰는 무채색이다. 색은 녹화 속 사이트(Impeccable, Taste, UUPM)에서만 나온다.",
+    "metrics": "측정: 사진 2장·영상 8개 모두 1080×1440(3:4). 영상 길이 10.9×6, 11.83, 8.8, 10.57초, 8개 모두 처음부터 끝까지 되감기 없이 재생. 표지 제목 잉크 폭 판 폭의 50.2%. 눈대중: 녹화 영역 폭 약 92%·높이 약 75%.",
+    "strength": "캡션에 주소 8개를 모두 적어 댓글 유도 없이 바로 찾아갈 수 있다. 판을 무채색으로 비워 녹화가 주인공이 된다. '세 개부터 시작하라'는 우선순위 팁이 실용적이다.",
+    "weakness": "skills.sh 문서 녹화 5개(2·6·7·8·9장)가 모두 어두운 글 페이지를 내렸다 올리는 같은 장면이라 구분되지 않고 글이 작아 읽히지 않는다. 같은 틀 8장 연속이라 단조롭다.",
+    "apply": "디자인 스킬을 고를 때 이 순서(방향 정하기 frontend-design → 정리 Impeccable → 움직임 emil-design-eng → 규칙 검토 web-design-guidelines)를 작업 단계에 맞춰 참고한다. 이 PC에 같은 이름 스킬이 이미 있으므로 새로 설치하지 않고 설치된 것을 쓴다.",
+    "avoid": "문서 페이지를 스크롤만 하는 녹화로 카드뉴스를 채우지 않는다. 설치 수·별 수를 품질 근거로 쓰지 않는다(값이 계속 바뀌고 영상 속 값과 지금 값이 다르다).",
+    "fit": "디자인 도구 소개 카드뉴스, 웹 제작 전 스킬 선택",
+    "compare": "카드뉴스 절차의 '세 장 넘게 같은 뼈대 금지'와 부딪친다. 표지 제목 50.2%는 취향 기록의 큰 글자 70% 기준에 모자란다. 링크를 본문에 적은 점은 절차 3번 '출처 밝히기'와 맞는다. 기존 기록(녹화 2~9장을 정지 화면으로 확인)에 영상 8개 전체 재생과 주소 8곳 확인을 더했고, Taste Skill 첫 화면과 better-ui 수치가 영상과 달라진 것을 새로 찾았다."
+  },
+  "remaining": ""
+}

@@ -11,7 +11,7 @@
 
 <a id="c1"></a>
 
-## 포스터 (17)
+## 포스터 (18)
 
 영화 · 전시 · 공연 · 행사 · 광고 · 타이포그래피 · 그래픽 · 실험 · 카페
 
@@ -23,6 +23,7 @@
 | [INTL international poster competition](../verified/05-posters.md#ig-DfyVRl4DZAv) | 포스터/실험 · 디자인스튜디오/수상작 · #INTL | [DfyVRl4DZAv](https://www.instagram.com/p/DfyVRl4DZAv/) |
 | [adgod x the act](../verified/05-posters.md#ig-DgC1QIIE3t4) | 사진/광고 · 사진/제품 · 사진/음식 · 포스터/카페 · #카페 · #식음료 | [DgC1QIIE3t4](https://www.instagram.com/p/DgC1QIIE3t4/) |
 | [Arte Collective Black Friday collection](../verified/05-posters.md#ig-DgDSKqZjqnh) | 포스터/그래픽 · 데이터시각화/인포그래픽 | [DgDSKqZjqnh](https://www.instagram.com/p/DgDSKqZjqnh/) |
+| [Moodboard Series 01 — 스포츠 문화 무드보드 (Leonora Estudio)](../verified/reviews/DgGa266FC-i.json) | 사진/스포츠 · 그래픽디자인/콜라주 · 브랜딩/아이덴티티 · 포스터/광고 · #무드보드 | [DgGa266FC-i](https://www.instagram.com/p/DgGa266FC-i/) |
 | [NAWZEDESIGN experimental typography](../verified/05-posters.md#ig-DgH8EZOErc9) | 타이포그래피/실험 · 포스터/타이포그래피 | [DgH8EZOErc9](https://www.instagram.com/p/DgH8EZOErc9/) |
 | [Brad Mead poster series](../verified/05-posters.md#ig-DgORAxJAG2w) | 포스터/타이포그래피 · 타이포그래피/실험 | [DgORAxJAG2w](https://www.instagram.com/p/DgORAxJAG2w/) |
 | [Rīm poster shop](../verified/05-posters.md#ig-DgX3SyDEWBE) | 포스터/그래픽 · 타이포그래피/한글 | [DgX3SyDEWBE](https://www.instagram.com/p/DgX3SyDEWBE/) |
@@ -49,7 +50,7 @@
 | [Viral Website Prompts Part 18 — Textura](../verified/reviews/DgIzvLpkVAE.json) | 웹디자인/랜딩페이지 · AI디자인/프롬프트 · 웹인터랙션/커서 · 3D디자인/웹 · SNS디자인/카드뉴스 · #의료 · #핀테크 · #하프톤 | [DgIzvLpkVAE](https://www.instagram.com/p/DgIzvLpkVAE/) |
 | [Seven premium website interactions](../verified/02-websites-ui-design.md#ig-DgNTvDZCMNX) | 웹디자인/인터랙티브 · 웹인터랙션/커서 · 웹인터랙션/스크롤 · 웹인터랙션/호버 · 질감·효과/왜곡 | [DgNTvDZCMNX](https://www.instagram.com/p/DgNTvDZCMNX/) |
 | [Five website prompts (Textura)](../verified/02-websites-ui-design.md#ig-DgQhgrKDohc) | 웹디자인/랜딩페이지 · AI디자인/프롬프트 | [DgQhgrKDohc](https://www.instagram.com/p/DgQhgrKDohc/) |
-| [Swinging-logo hero](../verified/06-motion-templates-grids-colors-textures-trends.md#ig-DgT5eRKT9SR) | 모션그래픽/로고 · 웹디자인/랜딩페이지 · #진자 | [DgT5eRKT9SR](https://www.instagram.com/reel/DgT5eRKT9SR/) |
+| [Pendulum — 줄에 매달린 로고 타일이 문구를 지우는 히어로 (smartduke)](../verified/reviews/DgT5eRKT9SR.json) | 모션그래픽/로고 · 웹디자인/랜딩페이지 · 웹인터랙션/드래그 · 3D디자인/웹 · SNS디자인/릴스 · #진자 | [DgT5eRKT9SR](https://www.instagram.com/reel/DgT5eRKT9SR/) |
 | [Viral Website Prompts Part 14](../verified/02-websites-ui-design.md#ig-Dgc923ojSof) | 웹디자인/랜딩페이지 · AI디자인/프롬프트 | [Dgc923ojSof](https://www.instagram.com/p/Dgc923ojSof/) |
 | [Textura Award Picks Part 6](../verified/02-websites-ui-design.md#ig-Dgil4WykT7b) | 웹디자인/갤러리 · 디자인스튜디오/수상작 | [Dgil4WykT7b](https://www.instagram.com/p/Dgil4WykT7b/) |
 | [Sections & components (Textura Part 8)](../verified/02-websites-ui-design.md#ig-Dgk3BljDYuX) | 웹디자인/섹션 · UI디자인/컴포넌트 | [Dgk3BljDYuX](https://www.instagram.com/p/Dgk3BljDYuX/) |
@@ -60,7 +61,7 @@
 
 <a id="c3"></a>
 
-## UI디자인 (7)
+## UI디자인 (9)
 
 모바일 · 웹 · 대시보드 · 관리자 · SaaS · 컴포넌트 · 디자인시스템
 
@@ -68,8 +69,10 @@
 |---|---|---|
 | [Claude x Figma design skills — NOWB](../verified/01-design-skills-icons.md#ig-Dg59y9CmK54) | 디자인스킬/Figma · 디자인스킬/Claude · UI디자인/디자인시스템 | [Dg59y9CmK54](https://www.instagram.com/p/Dg59y9CmK54/) |
 | [Anti-slop UI libraries Part 3 — craftwork.design](../verified/reviews/Dg71a12jQsU.json) | UI디자인/컴포넌트 · 디자인리소스/라이브러리 · 웹인터랙션/마이크로인터랙션 · UI디자인/디자인시스템 · SNS디자인/카드뉴스 · #React · #shadcn · #다크모드 · #픽셀 | [Dg71a12jQsU](https://www.instagram.com/p/Dg71a12jQsU/) |
-| [Design Skills for Claude — Noah Elhadedy](../verified/01-design-skills-icons.md#ig-DgUq4wjF199) | 디자인스킬/Claude · UI디자인/웹 | [DgUq4wjF199](https://www.instagram.com/p/DgUq4wjF199/) |
-| [6 more UI libraries worth bookmarking](../verified/02-websites-ui-design.md#ig-DgasK1njUq6) | UI디자인/컴포넌트 · UI디자인/대시보드 · 웹인터랙션/마이크로인터랙션 · 데이터시각화/차트 | [DgasK1njUq6](https://www.instagram.com/p/DgasK1njUq6/) |
+| [7 Claude Code Design Skills — Robin van Zessen](../verified/reviews/DgCbnhtiCzI.json) | 디자인스킬/Claude · 디자인스킬/MCP · 브랜딩/아이덴티티 · SNS디자인/카드뉴스 · UI디자인/웹 | [DgCbnhtiCzI](https://www.instagram.com/p/DgCbnhtiCzI/) |
+| [Sites for design engineers — kalypsodesigns](../verified/reviews/DgUhUxYknTW.json) | 디자인리소스/도구 · 디자인스킬/Claude · UI디자인/컴포넌트 · 웹인터랙션/마이크로인터랙션 · SNS디자인/카드뉴스 | [DgUhUxYknTW](https://www.instagram.com/p/DgUhUxYknTW/) |
+| [Design Skills for Claude — Noah Elhadedy](../verified/reviews/DgUq4wjF199.json) | 디자인스킬/Claude · UI디자인/웹 · SNS디자인/카드뉴스 · #스킬목록 | [DgUq4wjF199](https://www.instagram.com/p/DgUq4wjF199/) |
+| [6 more UI libraries worth bookmarking — griffinwooldridge1](../verified/reviews/DgasK1njUq6.json) | UI디자인/컴포넌트 · UI디자인/대시보드 · 웹인터랙션/마이크로인터랙션 · 데이터시각화/차트 · SNS디자인/카드뉴스 | [DgasK1njUq6](https://www.instagram.com/p/DgasK1njUq6/) |
 | [7 UI skills for Claude](../verified/02-websites-ui-design.md#ig-DgcKnFDCHDc) | 디자인스킬/Claude · UI디자인/웹 · 아이콘/라이브러리 | [DgcKnFDCHDc](https://www.instagram.com/p/DgcKnFDCHDc/) |
 | [Sections & components (Textura Part 8)](../verified/02-websites-ui-design.md#ig-Dgk3BljDYuX) | 웹디자인/섹션 · UI디자인/컴포넌트 | [Dgk3BljDYuX](https://www.instagram.com/p/Dgk3BljDYuX/) |
 | [Gallery components (21st)](../verified/02-websites-ui-design.md#ig-Dgv82Cho2QJ) | UI디자인/컴포넌트 · 웹인터랙션/캐러셀 · 3D디자인/웹 · 웹디자인/갤러리 | [Dgv82Cho2QJ](https://www.instagram.com/p/Dgv82Cho2QJ/) |
@@ -89,13 +92,14 @@
 
 <a id="c5"></a>
 
-## 포트폴리오 (1)
+## 포트폴리오 (2)
 
 개인 · 디자이너 · 개발자 · 스튜디오 · 취업 · PDF · 케이스스터디
 
 | 기록 | 분류와 태그 | 원본 |
 |---|---|---|
 | [10 portfolio websites — designbyshiv](../verified/02-websites-ui-design.md#ig-Dg5u-T8DJMM) | 포트폴리오/개인 · 포트폴리오/디자이너 · 포트폴리오/스튜디오 · 3D디자인/공간 · 웹디자인/인터랙티브 · 3D디자인/웹 · #갤러리 | [Dg5u-T8DJMM](https://www.instagram.com/p/Dg5u-T8DJMM/) |
+| [Killer Portfolio — 포트폴리오 사이트 5선 (uxui.heroes)](../verified/reviews/DgfRH4skWuL.json) | 포트폴리오/디자이너 · 포트폴리오/스튜디오 · 웹인터랙션/스크롤 · SNS디자인/카드뉴스 | [DgfRH4skWuL](https://www.instagram.com/p/DgfRH4skWuL/) |
 
 <a id="c6"></a>
 
@@ -109,7 +113,7 @@
 
 <a id="c7"></a>
 
-## 브랜딩 (12)
+## 브랜딩 (13)
 
 로고 · BI · CI · 브랜드가이드 · 리브랜딩 · 아이덴티티
 
@@ -120,8 +124,9 @@
 | [Logo fonts Part 2](../verified/03-fonts-posts.md#ig-DfRQO9fkiTc) | 폰트/영문 · 브랜딩/로고 | [DfRQO9fkiTc](https://www.instagram.com/p/DfRQO9fkiTc/) |
 | [Textura Logos & Identity Part 10](../verified/02-websites-ui-design.md#ig-Dg0hGY0kVHk) | 브랜딩/로고 · 브랜딩/아이덴티티 · 웹디자인/갤러리 | [Dg0hGY0kVHk](https://www.instagram.com/p/Dg0hGY0kVHk/) |
 | [Logo fonts Part 3 (Lumiere Sign)](../verified/03-fonts-posts.md#ig-Dg2QoTFkodF) | 폰트/영문 · 브랜딩/로고 | [Dg2QoTFkodF](https://www.instagram.com/p/Dg2QoTFkodF/) |
-| [7 Claude Code design skills](../verified/01-design-skills-icons.md#ig-DgCbnhtiCzI) | 디자인스킬/Claude · 브랜딩/아이덴티티 · 디자인스킬/MCP | [DgCbnhtiCzI](https://www.instagram.com/p/DgCbnhtiCzI/) |
+| [7 Claude Code Design Skills — Robin van Zessen](../verified/reviews/DgCbnhtiCzI.json) | 디자인스킬/Claude · 디자인스킬/MCP · 브랜딩/아이덴티티 · SNS디자인/카드뉴스 · UI디자인/웹 | [DgCbnhtiCzI](https://www.instagram.com/p/DgCbnhtiCzI/) |
 | [Fonts that look like logos Part 10](../verified/03-fonts-posts.md#ig-DgF_PxNCBSJ) | 폰트/영문 · 브랜딩/로고 | [DgF_PxNCBSJ](https://www.instagram.com/p/DgF_PxNCBSJ/) |
+| [Moodboard Series 01 — 스포츠 문화 무드보드 (Leonora Estudio)](../verified/reviews/DgGa266FC-i.json) | 사진/스포츠 · 그래픽디자인/콜라주 · 브랜딩/아이덴티티 · 포스터/광고 · #무드보드 | [DgGa266FC-i](https://www.instagram.com/p/DgGa266FC-i/) |
 | [Logo grid system — gg.designhub](../verified/06-motion-templates-grids-colors-textures-trends.md#ig-DgHHNKbEyZO) | 브랜딩/로고 · 그리드·레이아웃/모듈 | [DgHHNKbEyZO](https://www.instagram.com/p/DgHHNKbEyZO/) |
 | [Logo Type Fonts — design.deb](../verified/03-fonts-posts.md#ig-DgbokuBk4mO) | 폰트/영문 · 브랜딩/로고 | [DgbokuBk4mO](https://www.instagram.com/p/DgbokuBk4mO/) |
 | [New logo fonts (Yash)](../verified/03-fonts-posts.md#ig-DgpZudDDUrM) | 폰트/영문 · 브랜딩/로고 | [DgpZudDDUrM](https://www.instagram.com/p/DgpZudDDUrM/) |
@@ -195,18 +200,18 @@
 | 기록 | 분류와 태그 | 원본 |
 |---|---|---|
 | [2026 시각디자인과 졸업전시 포스터](../verified/05-posters.md#ig-DfmKZOemKsJ) | 포스터/전시 · 모션그래픽/모션포스터 · #졸업전시 | [DfmKZOemKsJ](https://www.instagram.com/p/DfmKZOemKsJ/) |
-| [OddmentsLab](../verified/06-motion-templates-grids-colors-textures-trends.md#ig-Dg2NmJItmaI) | 디자인리소스/도구 · 모션그래픽/도구 | [Dg2NmJItmaI](https://www.instagram.com/reel/Dg2NmJItmaI/) |
+| [OddmentsLab — 브라우저용 모션·키네틱·제너러티브 그래픽 도구](../verified/reviews/Dg2NmJItmaI.json) | 모션그래픽/도구 · 디자인리소스/도구 · 모션그래픽/키네틱타이포 · SNS디자인/릴스 · #제너러티브 | [Dg2NmJItmaI](https://www.instagram.com/reel/Dg2NmJItmaI/) |
 | [Motion keywords 6](../verified/06-motion-templates-grids-colors-textures-trends.md#ig-Dg33atzoyNV) | 모션그래픽/기법 · 모션그래픽/키네틱타이포 · #마스크 · #순차등장 | [Dg33atzoyNV](https://www.instagram.com/p/Dg33atzoyNV/) |
 | [Design Skills Part 03](../verified/01-design-skills-icons.md#ig-DgCfkfij01Y) | 디자인스킬/MCP · 모션그래픽/도구 | [DgCfkfij01Y](https://www.instagram.com/p/DgCfkfij01Y/) |
 | [Websites for designers that I actually use](../verified/02-websites-ui-design.md#ig-DgE2u_KjiC_) | 디자인리소스/도구 · 아이콘/라이브러리 · 모션그래픽/도구 | [DgE2u_KjiC_](https://www.instagram.com/p/DgE2u_KjiC_/) |
 | [Make it move — 10 design skills](../verified/01-design-skills-icons.md#ig-DgRw-OnkTab) | 디자인리소스/도구 · 3D디자인/셰이더 · 모션그래픽/도구 · 디자인스킬/MCP | [DgRw-OnkTab](https://www.instagram.com/p/DgRw-OnkTab/) |
-| [Swinging-logo hero](../verified/06-motion-templates-grids-colors-textures-trends.md#ig-DgT5eRKT9SR) | 모션그래픽/로고 · 웹디자인/랜딩페이지 · #진자 | [DgT5eRKT9SR](https://www.instagram.com/reel/DgT5eRKT9SR/) |
-| [Movo.video — free motion templates](../verified/06-motion-templates-grids-colors-textures-trends.md#ig-DgVOe8RRzN_) | 디자인리소스/템플릿 · 모션그래픽/영상 | [DgVOe8RRzN_](https://www.instagram.com/reel/DgVOe8RRzN_/) |
+| [Pendulum — 줄에 매달린 로고 타일이 문구를 지우는 히어로 (smartduke)](../verified/reviews/DgT5eRKT9SR.json) | 모션그래픽/로고 · 웹디자인/랜딩페이지 · 웹인터랙션/드래그 · 3D디자인/웹 · SNS디자인/릴스 · #진자 | [DgT5eRKT9SR](https://www.instagram.com/reel/DgT5eRKT9SR/) |
+| [Movo.video — 무료 브라우저 모션 템플릿 편집기 소개 (aartstock)](../verified/reviews/DgVOe8RRzN_.json) | 모션그래픽/도구 · 디자인리소스/템플릿 · 모션그래픽/영상 · 3D디자인/렌더링 · SNS디자인/릴스 | [DgVOe8RRzN_](https://www.instagram.com/reel/DgVOe8RRzN_/) |
 | [8 tools for motion designers](../verified/06-motion-templates-grids-colors-textures-trends.md#ig-Dgenm_Qlzvc) | 모션그래픽/도구 · 3D디자인/셰이더 | [Dgenm_Qlzvc](https://www.instagram.com/p/Dgenm_Qlzvc/) |
 
 <a id="c11"></a>
 
-## 웹인터랙션 (7)
+## 웹인터랙션 (10)
 
 페이지전환 · 스크롤 · 호버 · 커서 · 드래그 · 패럴랙스 · 마이크로인터랙션 · 캐러셀
 
@@ -216,13 +221,16 @@
 | [Anti-slop UI libraries Part 3 — craftwork.design](../verified/reviews/Dg71a12jQsU.json) | UI디자인/컴포넌트 · 디자인리소스/라이브러리 · 웹인터랙션/마이크로인터랙션 · UI디자인/디자인시스템 · SNS디자인/카드뉴스 · #React · #shadcn · #다크모드 · #픽셀 | [Dg71a12jQsU](https://www.instagram.com/p/Dg71a12jQsU/) |
 | [Viral Website Prompts Part 18 — Textura](../verified/reviews/DgIzvLpkVAE.json) | 웹디자인/랜딩페이지 · AI디자인/프롬프트 · 웹인터랙션/커서 · 3D디자인/웹 · SNS디자인/카드뉴스 · #의료 · #핀테크 · #하프톤 | [DgIzvLpkVAE](https://www.instagram.com/p/DgIzvLpkVAE/) |
 | [Seven premium website interactions](../verified/02-websites-ui-design.md#ig-DgNTvDZCMNX) | 웹디자인/인터랙티브 · 웹인터랙션/커서 · 웹인터랙션/스크롤 · 웹인터랙션/호버 · 질감·효과/왜곡 | [DgNTvDZCMNX](https://www.instagram.com/p/DgNTvDZCMNX/) |
-| [6 more UI libraries worth bookmarking](../verified/02-websites-ui-design.md#ig-DgasK1njUq6) | UI디자인/컴포넌트 · UI디자인/대시보드 · 웹인터랙션/마이크로인터랙션 · 데이터시각화/차트 | [DgasK1njUq6](https://www.instagram.com/p/DgasK1njUq6/) |
+| [Pendulum — 줄에 매달린 로고 타일이 문구를 지우는 히어로 (smartduke)](../verified/reviews/DgT5eRKT9SR.json) | 모션그래픽/로고 · 웹디자인/랜딩페이지 · 웹인터랙션/드래그 · 3D디자인/웹 · SNS디자인/릴스 · #진자 | [DgT5eRKT9SR](https://www.instagram.com/reel/DgT5eRKT9SR/) |
+| [Sites for design engineers — kalypsodesigns](../verified/reviews/DgUhUxYknTW.json) | 디자인리소스/도구 · 디자인스킬/Claude · UI디자인/컴포넌트 · 웹인터랙션/마이크로인터랙션 · SNS디자인/카드뉴스 | [DgUhUxYknTW](https://www.instagram.com/p/DgUhUxYknTW/) |
+| [6 more UI libraries worth bookmarking — griffinwooldridge1](../verified/reviews/DgasK1njUq6.json) | UI디자인/컴포넌트 · UI디자인/대시보드 · 웹인터랙션/마이크로인터랙션 · 데이터시각화/차트 · SNS디자인/카드뉴스 | [DgasK1njUq6](https://www.instagram.com/p/DgasK1njUq6/) |
+| [Killer Portfolio — 포트폴리오 사이트 5선 (uxui.heroes)](../verified/reviews/DgfRH4skWuL.json) | 포트폴리오/디자이너 · 포트폴리오/스튜디오 · 웹인터랙션/스크롤 · SNS디자인/카드뉴스 | [DgfRH4skWuL](https://www.instagram.com/p/DgfRH4skWuL/) |
 | [Design Is Manipulating You — 10 everyday design tricks](../verified/05-posters.md#ig-Dgts3n5EoSP) | UX디자인/구매경험 · 패키지디자인/용기 · 웹인터랙션/스크롤 | [Dgts3n5EoSP](https://www.instagram.com/p/Dgts3n5EoSP/) |
 | [Gallery components (21st)](../verified/02-websites-ui-design.md#ig-Dgv82Cho2QJ) | UI디자인/컴포넌트 · 웹인터랙션/캐러셀 · 3D디자인/웹 · 웹디자인/갤러리 | [Dgv82Cho2QJ](https://www.instagram.com/p/Dgv82Cho2QJ/) |
 
 <a id="c12"></a>
 
-## 3D디자인 (6)
+## 3D디자인 (8)
 
 제품 · 웹 · 공간 · 파티클 · 셰이더 · 렌더링 · 시뮬레이션
 
@@ -232,6 +240,8 @@
 | [10 portfolio websites — designbyshiv](../verified/02-websites-ui-design.md#ig-Dg5u-T8DJMM) | 포트폴리오/개인 · 포트폴리오/디자이너 · 포트폴리오/스튜디오 · 3D디자인/공간 · 웹디자인/인터랙티브 · 3D디자인/웹 · #갤러리 | [Dg5u-T8DJMM](https://www.instagram.com/p/Dg5u-T8DJMM/) |
 | [Viral Website Prompts Part 18 — Textura](../verified/reviews/DgIzvLpkVAE.json) | 웹디자인/랜딩페이지 · AI디자인/프롬프트 · 웹인터랙션/커서 · 3D디자인/웹 · SNS디자인/카드뉴스 · #의료 · #핀테크 · #하프톤 | [DgIzvLpkVAE](https://www.instagram.com/p/DgIzvLpkVAE/) |
 | [Make it move — 10 design skills](../verified/01-design-skills-icons.md#ig-DgRw-OnkTab) | 디자인리소스/도구 · 3D디자인/셰이더 · 모션그래픽/도구 · 디자인스킬/MCP | [DgRw-OnkTab](https://www.instagram.com/p/DgRw-OnkTab/) |
+| [Pendulum — 줄에 매달린 로고 타일이 문구를 지우는 히어로 (smartduke)](../verified/reviews/DgT5eRKT9SR.json) | 모션그래픽/로고 · 웹디자인/랜딩페이지 · 웹인터랙션/드래그 · 3D디자인/웹 · SNS디자인/릴스 · #진자 | [DgT5eRKT9SR](https://www.instagram.com/reel/DgT5eRKT9SR/) |
+| [Movo.video — 무료 브라우저 모션 템플릿 편집기 소개 (aartstock)](../verified/reviews/DgVOe8RRzN_.json) | 모션그래픽/도구 · 디자인리소스/템플릿 · 모션그래픽/영상 · 3D디자인/렌더링 · SNS디자인/릴스 | [DgVOe8RRzN_](https://www.instagram.com/reel/DgVOe8RRzN_/) |
 | [8 tools for motion designers](../verified/06-motion-templates-grids-colors-textures-trends.md#ig-Dgenm_Qlzvc) | 모션그래픽/도구 · 3D디자인/셰이더 | [Dgenm_Qlzvc](https://www.instagram.com/p/Dgenm_Qlzvc/) |
 | [Gallery components (21st)](../verified/02-websites-ui-design.md#ig-Dgv82Cho2QJ) | UI디자인/컴포넌트 · 웹인터랙션/캐러셀 · 3D디자인/웹 · 웹디자인/갤러리 | [Dgv82Cho2QJ](https://www.instagram.com/p/Dgv82Cho2QJ/) |
 
@@ -244,7 +254,7 @@
 | 기록 | 분류와 태그 | 원본 |
 |---|---|---|
 | [20 AI design styles](../verified/05-posters.md#ig-De1g24PjT0-) | 그래픽디자인/스타일 · AI디자인/이미지생성 · #미니멀 · #Y2K | [De1g24PjT0-](https://www.instagram.com/reel/De1g24PjT0-/) |
-| [Sports culture moodboard (Leonora)](../verified/05-posters.md#ig-DgGa266FC-i) | 사진/스포츠 · 그래픽디자인/콜라주 · #무드보드 | [DgGa266FC-i](https://www.instagram.com/p/DgGa266FC-i/) |
+| [Moodboard Series 01 — 스포츠 문화 무드보드 (Leonora Estudio)](../verified/reviews/DgGa266FC-i.json) | 사진/스포츠 · 그래픽디자인/콜라주 · 브랜딩/아이덴티티 · 포스터/광고 · #무드보드 | [DgGa266FC-i](https://www.instagram.com/p/DgGa266FC-i/) |
 | [Graphic Design Trends 2027 — alenrogash](../verified/reviews/DgWuqpxFR2F.json) | 디자인트렌드/연도별 · 타이포그래피/레터링 · 그래픽디자인/콜라주 · SNS디자인/카드뉴스 · #2027 · #자수 · #에디토리얼 | [DgWuqpxFR2F](https://www.instagram.com/p/DgWuqpxFR2F/) |
 | [PosterLad personal favourites](../verified/05-posters.md#ig-DgXWOZ6jeIp) | 포스터/그래픽 · 그래픽디자인/기하 | [DgXWOZ6jeIp](https://www.instagram.com/p/DgXWOZ6jeIp/) |
 | [5 graphic design styles that feel like cheating](../verified/05-posters.md#ig-Dgk4kPykuXQ) | 그래픽디자인/스타일 · #브루탈리즘 | [Dgk4kPykuXQ](https://www.instagram.com/p/Dgk4kPykuXQ/) |
@@ -285,7 +295,7 @@
 | 기록 | 분류와 태그 | 원본 |
 |---|---|---|
 | [adgod x the act](../verified/05-posters.md#ig-DgC1QIIE3t4) | 사진/광고 · 사진/제품 · 사진/음식 · 포스터/카페 · #카페 · #식음료 | [DgC1QIIE3t4](https://www.instagram.com/p/DgC1QIIE3t4/) |
-| [Sports culture moodboard (Leonora)](../verified/05-posters.md#ig-DgGa266FC-i) | 사진/스포츠 · 그래픽디자인/콜라주 · #무드보드 | [DgGa266FC-i](https://www.instagram.com/p/DgGa266FC-i/) |
+| [Moodboard Series 01 — 스포츠 문화 무드보드 (Leonora Estudio)](../verified/reviews/DgGa266FC-i.json) | 사진/스포츠 · 그래픽디자인/콜라주 · 브랜딩/아이덴티티 · 포스터/광고 · #무드보드 | [DgGa266FC-i](https://www.instagram.com/p/DgGa266FC-i/) |
 | [ChatGPT product poster designs](../verified/05-posters.md#ig-DgfHanDk5LO) | 포스터/광고 · AI디자인/이미지생성 · 사진/제품 · 상세페이지/전자제품 · #제품연출 | [DgfHanDk5LO](https://www.instagram.com/p/DgfHanDk5LO/) |
 | [Reference sites beyond Pinterest](../verified/02-websites-ui-design.md#ig-DghOckVIXad) | 디자인리소스/라이브러리 · 사진/영화 · 포스터/타이포그래피 | [DghOckVIXad](https://www.instagram.com/p/DghOckVIXad/) |
 
@@ -356,16 +366,24 @@
 
 <a id="c22"></a>
 
-## SNS디자인 (4)
+## SNS디자인 (12)
 
 카드뉴스 · 피드 · 스토리 · 릴스 · 썸네일 · 배너
 
 | 기록 | 분류와 태그 | 원본 |
 |---|---|---|
+| [OddmentsLab — 브라우저용 모션·키네틱·제너러티브 그래픽 도구](../verified/reviews/Dg2NmJItmaI.json) | 모션그래픽/도구 · 디자인리소스/도구 · 모션그래픽/키네틱타이포 · SNS디자인/릴스 · #제너러티브 | [Dg2NmJItmaI](https://www.instagram.com/reel/Dg2NmJItmaI/) |
 | [Anti-slop UI libraries Part 3 — craftwork.design](../verified/reviews/Dg71a12jQsU.json) | UI디자인/컴포넌트 · 디자인리소스/라이브러리 · 웹인터랙션/마이크로인터랙션 · UI디자인/디자인시스템 · SNS디자인/카드뉴스 · #React · #shadcn · #다크모드 · #픽셀 | [Dg71a12jQsU](https://www.instagram.com/p/Dg71a12jQsU/) |
+| [7 Claude Code Design Skills — Robin van Zessen](../verified/reviews/DgCbnhtiCzI.json) | 디자인스킬/Claude · 디자인스킬/MCP · 브랜딩/아이덴티티 · SNS디자인/카드뉴스 · UI디자인/웹 | [DgCbnhtiCzI](https://www.instagram.com/p/DgCbnhtiCzI/) |
 | [Free Icon Resources — suraj.dsgn](../verified/reviews/DgIQT2MCIrD.json) | 아이콘/라이브러리 · 아이콘/라인 · 아이콘/솔리드 · 일러스트/손그림 · SNS디자인/카드뉴스 | [DgIQT2MCIrD](https://www.instagram.com/p/DgIQT2MCIrD/) |
 | [Viral Website Prompts Part 18 — Textura](../verified/reviews/DgIzvLpkVAE.json) | 웹디자인/랜딩페이지 · AI디자인/프롬프트 · 웹인터랙션/커서 · 3D디자인/웹 · SNS디자인/카드뉴스 · #의료 · #핀테크 · #하프톤 | [DgIzvLpkVAE](https://www.instagram.com/p/DgIzvLpkVAE/) |
+| [Pendulum — 줄에 매달린 로고 타일이 문구를 지우는 히어로 (smartduke)](../verified/reviews/DgT5eRKT9SR.json) | 모션그래픽/로고 · 웹디자인/랜딩페이지 · 웹인터랙션/드래그 · 3D디자인/웹 · SNS디자인/릴스 · #진자 | [DgT5eRKT9SR](https://www.instagram.com/reel/DgT5eRKT9SR/) |
+| [Sites for design engineers — kalypsodesigns](../verified/reviews/DgUhUxYknTW.json) | 디자인리소스/도구 · 디자인스킬/Claude · UI디자인/컴포넌트 · 웹인터랙션/마이크로인터랙션 · SNS디자인/카드뉴스 | [DgUhUxYknTW](https://www.instagram.com/p/DgUhUxYknTW/) |
+| [Design Skills for Claude — Noah Elhadedy](../verified/reviews/DgUq4wjF199.json) | 디자인스킬/Claude · UI디자인/웹 · SNS디자인/카드뉴스 · #스킬목록 | [DgUq4wjF199](https://www.instagram.com/p/DgUq4wjF199/) |
+| [Movo.video — 무료 브라우저 모션 템플릿 편집기 소개 (aartstock)](../verified/reviews/DgVOe8RRzN_.json) | 모션그래픽/도구 · 디자인리소스/템플릿 · 모션그래픽/영상 · 3D디자인/렌더링 · SNS디자인/릴스 | [DgVOe8RRzN_](https://www.instagram.com/reel/DgVOe8RRzN_/) |
 | [Graphic Design Trends 2027 — alenrogash](../verified/reviews/DgWuqpxFR2F.json) | 디자인트렌드/연도별 · 타이포그래피/레터링 · 그래픽디자인/콜라주 · SNS디자인/카드뉴스 · #2027 · #자수 · #에디토리얼 | [DgWuqpxFR2F](https://www.instagram.com/p/DgWuqpxFR2F/) |
+| [6 more UI libraries worth bookmarking — griffinwooldridge1](../verified/reviews/DgasK1njUq6.json) | UI디자인/컴포넌트 · UI디자인/대시보드 · 웹인터랙션/마이크로인터랙션 · 데이터시각화/차트 · SNS디자인/카드뉴스 | [DgasK1njUq6](https://www.instagram.com/p/DgasK1njUq6/) |
+| [Killer Portfolio — 포트폴리오 사이트 5선 (uxui.heroes)](../verified/reviews/DgfRH4skWuL.json) | 포트폴리오/디자이너 · 포트폴리오/스튜디오 · 웹인터랙션/스크롤 · SNS디자인/카드뉴스 | [DgfRH4skWuL](https://www.instagram.com/p/DgfRH4skWuL/) |
 
 <a id="c23"></a>
 
@@ -384,7 +402,7 @@ PPT · 제안서 · 사업계획서 · 피치덱 · 보고서
 | 기록 | 분류와 태그 | 원본 |
 |---|---|---|
 | [Arte Collective Black Friday collection](../verified/05-posters.md#ig-DgDSKqZjqnh) | 포스터/그래픽 · 데이터시각화/인포그래픽 | [DgDSKqZjqnh](https://www.instagram.com/p/DgDSKqZjqnh/) |
-| [6 more UI libraries worth bookmarking](../verified/02-websites-ui-design.md#ig-DgasK1njUq6) | UI디자인/컴포넌트 · UI디자인/대시보드 · 웹인터랙션/마이크로인터랙션 · 데이터시각화/차트 | [DgasK1njUq6](https://www.instagram.com/p/DgasK1njUq6/) |
+| [6 more UI libraries worth bookmarking — griffinwooldridge1](../verified/reviews/DgasK1njUq6.json) | UI디자인/컴포넌트 · UI디자인/대시보드 · 웹인터랙션/마이크로인터랙션 · 데이터시각화/차트 · SNS디자인/카드뉴스 | [DgasK1njUq6](https://www.instagram.com/p/DgasK1njUq6/) |
 
 <a id="c25"></a>
 
@@ -411,7 +429,7 @@ PPT · 제안서 · 사업계획서 · 피치덱 · 보고서
 
 <a id="c27"></a>
 
-## 디자인스킬 (9)
+## 디자인스킬 (10)
 
 Claude · GPT · Codex · Figma · MCP · 플러그인
 
@@ -420,28 +438,30 @@ Claude · GPT · Codex · Figma · MCP · 플러그인
 | [Motion, 3D & Polish skills Part 02](../verified/01-design-skills-icons.md#ig-Df4kU6KD4ft) | 디자인스킬/Claude · 웹인터랙션/스크롤 · 3D디자인/웹 · 3D디자인/셰이더 | [Df4kU6KD4ft](https://www.instagram.com/p/Df4kU6KD4ft/) |
 | [5 Claude Skills for UI/UX — nishakumari.design](../verified/01-design-skills-icons.md#ig-DfXiVmvkmAP) | 디자인스킬/Claude · 디자인스킬/Figma · UX디자인/접근성 | [DfXiVmvkmAP](https://www.instagram.com/p/DfXiVmvkmAP/) |
 | [Claude x Figma design skills — NOWB](../verified/01-design-skills-icons.md#ig-Dg59y9CmK54) | 디자인스킬/Figma · 디자인스킬/Claude · UI디자인/디자인시스템 | [Dg59y9CmK54](https://www.instagram.com/p/Dg59y9CmK54/) |
-| [7 Claude Code design skills](../verified/01-design-skills-icons.md#ig-DgCbnhtiCzI) | 디자인스킬/Claude · 브랜딩/아이덴티티 · 디자인스킬/MCP | [DgCbnhtiCzI](https://www.instagram.com/p/DgCbnhtiCzI/) |
+| [7 Claude Code Design Skills — Robin van Zessen](../verified/reviews/DgCbnhtiCzI.json) | 디자인스킬/Claude · 디자인스킬/MCP · 브랜딩/아이덴티티 · SNS디자인/카드뉴스 · UI디자인/웹 | [DgCbnhtiCzI](https://www.instagram.com/p/DgCbnhtiCzI/) |
 | [Design Skills Part 03](../verified/01-design-skills-icons.md#ig-DgCfkfij01Y) | 디자인스킬/MCP · 모션그래픽/도구 | [DgCfkfij01Y](https://www.instagram.com/p/DgCfkfij01Y/) |
 | [Make it move — 10 design skills](../verified/01-design-skills-icons.md#ig-DgRw-OnkTab) | 디자인리소스/도구 · 3D디자인/셰이더 · 모션그래픽/도구 · 디자인스킬/MCP | [DgRw-OnkTab](https://www.instagram.com/p/DgRw-OnkTab/) |
-| [Design Skills for Claude — Noah Elhadedy](../verified/01-design-skills-icons.md#ig-DgUq4wjF199) | 디자인스킬/Claude · UI디자인/웹 | [DgUq4wjF199](https://www.instagram.com/p/DgUq4wjF199/) |
+| [Sites for design engineers — kalypsodesigns](../verified/reviews/DgUhUxYknTW.json) | 디자인리소스/도구 · 디자인스킬/Claude · UI디자인/컴포넌트 · 웹인터랙션/마이크로인터랙션 · SNS디자인/카드뉴스 | [DgUhUxYknTW](https://www.instagram.com/p/DgUhUxYknTW/) |
+| [Design Skills for Claude — Noah Elhadedy](../verified/reviews/DgUq4wjF199.json) | 디자인스킬/Claude · UI디자인/웹 · SNS디자인/카드뉴스 · #스킬목록 | [DgUq4wjF199](https://www.instagram.com/p/DgUq4wjF199/) |
 | [7 UI skills for Claude](../verified/02-websites-ui-design.md#ig-DgcKnFDCHDc) | 디자인스킬/Claude · UI디자인/웹 · 아이콘/라이브러리 | [DgcKnFDCHDc](https://www.instagram.com/p/DgcKnFDCHDc/) |
 | [Icon MCPs for AI agents](../verified/01-design-skills-icons.md#ig-Dgwz6gZCEch) | 아이콘/MCP · 디자인스킬/MCP | [Dgwz6gZCEch](https://www.instagram.com/p/Dgwz6gZCEch/) |
 
 <a id="c28"></a>
 
-## 디자인리소스 (11)
+## 디자인리소스 (12)
 
 목업 · 템플릿 · 무료소스 · 도구 · 라이브러리
 
 | 기록 | 분류와 태그 | 원본 |
 |---|---|---|
-| [OddmentsLab](../verified/06-motion-templates-grids-colors-textures-trends.md#ig-Dg2NmJItmaI) | 디자인리소스/도구 · 모션그래픽/도구 | [Dg2NmJItmaI](https://www.instagram.com/reel/Dg2NmJItmaI/) |
+| [OddmentsLab — 브라우저용 모션·키네틱·제너러티브 그래픽 도구](../verified/reviews/Dg2NmJItmaI.json) | 모션그래픽/도구 · 디자인리소스/도구 · 모션그래픽/키네틱타이포 · SNS디자인/릴스 · #제너러티브 | [Dg2NmJItmaI](https://www.instagram.com/reel/Dg2NmJItmaI/) |
 | [Best websites for designers (Suraj)](../verified/02-websites-ui-design.md#ig-Dg2mV0TCMlO) | 디자인리소스/도구 · 웹디자인/섹션 | [Dg2mV0TCMlO](https://www.instagram.com/p/Dg2mV0TCMlO/) |
 | [Anti-slop UI libraries Part 3 — craftwork.design](../verified/reviews/Dg71a12jQsU.json) | UI디자인/컴포넌트 · 디자인리소스/라이브러리 · 웹인터랙션/마이크로인터랙션 · UI디자인/디자인시스템 · SNS디자인/카드뉴스 · #React · #shadcn · #다크모드 · #픽셀 | [Dg71a12jQsU](https://www.instagram.com/p/Dg71a12jQsU/) |
 | [Websites for designers that I actually use](../verified/02-websites-ui-design.md#ig-DgE2u_KjiC_) | 디자인리소스/도구 · 아이콘/라이브러리 · 모션그래픽/도구 | [DgE2u_KjiC_](https://www.instagram.com/p/DgE2u_KjiC_/) |
 | [Top 100 websites for designers & developers](../verified/06-motion-templates-grids-colors-textures-trends.md#ig-DgNTAGXiLew) | 디자인리소스/도구 · 디자인리소스/라이브러리 | [DgNTAGXiLew](https://www.instagram.com/p/DgNTAGXiLew/) |
 | [Make it move — 10 design skills](../verified/01-design-skills-icons.md#ig-DgRw-OnkTab) | 디자인리소스/도구 · 3D디자인/셰이더 · 모션그래픽/도구 · 디자인스킬/MCP | [DgRw-OnkTab](https://www.instagram.com/p/DgRw-OnkTab/) |
-| [Movo.video — free motion templates](../verified/06-motion-templates-grids-colors-textures-trends.md#ig-DgVOe8RRzN_) | 디자인리소스/템플릿 · 모션그래픽/영상 | [DgVOe8RRzN_](https://www.instagram.com/reel/DgVOe8RRzN_/) |
+| [Sites for design engineers — kalypsodesigns](../verified/reviews/DgUhUxYknTW.json) | 디자인리소스/도구 · 디자인스킬/Claude · UI디자인/컴포넌트 · 웹인터랙션/마이크로인터랙션 · SNS디자인/카드뉴스 | [DgUhUxYknTW](https://www.instagram.com/p/DgUhUxYknTW/) |
+| [Movo.video — 무료 브라우저 모션 템플릿 편집기 소개 (aartstock)](../verified/reviews/DgVOe8RRzN_.json) | 모션그래픽/도구 · 디자인리소스/템플릿 · 모션그래픽/영상 · 3D디자인/렌더링 · SNS디자인/릴스 | [DgVOe8RRzN_](https://www.instagram.com/reel/DgVOe8RRzN_/) |
 | [Reference sites beyond Pinterest](../verified/02-websites-ui-design.md#ig-DghOckVIXad) | 디자인리소스/라이브러리 · 사진/영화 · 포스터/타이포그래피 | [DghOckVIXad](https://www.instagram.com/p/DghOckVIXad/) |
 | [Real sites, fresh picks (Textura Part 9)](../verified/02-websites-ui-design.md#ig-Dgsq1p0EXOY) | 웹디자인/갤러리 · 디자인리소스/도구 | [Dgsq1p0EXOY](https://www.instagram.com/p/Dgsq1p0EXOY/) |
 | [Obsydian prompt library](../verified/02-websites-ui-design.md#ig-Dgt1Lw9kfS9) | AI디자인/프롬프트 · 디자인리소스/라이브러리 | [Dgt1Lw9kfS9](https://www.instagram.com/p/Dgt1Lw9kfS9/) |
@@ -478,11 +498,8 @@ Claude · GPT · Codex · Figma · MCP · 플러그인
 
 <a id="c31"></a>
 
-## 분류 전 (2)
+## 분류 전 (0)
 
 
 
-| 기록 | 분류와 태그 | 원본 |
-|---|---|---|
-| [Sites for Design Engineers — kalypsodesigns](../ui-design/collections/2026-11-29-sites-for-design-engineers-kalypsodesigns.md) |  | [DgUhUxYknTW](https://www.instagram.com/p/DgUhUxYknTW/) |
-| [Killer Portfolio — uxui.heroes](../portfolios/collections/2026-12-03-killer-portfolios-uxui-heroes.md) |  | [DgfRH4skWuL](https://www.instagram.com/p/DgfRH4skWuL/) |
+아직 등록된 자료가 없다.

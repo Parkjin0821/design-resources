@@ -63,9 +63,9 @@
     "groups": 30,
     "subgroups": 190,
     "posts": 106,
-    "pending": 9,
-    "unclassified": 2,
-    "structured": 4,
+    "pending": 0,
+    "unclassified": 0,
+    "structured": 13,
     "historical_only": 93
   }
 }

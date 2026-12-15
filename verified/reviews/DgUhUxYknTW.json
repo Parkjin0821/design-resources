@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-15",
+  "title": "Sites for design engineers — kalypsodesigns",
+  "labels": [
+    "디자인리소스/도구",
+    "디자인스킬/Claude",
+    "UI디자인/컴포넌트",
+    "웹인터랙션/마이크로인터랙션",
+    "SNS디자인/카드뉴스"
+  ],
+  "total": 7,
+  "videos": 0,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "모서리 둥근 주홍(약 #E03A12) 판에 거친 잡티 질감. 왼쪽 가운데에 흰 붓글씨풍 기울어진 'New'와 검은 굵은 그로테스크 세 줄 'Sites for / Design / Engineers.'(왼쪽 정렬, 줄간격 좁음). 다른 요소 없음. 로드 이미지 2160×2880."
+    },
+    {
+      "n": 2,
+      "type": "image",
+      "observed": "흰 판에 benji.org/stageshow 화면 캡처: 'Stageshow' 제목, 2026-10-31 날짜, 한 문단 소개, 아래 회색 판에 가짜 UI 조각(Day·Week·Month 탭과 토글, Gap 26 스테퍼, 'Stageshow' 검색, Design·Build·Ship 체크 목록, Frame 184×84 선택 상자, 파란 Live 버튼, $13,008 매출 그래프, 음악 플레이어, 일본어 가나 자판, 앱 아이콘). 아래쪽은 흐리게 사라지고 가운데 아래 회색 알약에 'https://benji.org/stageshow'. 로드 이미지 2160×2880."
+    },
+    {
+      "n": 3,
+      "type": "image",
+      "observed": "검은 판에 libraries.dev 첫 화면: 상단 메뉴, 가운데 흰 'Libraries and models for next-gen UI'와 설치 수, Browse·Get full access 버튼, 둘레에 흐린 효과 타일(Border beam 등), 아래 Vercel·Google·zendesk·stripe 로고 줄. 화면 전체가 어둡게 눌려 있고 아래 알약 'https://libraries.dev'. 로드 이미지 2160×2880."
+    },
+    {
+      "n": 4,
+      "type": "image",
+      "observed": "연회색 판에 spec-01.vercel.app: 큰 고정폭 'SPEC-01/HARDWARE', 설명 문단, 빨간 밑줄 'INSTALLATION PROMPT', 아래 흰 카드 격자(01 BUTTON 빨간 PLAY·STOP, 02 SWITCH 빨간 POWER 토글, 03 CHECKBOX 검은 SYNC·LOOP·METRO 키, 04 SEGMENTED CONTROL, 05 SLIDER 빨간 볼륨, 06 FLAT KNOB 4개, 07 TEXT FIELD). 왼쪽 위 빨강·노랑·초록·파랑·보라·검정 색 점. 아래 알약 'https://spec-01.vercel.app'. 로드 이미지 2160×2880."
+    },
+    {
+      "n": 5,
+      "type": "image",
+      "observed": "밝은 회백색 그라데이션 판 가운데에 파란 격자무늬 둥근 사각형 3D 앱 아이콘(위에 흰 유리 테 사각형), 아래 큰 검은 'Canvas', 두 줄 소개 'A design tool for Mac where your AI agent works on the same canvas as you.', 검은 'Download for Mac' 버튼. 아래 알약 'https://getcanvas.cc'. 로드 이미지 2160×2880."
+    },
+    {
+      "n": 6,
+      "type": "image",
+      "observed": "코발트 파랑 벽과 베이지 바닥의 연출 사진 장면: 왼쪽 나무 탁자 위 분홍 발 모양 화분과 고사리, 오른쪽 주황 스탠드, 가운데 줄무늬 잠옷 차림 인물. 위 가운데 흰 큰 'HUMAN' + 주황 점 + 세리프 'md', 아래 작은 고정폭 세 줄 메모. 왼쪽 위 머그잔 아이콘, 오른쪽 위 분홍 'index' 단추. 아래 알약 'https://www.human-md.ai'. 로드 이미지 2160×2880."
+    },
+    {
+      "n": 7,
+      "type": "image",
+      "observed": "따뜻한 회갈색 판에 검은 로봇 팔 두 개가 기울어진 접이식 휴대폰을 잡고 있고, 화면에 주황 그라데이션과 'Studio' 글자, 폴더 버튼. 왼쪽 위 'Download 72pt / Free Fonts for Designers', 왼쪽 아래 'Link in bio', 오른쪽 아래 App Store 배지. 다섯 사이트 목록과 별개인 글꼴 앱 광고 장이다. 로드 이미지 2160×2880."
+    }
+  ],
+  "caption": "캡션은 'Sites for design engineers' 한 줄뿐이다. 댓글은 Canvas 추천, 저장해 둔다는 글, Figma·Canva를 쉬게 할 수 있겠다는 글 3개이며 댓글 기능이 제한돼 있다.",
+  "links": [
+    {
+      "url": "https://benji.org/stageshow",
+      "mode": "text",
+      "result": "Benji Taylor의 2026-10-31 글. Stageshow는 에이전트가 '가짜 UI(faux UI)'를 덜 엉성하게 만들도록 돕는 스킬이며, 손으로 만들 때의 작은 결정들을 글로 적어 둔 것이라고 설명한다. 설치 명령은 npx skills add benjitaylor/skills --skill stageshow. 본문의 데모 조각이 슬라이드와 같다(슬라이드는 Gap 26·$13,008, 지금 페이지는 Gap 24·$12,…로 값만 다름)."
+    },
+    {
+      "url": "https://libraries.dev",
+      "mode": "text",
+      "result": "'Libraries and models for next-gen UI'. AI 화면용 UI 효과 라이브러리(Border beam, Thinking orbs, Gooey, Voice ring, Distortion waves, Magnetic UI 등)와 기기 안 ML 모델, 코딩 에이전트용 Skill을 판다. 설치 수 29,574,453, 별 5.5k, Pro 유료와 무료 가입. 슬라이드 캡처 때는 설치 수가 21,313,553 근처로 보였고 별은 5.2k였다."
+    },
+    {
+      "url": "https://spec-01.vercel.app",
+      "mode": "interactive",
+      "action": "02 SWITCH 카드의 POWER 토글을 눌렀다.",
+      "before": "POWER 토글이 빨간 바탕에 흰 손잡이가 오른쪽(ON)에 있는 켜진 상태(aria-checked true).",
+      "after": "손잡이가 왼쪽(OFF)으로 미끄러지고 바탕이 연회색으로 바뀌어 꺼진 상태(aria-checked false)가 됐다.",
+      "result": "Vercel UI SDK 위에 얹은 하드웨어풍 테마. 01 BUTTON부터 16 ACCORDION까지 컴포넌트 카드, 위 메뉴에 PLAYER·PAINT·MIDI·TIMER·COLOR·PHOTO·DASHBOARD 예시 화면, 색 점 6개로 강조색 바꾸기, 상호작용 소리 켜기 단추가 있다."
+    },
+    {
+      "url": "https://getcanvas.cc",
+      "mode": "text",
+      "result": "'Canvas: you and your AI agent on one design canvas'. Mac용 디자인 도구 무료 알파, Apple silicon(M1 이상)과 macOS 26 이상 필요, 에이전트 연결 안내와 36초 소개 영상, 소스는 GitHub, 만든 사람 Antonija. 내려받기는 하지 않았다."
+    },
+    {
+      "url": "https://www.human-md.ai",
+      "mode": "visual",
+      "result": "Briana (Mazzio) May의 2026-04-28 'HUMAN.md' 글. 기계가 잘하는 시대에 사람이 가져오는 것을 적은 '작업 선언문'이며 '규칙을 일부러 깨라' 같은 항목이 이어진다. 첫 화면은 슬라이드와 같은 코발트 벽 연출 사진에 큰 'HUMAN md' 제목이고, 오른쪽 위 watch·index 메뉴가 있다."
+    }
+  ],
+  "analysis": {
+    "intent": "디자인 엔지니어(디자인과 코드를 함께 하는 사람)가 즐겨찾기할 사이트 5개를 장마다 한 곳씩 보여 주고, 끝에 자기 글꼴 앱(72pt)을 광고하는 카드뉴스로 해석했다.",
+    "layout": "표지는 주홍 판에 글자만 왼쪽 정렬. 2~6장은 같은 틀: 둥근 판 가득 사이트 첫 화면 캡처, 아래 1/4은 흐리게 사라지고 가운데 아래에 주소 알약. 7장만 사진 광고다.",
+    "type": "표지는 굵은 그로테스크 세 줄과 손글씨풍 'New' 한 단어의 대비. 2~6장은 각 사이트의 원래 글꼴(Stageshow 산세리프, SPEC-01 고정폭, HUMAN.md 그로테스크+세리프)을 그대로 보여 준다.",
+    "color": "표지 주홍 한 색이 묶음의 기억점이다. 안쪽 장은 사이트 색을 그대로 써서 흰색·검정·연회색·코발트로 장마다 바탕이 바뀐다.",
+    "metrics": "측정: 7장 모두 2160×2880(3:4) 이미지, 영상 없음. 눈대중: 표지 제목 글자 폭이 판 폭의 약 58%, 세 줄 높이가 판 높이의 약 30%. 2~6장 주소 알약은 판 폭의 약 32%, 판 아래 가장자리에서 약 3% 위.",
+    "strength": "주소를 장마다 알약으로 크게 적어 캡션 없이도 찾아갈 수 있다. 사이트 화면을 손대지 않고 보여 줘서 각 사이트의 개성(하드웨어 테마, 연출 사진)이 그대로 전해진다. 아래를 흐리게 날려 캡처의 잘린 끝을 정리했다.",
+    "weakness": "캡션에 사이트 설명이 없어 무엇을 하는 곳인지 화면만 보고 짐작해야 한다. 3장은 화면이 너무 어둡게 눌려 글이 잘 안 읽힌다. 마지막 장 광고가 목록과 구분 표시 없이 이어진다.",
+    "apply": "도구·사이트 소개 카드뉴스를 만들 때 '판 가득 실제 화면 캡처 + 아래 흐림 + 주소 알약' 틀을 쓴다. 표지는 한 색 판에 글자만 두는 구성을 참고한다. UI 작업에서는 SPEC-01처럼 하나의 동작 라이브러리 위에 테마만 바꾸는 방식을 참고한다.",
+    "avoid": "캡처를 어둡게 눌러 글을 못 읽게 하지 않는다. 광고 장을 목록처럼 섞지 않는다. 남의 사이트 화면을 우리 결과물 안에 그대로 넣지 않는다.",
+    "fit": "디자인 도구·리소스 소개 카드뉴스, UI 컴포넌트 탐색, 에이전트로 UI를 만들 때 참고 사이트",
+    "compare": "카드뉴스 절차의 '장마다 한 메시지'와 맞지만 '같은 뼈대 세 장 넘게 반복 금지'와는 부딪친다(2~6장 같은 틀). 기존 기록이 없던 미분석 게시물이라 이번에 처음 원본을 확인했다. libraries.dev 설치 수와 별 수, Stageshow 데모 값이 게시 뒤 바뀐 것을 확인했다."
+  },
+  "remaining": ""
+}
