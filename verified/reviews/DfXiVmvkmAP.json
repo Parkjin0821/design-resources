@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-15",
+  "title": "5 Claude Skills for UI/UX — nishakumari.design",
+  "labels": [
+    "디자인스킬/Claude",
+    "UX디자인/접근성",
+    "UI디자인/디자인시스템",
+    "SNS디자인/카드뉴스",
+    "#완성전점검"
+  ],
+  "total": 7,
+  "videos": 0,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "크림 모눈종이 바탕에 연파랑 별 장식, 작은 알약 'AI FOR DESIGNERS', 세리프 '5 Claude Skills for UI/UX Designers', 한 단어 연파랑 형광 강조."
+    },
+    {
+      "n": 2,
+      "type": "image",
+      "observed": "'CLAUDE SKILL 1 OF 5' 알약, 세리프 '/figma-generate-design', 설명(기존 Figma 디자인 시스템으로 새 화면·컴포넌트 생성), 가운데 전→후 그림, 아래 'USE IT WHEN' 알약과 쓰는 때(아이디어를 빨리 탐색하거나 새 화면이 필요할 때)."
+    },
+    {
+      "n": 3,
+      "type": "image",
+      "observed": "'CLAUDE SKILL 2 OF 5' 알약, 세리프 '/audit-design-system', 설명(구성요소·토큰 일관성 점검(8·12·20px → 8·16·24px 예시)), 가운데 전→후 그림, 아래 'USE IT WHEN' 알약과 쓰는 때(컴포넌트·토큰·스타일을 점검·표준화할 때)."
+    },
+    {
+      "n": 4,
+      "type": "image",
+      "observed": "'CLAUDE SKILL 3 OF 5' 알약, 세리프 '/frontend-design', 설명(디자인을 깔끔한 프런트엔드 코드로), 가운데 전→후 그림, 아래 'USE IT WHEN' 알약과 쓰는 때(빠르게 코드로 구현할 때)."
+    },
+    {
+      "n": 5,
+      "type": "image",
+      "observed": "'CLAUDE SKILL 4 OF 5' 알약, 세리프 '/rad-spacing', 설명(간격 변수로 여백 표준화(10·16·12 → 16·16·16)), 가운데 전→후 그림, 아래 'USE IT WHEN' 알약과 쓰는 때(들쭉날쭉한 간격을 정리할 때)."
+    },
+    {
+      "n": 6,
+      "type": "image",
+      "observed": "'CLAUDE SKILL 5 OF 5' 알약, 세리프 '/accessibility-check', 설명(대비·글자 크기·의미 점검(대비 2.4:1 실패 → 4.5:1 통과 예시)), 가운데 전→후 그림, 아래 'USE IT WHEN' 알약과 쓰는 때(접근성 문제를 일찍 잡을 때)."
+    },
+    {
+      "n": 7,
+      "type": "image",
+      "observed": "'That's a wrap!' 세리프 제목, 요약, 'Follow for more' 알약."
+    }
+  ],
+  "caption": "'CLAUDE' 댓글로 문서를 DM 받으라는 유도와 해시태그.",
+  "links": [],
+  "analysis": {
+    "intent": "디자이너용 Claude 스킬 5개를 '무엇·언제' 카드로 소개.",
+    "layout": "매 장 같은 틀: 번호 알약 → 스킬 이름 → 설명 → 전/후 그림 → 'USE IT WHEN'.",
+    "type": "세리프 제목 + 산세리프 본문, 핵심어에 연파랑 형광.",
+    "color": "크림 모눈 + 연파랑 + 보라 버튼 예시.",
+    "metrics": "1122×1402(약 4:5).",
+    "strength": "스킬마다 전/후 숫자 예시(간격 10·16·12 → 16·16·16, 대비 2.4:1 → 4.5:1)가 있어 점검 기준이 구체적이다.",
+    "weakness": "rad-spacing·audit-design-system은 어떤 스킬 묶음인지 출처가 없다. 형광 단어 강조·별 장식은 우리 금지 목록에 걸린다.",
+    "apply": "이 세션에 이미 있는 스킬과 대응: figma:figma-generate-design, frontend-design, design-ui-check(대비·간격 점검). 시안 완성 전 대비 4.5:1, 간격 변수 통일을 design-ui-check로 확인.",
+    "avoid": "형광 단어 강조, 장식 별.",
+    "fit": "웹·대시보드 완성 전 점검",
+    "compare": "Claude x Figma skills(Dg59y9CmK54)와 같은 주제."
+  },
+  "remaining": "문서는 DM 유도라 보지 않았다."
+}

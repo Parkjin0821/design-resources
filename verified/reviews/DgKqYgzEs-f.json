@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-15",
+  "title": "Font Pairings Part 3 — uxintace (osheacreations 작업 재게시)",
+  "labels": [
+    "타이포그래피/폰트조합",
+    "폰트/필기체",
+    "폰트/세리프",
+    "#빨강1색",
+    "#재게시"
+  ],
+  "total": 7,
+  "videos": 0,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "연민트 바탕, 검정 굵은 'Font Pairings', 'PART. 3', 아래 판 폭을 넘치는 빨강 압축 'FONT'(측정 100%, 판 밖으로 잘림), 오른쪽 위 작은 글줄."
+    },
+    {
+      "n": 2,
+      "type": "image",
+      "observed": "연민트 바탕 가운데 'Noirden' + 'Bickham Script' 짝: 빨강 고대비 세리프 + 검정 필기체가 아래에서 겹침, 위 글자 잉크 폭 88.5%(측정). 아래 작은 서체 이름 줄과 화살표 원."
+    },
+    {
+      "n": 3,
+      "type": "image",
+      "observed": "연민트 바탕 가운데 'Zondaya' + 'Groteska' 짝: 빨강 이탤릭 세리프 + 검정 넓은 산세리프 대문자. 아래 작은 서체 이름 줄과 화살표 원."
+    },
+    {
+      "n": 4,
+      "type": "image",
+      "observed": "연민트 바탕 가운데 'Fanling' + 'Trade Gothic' 짝: 빨강 장식 세리프 + 작은 빨강 산세리프 대문자, 위 글자 잉크 폭 87.0%(측정). 아래 작은 서체 이름 줄과 화살표 원."
+    },
+    {
+      "n": 5,
+      "type": "image",
+      "observed": "연민트 바탕 가운데 'Morganite' + 'Blessed' 짝: 빨강 아주 좁은 산세리프 대문자 + 검정 필기체가 겹침, 위 글자 잉크 폭 90.3%(측정). 아래 작은 서체 이름 줄과 화살표 원."
+    },
+    {
+      "n": 6,
+      "type": "image",
+      "observed": "연민트 바탕 가운데 'Nautica' + 'Radio Grotesk' 짝: 빨강 필기체 + 검정 산세리프 대문자. 아래 작은 서체 이름 줄과 화살표 원."
+    },
+    {
+      "n": 7,
+      "type": "image",
+      "observed": "'Save for later.' 작은 빨강 사각 두 개와 포르투갈어 한 줄."
+    }
+  ],
+  "caption": "해시태그와 'By @osheacreations' 표기. 원작자 작업을 다시 올린 게시물.",
+  "links": [],
+  "analysis": {
+    "intent": "표시용 서체 + 필기체/산세리프 짝 5개. osheacreations 원작 재게시.",
+    "layout": "연민트 바탕 가운데 두 서체를 겹치거나 위아래로, 아래 이름 줄. Cinematic Fonts(DgfqKGYG2YQ)와 같은 틀.",
+    "type": "짝 원리: 큰 쪽은 고대비 세리프·아주 좁은 산세리프, 작은 쪽은 필기체나 넓은 산세리프. 필기체는 큰 글자 아래쪽에 겹쳐 얹는다.",
+    "color": "연민트 + 빨강 + 검정.",
+    "metrics": "1440×1801(4:5). 큰 글자 잉크 폭 87~90%(측정 3장).",
+    "strength": "'큰 글자 + 겹친 필기체' 짝이 포스터 제목 처리로 바로 쓸 수 있다. 1도 빨강 + 검정으로 짝 차이만 보인다.",
+    "weakness": "재게시라 원작 맥락이 없다. 서체 라이선스 안내 없음, 열 서체 모두 USABLE에 없다.",
+    "apply": "USABLE로 같은 짝 원리: 좁은 산세리프(Anton·Bebas Neue·Teko) 큰 제목 + 필기체(Parisienne·Monsieur La Doulaise)를 아래 겹쳐 얹기. 영화 포스터 D·북토크 제목 후보.",
+    "avoid": "게시물 서체 그대로(USABLE 밖), 재게시물을 원작 근거로 쓰기(원작 osheacreations 기준으로).",
+    "fit": "포스터 제목, 표지",
+    "compare": "osheacreations Cinematic(DgfqKGYG2YQ)·Premium(DgQ6XYtm32G)과 같은 작가 계열."
+  },
+  "remaining": "원작 게시물은 따로 찾지 않았다. 서체 라이선스는 확인하지 않았다(USABLE 밖이라 안 씀)."
+}

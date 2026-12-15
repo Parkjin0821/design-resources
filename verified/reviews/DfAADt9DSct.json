@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-15",
+  "title": "Best Color Combos — branzonedesignschool",
+  "labels": [
+    "색상/조합",
+    "#HEX",
+    "#대비",
+    "#2색조합"
+  ],
+  "total": 7,
+  "videos": 0,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "빨강 바탕, 빨강 후드·헤드폰을 쓴 고릴라 3D 렌더, 흰 굵은 'BEST COLOR' 뒤로 머리가 겹치고 빨강 알약 'Combos', 아래 저장·넘기기 안내."
+    },
+    {
+      "n": 2,
+      "type": "image",
+      "observed": "연회색 점 바탕, 위 둥근 카드 'Deep Dark Blue'와 아래 둥근 카드 'Deep Dark Blue(노랑 카드인데 이름이 같음)', 카드 안 이름과 HEX 알약. 이미지에서 뽑은 색 #021E7B / #FFBA09."
+    },
+    {
+      "n": 3,
+      "type": "image",
+      "observed": "연회색 점 바탕, 위 둥근 카드 'Deep Rich Red'와 아래 둥근 카드 'Soft Yellow', 카드 안 이름과 HEX 알약. 이미지에서 뽑은 색 #AB140C / #FFF7D3."
+    },
+    {
+      "n": 4,
+      "type": "image",
+      "observed": "연회색 점 바탕, 위 둥근 카드 'Dark Gray'와 아래 둥근 카드 'Vivid Yellow', 카드 안 이름과 HEX 알약. 이미지에서 뽑은 색 #323232 / #FEDC00."
+    },
+    {
+      "n": 5,
+      "type": "image",
+      "observed": "연회색 점 바탕, 위 둥근 카드 'Muted Blue Green(실제는 거의 검정 올리브)'와 아래 둥근 카드 'Fresh Green(실제는 연노랑)', 카드 안 이름과 HEX 알약. 이미지에서 뽑은 색 #1A1A01 / #FFFFCD."
+    },
+    {
+      "n": 6,
+      "type": "image",
+      "observed": "연회색 점 바탕, 위 둥근 카드 'Retro Arcade'와 아래 둥근 카드 'Pale Yellow(실제는 주황)', 카드 안 이름과 HEX 알약. 이미지에서 뽑은 색 #190132 / #FF4400."
+    },
+    {
+      "n": 7,
+      "type": "image",
+      "observed": "검정 바탕 홍보 장: 휴대폰 속 계정 화면, 작가 사진, 'Follow' 카드, 'Save This For Your Next Design Project'."
+    }
+  ],
+  "caption": "색 조합이 디자인을 바꾼다는 홍보 문구와 저장·댓글 유도.",
+  "links": [],
+  "analysis": {
+    "intent": "강한 명도 대비 2색 조합 5개를 카드로 보여 주는 저장용 게시물.",
+    "layout": "위·아래 두 둥근 카드에 각 색과 이름·HEX.",
+    "type": "굵은 산세리프 색 이름.",
+    "color": "어두운 색 + 밝은 노랑·주황 짝이 대부분(남색+금색, 진빨강+크림, 짙은 회색+노랑, 거의 검정+연노랑, 짙은 보라+주황).",
+    "metrics": "1080×1350(4:5). 색 값은 카드 왼쪽 빈 곳 한 점을 뽑음(JPEG ±2).",
+    "strength": "짝마다 명도 차가 커서 글자·배경으로 바로 쓸 수 있다.",
+    "weakness": "색 이름이 실제 색과 틀린 곳이 3곳(노랑을 Deep Dark Blue, 연노랑을 Fresh Green, 주황을 Pale Yellow로 적음). 표지는 생성 이미지로 보이는 3D 고릴라.",
+    "apply": "포스터 1도+1색 시안에서 '짙은 보라 #190132 + 주황 #FF4400', '짙은 회색 #323232 + 노랑 #FEDC00' 같은 고대비 짝을 바탕·잉크로 쓴다. 이름 말고 측정한 값만 쓴다.",
+    "avoid": "게시물의 색 이름을 그대로 옮기기(틀림).",
+    "fit": "포스터, 카드뉴스 표지",
+    "compare": "색 조합 33종(Palettes) 칸과 겹치는 짝이 있는지 확인 후 없으면 보충."
+  },
+  "remaining": "카드 안 인쇄 HEX는 작아서 읽지 않았다(측정값으로 대체)."
+}

@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-15",
+  "title": "Best Color Combo Part 15 — 346eur",
+  "labels": [
+    "색상/조합",
+    "포스터/그래픽",
+    "#HEX",
+    "#반반분할"
+  ],
+  "total": 7,
+  "videos": 0,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "짙은 회색 바탕 왼쪽 아래 빨강 굵은 'BEST COLOR COMBO' 세 줄, 위 작은 'Part 15'와 흰 'Add to your collection*', 오른쪽 위 작은 바람개비 로고."
+    },
+    {
+      "n": 2,
+      "type": "image",
+      "observed": "판을 위·아래 반으로 나눈 두 색 면. 위 면에 상대 색 굵은 대문자 'COFFEE BEAN'와 HEX, 아래 면에 'RASPBERRY RED'와 HEX, 오른쪽 아래 로고. 글자는 서로의 바탕색. 측정 #2E1E1F / #E30B5C."
+    },
+    {
+      "n": 3,
+      "type": "image",
+      "observed": "판을 위·아래 반으로 나눈 두 색 면. 위 면에 상대 색 굵은 대문자 'BERRY RED'와 HEX, 아래 면에 'ICY BLUE'와 HEX, 오른쪽 아래 로고. 글자는 서로의 바탕색. 측정 #C21121 / #B3E6FB."
+    },
+    {
+      "n": 4,
+      "type": "image",
+      "observed": "판을 위·아래 반으로 나눈 두 색 면. 위 면에 상대 색 굵은 대문자 'REGAL NAVY'와 HEX, 아래 면에 'LEMON CHIFFON'와 HEX, 오른쪽 아래 로고. 글자는 서로의 바탕색. 측정 #0E3B65 / #FAF0CA."
+    },
+    {
+      "n": 5,
+      "type": "image",
+      "observed": "판을 위·아래 반으로 나눈 두 색 면. 위 면에 상대 색 굵은 대문자 'VIBRANT CORAL'와 HEX, 아래 면에 'MORNING BUTTER'와 HEX, 오른쪽 아래 로고. 글자는 서로의 바탕색. 측정 #FE6F61 / #F3D98F."
+    },
+    {
+      "n": 6,
+      "type": "image",
+      "observed": "판을 위·아래 반으로 나눈 두 색 면. 위 면에 상대 색 굵은 대문자 'HUNTER GREEN'와 HEX, 아래 면에 'SAND DUNE'와 HEX, 오른쪽 아래 로고. 글자는 서로의 바탕색. 측정 #3E5F44 / #DDD6B9."
+    },
+    {
+      "n": 7,
+      "type": "image",
+      "observed": "연회색 바탕 책 'COLORS FOR DESIGNERS' 3D 렌더와 커피잔, 전자책 홍보 문구(2481×3308, 다른 크기)."
+    }
+  ],
+  "caption": "나중을 위해 저장하라는 한 줄과 작가 색 책 홍보. 댓글에 Coffee Bean + Raspberry Red 조합이 강렬하다는 반응.",
+  "links": [],
+  "analysis": {
+    "intent": "2색 조합을 판 반반 색면으로 보여 주고 책을 홍보.",
+    "layout": "위·아래 반 분할, 각 면 글자를 상대 면 색으로(서로 바꿔 쓰기).",
+    "type": "굵은 기하 산세리프 대문자 두 줄 이름.",
+    "color": "어두운 색 + 밝은 색 짝 5개(갈색+라즈베리, 빨강+하늘, 남색+크림, 코랄+버터, 사냥꾼 초록+모래).",
+    "metrics": "3000×4000 내외(3:4). 색은 각 면 빈 곳 한 점을 뽑음(JPEG ±2).",
+    "strength": "글자를 상대 면 색으로 써서 두 색만으로 판이 끝난다. 보여 주는 방식 자체가 2도 포스터 구성 예시.",
+    "weakness": "짝마다 설명이 없다. 마지막 장은 광고.",
+    "apply": "2도 포스터·북토크 포스터에서 판을 두 색 면으로 나누고 글자를 서로의 색으로 쓴다. 남색 #0E3B65 + 크림 #FAF0CA, 사냥꾼 초록 #3E5F44 + 모래 #DDD6B9는 북토크·카페에 후보.",
+    "avoid": "반반 분할만 하고 주인공 없는 판(포스터는 큰 글자 하나가 주인공).",
+    "fit": "2도 포스터, 카드뉴스, 메뉴판",
+    "compare": "branzone(DfAADt9DSct)보다 색 이름·값이 맞고 구성 예시까지 있어 근거로 우선."
+  },
+  "remaining": "인쇄 HEX는 측정값으로 대신 적었다(일부 작은 글자 확인 안 함)."
+}

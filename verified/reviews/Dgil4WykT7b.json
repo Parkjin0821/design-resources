@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-15",
+  "title": "Textura Award Picks Part 6 — textura.eu",
+  "labels": [
+    "디자인스튜디오/수상작",
+    "웹디자인/인터랙티브",
+    "디자인리소스/라이브러리",
+    "#어워드",
+    "#레퍼런스찾기"
+  ],
+  "total": 7,
+  "videos": 4,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "검정 바탕, 노랑 알약 'Part 6', 작은 'AWARD PICKS', 흰 굵은 산세리프 'Websites'(파란 선택 상자 모양 테두리)와 이탤릭 세리프 'for design inspiration', 아래 기울어진 사이트 화면 캡처 5장."
+    },
+    {
+      "n": 2,
+      "type": "video",
+      "duration_ms": 10000,
+      "watched_ms": 10000,
+      "observed": "위 'CSS Winner' 제목, 가운데 브라우저 화면 녹화, 아래 두 줄 설명.",
+      "change": "화면 녹화가 수상 사이트 목록을 위에서 아래로 스크롤하고 썸네일이 바뀐다. 제목·설명은 고정."
+    },
+    {
+      "n": 3,
+      "type": "video",
+      "duration_ms": 10000,
+      "watched_ms": 10000,
+      "observed": "'Orpetron' 같은 틀.",
+      "change": "사이트 오브 더 데이 화면 → 기술 태그 목록 → 작품 격자로 스크롤."
+    },
+    {
+      "n": 4,
+      "type": "video",
+      "duration_ms": 10000,
+      "watched_ms": 10000,
+      "observed": "'Best Website Gallery' 같은 틀.",
+      "change": "'MONEY IN CHECK' 큰 세리프 사이트가 커졌다가 목록 화면으로 넘어간다."
+    },
+    {
+      "n": 5,
+      "type": "video",
+      "duration_ms": 10000,
+      "watched_ms": 10000,
+      "observed": "'GetLayers' 같은 틀.",
+      "change": "어두운 템플릿 격자를 스크롤하며 썸네일이 바뀐다."
+    },
+    {
+      "n": 6,
+      "type": "image",
+      "observed": "'Save the list' 목록: 썸네일 + 사이트 이름 + 파랑 고정폭 주소 + 한 줄 설명 4행."
+    },
+    {
+      "n": 7,
+      "type": "image",
+      "observed": "'Want the links?' 아래 흰 굵은 'Comment'와 노랑 상자 속 검정 'REFS', 이탤릭 'and I'll DM you all four.'"
+    }
+  ],
+  "caption": "'REFS' 댓글 유도. 피드 대신 심사위원이 고른 사이트와 점수를 보라는 주장과 4곳 설명(CSS Winner = 수상 이유, Orpetron = 기술별 검색, Best Website Gallery = 차분한 모음, GetLayers = 템플릿).",
+  "links": [
+    {
+      "url": "https://www.csswinner.com",
+      "mode": "visual",
+      "result": "열어 봄. 빨강 머리띠, 그날 수상 사이트 큰 캡처와 이름. 점수 상세는 안 열었다."
+    },
+    {
+      "url": "https://orpetron.com",
+      "mode": "visual",
+      "result": "열어 봄. 'SITE OF THE DAY' 흐르는 글자, 수상작별 Usability·Design·Development 점수(예 5.2/5.4/5.5), 추천 사이트·제작자 목록. 쿠키 배너는 누르지 않았다. 기술 태그 검색은 안 열었다."
+    },
+    {
+      "url": "https://bestwebsite.gallery",
+      "mode": "visual",
+      "result": "열어 봄. 회색 바탕 가운데 고대비 세리프 사이트 이름, 브라우저 틀 안 캡처, Sites·Links·Tags 메뉴."
+    },
+    {
+      "url": "https://www.getlayers.ai/templates",
+      "mode": "visual",
+      "result": "열어 봄. 'Immersive website prompts' 어두운 템플릿 목록과 필터 줄. 쿠키 배너는 누르지 않았다."
+    }
+  ],
+  "analysis": {
+    "intent": "웹 레퍼런스를 고를 때 수상 사이트와 점수를 보라는 안내. 텍스쳐 연재 6편.",
+    "layout": "영상 장은 위 제목 + 가운데 화면 녹화 + 아래 설명의 고정 틀, 앞뒤에 표지와 목록 장.",
+    "type": "굵은 산세리프 + 이탤릭 세리프 대비, 주소는 파랑 고정폭.",
+    "color": "검정 바탕 + 흰 글자 + 노랑 강조 하나(알약, REFS 상자).",
+    "metrics": "사진 2160×2880, 영상 1080×1440. 영상 4편 모두 10초, 끝까지 재생(1초마다 화면 확인).",
+    "strength": "Orpetron처럼 GSAP·WebGL 같은 기술로 수상작을 찾을 수 있는 곳을 알려 준다. 점수 세 항목(사용성·디자인·개발)이 보인다.",
+    "weakness": "자체 분석은 없고 목록뿐이다.",
+    "apply": "웹 메인 v4·포트폴리오 3D 레퍼런스를 찾을 때 Orpetron에서 WebGL 태그 수상작을 찾아 실제 사이트를 열어 본다. 레퍼런스 기록에 사용성 점수를 같이 적는다.",
+    "avoid": "수상작을 통째로 따라 만들기.",
+    "fit": "웹 레퍼런스 찾기",
+    "compare": "design-resources의 웹 레퍼런스 사이트 목록과 겹치는지 확인할 것(02_레퍼런스 사이트 목록)."
+  },
+  "remaining": "Orpetron 기술 태그 페이지와 CSS Winner 점수 상세는 열지 않았다."
+}

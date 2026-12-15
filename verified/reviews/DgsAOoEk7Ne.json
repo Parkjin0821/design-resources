@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-15",
+  "title": "Color Combos — brand personality palettes — raktimcreates",
+  "labels": [
+    "색상/조합",
+    "브랜딩/아이덴티티",
+    "#3색조합",
+    "#AI콘텐츠라벨"
+  ],
+  "total": 7,
+  "videos": 0,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "짙은 남색 바탕, 분홍·보라 비늘 뱀 3D 렌더, 흰 'Color'와 고대비 이탤릭 세리프 'Combos', 'Which Palette Is Your Brand's Personality?'."
+    },
+    {
+      "n": 2,
+      "type": "image",
+      "observed": "판을 가로 세 띠로 나눈 3색 팔레트(Rosy Blush·Peach Cream·Denim Sky). 각 띠에 이웃 색으로 쓴 굵은 이름과 성격 두 단어(달콤·로맨틱 / 부드러움 / 차분·몽환). 측정 #E29AA5 / #F9F0E7 / #81B1CF."
+    },
+    {
+      "n": 3,
+      "type": "image",
+      "observed": "판을 가로 세 띠로 나눈 3색 팔레트(Olive Grove·Stone Linen·Forest Ink). 각 띠에 이웃 색으로 쓴 굵은 이름과 성격 두 단어(흙·소박 / 조용·자연 / 깊음·무드). 측정 #848237 / #DDDBCE / #12150E."
+    },
+    {
+      "n": 4,
+      "type": "image",
+      "observed": "판을 가로 세 띠로 나눈 3색 팔레트(Merlot Velvet·Latte Foam·Sage Mist). 각 띠에 이웃 색으로 쓴 굵은 이름과 성격 두 단어(풍부·세련 / 따뜻·온화 / 신선·차분). 측정 #611E2F / #DDC8B3 / #A5B297."
+    },
+    {
+      "n": 5,
+      "type": "image",
+      "observed": "판을 가로 세 띠로 나눈 3색 팔레트(Charcoal Silk·Warm Sand·Soft Pearl). 각 띠에 이웃 색으로 쓴 굵은 이름과 성격 두 단어(정제·단단 / 중립·우아 / 가벼움·고요). 측정 #2E2E2E / #D8C4A3 / #FDF7EB."
+    },
+    {
+      "n": 6,
+      "type": "image",
+      "observed": "판을 가로 세 띠로 나눈 3색 팔레트(Midnight Indigo·Ice Whisper·Violet Voltage). 각 띠에 이웃 색으로 쓴 굵은 이름과 성격 두 단어(어둠·매끈 / 선명·깨끗 / 생생·대담). 측정 #1F1E2C / #F5F6FA / #892BE1."
+    },
+    {
+      "n": 7,
+      "type": "image",
+      "observed": "풀 언덕 위 의자 3D 렌더 사진, 이탤릭 세리프 'Comment “Color”' 안내."
+    }
+  ],
+  "caption": "'COLOR' 댓글 유도뿐. 인스타그램이 'AI 콘텐츠' 라벨을 붙였다.",
+  "links": [],
+  "analysis": {
+    "intent": "브랜드 성격별 3색 팔레트 5개. 색 코드는 DM 유도.",
+    "layout": "가로 세 띠, 띠마다 이웃 색으로 이름 + 성격.",
+    "type": "굵은 산세리프 이름, 표지는 이탤릭 세리프.",
+    "color": "어두운 색 1 + 중간 1 + 밝은 1 구성(Forest Ink, Charcoal Silk, Midnight Indigo가 어두운 축).",
+    "metrics": "1440×1920(3:4). 색은 띠마다 왼쪽 빈 곳 한 점 측정(게시물엔 HEX 없음).",
+    "strength": "성격 두 단어가 붙어 브랜드 성격에서 팔레트를 고르게 한다. 띠 안 글자를 이웃 띠 색으로 써서 3색만으로 끝난다.",
+    "weakness": "HEX를 공개하지 않는다(측정값으로 대신). 표지·끝 장은 AI 생성 이미지 라벨. Violet Voltage는 보라(금지 쪽).",
+    "apply": "북토크 포스터 후보: Olive Grove #848237 + Stone Linen #DDDBCE + Forest Ink #12150E(흙·조용·깊음). 대시보드 어두운 테마 후보: Charcoal Silk 계열.",
+    "avoid": "Violet Voltage(보라), 표지 같은 생성 이미지.",
+    "fit": "브랜딩 색 정하기, 포스터",
+    "compare": "vamshi(DgKtHZenw0Z)는 한 색 단계, 여기는 성격별 3색, 346eur는 2색 짝. 시안마다 색 고르는 축을 다르게 쓸 수 있다."
+  },
+  "remaining": "게시물 HEX는 DM 유도라 보지 않았다(측정값만)."
+}

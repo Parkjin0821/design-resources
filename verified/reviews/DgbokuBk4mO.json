@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-15",
+  "title": "Logo Type Fonts — design.deb",
+  "labels": [
+    "폰트/디스플레이",
+    "브랜딩/로고",
+    "사진/풍경",
+    "#로고타입",
+    "#생성이미지추정",
+    "#다운로드유도"
+  ],
+  "total": 7,
+  "videos": 0,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "검정 바탕, 쇠사슬을 휘두르는 인물 사진, 흰 'LOGO TYPE'과 주황 그라데이션 굵은 'FONTS', 뒤 흐린 큰 글자."
+    },
+    {
+      "n": 2,
+      "type": "image",
+      "observed": "주황 줄무늬 길이 뻗는 어두운 숲길 사진 가운데 흰 'Gebuk'(둥근 기하 산세리프, 글자 일부가 끊김), 위 'LEARN DESIGN'과 'PAGE 01', 아래 작가 이름과 화살표 버튼."
+    },
+    {
+      "n": 3,
+      "type": "image",
+      "observed": "어둠 속 이끼 덮인 바위 사진 가운데 흰 'King Sky'(넓고 굵은 각진 글자), 위 'LEARN DESIGN'과 'PAGE 02', 아래 작가 이름과 화살표 버튼."
+    },
+    {
+      "n": 4,
+      "type": "image",
+      "observed": "풀밭과 날리는 잎, 서 있는 인물 사진 가운데 흰 'ROBA'(굵은 기하 대문자, 가로획 생략), 위 'LEARN DESIGN'과 'PAGE 03', 아래 작가 이름과 화살표 버튼."
+    },
+    {
+      "n": 5,
+      "type": "image",
+      "observed": "늪 숲 사진 가운데 흰 'Sogea'(가는 기하 글자, 획 끝이 열림), 위 'LEARN DESIGN'과 'PAGE 04', 아래 작가 이름과 화살표 버튼."
+    },
+    {
+      "n": 6,
+      "type": "image",
+      "observed": "붉은 숲과 등불 사진 가운데 흰 'Kagsto'(굵은 둥근 연결 글자), 위 'LEARN DESIGN'과 'PAGE 05', 아래 작가 이름과 화살표 버튼."
+    },
+    {
+      "n": 7,
+      "type": "image",
+      "observed": "작가 계정 화면 캡처와 'FOLLOW FOR MORE', 'Comment FONTS for Download Link' 상자."
+    }
+  ],
+  "caption": "(캡션 텍스트를 읽지 못함)",
+  "links": [],
+  "analysis": {
+    "intent": "로고용 기하 디스플레이 서체 5개를 어두운 풍경 위에 보여 주고 다운로드 링크를 댓글로 유도.",
+    "layout": "어두운 풍경 전면 + 가운데 흰 서체 이름 + 위 페이지 번호.",
+    "type": "기하 산세리프 계열, 획 생략·끊김으로 로고처럼 만든 글자.",
+    "color": "어두운 사진 + 흰 글자, 표지만 주황.",
+    "metrics": "1080×1440(3:4).",
+    "strength": "글자 하나만 놓고 획 생략(ROBA)·열린 획 끝(Sogea) 같은 로고타입 처리를 비교할 수 있다.",
+    "weakness": "서체 출처·라이선스 없음, 다섯 서체 모두 USABLE에 없다. 배경이 생성 이미지로 보인다.",
+    "apply": "로고타입이 필요할 때 USABLE 기하 서체(Unbounded·Exo 2 등)에서 가로획을 지우거나 획 끝을 여는 식으로 손본다(로고 격자 DgHHNKbEyZO 규칙과 함께).",
+    "avoid": "게시물 서체 사용, 생성 풍경 사진.",
+    "fit": "로고타입",
+    "compare": "Futuristic Fonts(DgX5_UYFHzl)는 USABLE과 일치, 여기는 대체 필요."
+  },
+  "remaining": "캡션 원문과 서체 출처를 확인하지 못했다."
+}

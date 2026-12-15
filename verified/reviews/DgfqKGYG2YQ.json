@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-15",
+  "title": "Cinematic Fonts — osheacreations",
+  "labels": [
+    "폰트/디스플레이",
+    "타이포그래피/폰트조합",
+    "포스터/영화",
+    "사진/풍경",
+    "#서체추천",
+    "#저장용"
+  ],
+  "total": 8,
+  "videos": 0,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "표지: 연민트 바탕에 빨강 압축 산세리프 'CINE / MATIC / FONTS' 세 줄이 판 폭 76.4%(측정)를 채우고, 오른쪽에 작은 검정 글줄 두 줄, 오른쪽 아래 화살표 원."
+    },
+    {
+      "n": 2,
+      "type": "image",
+      "observed": "'The Picnic Club': 산과 들판 노을 사진 위 흰 고대비 세리프 두 줄, 아래 작은 서체 이름."
+    },
+    {
+      "n": 3,
+      "type": "image",
+      "observed": "'DRUK TEXT WIDE': 노을 도로 사진 맨 위에 넓은 굵은 산세리프 흰 글자."
+    },
+    {
+      "n": 4,
+      "type": "image",
+      "observed": "'Blue Cosmic': 풀밭에 선 여자 사진 위 흰 장식 세리프(별 모양 글자 이음)."
+    },
+    {
+      "n": 5,
+      "type": "image",
+      "observed": "저장 권유 장: 흰 바탕 왼쪽 아래 큰 검정 산세리프 'SAVE FOR LATER.' 세 줄과 포르투갈어 작은 글줄."
+    },
+    {
+      "n": 6,
+      "type": "image",
+      "observed": "'Thunder': 골목 사진 가운데 흰 굵은 압축 산세리프 한 단어가 사진 폭 대부분을 채운다."
+    },
+    {
+      "n": 7,
+      "type": "image",
+      "observed": "'Frandy': 초록 들판 사진 위 흰 붓 필기체."
+    },
+    {
+      "n": 8,
+      "type": "image",
+      "observed": "끝 장: 작은 빨강 사각 두 개와 팔로우·링크 안내 영어·포르투갈어 글줄, 아래에 흐린 'LET'S GO' 큰 글자."
+    }
+  ],
+  "caption": "짧은 감탄 한 줄과 해시태그. 댓글 다수가 'Fonts'를 남겨 자료를 받으려 한다(댓글 키워드 유도형). 한 댓글은 '크림 바탕 빨강 큰 글자가 바로 기억에 남는다'고 적었다.",
+  "links": [],
+  "analysis": {
+    "intent": "영화 포스터 분위기를 내는 서체 다섯 개를 풍경 사진 위에 얹어 보여 주는 저장용 서체 추천.",
+    "layout": "표지는 글자만, 본문은 연민트 여백 안 사진 한 장 + 가운데 흰 서체 이름 + 아래 작은 이름 줄 + 화살표 원. 끝 두 장은 저장·팔로우 안내.",
+    "type": "The Picnic Club(고대비 세리프), Druk Text Wide(넓은 굵은 산세리프), Blue Cosmic(장식 세리프), Thunder(굵은 압축 산세리프), Frandy Script(붓 필기체).",
+    "color": "연민트 틀 + 노을·풀밭 사진 + 흰 글자. 표지만 빨강.",
+    "metrics": "2000×2500(4:5). 표지 빨강 글자 잉크 폭 76.4%(측정). Thunder는 사진 폭 대부분을 채우나 틀 색이 측정에 섞여 숫자를 확정하지 못했다.",
+    "strength": "표지가 서체 하나로 판 폭 76%를 채워 썸네일에서 바로 읽힌다. 본문은 '사진 한 장 + 흰 제목 한 줄'이라 영화 포스터 제목 처리를 빠르게 비교할 수 있다.",
+    "weakness": "서체 라이선스·출처 안내가 없다. Druk Text Wide는 Commercial Type 유료 서체로 알려져 있다(라이선스 페이지는 안 봄).",
+    "apply": "영화 포스터 D 제목 후보를 USABLE에서 같은 성격으로 고른다: 고대비 세리프 → Instrument Serif·Fraunces, 넓은 굵은 산세리프 → Unbounded Bold, 굵은 압축 → Anton·Bebas Neue·Teko, 필기체 → Parisienne·Monsieur La Doulaise. 표지처럼 압축 글자 세 줄로 판 폭 70% 이상 채우는 판을 한 안으로.",
+    "avoid": "게시물에 나온 서체를 그대로 쓰기(USABLE 밖), 남의 풍경 사진 쓰기.",
+    "fit": "영화·공연 포스터 제목, 서체 고르기",
+    "compare": "Tall Fonts(Dg7x8MgE29e)와 같은 '서체 추천' 형식. 두 건 모두 USABLE 대체 짝을 붙여 둔다."
+  },
+  "remaining": "The Picnic Club, Blue Cosmic, Thunder, Frandy Script 라이선스는 확인하지 않았다(모두 USABLE 밖이라 쓰지 않음)."
+}

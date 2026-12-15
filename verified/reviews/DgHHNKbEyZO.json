@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-15",
+  "title": "Logo grid system — gg.designhub",
+  "labels": [
+    "브랜딩/로고",
+    "그리드·레이아웃/모듈",
+    "#광학보정",
+    "#여백규칙",
+    "#로고격자"
+  ],
+  "total": 8,
+  "videos": 0,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "표지: 흰 바탕 굵은 검정 'Steal my grid system.', 아래 종이 위에 실제 유명 기업 로고들을 연필 격자로 그린 사진과 컴퍼스·자."
+    },
+    {
+      "n": 2,
+      "type": "image",
+      "observed": "'Start with one unit.' 한 단위(정사각·원)로 획 굵기 1, 틈 1, 모서리 ½을 정하는 예시 'R' 모양 로고 도면과 오른쪽 규칙 표, 아래 회색 요약 상자."
+    },
+    {
+      "n": 3,
+      "type": "image",
+      "observed": "'Circle grid for curves.' 황금비 1:1.618 원들로 곡선을 만드는 'S' 도면."
+    },
+    {
+      "n": 4,
+      "type": "image",
+      "observed": "'Lock your angles.' 30°·45°·60° 중 한두 개만 쓰라는 각도 도면과 오른쪽 각도별 용도."
+    },
+    {
+      "n": 5,
+      "type": "image",
+      "observed": "'Grid first, eye second.' 격자만 맞춘 A와 눈으로 보정한 A 비교(원은 작아 보여 격자 밖으로 살짝, 접합부는 가늘게)."
+    },
+    {
+      "n": 6,
+      "type": "image",
+      "observed": "'Icon + wordmark on one grid.' 심볼과 글자가 같은 기준선·캡하이트·획 굵기를 쓰는 'Venlight' 도면."
+    },
+    {
+      "n": 7,
+      "type": "image",
+      "observed": "'Clear space from the logo itself.' 로고의 한 부분(O 폭)을 여백 단위로 쓰는 'Recycle Wise' 도면과 앱 아이콘·명함·광고판 적용."
+    },
+    {
+      "n": 8,
+      "type": "image",
+      "observed": "끝 장: 'Grids aren't decoration. They're the strategy.' 'BRAND' 댓글 유도, 저장 권유."
+    }
+  ],
+  "caption": "좋은 로고는 격자·비율·곡선·각도·간격 체계 위에 짓는다는 설명, 'BRAND' 댓글 유도.",
+  "links": [],
+  "analysis": {
+    "intent": "로고를 단위·원·각도·광학 보정·여백 순서로 짓는 과정을 도면으로 보여 준다.",
+    "layout": "매 장 같은 틀: 굵은 두 줄 제목 + 한 줄 설명 + 가운데 도면 + 아래 회색 요약 상자. 오른쪽 위 페이지 번호.",
+    "type": "굵은 산세리프 제목, 작은 산세리프 설명.",
+    "color": "흰·검정·회색만. 색 없이 도면으로 설득.",
+    "metrics": "원본 이미지 1080×1350(측정, 4:5), 8장. 장마다 로고 하나가 판 폭의 절반 안팎을 차지한다(눈대중).",
+    "strength": "'격자 먼저, 눈이 마지막'(원은 살짝 키우고 접합부는 가늘게)처럼 실제 보정 규칙이 있다. 로고 한 부분을 여백 단위로 쓰는 법이 실용적.",
+    "weakness": "표지에 실제 기업 로고가 그려져 있다(규칙 4상 옮기면 안 됨).",
+    "apply": "개인 표기(박진/PARK JIN) 로고나 포스터 큰 글자를 만들 때: 한 단위로 획·틈을 맞추고, 각도는 하나만, 원형은 광학 보정. 포스터 큰 숫자·글자도 같은 보정 규칙.",
+    "avoid": "표지의 남의 로고, 격자선을 결과물에 남기기.",
+    "fit": "로고, 포스터 큰 글자 레터링",
+    "compare": "Logobook(Dg0hGY0kVHk 링크)은 형태 모음, 여기는 짓는 법. 같은 작가의 브랜드 가이드(DgxZlS_E5kc)와 이어진다."
+  },
+  "remaining": ""
+}

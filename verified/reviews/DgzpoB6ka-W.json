@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-15",
+  "title": "Font pairings — raktimcreates",
+  "labels": [
+    "타이포그래피/폰트조합",
+    "폰트/필기체",
+    "질감·효과/노이즈",
+    "포스터/타이포그래피",
+    "#리소질감",
+    "#USABLE일부일치"
+  ],
+  "total": 7,
+  "videos": 0,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "흰 바탕 패션 인물 두 명 사진, 위 필기체 'Font'와 굵은 'pairings'가 겹친 제목."
+    },
+    {
+      "n": 2,
+      "type": "image",
+      "observed": "짙은 자주 바탕에 거친 입자, 가장자리는 청록으로 번진 리소 같은 질감. 가운데 크림색 'DETAILS matter.'(굵은 대문자와 넓은 소문자 두 줄), 아래 'Garet Heavy + Monument Extended' 서체 이름."
+    },
+    {
+      "n": 3,
+      "type": "image",
+      "observed": "짙은 자주 바탕에 거친 입자, 가장자리는 청록으로 번진 리소 같은 질감. 가운데 크림색 'Trust TIMING'(필기체가 넓은 굵은 대문자 위에 겹침), 아래 'Mea Culpa + Druk Wide Bold' 서체 이름."
+    },
+    {
+      "n": 4,
+      "type": "image",
+      "observed": "짙은 자주 바탕에 거친 입자, 가장자리는 청록으로 번진 리소 같은 질감. 가운데 크림색 'Stay. curious'(굵은 넓은 산세리프 + 큰 이탤릭 세리프), 아래 'Unbounded Bold + Instrument Serif Italic' 서체 이름."
+    },
+    {
+      "n": 5,
+      "type": "image",
+      "observed": "짙은 자주 바탕에 거친 입자, 가장자리는 청록으로 번진 리소 같은 질감. 가운데 크림색 'Think differently'(가는 고대비 세리프 + 이탤릭 필기 세리프), 아래 'Belgan Aesthetic + Nympha' 서체 이름."
+    },
+    {
+      "n": 6,
+      "type": "image",
+      "observed": "짙은 자주 바탕에 거친 입자, 가장자리는 청록으로 번진 리소 같은 질감. 가운데 크림색 'Start simple'(좁은 굵은 산세리프 위에 필기체가 겹침), 아래 'Placard Next Condensed + Slight' 서체 이름."
+    },
+    {
+      "n": 7,
+      "type": "image",
+      "observed": "흰 바탕 흑백 손 사진이 'Comment' 'Now' 키보드 키를 누름, 필기체 'fonts' 댓글 유도."
+    }
+  ],
+  "caption": "(캡션 대신 댓글 다수가 'Fonts' — 키워드 유도형)",
+  "links": [],
+  "analysis": {
+    "intent": "짧은 문구 두 단어를 서체 짝으로 조판한 5장. 서체 이름을 판에 적었다.",
+    "layout": "매 장 같은 틀: 질감 바탕 가운데 두 줄 문구 + 아래 서체 이름.",
+    "type": "굵은/넓은 대문자 + 필기체·이탤릭 짝. 필기체를 굵은 글자 위에 겹쳐 얹는 방식이 두 번(Trust, Start).",
+    "color": "짙은 자주 + 청록 번짐 + 크림 글자(2도 리소 느낌).",
+    "metrics": "1440×1920(3:4).",
+    "strength": "Unbounded Bold + Instrument Serif Italic 짝은 둘 다 USABLE에 있어 바로 쓸 수 있다. 자주+청록 번짐 질감이 리소 인쇄 느낌을 낸다.",
+    "weakness": "나머지 8개 서체는 USABLE 밖(Druk Wide는 유료). 표지 인물 사진 출처 없음.",
+    "apply": "북토크·리소 전시 포스터: Unbounded Bold(짧은 대문자) + Instrument Serif Italic(이어지는 단어) 짝, 자주 바탕 + 청록 번짐 2도 질감. Placard 대신 Anton/Teko + Parisienne으로 '좁은 굵은 글자 위 필기체 겹치기'.",
+    "avoid": "USABLE 밖 서체, 질감을 모든 시안에 반복.",
+    "fit": "포스터, 표지",
+    "compare": "osheacreations 짝(DgKqYgzEs-f)과 같은 '굵은 글자 + 겹친 필기체' 원리. 이쪽은 USABLE 짝이 하나 있다."
+  },
+  "remaining": "캡션 원문은 읽지 못했다."
+}

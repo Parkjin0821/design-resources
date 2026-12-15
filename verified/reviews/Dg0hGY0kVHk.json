@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-15",
+  "title": "Logos & identity — Textura Part 10 — textura.us",
+  "labels": [
+    "브랜딩/로고",
+    "브랜딩/아이덴티티",
+    "디자인리소스/라이브러리",
+    "#레퍼런스사이트",
+    "#레퍼런스찾기"
+  ],
+  "total": 7,
+  "videos": 4,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "Award Picks(Dgil4WykT7b)와 같은 표지 틀. 노랑 'Part 10', 'LOGOS & IDENTITY', 흰 'Websites'와 이탤릭 'for design inspiration', 아래 로고 사이트 캡처 5장."
+    },
+    {
+      "n": 2,
+      "type": "video",
+      "duration_ms": 10000,
+      "watched_ms": 10000,
+      "observed": "'Logobook' 제목 + 화면 녹화 + 설명.",
+      "change": "흑백 심볼 격자를 아래로 스크롤하며 칸이 바뀐다."
+    },
+    {
+      "n": 3,
+      "type": "video",
+      "duration_ms": 10000,
+      "watched_ms": 10000,
+      "observed": "'Logosystem' 같은 틀.",
+      "change": "색 로고 카드 격자 → 6초 뒤 흰 빈 화면(로딩 중 화면)으로 끝난다."
+    },
+    {
+      "n": 4,
+      "type": "video",
+      "duration_ms": 10000,
+      "watched_ms": 10000,
+      "observed": "'Brand New' 같은 틀.",
+      "change": "글 목록 → 로고 전후 비교 화면으로 스크롤."
+    },
+    {
+      "n": 5,
+      "type": "video",
+      "duration_ms": 10000,
+      "watched_ms": 10000,
+      "observed": "'GetLayers' 같은 틀.",
+      "change": "Award Picks 5장과 같은 화면 녹화(프레임이 같다)."
+    },
+    {
+      "n": 6,
+      "type": "image",
+      "observed": "'Save the list' 4행 목록(Logobook, Logosystem, Brand New, GetLayers)."
+    },
+    {
+      "n": 7,
+      "type": "image",
+      "observed": "'Comment' + 노랑 상자 'INSPO' + 'and I'll DM you all four.'"
+    }
+  ],
+  "caption": "'INSPO' 댓글 유도. 로고는 형용사 세 개와 핀터레스트 대신 좋은 마크가 어떻게 지어지는지 보라는 주장과 4곳 설명.",
+  "links": [
+    {
+      "url": "https://logobook.com",
+      "mode": "visual",
+      "result": "열어 봄. 흰 바탕 흑백 심볼을 Letters & Numbers·Shapes·Objects·Nature·Animals·Business로 나눈 목록."
+    },
+    {
+      "url": "https://logosystem.co",
+      "mode": "visual",
+      "result": "열어 봄. 'Gallery/Sequence' 전환과 검색, 로고 카드 격자(대부분 아직 로딩 중 회색 칸). 1,600개 이상이라고 제목에 적혀 있다."
+    },
+    {
+      "url": "https://www.underconsideration.com/brandnew/",
+      "mode": "visual",
+      "result": "열어 봄. 날짜별 새 로고 글 목록, 'Reviewed/Noted' 표시와 로고 썸네일. 상단 광고 띠."
+    },
+    {
+      "url": "https://www.getlayers.ai/templates",
+      "mode": "visual",
+      "result": "Award Picks에서 이미 열어 봄(같은 링크)."
+    }
+  ],
+  "analysis": {
+    "intent": "로고·아이덴티티 레퍼런스 사이트 안내. 텍스쳐 연재 10편.",
+    "layout": "Award Picks(Dgil4WykT7b)와 같은 7장 틀(표지·영상 4·목록·댓글 유도).",
+    "type": "같은 틀.",
+    "color": "같은 틀(검정·흰·노랑).",
+    "metrics": "사진 2160×2880, 영상 1080×1440. 영상 4편 모두 10초, 끝까지 재생.",
+    "strength": "Logobook은 하나의 형태(글자·도형·사물)를 수십 가지 버전으로 비교하기 좋다.",
+    "weakness": "GetLayers 영상은 다른 편의 녹화를 그대로 다시 썼다. 연재 틀이 같아 새 정보는 링크뿐.",
+    "apply": "포트폴리오 개인 로고(박진/PARK JIN 표기)를 만들 일이 있으면 Logobook에서 글자 모노그램 항목을 형태 근거로 본다.",
+    "avoid": "남의 로고 형태 베끼기(폴더 규칙 4).",
+    "fit": "브랜딩·로고",
+    "compare": "Award Picks(Dgil4WykT7b)와 같은 작가·같은 틀이라 두 건을 한 묶음으로 센다."
+  },
+  "remaining": "각 사이트의 세부 페이지는 열지 않았다."
+}

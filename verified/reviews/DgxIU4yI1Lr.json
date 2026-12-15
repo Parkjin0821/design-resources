@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-15",
+  "title": "2027 design styles — nidzzify",
+  "labels": [
+    "디자인트렌드/연도별",
+    "디자인트렌드/스타일별",
+    "그래픽디자인/스타일",
+    "#히트맵",
+    "#클레이3D",
+    "#그래피티"
+  ],
+  "total": 9,
+  "videos": 0,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "흰 양 떼 사진 사이 검정 양 한 마리, 위에 빨강·검정 굵은 거친 글자 '2027 WILL LOOK DIFFERENT.', 빨강 알약 '7 design styles', 아래 'STYLES' 댓글 유도."
+    },
+    {
+      "n": 2,
+      "type": "image",
+      "observed": "예시 포스터 4장 2×2 격자, 가운데 흰 알약 'Neoclassical Design'. 예시: 고전 회화·조각 사진 위 큰 세리프 글자 포스터."
+    },
+    {
+      "n": 3,
+      "type": "image",
+      "observed": "예시 포스터 4장 2×2 격자, 가운데 흰 알약 'Imperfect Design'. 예시: 손그림 일러스트와 삐뚤한 손글씨 포스터."
+    },
+    {
+      "n": 4,
+      "type": "image",
+      "observed": "예시 포스터 4장 2×2 격자, 가운데 흰 알약 'Futuristic Design'. 예시: 크롬·홀로그램 인물과 넓은 미래형 글자."
+    },
+    {
+      "n": 5,
+      "type": "image",
+      "observed": "예시 포스터 4장 2×2 격자, 가운데 흰 알약 'Clay Style Design'. 예시: 점토 3D 캐릭터와 중국어 제목 포스터."
+    },
+    {
+      "n": 6,
+      "type": "image",
+      "observed": "예시 포스터 4장 2×2 격자, 가운데 흰 알약 'Heatmap Design'. 예시: 열화상 색 인물 사진."
+    },
+    {
+      "n": 7,
+      "type": "image",
+      "observed": "예시 포스터 4장 2×2 격자, 가운데 흰 알약 'Handwritten Design'. 예시: 굵은 손글씨가 판을 채운 포스터('JUST DO IT' 류)."
+    },
+    {
+      "n": 8,
+      "type": "image",
+      "observed": "예시 포스터 4장 2×2 격자, 가운데 흰 알약 'Graffiti Design'. 예시: 그래피티 글자와 거리 사진."
+    },
+    {
+      "n": 9,
+      "type": "image",
+      "observed": "크림 종이 바탕 검정·빨강 거친 굵은 글자 'FOLLOW FOR MORE', 아래 검정 실루엣 군중, 'STYLES' 댓글 유도."
+    }
+  ],
+  "caption": "30개 넘는 스타일을 'STYLES' 댓글로 DM 받으라는 유도. 게시물에는 7개만 있다.",
+  "links": [],
+  "analysis": {
+    "intent": "남의 포스터 예시를 스타일 이름별로 묶어 보여 주고 나머지는 댓글 유도로 돌리는 저장용 게시물.",
+    "layout": "표지·끝 장은 거친 굵은 글자 + 사진, 본문은 2×2 예시 격자 + 가운데 이름 알약.",
+    "type": "표지·끝 장은 거친(번진) 굵은 산세리프, 이름 알약은 세리프.",
+    "color": "예시마다 다름. 틀은 흰·검정·빨강.",
+    "metrics": "1080×1350(4:5). 예시 28장(7×4).",
+    "strength": "Clay Style(점토 3D 캐릭터)과 Heatmap 예시가 웹 3D·영화 포스터 방향 탐색에 쓸 만하다.",
+    "weakness": "예시 원작자 표기가 없고 설명도 없다. 30개 중 7개만 공개.",
+    "apply": "방향 탐색 때 스타일 이름을 검색 키워드로만 쓴다(점토 3D → 웹 메인 3D 물체 재질 후보, 열화상 → basedgrid 근거와 묶음).",
+    "avoid": "예시 포스터 옮기기(남의 작품 모음), 스타일 이름만 바꿔 같은 판 내기.",
+    "fit": "방향 탐색",
+    "compare": "basedgrid(Dgs0DQXGytB)의 heat map과 겹친다. tombell(Dgk4kPykuXQ)·이 게시물·포스터 모음판 DgGa266FC-i는 모두 '남의 작품 모음'이라 형태 근거로만."
+  },
+  "remaining": "예시 원작자와 나머지 23개 스타일은 확인하지 않았다(DM 유도)."
+}

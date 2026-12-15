@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-15",
+  "title": "Futuristic Fonts — orbix_marketing",
+  "labels": [
+    "폰트/디스플레이",
+    "폰트/영문",
+    "사진/건축",
+    "#흑백에한색",
+    "#USABLE일치",
+    "#GoogleFonts"
+  ],
+  "total": 8,
+  "videos": 0,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "갈색 피부 눈가 클로즈업에 철조망, 노랑 'FUTURISTIC.'과 흰 굵은 'FONTS.', 작은 노랑 별."
+    },
+    {
+      "n": 2,
+      "type": "image",
+      "observed": "산봉우리 흑백 사진 위 노랑 'Audiowide'(둥근 모서리 기울어진 테크노 글자) 크게, 아래 흰 'Aa Bb Cc 0123456789', 위 작은 브라우저 주소창 모양 띠와 'SWIPE LEFT', 아래 번호 01/05와 스튜디오 로고."
+    },
+    {
+      "n": 3,
+      "type": "image",
+      "observed": "산봉우리 흑백 사진 위 노랑 'Orbitron'(각진 기하 미래형) 크게, 아래 흰 'Aa Bb Cc 0123456789', 위 작은 브라우저 주소창 모양 띠와 'SWIPE LEFT', 아래 번호 02/05와 스튜디오 로고."
+    },
+    {
+      "n": 4,
+      "type": "image",
+      "observed": "안개 속 계단을 오르는 사람들 위 노랑 'Unbounded'(아주 굵고 넓은 둥근 산세리프, 'Unbou-nded' 두 줄 하이픈) 크게, 아래 흰 'Aa Bb Cc 0123456789', 위 작은 브라우저 주소창 모양 띠와 'SWIPE LEFT', 아래 번호 03/05와 스튜디오 로고."
+    },
+    {
+      "n": 5,
+      "type": "image",
+      "observed": "흑백 콘크리트 건물 위 노랑 'Teko'(좁고 긴 제목용 산세리프) 크게, 아래 흰 'Aa Bb Cc 0123456789', 위 작은 브라우저 주소창 모양 띠와 'SWIPE LEFT', 아래 번호 04/05와 스튜디오 로고."
+    },
+    {
+      "n": 6,
+      "type": "image",
+      "observed": "흑백 건물 다리 위 노랑 'Exo 2'(기하 테크 산세리프 이탤릭) 크게, 아래 흰 'Aa Bb Cc 0123456789', 위 작은 브라우저 주소창 모양 띠와 'SWIPE LEFT', 아래 번호 05/05와 스튜디오 로고."
+    },
+    {
+      "n": 7,
+      "type": "image",
+      "observed": "흑백 건물 사진 위 흰 이탤릭 'Comment'와 노랑 그라데이션 'Future', 노랑 별, 'FONT' 댓글 유도."
+    },
+    {
+      "n": 8,
+      "type": "image",
+      "observed": "흰 바탕 스튜디오 광고: 'Let's Discuss…' 문장, QR코드, SNS 아이콘 줄."
+    }
+  ],
+  "caption": "Audiowide, Orbitron, Unbounded, Teko, Exo 2 다섯 서체 이름을 캡션에 밝힘. 'FUTURE' 댓글 유도. 댓글에 실제 브랜드엔 Unbounded를 믿겠다는 반응.",
+  "links": [],
+  "analysis": {
+    "intent": "미래형 무료 서체 5개를 흑백 건축·풍경 사진 위 노랑 글자로 보여 준다.",
+    "layout": "흑백 사진 전면 + 노랑 서체 이름 + 흰 글자 견본 줄 + 위 주소창 띠 + 아래 번호.",
+    "type": "다섯 서체 모두 USABLE에 있음(SIL OFL, Google Fonts) — fonts/USABLE.md 13·44·63·66·67행에서 확인.",
+    "color": "흑백 사진 + 노랑 하나 + 흰 글자.",
+    "metrics": "원본 이미지 1080×1350(측정, 4:5). 서체 이름 폭은 장마다 판 폭의 절반~85%(눈대중, Teko가 가장 좁고 Orbitron·Unbounded가 가장 넓다).",
+    "strength": "우리가 바로 쓸 수 있는 서체만 나온다. 흑백 사진 + 노랑 한 색 조합이 미래형 서체 성격을 살린다.",
+    "weakness": "마지막 장은 광고. 'Future' 노랑 그라데이션 글자는 효과 과다.",
+    "apply": "웹 메인·대시보드 숫자·영문 제목 후보로 Unbounded(굵은 넓은)·Teko(좁은)·Exo 2(테크) 짝을 시안마다 하나씩. 흑백 사진 + 노랑 #F5D000 부근 한 색 판은 웹 메인 v4 방향 하나로.",
+    "avoid": "글자 그라데이션, Orbitron·Audiowide를 본문에.",
+    "fit": "웹 메인, 대시보드 숫자, 포스터 영문 제목",
+    "compare": "Tall Fonts(Dg7x8MgE29e)·Cinematic(DgfqKGYG2YQ)은 USABLE 밖 서체라 대체가 필요했고, 이 게시물은 그대로 쓸 수 있다."
+  },
+  "remaining": ""
+}

@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-15",
+  "title": "Viral Website Prompts Part 14 — thedzianis",
+  "labels": [
+    "웹디자인/랜딩페이지",
+    "AI디자인/프롬프트",
+    "3D디자인/웹",
+    "웹인터랙션/스크롤",
+    "#GetLayers",
+    "#판매유도"
+  ],
+  "total": 9,
+  "videos": 5,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "파란 하늘 풀밭에 앉은 흰 옷 남자 사진, 위에 흰 굵은 'Website Prompts'와 노랑 손글씨 'viral', 노랑 'Part 14' 꼬리표, 왼쪽 아래 앱 아이콘 2개."
+    },
+    {
+      "n": 2,
+      "type": "video",
+      "duration_ms": 6433,
+      "watched_ms": 6433,
+      "observed": "흰 종이 틀 위 'Aerra' 제목 + 사이트 화면 녹화 + 아래 설명.",
+      "change": "산비탈 저녁 집 사진 → 인물 소개 화면 → 다시 집으로 스크롤."
+    },
+    {
+      "n": 3,
+      "type": "video",
+      "duration_ms": 8500,
+      "watched_ms": 8500,
+      "observed": "'Codescan' 같은 틀.",
+      "change": "어두운 방 TV 벽 → 큰 글자 화면 → 화면들이 지나가며 초점이 바뀐다."
+    },
+    {
+      "n": 4,
+      "type": "video",
+      "duration_ms": 6567,
+      "watched_ms": 6567,
+      "observed": "'Halden' 같은 틀.",
+      "change": "따뜻한 종이색 'TIMELESS FURNITURE' → 빨강 띠 → 가구 사진 격자."
+    },
+    {
+      "n": 5,
+      "type": "video",
+      "duration_ms": 11933,
+      "watched_ms": 11933,
+      "observed": "'Flora' 같은 틀.",
+      "change": "어둠 속 빛 점 → 빛으로 그린 민들레 원이 커짐 → 광선 → 고리 모양으로 끝."
+    },
+    {
+      "n": 6,
+      "type": "video",
+      "duration_ms": 8600,
+      "watched_ms": 8600,
+      "observed": "'Halcyon' 같은 틀.",
+      "change": "새벽 바다 위 떠 있는 회중시계 → 노을 → 밤하늘로 색이 바뀐다."
+    },
+    {
+      "n": 7,
+      "type": "image",
+      "observed": "'how to Make it yours' Copy·Rebuild·Remix·Ship 4단계 목록."
+    },
+    {
+      "n": 8,
+      "type": "image",
+      "observed": "'recap Start finished' 5행 목록: 사이트 이름 + getlayers.ai/layer/ 주소."
+    },
+    {
+      "n": 9,
+      "type": "image",
+      "observed": "꽃 핀 언덕 사진 위 흰 'comment'와 연두 'VIRAL', DM 안내 알약, 앱 아이콘 2개."
+    }
+  ],
+  "caption": "'VIRAL' 댓글 유도. 첫 안이 완성품처럼 보여야 한다는 주장, 프롬프트를 복사해 AI로 한 HTML 파일을 받는 5단계 안내.",
+  "links": [
+    {
+      "url": "https://www.getlayers.ai/layer/aerra",
+      "mode": "text",
+      "result": "같은 사이트에서 페이지 설명문을 읽음: 산비탈 집 뒤에 800px 높이 이름 글자, 스크롤하면 글자가 벌어진다. Premium."
+    },
+    {
+      "url": "https://www.getlayers.ai/layer/codescan",
+      "mode": "text",
+      "result": "설명문: TV 벽 앞 인물, 커서를 따라 렌즈가 움직이고 닿은 화면에 초점. Premium. Part 28(Dg5wvlcEcvi)과 같은 템플릿."
+    },
+    {
+      "url": "https://www.getlayers.ai/layer/halden",
+      "mode": "text",
+      "result": "설명문: 종이색·브랜드 빨강 가구 회사, 손이 닿으면 사진이 드러나며 빨갛게 바뀌고 선언문이 한 글자씩 써진다. Premium."
+    },
+    {
+      "url": "https://www.getlayers.ai/layer/flora",
+      "mode": "text",
+      "result": "직접 열어 봄(화면은 쿠키 배너로 어두움, 누르지 않음) + 설명문: 빛으로 그린 민들레를 지나가는 긴 카메라 이동, 열쇠 구멍으로 시작. Premium."
+    },
+    {
+      "url": "https://www.getlayers.ai/layer/halcyon",
+      "mode": "text",
+      "result": "설명문: 바다 위 회중시계, 하늘이 새벽→노을→밤으로 타는 느린 항해. Premium."
+    }
+  ],
+  "analysis": {
+    "intent": "GetLayers 유료 프롬프트를 '첫 화면이 이미 완성된 사이트'로 홍보하는 판매 유도 게시물.",
+    "layout": "영상 장은 흰 종이 틀 위 제목 + 화면 녹화 + 설명. 표지·끝 장은 풍경 사진 + 큰 흰 글자.",
+    "type": "굵은 산세리프 + 손글씨 강조.",
+    "color": "사진 표지 + 흰 틀 + 노랑·연두 강조.",
+    "metrics": "사진 2160×2880, 영상 1080×1440. 영상 5편 끝까지 재생: 6.4·8.5·6.6·11.9·8.6초.",
+    "strength": "다섯 사이트 모두 '장면 하나 + 한 가지 움직임 규칙'(글자가 벌어짐, 초점 이동, 손이 닿으면 색 변화, 카메라 이동, 하늘색 변화)으로 정리돼 웹 메인 3D 컨셉 문장 쓰는 법을 보여 준다.",
+    "weakness": "프롬프트는 유료라 실제 구조·코드는 못 본다. 영상은 각 6~12초 짧은 녹화뿐.",
+    "apply": "웹 메인 v4 컨셉을 'OO 장면에서 OO하면 OO가 바뀐다' 한 문장으로 먼저 쓴다(예: Halden의 손이 닿으면 사진이 브랜드색으로 바뀜 → 선택에 반응하는 움직임). 3D 장면은 하나, 움직임 규칙도 하나.",
+    "avoid": "유료 프롬프트를 사서 그대로 붙이기(결제는 대장 승인), 남의 장면(회중시계, 민들레) 따라 하기.",
+    "fit": "웹 메인, 랜딩, 포트폴리오 첫 화면",
+    "compare": "Part 28(Dg5wvlcEcvi)과 같은 판매 연재, Codescan이 겹친다. 실제 사이트를 열 수 있는 포트폴리오 모음(Dg5u-T8DJMM)이 근거로 더 낫다."
+  },
+  "remaining": "프롬프트 본문은 유료라 보지 않았다."
+}

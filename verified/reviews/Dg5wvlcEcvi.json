@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-15",
+  "title": "Viral Website Prompts Part 28 — textura.us",
+  "labels": [
+    "웹디자인/랜딩페이지",
+    "AI디자인/프롬프트",
+    "3D디자인/파티클",
+    "웹인터랙션/스크롤",
+    "웹인터랙션/커서",
+    "SNS디자인/카드뉴스",
+    "#WebGL",
+    "#유료프롬프트"
+  ],
+  "total": 9,
+  "videos": 5,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "풀밭과 산 사진 위 흰 굵은 산세리프 'Website / Prompts'(잉크 폭 73.6%·74.8%, 측정), 연두 필기체 'viral'이 Website 위를 가로지르고 노랑 꼬리표 'Part 28'. 아래 풀밭에 유리 프리즘·무지개 빛·둥근 앱 아이콘 두 개를 놓았다."
+    },
+    {
+      "n": 2,
+      "type": "video",
+      "duration_ms": 9167,
+      "watched_ms": 9167,
+      "observed": "모든 영상 장은 흰 판 위쪽에 'prompt' 필기체 + 사이트 이름, 가운데 45%에 브라우저 녹화, 아래 프롬프트 첫 줄과 'Save for later' 단추를 둔 같은 틀. Kelder: 남색 로딩 화면 → 파랑 그라데이션 첫 화면 'Company cash that earns while it waits'와 기울어진 잔고 카드 → 표·숫자 카드 섹션들을 아래로 훑음 → 마지막에 화면 폭 가득한 'Kelder' 글자 바닥글.",
+      "change": "0~0.6초 로딩, 1초부터 첫 화면, 3~8.6초 스크롤로 섹션 6개 통과, 9.1초 큰 이름 바닥글에서 멈춤."
+    },
+    {
+      "n": 3,
+      "type": "video",
+      "duration_ms": 9767,
+      "watched_ms": 9767,
+      "observed": "Neural Monitor: 검정 바탕 파랑 점구름 뇌가 가운데 떠 있고, 스크롤에 따라 뇌가 돌며 문구가 바뀌다가 4.5초쯤 화면이 어두워지며 문장만 남고, 뒤이어 점구름이 흩어져 별자리처럼 퍼진다.",
+      "change": "0~4초 뇌 회전과 확대, 4.5~5.5초 거의 검은 화면, 6초부터 흩어진 점들 사이로 문장 교체, 9.7초 '…it shows you' 문장에서 끝."
+    },
+    {
+      "n": 4,
+      "type": "video",
+      "duration_ms": 3667,
+      "watched_ms": 3667,
+      "observed": "Stride Nine: 진파랑 하늘 앞 주황 운동복 달리기 선수 둘, 흰 굵은 대문자 제목 'EVERY MILE STARTS BEFORE THE FIRST STEP'이 사람 위에 겹친다.",
+      "change": "3.6초 동안 화면이 거의 그대로이고 커서가 지나는 자리의 공기가 살짝 끌리는 효과만 보인다(설명 기준, 녹화로는 미세)."
+    },
+    {
+      "n": 5,
+      "type": "video",
+      "duration_ms": 8500,
+      "watched_ms": 8500,
+      "observed": "Codescan: 어두운 방에 떠 있는 TV 화면 여러 대 → 1.5초쯤 'Built to hold attention' 큰 글자 → 빨간 빛이 도는 방에 화면 하나가 앞으로 → 5.5초부터 검은 바탕 TV 줄, 마지막엔 흰 노트북 화면이 비스듬히 다가온다.",
+      "change": "카메라가 앞으로 날아가며 장면 4개가 바뀐다. 2초 글자 장면, 5.5초 화면 줄, 8.4초 노트북에서 끝."
+    },
+    {
+      "n": 6,
+      "type": "video",
+      "duration_ms": 7167,
+      "watched_ms": 7167,
+      "observed": "New Era: 검정 우주에 주황·파랑 입자 구가 빛나고 가운데 'Technology that redefines the nature of interaction' → 입자가 세로 나선(DNA 모양)으로 바뀜 → 행성 지평선 → 블랙홀 → 6.5초 하얗게 번쩍인 뒤 'A universe of prediction…' 문장.",
+      "change": "스크롤로 입자 형태가 구 → 나선 → 지평선 → 고리로 5번 바뀐다."
+    },
+    {
+      "n": 7,
+      "type": "image",
+      "observed": "흰 판 'how to Make it yours', 회색 둥근 칸 4줄(01 Copy, 02 Rebuild, 03 Remix, 04 Ship)마다 왼쪽 굵은 단어, 오른쪽 한 줄 설명. 노랑 번호 꼬리표."
+    },
+    {
+      "n": 8,
+      "type": "image",
+      "observed": "흰 판 'recap Five to hand your AI', 회색 칸 안 5줄 목록(번호, 굵은 이름, 회색 알약 주소 getlayers.ai/layer/…)."
+    },
+    {
+      "n": 9,
+      "type": "image",
+      "observed": "1장 같은 풀밭 사진 위 흰 'comment', 연두 굵은 'PROMPTS'(잉크 폭 86.6%, 측정), 흰 알약 'I'll DM you all five prompts', 아래 앱 아이콘 두 개."
+    }
+  ],
+  "caption": "PROMPTS 댓글을 달면 다섯 사이트의 프롬프트를 보낸다는 안내, 프롬프트를 고르고 붙여넣고 바꿔 배포하는 5단계, 제작 의뢰는 DM.",
+  "links": [
+    {
+      "url": "https://www.getlayers.ai/layer/kelder",
+      "mode": "visual",
+      "result": "첫 화면 미리보기와 설명(남색 재무 페이지, 기울어지는 대시보드, 망점·실선 그리기)을 봄. Premium이라 프롬프트·소스는 잠김. 미리보기 안 스크롤은 페이지 스크롤로 넘어가 조작하지 못함."
+    },
+    {
+      "url": "https://www.getlayers.ai/layer/neural-monitor",
+      "mode": "text",
+      "result": "설명만 확인(점구름 뇌, 스캔 후 별자리로 흩어짐). Premium."
+    },
+    {
+      "url": "https://www.getlayers.ai/layer/stride-nine",
+      "mode": "text",
+      "result": "설명만 확인(달리기 선수 둘, 흰 대문자 제목, 커서 주변 공기가 끌림). Premium."
+    },
+    {
+      "url": "https://www.getlayers.ai/layer/codescan",
+      "mode": "text",
+      "result": "설명만 확인(TV 벽 앞 인물, 커서를 따라가는 렌즈와 초점 이동). Premium."
+    },
+    {
+      "url": "https://www.getlayers.ai/layer/new-era",
+      "mode": "text",
+      "result": "설명만 확인(주황·파랑 입자 무리가 스크롤로 모양을 바꿈). Premium."
+    }
+  ],
+  "analysis": {
+    "intent": "실제 움직이는 사이트 녹화로 '프롬프트 한 장이면 이 정도가 나온다'를 보여 주고 댓글·DM으로 유료 라이브러리에 끌어들인다고 해석했다.",
+    "layout": "표지·끝 장은 같은 사진 배경으로 묶고, 가운데 5장은 같은 흰 틀(이름 → 녹화 → 프롬프트 첫 줄 → 저장 단추)을 반복한다.",
+    "type": "표지는 굵은 산세리프 두 줄 + 연두 필기체 한 단어가 가로지름. 사이트들은 큰 흰 대문자 제목(Stride Nine), 가는 고딕 문장(Neural Monitor) 등 사이트마다 다르다.",
+    "color": "사이트 5개 중 4개가 검정·남색 바탕에 빛나는 입자·화면. 밝은 사이트는 Kelder 하나(파랑 그라데이션).",
+    "metrics": "사진 장 2160×2880, 영상 1080×1440(모두 3:4). 영상 길이 3.7~9.8초, 다섯 편 모두 끝까지 재생(0.5초마다 화면 확인). 표지 제목 잉크 폭 73.6~74.8%.",
+    "strength": "같은 틀에 녹화만 바꿔 다섯 사이트를 빠르게 비교할 수 있다. 끝장 이름 바닥글(Kelder), 형태가 바뀌는 입자(New Era)처럼 스크롤 한 번마다 장면이 바뀌는 사이트를 골랐다.",
+    "weakness": "녹화가 짧고 커서 반응(Stride Nine)은 녹화로 거의 안 보인다. 프롬프트는 모두 유료라 게시물만으로 수치를 얻을 수 없다. 어두운 우주·입자 장면이 4개라 서로 비슷하다.",
+    "apply": "웹 메인·포트폴리오에서 스크롤 한 번에 3D 형태가 바뀌는 장면(구 → 나선 → 지평선), 마지막 화면 폭 가득한 이름 바닥글, 기울어진 대시보드 카드가 들어오는 첫 화면을 원칙으로 쓴다. 값은 직접 정하고 동작 줄이기 대체 화면을 함께 만든다.",
+    "avoid": "검정 우주 + 빛나는 입자를 기본값처럼 쓰기, 유료 프롬프트 내용을 추측해 옮기기, 실존 브랜드처럼 보이는 이름 그대로 쓰기.",
+    "fit": "웹 메인·포트폴리오의 첫 화면과 스크롤 전환, 대시보드 소개 페이지 첫 화면",
+    "compare": "대장 지시(웹에 3D 모션)와 맞는다. 저장소 동작 절차의 '그래픽 미지원 대체 화면·동작 줄이기'는 녹화에 없어 우리가 따로 설계해야 한다."
+  },
+  "remaining": "다섯 사이트 모두 실제 조작은 못 함(Kelder 미리보기 첫 화면만 봄, 나머지 설명만). 프롬프트 본문은 유료로 잠김."
+}

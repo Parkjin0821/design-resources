@@ -2,6 +2,7 @@
 
 ## 2026-12-15 원본 대조
 
+- [졸업전시 포스터 게시물](https://www.instagram.com/p/DfmKZOemKsJ/)의 영상은 4장(서울대)·10장(홍익 Que!)에 더해 9장(경희 '깊이를')도 18.68초 영상이다. [기존 기록](verified/05-posters.md#ig-DfmKZOemKsJ)은 9장을 사진처럼 적었다. 세 영상 모두 처음부터 끝까지 재생했다([분석](verified/reviews/DfmKZOemKsJ.json)).
 - [트렌드 게시물](https://www.instagram.com/p/DgWuqpxFR2F/) 표지 제목의 잉크 폭을 원본 이미지(1080×1350)에서 재니 판 폭의 62.8%다. [기존 기록](verified/posts/DgWuqpxFR2F.md)의 "폭 약 75%(눈대중), 70% 기준과 맞음"은 틀렸다. 표지는 취향의 70% 기준에 모자란다. [재확인 기록](verified/reviews/DgWuqpxFR2F.json)을 우선한다.
 - [아이콘 게시물](https://www.instagram.com/p/DgIQT2MCIrD/) 7장 모두 1440×1920(3:4)이다. 표지 'Free Icon' 잉크 폭은 28.5%(측정). 게시물 캡처 속 OpenMoji는 4,292개·v16.0, Humbleicons는 277개였고 지금 사이트는 4,495개·v17.0, 284개다. [재확인 기록](verified/reviews/DgIQT2MCIrD.json)을 우선한다.
 - [웹사이트 프롬프트 게시물](https://www.instagram.com/p/DgIzvLpkVAE/)의 사진 장은 2160×2880, 영상은 1080×1440(모두 3:4)이다. 기존 기록의 표지 제목 폭 약 85%(눈대중)는 실측 75.6%다. Stackside 설명은 '회색조 하프톤 초상'이지만 녹화 속 상반신은 초록 점묘다. [재확인 기록](verified/reviews/DgIzvLpkVAE.json)을 우선한다.

@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-15",
+  "title": "Claude x Figma design skills — designer.nowb",
+  "labels": [
+    "디자인스킬/Figma",
+    "디자인스킬/Claude",
+    "UX디자인/사용흐름",
+    "UI디자인/디자인시스템",
+    "SNS디자인/카드뉴스",
+    "#상태화면",
+    "#한국어"
+  ],
+  "total": 6,
+  "videos": 0,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "교복 차림 인물 사진 전면, 아래 연두 알약 '클로드 x 피그마 UI 디자인을 위한', 흰 굵은 한글 'AI 밤티 싹 빼는 피그마 디자인 스킬', 왼쪽 위 손글씨 말풍선."
+    },
+    {
+      "n": 2,
+      "type": "image",
+      "observed": "연민트 바탕 연두 알약 'figma-designer', 굵은 한글 '디자인 시스템까지 한 번에 만들기', 화면 캡처 2장, 설치 명령 상자(github.com/elayadesign/ai-design-skills --skill figma-designer), 손글씨 '실행 프롬프트 클로드에 복붙', 아래 세 줄(변수·텍스트 스타일 자동 세팅, 오토레이아웃·컴포넌트 규칙, 시스템 기준은 미리 알려 주기)."
+    },
+    {
+      "n": 3,
+      "type": "image",
+      "observed": "'audit-design-system' — '디자인 시스템에 맞는지 점검하기', 점검 결과 화면(상단바·감각·편집 칩 문제 번호), 설치 명령(github.com/edenspiekermann/Skills --skill audit-design-system), 세 줄(스타일가이드 이탈·분리된 레이어 찾기, 컴포넌트 없이 그린 버튼 찾기, 원본은 안 건드리고 보고서)."
+    },
+    {
+      "n": 4,
+      "type": "image",
+      "observed": "'balise-ui-states' — '빠진 화면 채우기', 기존 화면 1개에서 빈 상태 화면 3개를 채운 예, 설치 명령(github.com/mrstev3n/balise-skills --skill balise-ui-states), 세 줄(로딩·에러·빈 화면·오프라인 상태 추가, 언제 나오고 어디로 이어지는지 정리, 원본 아닌 복사본에 작업)."
+    },
+    {
+      "n": 5,
+      "type": "image",
+      "observed": "'프로필 링크 / 댓글 [스킬]' 안내, 설치 명령 예, 프로필 링크 사이트 캡처(분홍 테두리)."
+    },
+    {
+      "n": 6,
+      "type": "image",
+      "observed": "1장과 같은 인물 사진, '비전공자 디자이너의 피그마 독학 꿀팁' 흰 글자와 계정 카드."
+    }
+  ],
+  "caption": "(캡션 텍스트를 읽지 못함)",
+  "links": [
+    {
+      "url": "https://github.com/elayadesign/ai-design-skills",
+      "mode": "text",
+      "result": "판 안 설치 명령에서 주소만 읽음. 열지 않았고 설치·실행하지 않음(폴더 규칙 8, 설치는 대장 승인)."
+    },
+    {
+      "url": "https://github.com/edenspiekermann/Skills",
+      "mode": "text",
+      "result": "주소만 읽음. 열지 않음, 설치·실행 안 함."
+    },
+    {
+      "url": "https://github.com/mrstev3n/balise-skills",
+      "mode": "text",
+      "result": "주소만 읽음. 열지 않음, 설치·실행 안 함."
+    }
+  ],
+  "analysis": {
+    "intent": "AI가 만든 화면의 '밤티(어색함)'를 줄이는 피그마용 Claude 스킬 3개 소개(한국어).",
+    "layout": "연민트 바탕, 위 스킬 이름 알약 → 한글 제목 → 화면 캡처 → 설치 명령 상자 → 세 줄 요약.",
+    "type": "굵은 한글 고딕 제목, 손글씨 메모.",
+    "color": "연민트 + 연두 알약 + 분홍 강조.",
+    "metrics": "1080×1440(3:4).",
+    "strength": "'빠진 상태 화면 채우기(로딩·에러·빈·오프라인)'가 대시보드·웹 시안 점검 항목으로 바로 쓸 만하다. 원본은 건드리지 않고 보고서만 내는 점검 방식이 폴더 규칙(백업·덮어쓰기 금지)과 맞다.",
+    "weakness": "인물 사진은 출처 표기가 없다. 스킬 저장소는 외부 코드라 내용 검증 전엔 쓸 수 없다.",
+    "apply": "대시보드 시안에 로딩·에러·빈 화면·오프라인 상태 판을 같이 만든다(design-ui-check의 '최악 데이터' 점검과 함께). 스킬 설치는 하지 않고 원리만 쓴다.",
+    "avoid": "외부 스킬 설치·실행(대장 승인 전).",
+    "fit": "대시보드, 앱 UI",
+    "compare": "nishakumari(DfXiVmvkmAP)의 접근성·간격 점검과 묶어 '완성 전 점검 목록'으로."
+  },
+  "remaining": "스킬 저장소 내용은 열지 않았다. 캡션은 읽지 못했다."
+}
