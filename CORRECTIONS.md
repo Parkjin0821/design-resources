@@ -1,5 +1,11 @@
 # CORRECTIONS — 원본 확인으로 찾은 정정 목록 (2026-12-14)
 
+## 2026-12-15 원본 대조
+
+- [트렌드 게시물](https://www.instagram.com/p/DgWuqpxFR2F/) 표지 제목의 잉크 폭을 원본 이미지(1080×1350)에서 재니 판 폭의 62.8%다. [기존 기록](verified/posts/DgWuqpxFR2F.md)의 "폭 약 75%(눈대중), 70% 기준과 맞음"은 틀렸다. 표지는 취향의 70% 기준에 모자란다. [재확인 기록](verified/reviews/DgWuqpxFR2F.json)을 우선한다.
+- [아이콘 게시물](https://www.instagram.com/p/DgIQT2MCIrD/) 7장 모두 1440×1920(3:4)이다. 표지 'Free Icon' 잉크 폭은 28.5%(측정). 게시물 캡처 속 OpenMoji는 4,292개·v16.0, Humbleicons는 277개였고 지금 사이트는 4,495개·v17.0, 284개다. [재확인 기록](verified/reviews/DgIQT2MCIrD.json)을 우선한다.
+- [웹사이트 프롬프트 게시물](https://www.instagram.com/p/DgIzvLpkVAE/)의 사진 장은 2160×2880, 영상은 1080×1440(모두 3:4)이다. 기존 기록의 표지 제목 폭 약 85%(눈대중)는 실측 75.6%다. Stackside 설명은 '회색조 하프톤 초상'이지만 녹화 속 상반신은 초록 점묘다. [재확인 기록](verified/reviews/DgIzvLpkVAE.json)을 우선한다.
+
 ## 2026-12-14 원본 대조
 
 [아이콘 게시물](https://www.instagram.com/p/DgIQT2MCIrD/) 1·2장의 브라우저 이미지 크기는 1440×1920이다. [기존 기록](verified/posts/DgIQT2MCIrD.md)의 눈대중 4:5를 이 두 장에 한해 3:4로 바로잡았다. 저장된 대표 이미지 01은 마무리, 02는 표지, 03은 OpenMoji 소개다. [재확인 범위](verified/reviews/DgIQT2MCIrD.json)를 우선한다.

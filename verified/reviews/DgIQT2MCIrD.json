@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "title": "Free Icon Resources — suraj.dsgn",
   "labels": [
     "아이콘/라이브러리",
@@ -14,20 +14,82 @@
     {
       "n": 1,
       "type": "image",
-      "observed": "검은 화면 왼쪽 아래에서 파란 빛이 번지고 중앙에 작은 흰 제목이 놓인다."
+      "observed": "검은 판 왼쪽 위에 별표 로고와 'suraj.dsgn', 정가운데에 흰 'Free Icon'과 작은 'Resources' 두 줄만 둔다. 왼쪽 아래 모서리에서 파란 빛이 대각선으로 번져 화면 아래 약 3분의 1을 밝힌다."
     },
     {
       "n": 2,
       "type": "image",
-      "observed": "Doodle Icons의 손그림 아이콘과 흰 바탕 화면을 크게 놓고 하단에 이름과 설명 두 줄을 둔다."
+      "observed": "Khushmeen Icons. 위 약 80%는 둥근 모서리 사이트 캡처(손그림 아이콘이 둘러싼 'Doodle Icons' 첫 화면과 아이콘 격자 소개 단), 아래 검은 띠에 흰 이름과 회색 설명 두 줄이 가운데 정렬로 있다."
+    },
+    {
+      "n": 3,
+      "type": "image",
+      "observed": "Unicode Arrows. 같은 틀에 검은 화면 위 흰 고정폭 로고 'unicode arrows'와 유니코드 화살표 표, 그 아래 화살표 무늬 티셔츠 상품 사진이 보이는 캡처를 넣었다."
+    },
+    {
+      "n": 4,
+      "type": "image",
+      "observed": "OpenMoji. 흰 바탕에 색 이모지가 흩어진 첫 화면 'Open source emojis for designers, developers and everyone else!'와 'Free to use', '4292 Emojis', 'Emoji v16.0' 세 단 소개가 보이는 캡처다."
+    },
+    {
+      "n": 5,
+      "type": "image",
+      "observed": "Humbleicons. 연회색 화면 'Free icons for your better UI'와 'A pack of 277…' 문장, 의료·데이터·UI 분류로 나뉜 가는 선 아이콘 격자가 캡처의 대부분을 채운다."
+    },
+    {
+      "n": 6,
+      "type": "image",
+      "observed": "Flowbite Icons. 흰 화면 왼쪽 필터 목록(Solid 340, Outline 411 등)과 오른쪽 아이콘 이름이 붙은 촘촘한 격자, 위쪽 크기·굵기 슬라이더가 보이는 캡처다."
+    },
+    {
+      "n": 7,
+      "type": "image",
+      "observed": "마무리 장. 1장처럼 검은 판에 오른쪽 위부터 왼쪽 아래로 흰·파란 빛이 크게 번지고, 위에 'Want the links? ↓ Just follow and comment Icons', 아래에 'AI won't replace designers. Grab the eBook, Link in bio.' 세 줄을 왼쪽 정렬로 둔다."
     }
   ],
-  "caption": "무료 아이콘 라이브러리를 소개하는 영어 캡션.",
-  "links": [],
+  "caption": "UI/UX·웹 작업용 무료 아이콘 라이브러리를 저장하라고 권하는 영어 캡션. 이모지 머리글 네 줄로 장점을 나열하고, 'Icons' 댓글을 달면 DM으로 링크를 보내 준다며 협업 문의와 팔로우를 권한다. 캡션과 장 안에 주소는 없다.",
+  "links": [
+    {
+      "url": "https://khushmeen.com/icons.html",
+      "mode": "visual",
+      "result": "2장 캡처와 같은 'Doodle Icons' 첫 화면을 봤다. 400개 이상, 15개 분류, CC0로 상업·개인 사용 무료이고 출처 표기가 필요 없다고 적혀 있다. 게시물에 주소가 없어 장 안의 이름으로 찾았다."
+    },
+    {
+      "url": "https://unicodearrows.com",
+      "mode": "visual",
+      "result": "검은 바탕 고정폭 로고와 유니코드 화살표 표를 봤다. 화살표는 유니코드 문자라 복사해 쓰는 것이고, 사이트에는 화살표 장신구·티셔츠 상점(SHOP ARROWS, CART)이 함께 있다."
+    },
+    {
+      "url": "https://openmoji.org",
+      "mode": "visual",
+      "result": "흩어진 이모지 첫 화면을 봤다. 지금은 4,495개, Emoji v17.0으로 게시물 캡처(4,292개, v16.0)보다 늘었다. 이용 조건은 CC BY-SA 4.0(출처 표기와 같은 조건 공유 필요), 저장소 hfg-gmuend/openmoji도 같은 라이선스."
+    },
+    {
+      "url": "https://humbleicons.com",
+      "mode": "interactive",
+      "result": "검색으로 아이콘이 바로 걸러지는지 확인했다. 지금 문구는 284개(게시물 캡처는 277개)이고 개인·상업 프로젝트에 무료, 저장소 zraly/humbleicons는 MIT.",
+      "action": "검색 칸에 arrow 입력",
+      "before": "의료·데이터·UI 분류별 전체 아이콘 격자가 길게 보인다.",
+      "after": "분류 머리글 없이 화살표 계열 아이콘 약 43개만 한 격자로 남는다."
+    },
+    {
+      "url": "https://flowbite.com/icons/",
+      "mode": "visual",
+      "result": "6장 캡처와 같은 필터·격자 화면을 이 브라우저에서는 어두운 테마로 봤다. 751개, MIT이며 개인·상업 사용 시 출처 표기를 하라고 적혀 있다. 저장소 themesberg/flowbite-icons도 MIT."
+    }
+  ],
   "analysis": {
-    "metrics": "측정 1·2장 로드 이미지 1440×1920, 비율 3:4. 저장된 표지 사본은 600×800.",
-    "apply": "목록형 소개에서는 사이트 화면이 먼저 읽히게 하고 이름과 쓰임을 짧게 붙인다.",
-    "weakness": "표지와 달리 하단 설명은 페이지 표시와 가까워 작은 화면에서 겹칠 수 있다."
+    "intent": "아이콘 사이트를 저장해 두게 하고, 댓글로 링크를 받게 해 계정 반응과 팔로우를 늘리려는 목록형 게시물로 해석했다.",
+    "layout": "1·7장은 검은 판과 빛 번짐의 표지형, 2~6장은 위 약 80% 둥근 캡처와 아래 검은 띠 설명의 같은 뼈대다. 캡처는 판 폭을 거의 다 쓰고 좌우 여백이 판 폭의 약 2%로 좁다.",
+    "type": "산세리프 한 벌로 이름은 흰색 보통 굵기, 설명은 회색 두 줄 가운데 정렬이다. 표지 제목도 같은 굵기라 크기 말고는 위계 차이가 작다.",
+    "color": "판은 검정과 짙은 남색 약 80%, 1·7장의 파란 빛 번짐이 약 15~40%다. 강조색은 따로 없고 캡처 속 사이트 색(흰 바탕, 노랑 이모지)이 장마다 색을 만든다.",
+    "metrics": "측정: 7장 모두 로드 이미지 1440×1920(3:4). 표지 'Free Icon' 흰 글자 잉크 폭 411px로 판 폭의 28.5%, 높이 4.0%. 'Resources'는 16.2%. 눈대중: 소개 장 캡처 폭 약 96%·높이 약 80%, 이름 글자 높이 약 2.5%.",
+    "strength": "실제 사이트 화면을 크게 보여 줘 아이콘의 획 굵기와 성격(손그림, 선, 이모지, 문자)을 바로 비교할 수 있다.",
+    "weakness": "표지 제목이 판 폭의 28.5%로 작아 목록에서 눈에 띄지 않는다. 주소를 장과 캡션 어디에도 적지 않고 댓글 DM으로만 주며, 사이트 정보(OpenMoji 수, Humbleicons 수)가 이미 바뀌었다. 라이선스 차이(CC0, MIT, CC BY-SA)를 알려 주지 않는다.",
+    "apply": "자료 목록 카드뉴스에서는 캡처 아래에 주소와 라이선스를 한 줄로 직접 적는다. 표지 제목은 판 폭 70% 이상으로 키운다. 아이콘을 고를 때는 CC0·MIT를 먼저 보고 CC BY-SA는 출처 표기 조건을 지킬 수 있을 때만 쓴다.",
+    "avoid": "댓글로 링크를 받게 하는 방식, 'AI won't replace designers' 같은 전자책 홍보 문구를 가져오지 않는다. OpenMoji를 출처 표기 없이 쓰지 않는다. Unicode Arrows 상점 상품 사진은 아이콘 자료가 아니다.",
+    "fit": "웹·앱 UI 아이콘 후보 찾기, 자료 소개형 카드뉴스 구성 참고",
+    "compare": "카드뉴스 절차와 비교하면 같은 캡처 뼈대 다섯 장 연속은 절차 5번과 '세 장 넘게 같은 뼈대 금지'와 부딪친다. 표지 제목 28.5%는 취향의 70% 기준에 크게 모자란다. 비율 3:4는 절차 기본값 4:5와 다르다. 마지막 장에 출처 대신 댓글 유도를 둬 절차 3번의 '출처를 담는다'와도 맞지 않는다."
   },
-  "remaining": "3~7장 재열람과 각 사이트 이용 조건 재확인 필요."
+  "remaining": ""
 }
