@@ -5,9 +5,12 @@
 기존 기록은 간접 근거다. 원본 기록 완료도 외부 사이트 조작이나 자산 사용 허가를 보증하지 않는다.
 대기 건수는 신규·부분 확인·영상 재확인·주소 오류를 센다. 기존 자료는 선택할 때 다시 연다.
 
-## 분석 대기 (0)
+## 분석 대기 (4)
 
-없음
+- 미분석 · [Df2lu9FDVvQ](https://www.instagram.com/p/Df2lu9FDVvQ/) · [inbox/Df2lu9FDVvQ.json](../inbox/Df2lu9FDVvQ.json)
+- 미분석 · [Dfr0cPuiPKV](https://www.instagram.com/p/Dfr0cPuiPKV/) · [inbox/Dfr0cPuiPKV.json](../inbox/Dfr0cPuiPKV.json)
+- 미분석 · [Dg5wvlcEcvi](https://www.instagram.com/p/Dg5wvlcEcvi/) · [inbox/Dg5wvlcEcvi.json](../inbox/Dg5wvlcEcvi.json)
+- 미분석 · [Dg7x8MgE29e](https://www.instagram.com/p/Dg7x8MgE29e/) · [inbox/Dg7x8MgE29e.json](../inbox/Dg7x8MgE29e.json)
 
 ## 전체
 
@@ -15,6 +18,7 @@
 |---|---|---|
 | De1g24PjT0- | [posters](../posters/collections/2026-10-23-ai-design-styles-20.md) | [기존 기록](05-posters.md#ig-De1g24PjT0-) |
 | Df-bP9DmzG4 | [fonts](../fonts/collections/2026-11-20-premium-serif-oshea.md) | [기존 기록](03-fonts-posts.md#ig-Df-bP9DmzG4) |
+| Df2lu9FDVvQ | [수집함](../inbox/Df2lu9FDVvQ.json) | 미분석 |
 | Df438jtDUl9 | [fonts](../fonts/collections/2026-11-18-craftwork-sans.md) | [기존 기록](03-fonts-posts.md#ig-Df438jtDUl9) |
 | Df4kU6KD4ft | [design-skills](../design-skills/collections/2026-11-18-motion-3d-polish-skills.md) | [기존 기록](01-design-skills-icons.md#ig-Df4kU6KD4ft) |
 | Df5ifegmwZu | [fonts](../fonts/collections/2026-11-18-brand-fonts-part3.md) | [기존 기록](03-fonts-posts.md#ig-Df5ifegmwZu) |
@@ -24,6 +28,7 @@
 | DfOUg5akwR3 | [fonts](../fonts/collections/2026-11-01-logo-type-fonts.md) | [기존 기록](03-fonts-posts.md#ig-DfOUg5akwR3) |
 | DfP2OjXk2_Q | [fonts](../fonts/collections/2026-11-02-modern-fonts-graphix-vicky.md) | [기존 기록](03-fonts-posts.md#ig-DfP2OjXk2_Q) |
 | DfpH0rREqDC | [posters](../posters/collections/2026-11-12-nawzedesign-medusa-archive.md) | [기존 기록](05-posters.md#ig-DfpH0rREqDC) |
+| Dfr0cPuiPKV | [수집함](../inbox/Dfr0cPuiPKV.json) | 미분석 |
 | DfrazlwGVaY | [fonts](../fonts/collections/2026-11-13-cool-bold-fonts.md) | [기존 기록](03-fonts-posts.md#ig-DfrazlwGVaY) |
 | DfRQO9fkiTc | [fonts](../fonts/collections/2026-11-02-logo-fonts-part2-lumiere.md) | [기존 기록](03-fonts-posts.md#ig-DfRQO9fkiTc) |
 | DfS7p_-mxxZ | [fonts](../fonts/collections/2026-11-03-modern-fonts-oshea.md) | [기존 기록](03-fonts-posts.md#ig-DfS7p_-mxxZ) |
@@ -37,7 +42,9 @@
 | Dg33atzoyNV | [motion-graphics](../motion-graphics/collections/2026-12-12-motion-keywords-yeonsidesign.md) | [기존 기록](06-motion-templates-grids-colors-textures-trends.md#ig-Dg33atzoyNV) |
 | Dg59y9CmK54 | [design-skills](../design-skills/collections/2026-12-14-figma-design-skills-nowb.md) | [기존 기록](01-design-skills-icons.md#ig-Dg59y9CmK54) |
 | Dg5u-T8DJMM | [portfolios](../portfolios/collections/2026-12-13-portfolio-websites-shiv.md) | [기존 기록](02-websites-ui-design.md#ig-Dg5u-T8DJMM) |
+| Dg5wvlcEcvi | [수집함](../inbox/Dg5wvlcEcvi.json) | 미분석 |
 | Dg71a12jQsU | [수집함](../inbox/Dg71a12jQsU.json) | [원본 기록 완료 · 14/14장 · 영상 0/0](reviews/Dg71a12jQsU.json) |
+| Dg7x8MgE29e | [수집함](../inbox/Dg7x8MgE29e.json) | 미분석 |
 | DgadoeWEqeW | [fonts](../fonts/collections/2026-12-01-cinematic-fonts-adarsh.md) | [기존 기록](03-fonts-posts.md#ig-DgadoeWEqeW) |
 | DgadYkvH1QP | [fonts](../fonts/collections/2026-12-01-frequent-fonts-kangjunh2e.md) | [기존 기록](03-fonts-posts.md#ig-DgadYkvH1QP) |
 | DgasK1njUq6 | [ui-design](../ui-design/collections/2026-12-01-ui-libraries.md) | [원본 기록 완료 · 7/7장 · 영상 7/7](reviews/DgasK1njUq6.json) · [이전 기록](02-websites-ui-design.md#ig-DgasK1njUq6) |
