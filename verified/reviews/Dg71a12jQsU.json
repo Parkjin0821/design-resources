@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-15",
+  "title": "Anti-slop UI libraries Part 3 — craftwork.design",
+  "labels": [
+    "UI디자인/컴포넌트",
+    "디자인리소스/라이브러리",
+    "웹인터랙션/마이크로인터랙션",
+    "UI디자인/디자인시스템",
+    "SNS디자인/카드뉴스",
+    "#React",
+    "#shadcn",
+    "#다크모드",
+    "#픽셀"
+  ],
+  "total": 14,
+  "videos": 0,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "검은 바탕 가운데에 흰 굵은 산세리프 'UI libraries'를 두고, 위아래에 형광 연두 손글씨 'Anti-slop'과 'Part 3'를 붙였다. 아래 40%는 연두 점묘로 그린 언덕 지형이 화면 끝까지 차고, 맨 위 줄에 계정명과 고정폭 글씨 'ANTI-SLOP LIBRARIES'가 있다."
+    },
+    {
+      "n": 2,
+      "type": "image",
+      "observed": "Spell UI 소개. 짙은 회색 그라데이션 판 위쪽 가운데에 이름과 두 줄 설명, 가운데에 둥근 브라우저 틀 속 실제 첫 화면(빛줄기 'Beautiful Light Rays' 카드 묶음), 아래에 손글씨 'Direct link' 화살표와 알약 모양 주소 단추, 오른쪽 아래 'SWIPE' 표시를 둔다."
+    },
+    {
+      "n": 3,
+      "type": "image",
+      "observed": "Craftwork Components 소개. 같은 틀에 검은 판, 브라우저 속에는 왼쪽 분류 목록(1,204개 부품)과 오른쪽 검은 썸네일 격자가 보인다. 판매자 자신의 제품을 2번째로 넣었다."
+    },
+    {
+      "n": 4,
+      "type": "image",
+      "observed": "Aceternity UI 소개. 남색이 도는 어두운 판, 브라우저 속 왼쪽 템플릿 목록과 오른쪽 'Liquid Glass', 'Background Cubes Grid' 등 효과 카드 6개가 보이고 오른쪽 위에 파란 'Get All-Access' 단추가 있다."
+    },
+    {
+      "n": 5,
+      "type": "image",
+      "observed": "8bitcn 소개. 검은 판, 브라우저 속은 픽셀 글꼴 'Rare Loot UI Library'와 마법사·트롤·오크 체력 막대, 'START GAME' 메뉴 등 8비트 게임 화면 부품이다. 9장 중 가장 성격이 다른 장이다."
+    },
+    {
+      "n": 6,
+      "type": "image",
+      "observed": "Cult UI 소개. 처음으로 밝은 따뜻한 회색 판으로 바뀌고 브라우저 속도 흰 화면 'Shadcn, expanded'와 검은 알약 단추다. 판 색이 소개하는 사이트의 밝기를 따라간다."
+    },
+    {
+      "n": 7,
+      "type": "image",
+      "observed": "Smooth UI 소개. 분홍과 연보라가 섞인 밝은 판, 브라우저 속 흰 화면 'React components. Made to move.'와 분홍 단추, 아래쪽에 예시 화면 전환 탭과 떠 있는 도구 막대가 보인다."
+    },
+    {
+      "n": 8,
+      "type": "image",
+      "observed": "Planes 소개. 갈색이 도는 어두운 판, 브라우저 속 검은 화면 가운데에 은색 3D 로고와 방사형 빛줄기, 그 아래 'UI library for you and your agent.' 제목과 빨간 단추를 둔다."
+    },
+    {
+      "n": 9,
+      "type": "image",
+      "observed": "Magic UI 소개. 연한 라벤더 판, 브라우저 맨 위 보라 공지 띠와 흰 화면 'UI library for Design Engineers', 검은·흰 단추 한 쌍, 아래 'Showcase' 썸네일 줄이 보인다."
+    },
+    {
+      "n": 10,
+      "type": "image",
+      "observed": "Park UI 소개. 밝은 회색 판, 브라우저 속 왼쪽 큰 제목 'Build your own Design System'과 오른쪽 가입·알림 설정 카드가 겹쳐 쌓인 화면이다. 소개 장 9장 가운데 마지막이다."
+    },
+    {
+      "n": 11,
+      "type": "image",
+      "observed": "목록 정리 장. 검은 판 왼쪽에 'The full list'와 한 줄 부제, 아래 9줄 표에서 왼쪽은 흰 이름, 오른쪽은 회색 고정폭 주소이며 줄 사이를 가는 선으로 나눈다."
+    },
+    {
+      "n": 12,
+      "type": "image",
+      "observed": "자사 광고 장. 검은 판 왼쪽 위 큰 흰 글씨 '45% off Pro Lifetime', 금속 질감 카드 속 '$247'과 취소선 '$449', 할인 코드 칸, 오른쪽 위 빨간 선물 상자 3D 그림, 왼쪽 아래 흰 알약 주소 단추가 있다."
+    },
+    {
+      "n": 13,
+      "type": "image",
+      "observed": "행동 유도 장. 짙은 회색 판 가운데에 손글씨 'Comment', 검은 칸 속 점묘 글씨 'LIBS', 손글씨 세 줄 'and we'll DM you everything from this carousel', 점선 아래 마켓 주소를 둔다."
+    },
+    {
+      "n": 14,
+      "type": "image",
+      "observed": "마무리 장. 위는 분홍·살구, 아래는 회보라로 번지는 그라데이션 판 왼쪽 위에 회갈색 산세리프 세 줄 인용 'Good design is as little design as possible.'과 아래 손글씨 'Dieter Rams', 맨 아래 'SAVE THIS POST FOR LATER' 표시를 둔다."
+    }
+  ],
+  "caption": "Part 3의 UI 라이브러리 9곳 이름과 주소를 번호 목록으로 적고, 끝에 Craftwork Pro 평생권 45% 할인(코드 포함) 광고를 붙였다. 광고 주소(craftwork.design/advent)는 디자인 근거가 아니어서 열지 않았다.",
+  "links": [
+    {
+      "url": "https://spell.sh",
+      "mode": "visual",
+      "result": "첫 화면이 게시물 2장과 같은 빛줄기·부품 격자임을 봤다. 문서 소개는 shadcn/ui 영향을 받은 복사용 React·Tailwind 부품이라고 한다. 저장소 xxtomm/spell-ui는 MIT(GitHub API, 2026-12-15)."
+    },
+    {
+      "url": "https://craftwork.design/components",
+      "mode": "visual",
+      "result": "분류 목록과 1,224개 부품 격자를 봤다(게시물 3장은 1,204개). 가격 페이지 기준 무료 계정은 무료 팩만, 전체는 Pro 유료(분기 49달러, 연 149달러, 평생 449달러). 판매자 자사 제품이다."
+    },
+    {
+      "url": "https://ui.aceternity.com",
+      "mode": "visual",
+      "result": "첫 화면 상단과 글을 봤다. 무료 부품 118개 이상과 유료 All-Access(169달러부터)가 섞여 있고, 라이선스 페이지는 Pro 기준으로 상업 사이트 사용을 허용한다. 무료 부품의 라이선스 문구는 따로 찾지 못했다."
+    },
+    {
+      "url": "https://8bitcn.com",
+      "mode": "visual",
+      "result": "게시물 5장과 같은 픽셀 게임 화면을 봤다. 'Open source. Copy-paste.'라고 하며 저장소 TheOrcDev/8bitcn-ui는 MIT."
+    },
+    {
+      "url": "https://cult-ui.com",
+      "mode": "visual",
+      "result": "이 브라우저에서는 어두운 화면으로 열렸다(게시물 6장은 밝은 화면). 'Free and MIT licensed', 부품 154개라고 적혀 있고 저장소 nolly-studio/cult-ui는 MIT."
+    },
+    {
+      "url": "https://smoothui.dev",
+      "mode": "interactive",
+      "result": "예시 화면 전환 탭을 직접 눌러 봤다. 어두운 화면으로 열렸고 저장소 educlopez/smoothui는 MIT.",
+      "action": "첫 화면 아래 예시 탭에서 Landing에서 Dashboard를 클릭",
+      "before": "Segment 랜딩 예시 'Unlock growth with quieter analytics'가 보인다.",
+      "after": "같은 틀 안이 Overview 대시보드(방문자 수 카드 4개, 분홍 막대 그래프, 최근 활동 목록)로 바뀐다."
+    },
+    {
+      "url": "https://useplanes.com",
+      "mode": "visual",
+      "result": "은색 3D 로고와 방사형 빛줄기만 그려지고, DOM에 있는 제목 'UI library for you and your agent.'와 단추는 이 브라우저 화면에 나타나지 않았다(캔버스 2개, 원인 미확인). 유료 평생권(겨울 할인 99달러부터, Pro 149달러), 상업 사용 포함이라고 적혀 있다."
+    },
+    {
+      "url": "https://magicui.design",
+      "mode": "visual",
+      "result": "게시물 9장과 같은 첫 화면(보라 공지 띠, 'UI library for Design Engineers')을 봤다. 무료 오픈소스 150개 이상과 유료 Magic UI Pro가 따로 있고 저장소 magicuidesign/magicui는 MIT."
+    },
+    {
+      "url": "https://park-ui.com",
+      "mode": "visual",
+      "result": "어두운 화면에서 왼쪽 제목과 오른쪽 가입·결제·알림 카드 묶음을 봤다. 처음 1초가량은 빈 화면이었다. 'Park UI × Chakra' 공지가 있고 저장소 chakra-ui/park-ui는 MIT(최근 푸시 2026-04-10)."
+    }
+  ],
+  "analysis": {
+    "intent": "광고 계정이 '뻔하지 않은 UI 라이브러리'를 저장용 목록으로 주고, 끝에서 자사 평생권 할인과 댓글 유도로 이어 가는 판매형 카드뉴스로 해석했다.",
+    "layout": "소개 9장(2~10장)은 위 이름·두 줄 설명, 가운데 브라우저 틀, 아래 주소 단추의 같은 세로 3단 뼈대다. 바깥 여백과 틀 위치가 고정되어 넘길 때 화면만 바뀐다. 11장은 표, 12장은 광고 카드, 13장은 가운데 정렬 행동 유도, 14장은 인용으로 리듬을 바꾼다.",
+    "type": "제목·이름은 둥근 기하 산세리프 굵게, 주소·작은 표시는 고정폭, 'Direct link'·'Comment'·'Dieter Rams' 같은 말 거는 문장은 손글씨로 나눈다. 세 서체의 역할이 장마다 같다.",
+    "color": "판 바탕색이 소개하는 사이트 화면의 밝기와 주조색을 따라 장마다 바뀐다(검정·남색·밝은 회색·분홍·갈색·라벤더). 계정 색인 형광 연두는 표지에만 쓰고 소개 장에는 쓰지 않는다.",
+    "metrics": "측정: 14장 모두 로드 이미지 1080×1440(3:4), 사진 14·영상 0. 눈대중: 표지 제목 'UI libraries' 잉크 폭 약 71%, 소개 장 브라우저 틀 폭 약 80%·높이 약 62%, 라이브러리 이름 폭 약 25~35%, 주소 단추 폭 약 30~55%.",
+    "strength": "같은 틀에 실제 첫 화면 캡처를 크게 넣어 아홉 곳을 바로 비교할 수 있고, 판 색을 화면에 맞춰 바꿔 같은 뼈대여도 장이 구분된다.",
+    "weakness": "소개 9장이 모두 같은 뼈대라 중간부터 지루하고, 캡처가 축소되어 390px 폭에서는 화면 속 부품 이름이 거의 읽히지 않는다. 사이트는 이미 바뀌거나(Craftwork 부품 수, 어두운 화면 기본) 브라우저에 따라 제목이 안 그려지기도 해서 캡처가 현재 상태를 보장하지 않는다.",
+    "apply": "도구·사이트 목록형 카드뉴스에서는 같은 틀을 쓰되 판 색을 대상의 색에서 뽑고, 9장 이상이면 중간에 2~3곳을 한 장에 묶는 비교 장을 넣어 리듬을 깬다. 마지막에서 두 번째 장에 전체 목록 표를 두어 저장 가치를 만든다.",
+    "avoid": "판매 광고 장과 댓글로 링크를 받는 유도 장은 가져오지 않는다. 남의 로고·화면 캡처를 우리 결과물에 그대로 쓰지 않는다. 라이브러리 선택은 이 게시물이 아니라 각 사이트의 라이선스와 최근 갱신을 다시 확인해 정한다(Aceternity·Craftwork·Planes는 유료가 섞임).",
+    "fit": "웹·앱 작업 때 부품 라이브러리 후보 찾기, 그리고 도구 소개형 카드뉴스의 장 구성 참고",
+    "compare": "카드뉴스 절차와 비교하면 표지 제목 폭 약 71%는 취향의 70% 기준에 맞지만, 같은 뼈대 9장 연속은 절차 5번과 검수의 '세 장 넘게 같은 뼈대 금지'와 부딪친다. 비율 3:4는 절차 기본값 4:5와 다르다. 마지막 장이 출처·다음 행동이 아니라 인용이라 절차 3번과도 다르다. 표지에서 연두 손글씨가 제목 위아래에만 있어 한 점 강조와는 다르다."
+  },
+  "remaining": ""
+}

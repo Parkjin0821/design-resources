@@ -60,13 +60,14 @@
 
 <a id="c3"></a>
 
-## UI디자인 (6)
+## UI디자인 (7)
 
 모바일 · 웹 · 대시보드 · 관리자 · SaaS · 컴포넌트 · 디자인시스템
 
 | 기록 | 분류와 태그 | 원본 |
 |---|---|---|
 | [Claude x Figma design skills — NOWB](../verified/01-design-skills-icons.md#ig-Dg59y9CmK54) | 디자인스킬/Figma · 디자인스킬/Claude · UI디자인/디자인시스템 | [Dg59y9CmK54](https://www.instagram.com/p/Dg59y9CmK54/) |
+| [Anti-slop UI libraries Part 3 — craftwork.design](../verified/reviews/Dg71a12jQsU.json) | UI디자인/컴포넌트 · 디자인리소스/라이브러리 · 웹인터랙션/마이크로인터랙션 · UI디자인/디자인시스템 · SNS디자인/카드뉴스 · #React · #shadcn · #다크모드 · #픽셀 | [Dg71a12jQsU](https://www.instagram.com/p/Dg71a12jQsU/) |
 | [Design Skills for Claude — Noah Elhadedy](../verified/01-design-skills-icons.md#ig-DgUq4wjF199) | 디자인스킬/Claude · UI디자인/웹 | [DgUq4wjF199](https://www.instagram.com/p/DgUq4wjF199/) |
 | [6 more UI libraries worth bookmarking](../verified/02-websites-ui-design.md#ig-DgasK1njUq6) | UI디자인/컴포넌트 · UI디자인/대시보드 · 웹인터랙션/마이크로인터랙션 · 데이터시각화/차트 | [DgasK1njUq6](https://www.instagram.com/p/DgasK1njUq6/) |
 | [7 UI skills for Claude](../verified/02-websites-ui-design.md#ig-DgcKnFDCHDc) | 디자인스킬/Claude · UI디자인/웹 · 아이콘/라이브러리 | [DgcKnFDCHDc](https://www.instagram.com/p/DgcKnFDCHDc/) |
@@ -205,13 +206,14 @@
 
 <a id="c11"></a>
 
-## 웹인터랙션 (6)
+## 웹인터랙션 (7)
 
 페이지전환 · 스크롤 · 호버 · 커서 · 드래그 · 패럴랙스 · 마이크로인터랙션 · 캐러셀
 
 | 기록 | 분류와 태그 | 원본 |
 |---|---|---|
 | [Motion, 3D & Polish skills Part 02](../verified/01-design-skills-icons.md#ig-Df4kU6KD4ft) | 디자인스킬/Claude · 웹인터랙션/스크롤 · 3D디자인/웹 · 3D디자인/셰이더 | [Df4kU6KD4ft](https://www.instagram.com/p/Df4kU6KD4ft/) |
+| [Anti-slop UI libraries Part 3 — craftwork.design](../verified/reviews/Dg71a12jQsU.json) | UI디자인/컴포넌트 · 디자인리소스/라이브러리 · 웹인터랙션/마이크로인터랙션 · UI디자인/디자인시스템 · SNS디자인/카드뉴스 · #React · #shadcn · #다크모드 · #픽셀 | [Dg71a12jQsU](https://www.instagram.com/p/Dg71a12jQsU/) |
 | [Viral Website Prompts Part 18 — Textura](../verified/reviews/DgIzvLpkVAE.json) | 웹디자인/랜딩페이지 · AI디자인/프롬프트 · 웹인터랙션/커서 · 3D디자인/웹 · SNS디자인/카드뉴스 · #의료 · #핀테크 · #하프톤 | [DgIzvLpkVAE](https://www.instagram.com/p/DgIzvLpkVAE/) |
 | [Seven premium website interactions](../verified/02-websites-ui-design.md#ig-DgNTvDZCMNX) | 웹디자인/인터랙티브 · 웹인터랙션/커서 · 웹인터랙션/스크롤 · 웹인터랙션/호버 · 질감·효과/왜곡 | [DgNTvDZCMNX](https://www.instagram.com/p/DgNTvDZCMNX/) |
 | [6 more UI libraries worth bookmarking](../verified/02-websites-ui-design.md#ig-DgasK1njUq6) | UI디자인/컴포넌트 · UI디자인/대시보드 · 웹인터랙션/마이크로인터랙션 · 데이터시각화/차트 | [DgasK1njUq6](https://www.instagram.com/p/DgasK1njUq6/) |
@@ -354,12 +356,13 @@
 
 <a id="c22"></a>
 
-## SNS디자인 (3)
+## SNS디자인 (4)
 
 카드뉴스 · 피드 · 스토리 · 릴스 · 썸네일 · 배너
 
 | 기록 | 분류와 태그 | 원본 |
 |---|---|---|
+| [Anti-slop UI libraries Part 3 — craftwork.design](../verified/reviews/Dg71a12jQsU.json) | UI디자인/컴포넌트 · 디자인리소스/라이브러리 · 웹인터랙션/마이크로인터랙션 · UI디자인/디자인시스템 · SNS디자인/카드뉴스 · #React · #shadcn · #다크모드 · #픽셀 | [Dg71a12jQsU](https://www.instagram.com/p/Dg71a12jQsU/) |
 | [Free Icon Resources — suraj.dsgn](../verified/reviews/DgIQT2MCIrD.json) | 아이콘/라이브러리 · 아이콘/라인 · 아이콘/솔리드 · 일러스트/손그림 · SNS디자인/카드뉴스 | [DgIQT2MCIrD](https://www.instagram.com/p/DgIQT2MCIrD/) |
 | [Viral Website Prompts Part 18 — Textura](../verified/reviews/DgIzvLpkVAE.json) | 웹디자인/랜딩페이지 · AI디자인/프롬프트 · 웹인터랙션/커서 · 3D디자인/웹 · SNS디자인/카드뉴스 · #의료 · #핀테크 · #하프톤 | [DgIzvLpkVAE](https://www.instagram.com/p/DgIzvLpkVAE/) |
 | [Graphic Design Trends 2027 — alenrogash](../verified/reviews/DgWuqpxFR2F.json) | 디자인트렌드/연도별 · 타이포그래피/레터링 · 그래픽디자인/콜라주 · SNS디자인/카드뉴스 · #2027 · #자수 · #에디토리얼 | [DgWuqpxFR2F](https://www.instagram.com/p/DgWuqpxFR2F/) |
@@ -426,7 +429,7 @@ Claude · GPT · Codex · Figma · MCP · 플러그인
 
 <a id="c28"></a>
 
-## 디자인리소스 (10)
+## 디자인리소스 (11)
 
 목업 · 템플릿 · 무료소스 · 도구 · 라이브러리
 
@@ -434,6 +437,7 @@ Claude · GPT · Codex · Figma · MCP · 플러그인
 |---|---|---|
 | [OddmentsLab](../verified/06-motion-templates-grids-colors-textures-trends.md#ig-Dg2NmJItmaI) | 디자인리소스/도구 · 모션그래픽/도구 | [Dg2NmJItmaI](https://www.instagram.com/reel/Dg2NmJItmaI/) |
 | [Best websites for designers (Suraj)](../verified/02-websites-ui-design.md#ig-Dg2mV0TCMlO) | 디자인리소스/도구 · 웹디자인/섹션 | [Dg2mV0TCMlO](https://www.instagram.com/p/Dg2mV0TCMlO/) |
+| [Anti-slop UI libraries Part 3 — craftwork.design](../verified/reviews/Dg71a12jQsU.json) | UI디자인/컴포넌트 · 디자인리소스/라이브러리 · 웹인터랙션/마이크로인터랙션 · UI디자인/디자인시스템 · SNS디자인/카드뉴스 · #React · #shadcn · #다크모드 · #픽셀 | [Dg71a12jQsU](https://www.instagram.com/p/Dg71a12jQsU/) |
 | [Websites for designers that I actually use](../verified/02-websites-ui-design.md#ig-DgE2u_KjiC_) | 디자인리소스/도구 · 아이콘/라이브러리 · 모션그래픽/도구 | [DgE2u_KjiC_](https://www.instagram.com/p/DgE2u_KjiC_/) |
 | [Top 100 websites for designers & developers](../verified/06-motion-templates-grids-colors-textures-trends.md#ig-DgNTAGXiLew) | 디자인리소스/도구 · 디자인리소스/라이브러리 | [DgNTAGXiLew](https://www.instagram.com/p/DgNTAGXiLew/) |
 | [Make it move — 10 design skills](../verified/01-design-skills-icons.md#ig-DgRw-OnkTab) | 디자인리소스/도구 · 3D디자인/셰이더 · 모션그래픽/도구 · 디자인스킬/MCP | [DgRw-OnkTab](https://www.instagram.com/p/DgRw-OnkTab/) |
@@ -474,12 +478,11 @@ Claude · GPT · Codex · Figma · MCP · 플러그인
 
 <a id="c31"></a>
 
-## 분류 전 (3)
+## 분류 전 (2)
 
 
 
 | 기록 | 분류와 태그 | 원본 |
 |---|---|---|
-| [Dg71a12jQsU](../inbox/Dg71a12jQsU.json) |  | [Dg71a12jQsU](https://www.instagram.com/p/Dg71a12jQsU/) |
 | [Sites for Design Engineers — kalypsodesigns](../ui-design/collections/2026-11-29-sites-for-design-engineers-kalypsodesigns.md) |  | [DgUhUxYknTW](https://www.instagram.com/p/DgUhUxYknTW/) |
 | [Killer Portfolio — uxui.heroes](../portfolios/collections/2026-12-03-killer-portfolios-uxui-heroes.md) |  | [DgfRH4skWuL](https://www.instagram.com/p/DgfRH4skWuL/) |

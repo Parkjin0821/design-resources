@@ -5,10 +5,9 @@
 기존 기록은 간접 근거다. 원본 기록 완료도 외부 사이트 조작이나 자산 사용 허가를 보증하지 않는다.
 대기 건수는 신규·부분 확인·영상 재확인·주소 오류를 센다. 기존 자료는 선택할 때 다시 연다.
 
-## 분석 대기 (13)
+## 분석 대기 (12)
 
 - 영상 재확인 · 장면 3컷만 기록 · [Dg2NmJItmaI](https://www.instagram.com/reel/Dg2NmJItmaI/) · [motion-graphics/collections/2026-12-12-oddmentslab.md](../motion-graphics/collections/2026-12-12-oddmentslab.md)
-- 미분석 · [Dg71a12jQsU](https://www.instagram.com/p/Dg71a12jQsU/) · [inbox/Dg71a12jQsU.json](../inbox/Dg71a12jQsU.json)
 - 영상 재확인 · 정지 화면만 확인 · [DgCbnhtiCzI](https://www.instagram.com/p/DgCbnhtiCzI/) · [design-skills/collections/2026-11-22-claude-code-design-skills-robin.md](../design-skills/collections/2026-11-22-claude-code-design-skills-robin.md)
 - 영상 재확인 · 2장 영상 프레임 3장만 기록 · [DgGa266FC-i](https://www.instagram.com/p/DgGa266FC-i/) · [posters/collections/2026-11-23-leonora-sports-moodboard.md](../posters/collections/2026-11-23-leonora-sports-moodboard.md)
 - 부분 확인 · 2/7장 · 영상 0/0 · [DgIQT2MCIrD](https://www.instagram.com/p/DgIQT2MCIrD/) · [verified/reviews/DgIQT2MCIrD.json](../verified/reviews/DgIQT2MCIrD.json)
@@ -49,7 +48,7 @@
 | Dg33atzoyNV | [motion-graphics](../motion-graphics/collections/2026-12-12-motion-keywords-yeonsidesign.md) | [기존 기록](06-motion-templates-grids-colors-textures-trends.md#ig-Dg33atzoyNV) |
 | Dg59y9CmK54 | [design-skills](../design-skills/collections/2026-12-14-figma-design-skills-nowb.md) | [기존 기록](01-design-skills-icons.md#ig-Dg59y9CmK54) |
 | Dg5u-T8DJMM | [portfolios](../portfolios/collections/2026-12-13-portfolio-websites-shiv.md) | [기존 기록](02-websites-ui-design.md#ig-Dg5u-T8DJMM) |
-| Dg71a12jQsU | [수집함](../inbox/Dg71a12jQsU.json) | 미분석 |
+| Dg71a12jQsU | [수집함](../inbox/Dg71a12jQsU.json) | [원본 기록 완료 · 14/14장 · 영상 0/0](reviews/Dg71a12jQsU.json) |
 | DgadoeWEqeW | [fonts](../fonts/collections/2026-12-01-cinematic-fonts-adarsh.md) | [기존 기록](03-fonts-posts.md#ig-DgadoeWEqeW) |
 | DgadYkvH1QP | [fonts](../fonts/collections/2026-12-01-frequent-fonts-kangjunh2e.md) | [기존 기록](03-fonts-posts.md#ig-DgadYkvH1QP) |
 | DgasK1njUq6 | [ui-design](../ui-design/collections/2026-12-01-ui-libraries.md) | [영상 재확인 · 녹화 장면을 멈춰서 확인](02-websites-ui-design.md#ig-DgasK1njUq6) |
