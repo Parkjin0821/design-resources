@@ -5,7 +5,7 @@
 기존 기록은 간접 근거다. 원본 기록 완료도 외부 사이트 조작이나 자산 사용 허가를 보증하지 않는다.
 대기 건수는 신규·부분 확인·영상 재확인·주소 오류를 센다. 기존 자료는 선택할 때 다시 연다.
 
-## 분석 대기 (54)
+## 분석 대기 (55)
 
 - 미분석 · [DbYXDX8swj8](https://www.instagram.com/reel/DbYXDX8swj8/) · [inbox/DbYXDX8swj8.json](../inbox/DbYXDX8swj8.json)
 - 미분석 · [DdO2sdrTP7R](https://www.instagram.com/reel/DdO2sdrTP7R/) · [inbox/DdO2sdrTP7R.json](../inbox/DdO2sdrTP7R.json)
@@ -15,6 +15,7 @@
 - 부분 확인 · 7/7장 · 영상 0/0 · [DfAADt9DSct](https://www.instagram.com/p/DfAADt9DSct/) · [verified/reviews/DfAADt9DSct.json](../verified/reviews/DfAADt9DSct.json)
 - 미분석 · [DfUWhmJht-u](https://www.instagram.com/reel/DfUWhmJht-u/) · [inbox/DfUWhmJht-u.json](../inbox/DfUWhmJht-u.json)
 - 부분 확인 · 7/7장 · 영상 0/0 · [DfXiVmvkmAP](https://www.instagram.com/p/DfXiVmvkmAP/) · [verified/reviews/DfXiVmvkmAP.json](../verified/reviews/DfXiVmvkmAP.json)
+- 미분석 · [Df_huzjt-H6](https://www.instagram.com/reel/Df_huzjt-H6/) · [inbox/Df_huzjt-H6.json](../inbox/Df_huzjt-H6.json)
 - 미분석 · [DfgmH_WiGfP](https://www.instagram.com/p/DfgmH_WiGfP/) · [inbox/DfgmH_WiGfP.json](../inbox/DfgmH_WiGfP.json)
 - 부분 확인 · 12/12장 · 영상 3/3 · [DfmKZOemKsJ](https://www.instagram.com/p/DfmKZOemKsJ/) · [verified/reviews/DfmKZOemKsJ.json](../verified/reviews/DfmKZOemKsJ.json)
 - 미분석 · [DfmUw6fh7Tb](https://www.instagram.com/reel/DfmUw6fh7Tb/) · [inbox/DfmUw6fh7Tb.json](../inbox/DfmUw6fh7Tb.json)
@@ -78,6 +79,7 @@
 | Df4kU6KD4ft | [design-skills](../design-skills/collections/2026-11-18-motion-3d-polish-skills.md) | [기존 기록](01-design-skills-icons.md#ig-Df4kU6KD4ft) |
 | Df5ifegmwZu | [fonts](../fonts/collections/2026-11-18-brand-fonts-part3.md) | [기존 기록](03-fonts-posts.md#ig-Df5ifegmwZu) |
 | Df9qX0RkkL- | [fonts](../fonts/collections/2026-11-20-condensed-fonts-lumiere.md) | [기존 기록](03-fonts-posts.md#ig-Df9qX0RkkL-) |
+| Df_huzjt-H6 | [수집함](../inbox/Df_huzjt-H6.json) | 미분석 |
 | DfAADt9DSct | [posters](../posters/collections/2026-10-27-best-color-combos.md) | [부분 확인 · 7/7장 · 영상 0/0](reviews/DfAADt9DSct.json) · [이전 기록](05-posters.md#ig-DfAADt9DSct) |
 | DfgmH_WiGfP | [수집함](../inbox/DfgmH_WiGfP.json) | 미분석 |
 | DfmKZOemKsJ | [posters](../posters/collections/2026-11-11-korean-graduation-posters-2026.md) | [부분 확인 · 12/12장 · 영상 3/3](reviews/DfmKZOemKsJ.json) · [이전 기록](05-posters.md#ig-DfmKZOemKsJ) |
