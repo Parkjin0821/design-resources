@@ -5,7 +5,7 @@
 기존 기록은 간접 근거다. 원본 기록 완료도 외부 사이트 조작이나 자산 사용 허가를 보증하지 않는다.
 대기 건수는 신규·부분 확인·영상 재확인·주소 오류를 센다. 기존 자료는 선택할 때 다시 연다.
 
-## 분석 대기 (80)
+## 분석 대기 (81)
 
 - 미분석 · [DZKKkj7AIfA](https://www.instagram.com/p/DZKKkj7AIfA/) · [inbox/DZKKkj7AIfA.json](../inbox/DZKKkj7AIfA.json)
 - 미분석 · [DbYXDX8swj8](https://www.instagram.com/reel/DbYXDX8swj8/) · [inbox/DbYXDX8swj8.json](../inbox/DbYXDX8swj8.json)
@@ -36,6 +36,7 @@
 - 미분석 · [Dg4xq-nBJfB](https://www.instagram.com/reel/Dg4xq-nBJfB/) · [inbox/Dg4xq-nBJfB.json](../inbox/Dg4xq-nBJfB.json)
 - 부분 확인 · 6/6장 · 영상 0/0 · [Dg59y9CmK54](https://www.instagram.com/p/Dg59y9CmK54/) · [verified/reviews/Dg59y9CmK54.json](../verified/reviews/Dg59y9CmK54.json)
 - 미분석 · [Dg5H3o-Sxx1](https://www.instagram.com/reel/Dg5H3o-Sxx1/) · [inbox/Dg5H3o-Sxx1.json](../inbox/Dg5H3o-Sxx1.json)
+- 미분석 · [Dg5gARMJXlG](https://www.instagram.com/p/Dg5gARMJXlG/) · [inbox/Dg5gARMJXlG.json](../inbox/Dg5gARMJXlG.json)
 - 부분 확인 · 8/8장 · 영상 0/0 · [Dg5u-T8DJMM](https://www.instagram.com/p/Dg5u-T8DJMM/) · [verified/reviews/Dg5u-T8DJMM.json](../verified/reviews/Dg5u-T8DJMM.json)
 - 부분 확인 · 9/9장 · 영상 5/5 · [Dg5wvlcEcvi](https://www.instagram.com/p/Dg5wvlcEcvi/) · [verified/reviews/Dg5wvlcEcvi.json](../verified/reviews/Dg5wvlcEcvi.json)
 - 미분석 · [Dg7KkqPoaTQ](https://www.instagram.com/reel/Dg7KkqPoaTQ/) · [inbox/Dg7KkqPoaTQ.json](../inbox/Dg7KkqPoaTQ.json)
@@ -137,6 +138,7 @@
 | Dg33atzoyNV | [motion-graphics](../motion-graphics/collections/2026-12-12-motion-keywords-yeonsidesign.md) | [기존 기록](06-motion-templates-grids-colors-textures-trends.md#ig-Dg33atzoyNV) |
 | Dg4xq-nBJfB | [수집함](../inbox/Dg4xq-nBJfB.json) | 미분석 |
 | Dg59y9CmK54 | [design-skills](../design-skills/collections/2026-12-14-figma-design-skills-nowb.md) | [부분 확인 · 6/6장 · 영상 0/0](reviews/Dg59y9CmK54.json) · [이전 기록](01-design-skills-icons.md#ig-Dg59y9CmK54) |
+| Dg5gARMJXlG | [수집함](../inbox/Dg5gARMJXlG.json) | 미분석 |
 | Dg5H3o-Sxx1 | [수집함](../inbox/Dg5H3o-Sxx1.json) | 미분석 |
 | Dg5u-T8DJMM | [portfolios](../portfolios/collections/2026-12-13-portfolio-websites-shiv.md) | [부분 확인 · 8/8장 · 영상 0/0](reviews/Dg5u-T8DJMM.json) · [이전 기록](02-websites-ui-design.md#ig-Dg5u-T8DJMM) |
 | Dg5wvlcEcvi | [수집함](../inbox/Dg5wvlcEcvi.json) | [부분 확인 · 9/9장 · 영상 5/5](reviews/Dg5wvlcEcvi.json) |
