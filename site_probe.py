@@ -2,9 +2,15 @@
 
 사용: python site_probe.py <주소> <이름> <출력 폴더> [브라우저 채널, 기본 msedge]
 필요: playwright (python -m playwright install 또는 설치된 Edge·Chrome 채널)
-출력: <출력 폴더>/<이름>/p00~p13.png(1440×900, 600px씩 내림), reduced.png·reduced2.png(움직임 줄이기),
+출력: <출력 폴더>/<이름>/p00~pNN.png(1440×900, 600px씩 페이지 끝까지, 최대 40장), reduced.png·reduced2.png(움직임 줄이기),
       m0.png(390 폭), probe.json(만든 도구·라이브러리·스크롤 방식·관성·sticky/fixed 수·전환 곡선·
-      움직임 줄이기 규칙·캔버스 종류·자료 무게·콘솔 오류). 저장한 그림은 한 장씩 직접 연다.
+      움직임 줄이기 규칙·캔버스 종류·자료 무게·콘솔 오류·휠로 내리는 동안의 프레임 시간). 저장한 그림은 한 장씩 직접 연다.
+프레임 시간은 그래픽 카드 없이(소프트웨어) 그린 값이라 실제 기기보다 느리다. 같은 방법으로 잰 참고 사이트·이전 판과 비교하고,
+다른 장면보다 튀는 구간(긴 프레임)을 찾는 데 쓴다. 정해진 지점 캡처만으로는 끊김을 볼 수 없다.
+script_ms는 페이지 스크립트·배치 계산이 한 프레임을 50ms 넘게 붙잡은 기록(long-animation-frame)이라 기기와 덜 상관없다.
+frame_ms만 길고 script_ms가 비어 있으면 소프트웨어 그리기 탓일 수 있으니 실제 기기에서 다시 본다.
+콘솔에 'GPU stall due to ReadPixels'가 보이면 WebGL 화면을 CPU로 되읽는 중이라, 3D가 보이는 구간의 긴 프레임은 이 환경 탓이다.
+그 구간은 3D만 따로 연 페이지의 값과 비교하고(칸 안이 더 느리면 고칠 일), 실제 기기 확인으로 남긴다.
 로그인·쿠키 동의·양식 제출은 하지 않는다. 결과 그림과 수치는 이 저장소에 올리지 않는다.
 """
 import sys, json, pathlib, collections
@@ -50,10 +56,14 @@ with sync_playwright() as p:
   def snap():
     return pg.evaluate(r"""()=>{const els=[...document.querySelectorAll('img,video,canvas,h1,h2,h3,section,figure,a,[class*=card],[class*=project],[class*=work]')].slice(0,600);
       return els.map(e=>{const r=e.getBoundingClientRect();const cs=getComputedStyle(e);return [Math.round(r.top),Math.round(r.left),Math.round(r.width),Math.round(r.height),cs.transform,cs.opacity,cs.clipPath,cs.filter]})}""")
-  prev=snap()
-  for i in range(14):
-    y0=pg.evaluate('scrollY')
-    pg.mouse.move(720,450); pg.mouse.wheel(0,600); pg.wait_for_timeout(250)
+  prev=snap(); still=0
+  pg.evaluate("window.__ft=[];(function l(t){if(window.__lt)__ft.push(t-__lt);window.__lt=t;requestAnimationFrame(l)})(performance.now())")
+  pg.evaluate("window.__lf=[];try{new PerformanceObserver(l=>l.getEntries().forEach(e=>__lf.push([Math.round(e.duration),(e.scripts||[]).slice(0,2).map(x=>(x.sourceURL||'').split('/').pop()+':'+x.sourceFunctionName+':'+Math.round(x.duration))]))).observe({type:'long-animation-frame'})}catch(e){window.__lf=null}")
+  for i in range(40):   # 페이지 끝까지 (예전 14장 고정은 긴 페이지의 뒷부분을 못 봄)
+    y0=pg.evaluate('scrollY'); pg.evaluate('__ft.length=0;if(__lf)__lf.length=0')
+    pg.mouse.move(720,450)
+    for _ in range(5): pg.mouse.wheel(0,120); pg.wait_for_timeout(40)   # 실제 휠처럼 나눠 굴림
+    pg.wait_for_timeout(50)
     mid=snap()
     pg.wait_for_timeout(1050)
     cur=snap(); y1=pg.evaluate('scrollY')
@@ -61,10 +71,18 @@ with sync_playwright() as p:
     moved=sum(1 for a,c in zip(prev[:n],cur[:n]) if abs(a[0]-c[0])>3 or abs(a[1]-c[1])>3)
     tf=sum(1 for a,c in zip(prev[:n],cur[:n]) if a[4]!=c[4]); op=sum(1 for a,c in zip(prev[:n],cur[:n]) if a[5]!=c[5]); cl=sum(1 for a,c in zip(prev[:n],cur[:n]) if a[6]!=c[6] or a[7]!=c[7])
     settle=sum(1 for a,c in zip(mid[:n],cur[:n]) if abs(a[0]-c[0])>3)   # 휠을 멈춘 뒤에도 움직인 요소 = 부드러운 스크롤 관성
-    steps.append({'dy':y1-y0,'moved':moved,'transform':tf,'opacity':op,'clip_filter':cl,'inertia':settle})
+    ft=sorted(pg.evaluate('__ft.slice()')) or [0]; lf=pg.evaluate('__lf&&__lf.slice()')
+    steps.append({'dy':y1-y0,'moved':moved,'transform':tf,'opacity':op,'clip_filter':cl,'inertia':settle,
+                  'frame_ms':{'median':round(ft[len(ft)//2],1),'p95':round(ft[int(len(ft)*.95)],1),'max':round(ft[-1],1),'over100':sum(1 for x in ft if x>100)},
+                  'script_ms':None if lf is None else {'n':len(lf),'max':max([x[0] for x in lf] or [0]),'who':[x[1] for x in sorted(lf,reverse=True)[:2]]}})
     pg.screenshot(path=str(out/f'p{i:02d}.png'))
     prev=cur
+    still=still+1 if y1==y0 else 0
+    if still>=2: break   # 두 번 연속 안 내려가면 끝(휠 가로채기 사이트는 dy 0이 이어질 수 있어 그림으로 확인)
   info['steps']=steps
+  allf=[st['frame_ms'] for st in steps]
+  info['frames']={'steps':len(steps),'worst_max_ms':max(f['max'] for f in allf),'steps_with_100ms_frames':[k for k,f in enumerate(allf) if f['over100']],
+                  'worst_script_ms':max([(st['script_ms'] or {}).get('max',0) for st in steps] or [0])}
   info['dom']=pg.evaluate(r"""()=>{const all=[...document.querySelectorAll('body *')];const c={sticky:0,fixed:0,anim:0};const ease=new Map(),dur=new Map();
     for(const e of all.slice(0,4000)){const s=getComputedStyle(e);if(s.position==='sticky')c.sticky++;if(s.position==='fixed')c.fixed++;if(s.animationName!=='none')c.anim++;
      if(s.transitionDuration!=='0s'){ease.set(s.transitionTimingFunction,(ease.get(s.transitionTimingFunction)||0)+1);dur.set(s.transitionDuration,(dur.get(s.transitionDuration)||0)+1)}}
