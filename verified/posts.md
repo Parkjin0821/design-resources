@@ -5,7 +5,7 @@
 기존 기록은 간접 근거다. 원본 기록 완료도 외부 사이트 조작이나 자산 사용 허가를 보증하지 않는다.
 대기 건수는 신규·부분 확인·영상 재확인·주소 오류를 센다. 기존 자료는 선택할 때 다시 연다.
 
-## 분석 대기 (88)
+## 분석 대기 (89)
 
 - 미분석 · [DZKKkj7AIfA](https://www.instagram.com/p/DZKKkj7AIfA/) · [inbox/DZKKkj7AIfA.json](../inbox/DZKKkj7AIfA.json)
 - 미분석 · [Da0nDMgOUZ-](https://www.instagram.com/reel/Da0nDMgOUZ-/) · [inbox/Da0nDMgOUZ-.json](../inbox/Da0nDMgOUZ-.json)
@@ -40,6 +40,7 @@
 - 미분석 · [Dg5gARMJXlG](https://www.instagram.com/p/Dg5gARMJXlG/) · [inbox/Dg5gARMJXlG.json](../inbox/Dg5gARMJXlG.json)
 - 부분 확인 · 8/8장 · 영상 0/0 · [Dg5u-T8DJMM](https://www.instagram.com/p/Dg5u-T8DJMM/) · [verified/reviews/Dg5u-T8DJMM.json](../verified/reviews/Dg5u-T8DJMM.json)
 - 부분 확인 · 9/9장 · 영상 5/5 · [Dg5wvlcEcvi](https://www.instagram.com/p/Dg5wvlcEcvi/) · [verified/reviews/Dg5wvlcEcvi.json](../verified/reviews/Dg5wvlcEcvi.json)
+- 미분석 · [Dg68Pv7xm9M](https://www.instagram.com/reel/Dg68Pv7xm9M/) · [inbox/Dg68Pv7xm9M.json](../inbox/Dg68Pv7xm9M.json)
 - 미분석 · [Dg7KkqPoaTQ](https://www.instagram.com/reel/Dg7KkqPoaTQ/) · [inbox/Dg7KkqPoaTQ.json](../inbox/Dg7KkqPoaTQ.json)
 - 미분석 · [Dg7UkLhE7Q4](https://www.instagram.com/p/Dg7UkLhE7Q4/) · [inbox/Dg7UkLhE7Q4.json](../inbox/Dg7UkLhE7Q4.json)
 - 미분석 · [Dg7lFx9kROJ](https://www.instagram.com/p/Dg7lFx9kROJ/) · [inbox/Dg7lFx9kROJ.json](../inbox/Dg7lFx9kROJ.json)
@@ -150,6 +151,7 @@
 | Dg5H3o-Sxx1 | [수집함](../inbox/Dg5H3o-Sxx1.json) | 미분석 |
 | Dg5u-T8DJMM | [portfolios](../portfolios/collections/2026-12-13-portfolio-websites-shiv.md) | [부분 확인 · 8/8장 · 영상 0/0](reviews/Dg5u-T8DJMM.json) · [이전 기록](02-websites-ui-design.md#ig-Dg5u-T8DJMM) |
 | Dg5wvlcEcvi | [수집함](../inbox/Dg5wvlcEcvi.json) | [부분 확인 · 9/9장 · 영상 5/5](reviews/Dg5wvlcEcvi.json) |
+| Dg68Pv7xm9M | [수집함](../inbox/Dg68Pv7xm9M.json) | 미분석 |
 | Dg71a12jQsU | [수집함](../inbox/Dg71a12jQsU.json) | [원본 기록 완료 · 14/14장 · 영상 0/0](reviews/Dg71a12jQsU.json) |
 | Dg7KkqPoaTQ | [수집함](../inbox/Dg7KkqPoaTQ.json) | 미분석 |
 | Dg7lFx9kROJ | [수집함](../inbox/Dg7lFx9kROJ.json) | 미분석 |
