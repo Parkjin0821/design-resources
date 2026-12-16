@@ -5,8 +5,9 @@
 기존 기록은 간접 근거다. 원본 기록 완료도 외부 사이트 조작이나 자산 사용 허가를 보증하지 않는다.
 대기 건수는 신규·부분 확인·영상 재확인·주소 오류를 센다. 기존 자료는 선택할 때 다시 연다.
 
-## 분석 대기 (62)
+## 분석 대기 (67)
 
+- 미분석 · [DZKKkj7AIfA](https://www.instagram.com/p/DZKKkj7AIfA/) · [inbox/DZKKkj7AIfA.json](../inbox/DZKKkj7AIfA.json)
 - 미분석 · [DbYXDX8swj8](https://www.instagram.com/reel/DbYXDX8swj8/) · [inbox/DbYXDX8swj8.json](../inbox/DbYXDX8swj8.json)
 - 미분석 · [DdO2sdrTP7R](https://www.instagram.com/reel/DdO2sdrTP7R/) · [inbox/DdO2sdrTP7R.json](../inbox/DdO2sdrTP7R.json)
 - 미분석 · [De17DNpueQM](https://www.instagram.com/reel/De17DNpueQM/) · [inbox/De17DNpueQM.json](../inbox/De17DNpueQM.json)
@@ -23,8 +24,10 @@
 - 부분 확인 · 12/12장 · 영상 0/0 · [Dfr0cPuiPKV](https://www.instagram.com/p/Dfr0cPuiPKV/) · [verified/reviews/Dfr0cPuiPKV.json](../verified/reviews/Dfr0cPuiPKV.json)
 - 미분석 · [Dfrmh7UoG8k](https://www.instagram.com/reel/Dfrmh7UoG8k/) · [inbox/Dfrmh7UoG8k.json](../inbox/Dfrmh7UoG8k.json)
 - 미분석 · [DfxqTuZtZFs](https://www.instagram.com/reel/DfxqTuZtZFs/) · [inbox/DfxqTuZtZFs.json](../inbox/DfxqTuZtZFs.json)
+- 미분석 · [Dg-71aPzph9](https://www.instagram.com/reel/Dg-71aPzph9/) · [inbox/Dg-71aPzph9.json](../inbox/Dg-71aPzph9.json)
 - 미분석 · [Dg-9wq9smqe](https://www.instagram.com/reel/Dg-9wq9smqe/) · [inbox/Dg-9wq9smqe.json](../inbox/Dg-9wq9smqe.json)
 - 미분석 · [Dg-TaVQtw2O](https://www.instagram.com/reel/Dg-TaVQtw2O/) · [inbox/Dg-TaVQtw2O.json](../inbox/Dg-TaVQtw2O.json)
+- 미분석 · [Dg-bOR0CifK](https://www.instagram.com/reel/Dg-bOR0CifK/) · [inbox/Dg-bOR0CifK.json](../inbox/Dg-bOR0CifK.json)
 - 미분석 · [Dg-vJMoREWT](https://www.instagram.com/reel/Dg-vJMoREWT/) · [inbox/Dg-vJMoREWT.json](../inbox/Dg-vJMoREWT.json)
 - 미분석 · [Dg0AARCDgRD](https://www.instagram.com/p/Dg0AARCDgRD/) · [inbox/Dg0AARCDgRD.json](../inbox/Dg0AARCDgRD.json)
 - 부분 확인 · 7/7장 · 영상 4/4 · [Dg0hGY0kVHk](https://www.instagram.com/p/Dg0hGY0kVHk/) · [verified/reviews/Dg0hGY0kVHk.json](../verified/reviews/Dg0hGY0kVHk.json)
@@ -50,9 +53,11 @@
 - 부분 확인 · 10/10장 · 영상 0/0 · [DgKtHZenw0Z](https://www.instagram.com/p/DgKtHZenw0Z/) · [verified/reviews/DgKtHZenw0Z.json](../verified/reviews/DgKtHZenw0Z.json)
 - 부분 확인 · 7/7장 · 영상 0/0 · [DgMmMXQlfAx](https://www.instagram.com/p/DgMmMXQlfAx/) · [verified/reviews/DgMmMXQlfAx.json](../verified/reviews/DgMmMXQlfAx.json)
 - 부분 확인 · 8/8장 · 영상 0/0 · [DgU3Q8Tjhk7](https://www.instagram.com/p/DgU3Q8Tjhk7/) · [verified/reviews/DgU3Q8Tjhk7.json](../verified/reviews/DgU3Q8Tjhk7.json)
+- 미분석 · [DgUnL1nCCPY](https://www.instagram.com/p/DgUnL1nCCPY/) · [inbox/DgUnL1nCCPY.json](../inbox/DgUnL1nCCPY.json)
 - 미분석 · [DgUpRQHgMD3](https://www.instagram.com/p/DgUpRQHgMD3/) · [inbox/DgUpRQHgMD3.json](../inbox/DgUpRQHgMD3.json)
 - 부분 확인 · 11/11장 · 영상 0/0 · [DgVoIr0DpEA](https://www.instagram.com/p/DgVoIr0DpEA/) · [verified/reviews/DgVoIr0DpEA.json](../verified/reviews/DgVoIr0DpEA.json)
 - 부분 확인 · 10/10장 · 영상 0/0 · [DgXWOZ6jeIp](https://www.instagram.com/p/DgXWOZ6jeIp/) · [verified/reviews/DgXWOZ6jeIp.json](../verified/reviews/DgXWOZ6jeIp.json)
+- 미분석 · [DgX_4GPjSuE](https://www.instagram.com/p/DgX_4GPjSuE/) · [inbox/DgX_4GPjSuE.json](../inbox/DgX_4GPjSuE.json)
 - 미분석 · [Dg_NRX4jYWE](https://www.instagram.com/p/Dg_NRX4jYWE/) · [inbox/Dg_NRX4jYWE.json](../inbox/Dg_NRX4jYWE.json)
 - 부분 확인 · 7/7장 · 영상 0/0 · [DgbokuBk4mO](https://www.instagram.com/p/DgbokuBk4mO/) · [verified/reviews/DgbokuBk4mO.json](../verified/reviews/DgbokuBk4mO.json)
 - 부분 확인 · 9/9장 · 영상 5/5 · [Dgc923ojSof](https://www.instagram.com/p/Dgc923ojSof/) · [verified/reviews/Dgc923ojSof.json](../verified/reviews/Dgc923ojSof.json)
@@ -104,7 +109,9 @@
 | DfXiVmvkmAP | [design-skills](../design-skills/collections/2026-11-05-claude-skills-uiux-nisha.md) | [부분 확인 · 7/7장 · 영상 0/0](reviews/DfXiVmvkmAP.json) · [이전 기록](01-design-skills-icons.md#ig-DfXiVmvkmAP) |
 | DfxqTuZtZFs | [수집함](../inbox/DfxqTuZtZFs.json) | 미분석 |
 | DfyVRl4DZAv | [posters](../posters/collections/2026-11-15-intl-poster-competition.md) | [기존 기록](05-posters.md#ig-DfyVRl4DZAv) |
+| Dg-71aPzph9 | [수집함](../inbox/Dg-71aPzph9.json) | 미분석 |
 | Dg-9wq9smqe | [수집함](../inbox/Dg-9wq9smqe.json) | 미분석 |
+| Dg-bOR0CifK | [수집함](../inbox/Dg-bOR0CifK.json) | 미분석 |
 | Dg-TaVQtw2O | [수집함](../inbox/Dg-TaVQtw2O.json) | 미분석 |
 | Dg-vJMoREWT | [수집함](../inbox/Dg-vJMoREWT.json) | 미분석 |
 | Dg0AARCDgRD | [수집함](../inbox/Dg0AARCDgRD.json) | 미분석 |
@@ -192,6 +199,7 @@
 | DgTWGTgm30H | [fonts](../fonts/collections/2026-11-28-favorite-fonts-november.md) | [기존 기록](03-fonts-posts.md#ig-DgTWGTgm30H) |
 | DgU3Q8Tjhk7 | [fonts](../fonts/collections/2026-11-29-super-fonts-yash.md) | [부분 확인 · 8/8장 · 영상 0/0](reviews/DgU3Q8Tjhk7.json) · [이전 기록](03-fonts-posts.md#ig-DgU3Q8Tjhk7) |
 | DgUhUxYknTW | [ui-design](../ui-design/collections/2026-11-29-sites-for-design-engineers-kalypsodesigns.md) | [원본 기록 완료 · 7/7장 · 영상 0/0](reviews/DgUhUxYknTW.json) |
+| DgUnL1nCCPY | [수집함](../inbox/DgUnL1nCCPY.json) | 미분석 |
 | DgUpRQHgMD3 | [수집함](../inbox/DgUpRQHgMD3.json) | 미분석 |
 | DgUq4wjF199 | [design-skills](../design-skills/collections/2026-11-29-design-skills-claude-noah.md) | [원본 기록 완료 · 10/10장 · 영상 8/8](reviews/DgUq4wjF199.json) · [이전 기록](01-design-skills-icons.md#ig-DgUq4wjF199) |
 | Dgv82Cho2QJ | [ui-design](../ui-design/collections/2026-12-09-21st-gallery-components.md) | [기존 기록](02-websites-ui-design.md#ig-Dgv82Cho2QJ) |
@@ -203,6 +211,7 @@
 | Dgwz6gZCEch | [icons](../icons/collections/2026-12-10-icon-mcps.md) | [기존 기록](01-design-skills-icons.md#ig-Dgwz6gZCEch) |
 | DgX3SyDEWBE | [posters](../posters/collections/2026-11-30-rimatelier-poster-shop.md) | [기존 기록](05-posters.md#ig-DgX3SyDEWBE) |
 | DgX5_UYFHzl | [fonts](../fonts/collections/2026-12-01-futuristic-fonts-orbix.md) | [원본 기록 완료 · 8/8장 · 영상 0/0](reviews/DgX5_UYFHzl.json) · [이전 기록](03-fonts-posts.md#ig-DgX5_UYFHzl) |
+| DgX_4GPjSuE | [수집함](../inbox/DgX_4GPjSuE.json) | 미분석 |
 | DgXCvW3Go5a | [textures](../textures/collections/2026-11-30-textures-olivar.md) | [기존 기록](06-motion-templates-grids-colors-textures-trends.md#ig-DgXCvW3Go5a) |
 | DgxIU4yI1Lr | [templates](../templates/collections/2026-12-10-2027-design-styles-nidzzify.md) | [부분 확인 · 9/9장 · 영상 0/0](reviews/DgxIU4yI1Lr.json) · [이전 기록](06-motion-templates-grids-colors-textures-trends.md#ig-DgxIU4yI1Lr) |
 | DgxTa1HEnr7 | [fonts](../fonts/collections/2026-12-10-bold-fonts-uxintace.md) | [기존 기록](03-fonts-posts.md#ig-DgxTa1HEnr7) |
@@ -214,3 +223,4 @@
 | DgZ_WOBAshY | [grids](../grids/collections/2026-12-01-mastering-grid-system.md) | [기존 기록](06-motion-templates-grids-colors-textures-trends.md#ig-DgZ_WOBAshY) |
 | DgzpoB6ka-W | [fonts](../fonts/collections/2026-12-11-font-pairings-raktim.md) | [부분 확인 · 7/7장 · 영상 0/0](reviews/DgzpoB6ka-W.json) · [이전 기록](03-fonts-posts.md#ig-DgzpoB6ka-W) |
 | DgzxFNsoIjZ | [수집함](../inbox/DgzxFNsoIjZ.json) | 미분석 |
+| DZKKkj7AIfA | [수집함](../inbox/DZKKkj7AIfA.json) | 미분석 |
