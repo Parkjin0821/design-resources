@@ -5,7 +5,7 @@
 기존 기록은 간접 근거다. 원본 기록 완료도 외부 사이트 조작이나 자산 사용 허가를 보증하지 않는다.
 대기 건수는 신규·부분 확인·영상 재확인·주소 오류를 센다. 기존 자료는 선택할 때 다시 연다.
 
-## 분석 대기 (61)
+## 분석 대기 (62)
 
 - 미분석 · [DbYXDX8swj8](https://www.instagram.com/reel/DbYXDX8swj8/) · [inbox/DbYXDX8swj8.json](../inbox/DbYXDX8swj8.json)
 - 미분석 · [DdO2sdrTP7R](https://www.instagram.com/reel/DdO2sdrTP7R/) · [inbox/DdO2sdrTP7R.json](../inbox/DdO2sdrTP7R.json)
@@ -45,6 +45,7 @@
 - 부분 확인 · 1/1장 · 영상 1/1 · [Dg9qp62Bo5E](https://www.instagram.com/reel/Dg9qp62Bo5E/) · [verified/reviews/Dg9qp62Bo5E.json](../verified/reviews/Dg9qp62Bo5E.json)
 - 부분 확인 · 7/7장 · 영상 0/0 · [DgAW3lVEREJ](https://www.instagram.com/p/DgAW3lVEREJ/) · [verified/reviews/DgAW3lVEREJ.json](../verified/reviews/DgAW3lVEREJ.json)
 - 부분 확인 · 7/7장 · 영상 0/0 · [DgDSKqZjqnh](https://www.instagram.com/p/DgDSKqZjqnh/) · [verified/reviews/DgDSKqZjqnh.json](../verified/reviews/DgDSKqZjqnh.json)
+- 미분석 · [DgKOCXWE5_e](https://www.instagram.com/p/DgKOCXWE5_e/) · [inbox/DgKOCXWE5_e.json](../inbox/DgKOCXWE5_e.json)
 - 부분 확인 · 7/7장 · 영상 0/0 · [DgKqYgzEs-f](https://www.instagram.com/p/DgKqYgzEs-f/) · [verified/reviews/DgKqYgzEs-f.json](../verified/reviews/DgKqYgzEs-f.json)
 - 부분 확인 · 10/10장 · 영상 0/0 · [DgKtHZenw0Z](https://www.instagram.com/p/DgKtHZenw0Z/) · [verified/reviews/DgKtHZenw0Z.json](../verified/reviews/DgKtHZenw0Z.json)
 - 부분 확인 · 7/7장 · 영상 0/0 · [DgMmMXQlfAx](https://www.instagram.com/p/DgMmMXQlfAx/) · [verified/reviews/DgMmMXQlfAx.json](../verified/reviews/DgMmMXQlfAx.json)
@@ -161,6 +162,7 @@
 | Dgk3BljDYuX | [websites](../websites/collections/2026-12-05-textura-sections-components.md) | [기존 기록](02-websites-ui-design.md#ig-Dgk3BljDYuX) |
 | Dgk4kPykuXQ | [posters](../posters/collections/2026-12-06-5-graphic-design-styles.md) | [부분 확인 · 7/7장 · 영상 0/0](reviews/Dgk4kPykuXQ.json) · [이전 기록](05-posters.md#ig-Dgk4kPykuXQ) |
 | DgkLl3CkTuZ | [fonts](../fonts/collections/2026-12-05-christmas-fonts.md) | [기존 기록](03-fonts-posts.md#ig-DgkLl3CkTuZ) |
+| DgKOCXWE5_e | [수집함](../inbox/DgKOCXWE5_e.json) | 미분석 |
 | DgKqYgzEs-f | [fonts](../fonts/collections/2026-11-25-font-pairings-part3.md) | [부분 확인 · 7/7장 · 영상 0/0](reviews/DgKqYgzEs-f.json) · [이전 기록](03-fonts-posts.md#ig-DgKqYgzEs-f) |
 | DgKtHZenw0Z | [colors](../colors/collections/2026-11-25-8-palettes-vamshi.md) | [부분 확인 · 10/10장 · 영상 0/0](reviews/DgKtHZenw0Z.json) · [이전 기록](06-motion-templates-grids-colors-textures-trends.md#ig-DgKtHZenw0Z) |
 | DgMmMXQlfAx | [grids](../grids/collections/2026-11-25-grid-systems-designchutney.md) | [부분 확인 · 7/7장 · 영상 0/0](reviews/DgMmMXQlfAx.json) · [이전 기록](06-motion-templates-grids-colors-textures-trends.md#ig-DgMmMXQlfAx) |
