@@ -8,25 +8,35 @@
       "posted": "2026-12-13",
       "items": [
         {
-          "name": "aarya.wtf"
+          "name": "aarya.wtf",
+          "url": "https://aarya.wtf"
         },
         {
-          "name": "huyml.co"
+          "name": "huyml.co",
+          "url": "https://huyml.co"
         },
         {
-          "name": "markys11.co.uk"
+          "name": "markys11.co.uk",
+          "url": "https://www.markys11.co.uk"
         },
         {
-          "name": "bohdan.design"
+          "name": "bohdan.design",
+          "url": "https://bohdan.design"
         },
         {
-          "name": "odama.io"
+          "name": "odama.io",
+          "url": "https://www.odama.io"
         },
         {
-          "name": "alejandromejias.com.au"
+          "name": "alejandromejias.com.au",
+          "url": "https://www.alejandromejias.com.au"
+        },
+        {
+          "name": "olivierlarose.com",
+          "url": "https://olivierlarose.com"
         }
       ],
-      "notes": "Only 6 domains printed; other 4 are DM-gated thumbnails (Olivier Larose etc.), not commented. Orange collage cover, white screenshot template."
+      "notes": "Only 6 domains printed; the cover slide's small thumbnails include Olivier Larose (olivierlarose.com, opened 2026-12-16), the other 3 stay unknown. Orange collage cover, white screenshot template. 2026-12-16: all 7 sites scrolled with site_probe.py (code, logs, phone, reduced motion)."
     },
     {
       "id": "2026-12-03-killer-portfolios-uxui-heroes",
@@ -36,22 +46,27 @@
       "posted": "2026-12-03",
       "items": [
         {
-          "name": "Arc Portfolio — Site of the Day"
+          "name": "Arc Portfolio — Site of the Day",
+          "url": "https://www.arcmarumo.com"
         },
         {
-          "name": "Wowww Art — author favourite"
+          "name": "wowww Studio — author favourite (slide says Wowww Art)",
+          "url": "https://wowww.art"
         },
         {
-          "name": "Two26 Studio — Site of the Day — BRANDS PEOPLE REMEMBER"
+          "name": "Two26 Studio — Site of the Day",
+          "url": "https://two26.studio"
         },
         {
-          "name": "Sweet Tape — Site of the Day — STICK BY YOU"
+          "name": "Sweet Tape — Site of the Day",
+          "url": "https://sweet-tape.com"
         },
         {
-          "name": "Adam Perlis — Honorable Mention"
+          "name": "Adam Perlis — Honorable Mention",
+          "url": "https://adamperlis.com"
         }
       ],
-      "notes": "5 portfolios that attract clients; URLs DM-gated, names only."
+      "notes": "URLs are not in the post; found via Awwwards pages and the site names (see verified/reviews/DgfRH4skWuL.json and CORRECTIONS.md). 2026-12-16: all 5 sites scrolled with site_probe.py (code, logs, phone, reduced motion)."
     }
   ]
 }

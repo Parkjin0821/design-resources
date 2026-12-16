@@ -122,3 +122,4 @@
 - `fonts/data.json`: 202종 중 source_url 114개, md에는 0개. 같은 NOS가 컬렉션마다 unknown/paid로 다름.
 - 게시일: 인스타그램 표시 날짜가 md보다 1~2일 늦은 게시물이 많음(한국 시간 표시 차이로 보임).
 - 링크 대부분이 게시물 본문에 없고 "댓글 달면 DM" 방식 — Obsydian 프롬프트, 21st 개별 컴포넌트, yeonsidesign 프롬프트, raktim hex 코드는 원본에서도 확인 불가.
+- 2026-12-16 · alejandromejias.com.au 첫 화면의 검정 3D 조형은 12-15 기록에서 "보이지 않음"이었으나 12-16 직접 열었을 때 보였다(three.js r149, 동작 줄이기를 끈 상태). [직접 내려 본 기록](portfolios/collections/2026-12-13-portfolio-websites-shiv.md)을 우선한다.
