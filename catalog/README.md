@@ -5,7 +5,7 @@
 첫 분류가 주 분야다. 다른 분류는 함께 검색할 활용 후보이며 제작 근거는 원본에서 확인한다.
 한 게시물이 여러 분야에 표시된다. 괄호 안은 각 분야에서 찾을 수 있는 게시물 수다.
 
-게시물 146건 · 대분류 30개 · 세부 분류 190개
+게시물 147건 · 대분류 30개 · 세부 분류 190개
 
 [포스터](#c1) | [웹디자인](#c2) | [UI디자인](#c3) | [UX디자인](#c4) | [포트폴리오](#c5) | [상세페이지](#c6) | [브랜딩](#c7) | [타이포그래피](#c8) | [폰트](#c9) | [모션그래픽](#c10) | [웹인터랙션](#c11) | [3D디자인](#c12) | [그래픽디자인](#c13) | [아이콘](#c14) | [일러스트](#c15) | [사진](#c16) | [색상](#c17) | [그리드·레이아웃](#c18) | [질감·효과](#c19) | [편집디자인](#c20) | [패키지디자인](#c21) | [SNS디자인](#c22) | [발표자료](#c23) | [데이터시각화](#c24) | [공간디자인](#c25) | [AI디자인](#c26) | [디자인스킬](#c27) | [디자인리소스](#c28) | [디자인트렌드](#c29) | [디자인스튜디오](#c30)
 
@@ -543,7 +543,7 @@ Claude · GPT · Codex · Figma · MCP · 플러그인
 
 <a id="c31"></a>
 
-## 분류 전 (35)
+## 분류 전 (36)
 
 
 
@@ -578,6 +578,7 @@ Claude · GPT · Codex · Figma · MCP · 플러그인
 | [Dg9_y1ORxmB](../inbox/Dg9_y1ORxmB.json) |  | [Dg9_y1ORxmB](https://www.instagram.com/reel/Dg9_y1ORxmB/) |
 | [Dg9m2AWkRQc](../inbox/Dg9m2AWkRQc.json) |  | [Dg9m2AWkRQc](https://www.instagram.com/p/Dg9m2AWkRQc/) |
 | [DgKOCXWE5_e](../inbox/DgKOCXWE5_e.json) |  | [DgKOCXWE5_e](https://www.instagram.com/p/DgKOCXWE5_e/) |
+| [DgNznEVjUMH](../inbox/DgNznEVjUMH.json) |  | [DgNznEVjUMH](https://www.instagram.com/p/DgNznEVjUMH/) |
 | [DgUnL1nCCPY](../inbox/DgUnL1nCCPY.json) |  | [DgUnL1nCCPY](https://www.instagram.com/p/DgUnL1nCCPY/) |
 | [DgUpRQHgMD3](../inbox/DgUpRQHgMD3.json) |  | [DgUpRQHgMD3](https://www.instagram.com/p/DgUpRQHgMD3/) |
 | [DgWOlU5hsqK](../inbox/DgWOlU5hsqK.json) |  | [DgWOlU5hsqK](https://www.instagram.com/reel/DgWOlU5hsqK/) |

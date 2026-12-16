@@ -5,7 +5,7 @@
 기존 기록은 간접 근거다. 원본 기록 완료도 외부 사이트 조작이나 자산 사용 허가를 보증하지 않는다.
 대기 건수는 신규·부분 확인·영상 재확인·주소 오류를 센다. 기존 자료는 선택할 때 다시 연다.
 
-## 분석 대기 (68)
+## 분석 대기 (69)
 
 - 미분석 · [DZKKkj7AIfA](https://www.instagram.com/p/DZKKkj7AIfA/) · [inbox/DZKKkj7AIfA.json](../inbox/DZKKkj7AIfA.json)
 - 미분석 · [DbYXDX8swj8](https://www.instagram.com/reel/DbYXDX8swj8/) · [inbox/DbYXDX8swj8.json](../inbox/DbYXDX8swj8.json)
@@ -52,6 +52,7 @@
 - 부분 확인 · 7/7장 · 영상 0/0 · [DgKqYgzEs-f](https://www.instagram.com/p/DgKqYgzEs-f/) · [verified/reviews/DgKqYgzEs-f.json](../verified/reviews/DgKqYgzEs-f.json)
 - 부분 확인 · 10/10장 · 영상 0/0 · [DgKtHZenw0Z](https://www.instagram.com/p/DgKtHZenw0Z/) · [verified/reviews/DgKtHZenw0Z.json](../verified/reviews/DgKtHZenw0Z.json)
 - 부분 확인 · 7/7장 · 영상 0/0 · [DgMmMXQlfAx](https://www.instagram.com/p/DgMmMXQlfAx/) · [verified/reviews/DgMmMXQlfAx.json](../verified/reviews/DgMmMXQlfAx.json)
+- 미분석 · [DgNznEVjUMH](https://www.instagram.com/p/DgNznEVjUMH/) · [inbox/DgNznEVjUMH.json](../inbox/DgNznEVjUMH.json)
 - 부분 확인 · 8/8장 · 영상 0/0 · [DgU3Q8Tjhk7](https://www.instagram.com/p/DgU3Q8Tjhk7/) · [verified/reviews/DgU3Q8Tjhk7.json](../verified/reviews/DgU3Q8Tjhk7.json)
 - 미분석 · [DgUnL1nCCPY](https://www.instagram.com/p/DgUnL1nCCPY/) · [inbox/DgUnL1nCCPY.json](../inbox/DgUnL1nCCPY.json)
 - 미분석 · [DgUpRQHgMD3](https://www.instagram.com/p/DgUpRQHgMD3/) · [inbox/DgUpRQHgMD3.json](../inbox/DgUpRQHgMD3.json)
@@ -177,6 +178,7 @@
 | DgNQu9XjXiQ | [fonts](../fonts/collections/2026-11-26-free-fonts-part25.md) | [기존 기록](03-fonts-posts.md#ig-DgNQu9XjXiQ) |
 | DgNTAGXiLew | [templates](../templates/collections/2026-11-26-top-100-websites.md) | [기존 기록](06-motion-templates-grids-colors-textures-trends.md#ig-DgNTAGXiLew) |
 | DgNTvDZCMNX | [websites](../websites/collections/2026-11-26-premium-interactions.md) | [기존 기록](02-websites-ui-design.md#ig-DgNTvDZCMNX) |
+| DgNznEVjUMH | [수집함](../inbox/DgNznEVjUMH.json) | 미분석 |
 | Dgogy9PEUzT | [trends](../trends/collections/2026-12-06-canva-2027-trends.md) | [기존 기록](06-motion-templates-grids-colors-textures-trends.md#ig-Dgogy9PEUzT) |
 | DgORAxJAG2w | [posters](../posters/collections/2026-11-26-brad-mead-posters.md) | [기존 기록](05-posters.md#ig-DgORAxJAG2w) |
 | DgpbxSxGrx6 | [fonts](../fonts/collections/2026-12-07-favourite-fonts-joshua.md) | [기존 기록](03-fonts-posts.md#ig-DgpbxSxGrx6) |
