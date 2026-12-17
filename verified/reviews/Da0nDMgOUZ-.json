@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-17",
+  "title": "You just don't know these websites — matcreates",
+  "labels": [
+    "디자인리소스/도구",
+    "SNS디자인/릴스",
+    "폰트/영문"
+  ],
+  "total": 1,
+  "videos": 1,
+  "slides": [
+    {
+      "n": 1,
+      "type": "video",
+      "duration_ms": 14488,
+      "watched_ms": 0,
+      "observed": "책상 모니터 장면 위 노란 굵은 압축 대문자 'YOU JUST DON'T KNOW THESE WEBSITES', 이어서 사이트 화면 전환(bestfreefonts.com, supahero.io, logosystem.co, pafolios.com, jitter.video, recent.design), 끝 'SAVE THIS FOR LATER'."
+    }
+  ],
+  "caption": "Comment \"tools\" to receive my Free Design Toolkit (댓글 유도)",
+  "links": [
+    {
+      "url": "https://bestfreefonts.com/",
+      "mode": "visual",
+      "result": "검정 바탕 'Truly free fonts for your designs', 228가족 2,088굵기, 서체 카드 격자(Bricolage Grotesque Cultural, Petrona, Zilla Slab)",
+      "where": "홈 첫 화면"
+    },
+    {
+      "url": "https://supahero.io/",
+      "mode": "blocked",
+      "result": "이번에는 다시 열지 않음. 기존 기록 있음",
+      "where": "미열람(12-17)"
+    },
+    {
+      "url": "https://logosystem.co/",
+      "mode": "blocked",
+      "result": "이번에는 다시 열지 않음. 기존 기록 있음",
+      "where": "미열람(12-17)"
+    },
+    {
+      "url": "https://pafolios.com/",
+      "mode": "visual",
+      "result": "www 주소는 404, 맨주소는 열림: 어두운 바탕 'The best designed portfolios and case studies', 분야 탭과 카드 격자",
+      "where": "홈 첫 화면"
+    },
+    {
+      "url": "https://jitter.video/",
+      "mode": "blocked",
+      "result": "이번에는 다시 열지 않음. 기존 기록 있음",
+      "where": "미열람(12-17)"
+    },
+    {
+      "url": "https://recent.design/",
+      "mode": "visual",
+      "result": "흰 바탕 왼쪽 메뉴(Design, Launch Videos, Websites), 위 분류 탭(Web, Interface, Branding, Motion, Posters, Print), 카드 격자",
+      "where": "홈 첫 화면"
+    }
+  ],
+  "analysis": {
+    "intent": "디자인 도구·자료 사이트 6곳을 빠르게 보여 주고 저장을 유도한다고 해석했다.",
+    "layout": "배경 영상을 흐리게 깔고 가운데 사이트 이름 큰 글자, 아래 화면 캡처.",
+    "type": "노란 굵은 압축 대문자 3줄.",
+    "color": "흐린 어두운 영상 위 노랑 #F2D21B 계열.",
+    "metrics": "눈대중 제목 폭은 화면 폭의 약 90%, 사이트마다 약 1.5~2초.",
+    "strength": "이름과 화면을 함께 보여 찾기 쉽다.",
+    "weakness": "사이트마다 2초 안팎이라 실제 쓰임은 보여 주지 않는다.",
+    "apply": "영문 서체 후보는 bestfreefonts·uncut처럼 라이선스가 적힌 목록에서 고른다.",
+    "avoid": "노란 압축 대문자 자막 공식은 흔하므로 음반 모션 자막에 그대로 쓰지 않는다.",
+    "fit": "자료 찾기",
+    "compare": "archivehome 폰트 사이트 8과 겹치는 목적."
+  },
+  "remaining": "영상은 7개 시점 프레임만 봤다. supahero·logosystem·jitter는 이번에 다시 열지 않았다."
+}

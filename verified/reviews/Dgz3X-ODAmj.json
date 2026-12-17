@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-17",
+  "title": "10 portfolio website I love this week — dailywebdesign",
+  "labels": [
+    "포트폴리오/디자이너",
+    "웹디자인/인터랙티브",
+    "그래픽디자인/콜라주",
+    "#음반참고"
+  ],
+  "total": 6,
+  "videos": 0,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "초록 커팅매트 위 키보드·카메라·헤드폰 소품 사진, 가운데 갈색·노랑·흰 띠 'I love this week' 제목 스티커."
+    },
+    {
+      "n": 2,
+      "type": "image",
+      "observed": "hirotos.com 화면: 흰 바탕 'HIROTO SATO', 신호등·노란 표지판·파란 거리 표지판이 달린 전봇대 3D."
+    },
+    {
+      "n": 3,
+      "type": "image",
+      "observed": "chrisp.design 화면: 3D 책상 방(모니터 여러 대, 키보드, 화분), 푸른 벽."
+    },
+    {
+      "n": 4,
+      "type": "image",
+      "observed": "eranamjoshi.com 화면: 연한 바탕 거미줄 선, 가운데 검은 거미."
+    },
+    {
+      "n": 5,
+      "type": "image",
+      "observed": "unbelievablycrap.com 화면: 검정 바탕 가운데 사람 형상 점구름, 주위 작은 글자들."
+    },
+    {
+      "n": 6,
+      "type": "image",
+      "observed": "mojkomputer.eu 화면: 복사기 질감 콜라주, 흩어진 큰 글자 igor kaczmarek, 파란 라벨."
+    }
+  ],
+  "caption": "By @designbyshiv._ 포트폴리오 사이트 추천 (MVP 프롬프트 댓글 유도)",
+  "links": [
+    {
+      "url": "https://hirotos.com/",
+      "mode": "blocked",
+      "result": "두 번 열었으나 응답 시간 초과",
+      "where": "첫 화면 미도달"
+    },
+    {
+      "url": "https://chrisp.design/",
+      "mode": "blocked",
+      "result": "로딩 화면 'Aligning pixels...'에서 15초 넘게 멈춤",
+      "where": "첫 화면 로더만"
+    },
+    {
+      "url": "https://eranamjoshi.com/",
+      "mode": "visual",
+      "result": "첫 화면 거미줄과 거미, 아래 소개 문장이 한 글자씩 나타남. /work는 화면 폭 꽉 찬 평면 일러스트 카드에 초록 제목 띠",
+      "where": "홈 → 한 화면 아래 → /work 두 화면"
+    },
+    {
+      "url": "https://www.unbelievablycrap.com/",
+      "mode": "interactive",
+      "result": "빨강·검정 두 색 지형이 차오르는 입장, 스크롤하면 점구름 인물이 위에서 내려와 HUD 같은 작은 글자 사이에 선다",
+      "where": "홈 첫 화면 → 스크롤 4번 → 아래 WORK 누름",
+      "action": "첫 화면에서 아래로 스크롤 30칸",
+      "before": "빨간 지형이 아래서 차오름",
+      "after": "검정 바탕 가운데 무지개빛 점구름 인물, 뒤에 흰 고정폭 글자 벽, 흰 지형과 세로로 돌린 큰 숫자 0039"
+    },
+    {
+      "url": "https://mojkomputer.eu/",
+      "mode": "visual",
+      "result": "홈은 한 화면 콜라주(복사 질감, 흩어진 이름 글자, 파란 라벨, 잉크 튐). /projects 뮤직비디오 썸네일, /dump 음반·포스터 작업(small talks 서체 연습, 크롬 왜곡 글자 표지, 노랑 포스터), /psp-pics는 PSP 기기 화면 안에 사진",
+      "where": "홈 → /projects → /dump 끝까지 → /psp-pics"
+    }
+  ],
+  "analysis": {
+    "intent": "평범한 템플릿 대신 화면 하나를 장면이나 물건으로 만든 개인 사이트를 모았다고 해석했다.",
+    "layout": "다섯 곳 모두 첫 화면이 사물·장면 하나(전봇대, 방, 거미, 인물, 콜라주)이고 메뉴는 구석의 작은 글자.",
+    "type": "작은 고정폭·산세리프 라벨이 대부분, mojkomputer만 큰 글자를 흩뜨림.",
+    "color": "unbelievablycrap 빨강 #E0281E 계열+검정, mojkomputer 흰 바탕+파랑 라벨, eranamjoshi 연한 회색+분홍 선.",
+    "metrics": "눈대중 unbelievablycrap 인물은 화면 높이의 약 45%, 라벨 글자는 약 8px.",
+    "strength": "첫 화면에서 누구인지 장면으로 기억된다. 사진·3D·질감이 주인공이다.",
+    "weakness": "chrisp·hirotos는 로딩이 길거나 열리지 않아 첫인상을 못 준다. 설명 글이 거의 없다.",
+    "apply": "음반 웹: 인물 점구름이 위에서 내려와 서는 입장(unbelievablycrap), 기기 화면 안 갤러리(mojkomputer PSP), 복사 질감 콜라주 표지(mojkomputer).",
+    "avoid": "무거운 3D 방처럼 첫 화면을 15초 넘게 막지 않는다. 남의 인물·작업물은 가져오지 않는다.",
+    "fit": "음반 체험 페이지, 아티스트 개인 사이트",
+    "compare": "TASTE 12-17 '둘러보고 만지는 음반'과 맞는다. 로딩이 긴 점은 피한다."
+  },
+  "remaining": "제목은 10개라고 했지만 로그아웃 상태 캐러셀은 6장(사이트 5개)만 보였다. hirotos.com은 응답 없음, chrisp.design은 로더에서 멈춤. 나머지 5개 사이트 이름 미확인."
+}

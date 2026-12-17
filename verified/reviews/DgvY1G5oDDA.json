@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-17",
+  "title": "5 free fonts designers love — basedgrid",
+  "labels": [
+    "폰트/영문",
+    "폰트/디스플레이",
+    "포스터/타이포그래피",
+    "#USABLE일부일치"
+  ],
+  "total": 7,
+  "videos": 0,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "검정 바탕 왼쪽 위 흰 산세리프 3줄 '5 free fonts designers love', 아래 주황 판에 'Aa'를 5가지 서체로 나란히."
+    },
+    {
+      "n": 2,
+      "type": "image",
+      "observed": "'01 Anton' 설명 'Tall and loud. One word fills the whole page', 아래 주황·흑백 인물 포스터 'MAKE IT BIG' 3단 견본."
+    },
+    {
+      "n": 3,
+      "type": "image",
+      "observed": "'02 Instrument Serif' 'Thin and elegant', 짙은 갈색 'soft spot' 세리프 견본과 분홍 꽃 사진 포스터."
+    },
+    {
+      "n": 4,
+      "type": "image",
+      "observed": "'03 Bricolage Grotesque' 'Clean, but a little weird', 연두 'good odd fun' 견본과 무지개 그라데이션 판."
+    },
+    {
+      "n": 5,
+      "type": "image",
+      "observed": "'04 Syne' 'Extra wide and bold. It looks like an art show', 파랑·크림 'wide wide' 견본, 음악·갤러리·스트리트웨어 용도."
+    },
+    {
+      "n": 6,
+      "type": "image",
+      "observed": "'05 Space Grotesk' 'Techy without looking cold. Great with numbers', 검정 판 '08 30 26' 날짜 숫자 견본."
+    },
+    {
+      "n": 7,
+      "type": "image",
+      "observed": "'All 5 fonts' 목록 1~5와 다섯 견본 썸네일을 한 줄로 모은 저장 유도 판."
+    }
+  ],
+  "caption": "디자이너가 자주 쓰는 무료 서체 5개 저장 유도. #freefonts #fontpairing",
+  "links": [],
+  "analysis": {
+    "intent": "서체마다 한 단어 문구와 어울리는 용도를 붙여 고르는 기준을 준다고 해석했다.",
+    "layout": "판마다 위 1/3 서체 이름·설명, 아래 2/3 세로 포스터 견본 3~4장을 가로로 늘어놓는다.",
+    "type": "Anton 좁은 굵은 대문자, Instrument Serif 가는 세리프, Syne 넓은 굵은 체, Space Grotesk 숫자.",
+    "color": "검정 바탕에 견본마다 주황·갈색·연두·파랑 한 가지 색.",
+    "metrics": "눈대중 Anton 'MAKE IT BIG'은 견본 폭의 약 90%, 3줄.",
+    "strength": "서체마다 실제 포스터 견본이 있어 크기에서의 인상을 바로 비교한다.",
+    "weakness": "라이선스·굵기 수 정보가 없다. 다섯 개 모두 Google Fonts라 새로운 발견은 적다.",
+    "apply": "영문 음반 제목: Syne의 넓은 굵기(음악·갤러리 용도)와 Instrument Serif 가는 세리프의 대비를 짝으로 시험.",
+    "avoid": "Anton 'MAKE IT BIG' 공식은 흔하므로 제목 하나 크게만으로 끝내지 않는다.",
+    "fit": "영문 음반 포스터·커버 제목 서체 후보 고르기",
+    "compare": "TASTE 12-17(흔한 무료 굵은 제목체 피하기)과 부딪친다: Anton은 후보에서 뒤로 미룬다."
+  },
+  "remaining": ""
+}

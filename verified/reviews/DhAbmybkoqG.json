@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-17",
+  "title": "디자이너들이 저장해야 할 폰트 사이트 8 — archivehome",
+  "labels": [
+    "디자인리소스/무료소스",
+    "폰트/영문",
+    "폰트/한글",
+    "#음반참고"
+  ],
+  "total": 10,
+  "videos": 0,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "흰 전시장에 필기 글자가 인쇄된 큰 패널들, 아래 흰 굵은 한글 제목 '디자이너들이 저장해야 할 폰트 사이트 8'."
+    },
+    {
+      "n": 2,
+      "type": "image",
+      "observed": "DaFont: 장식 필기체·만화체 견본이 빨간 띠로 나뉜 목록."
+    },
+    {
+      "n": 3,
+      "type": "image",
+      "observed": "Open Foundry: 검정 바탕 'Archivo', 입술 사진 위 흰 'Aileron' 큰 카드."
+    },
+    {
+      "n": 4,
+      "type": "image",
+      "observed": "Full Auto Foundry: 흰 바탕 실험적 장식 대문자 'ULTRASTUDIO' 'ornamental' 견본 줄."
+    },
+    {
+      "n": 5,
+      "type": "image",
+      "observed": "Fontshare: 연노랑 판 4칸 Ranade, Outfit, Bespoke Serif, Telma 견본."
+    },
+    {
+      "n": 6,
+      "type": "image",
+      "observed": "눈누: 한글 무료 서체 견본 카드 격자."
+    },
+    {
+      "n": 7,
+      "type": "image",
+      "observed": "Uncut: 'DISPLAY' 목록 숫자·문장 견본 'The five boxing wizards jump quickly'."
+    },
+    {
+      "n": 8,
+      "type": "image",
+      "observed": "산돌구름: 한글 서체 이름 칸이 색색으로 놓인 격자."
+    },
+    {
+      "n": 9,
+      "type": "image",
+      "observed": "Google Fonts: 검색 화면, 'archivehome magazine' 문구 미리보기 여러 서체."
+    },
+    {
+      "n": 10,
+      "type": "image",
+      "observed": "끝 장: 전시장 사진 위 흰 집 모양 'HOME archivehome' 로고."
+    }
+  ],
+  "caption": "무료 한글·영문·실험 서체 사이트 8곳 소개. 사진 @kubaparis",
+  "links": [
+    {
+      "url": "https://www.dafont.com/",
+      "mode": "blocked",
+      "result": "이번에는 다시 열지 않음. 기존 기록 있음",
+      "where": "미열람(12-17)"
+    },
+    {
+      "url": "https://open-foundry.com/",
+      "mode": "visual",
+      "result": "검정 바탕에 서체마다 화면 폭 카드(M+ M Type-1, Archivo, 입술 사진 위 Aileron), 오른쪽 아래 Explore",
+      "where": "홈 첫 화면 → 두 화면 아래"
+    },
+    {
+      "url": "https://fullautofoundry.com/",
+      "mode": "blocked",
+      "result": "이번에는 다시 열지 않음. 기존 기록 있음",
+      "where": "미열람(12-17)"
+    },
+    {
+      "url": "https://www.fontshare.com/",
+      "mode": "blocked",
+      "result": "열었으나 2초 안에 화면이 그려지지 않아 검정만 봄. 기존 기록 있음",
+      "where": "홈 로딩만"
+    },
+    {
+      "url": "https://noonnu.cc/",
+      "mode": "visual",
+      "result": "어두운 바탕 상단 광고 띠, 눈누마켓 카드 3장, 신규 추천 폰트 목록",
+      "where": "홈 첫 화면"
+    },
+    {
+      "url": "https://uncut.wtf/",
+      "mode": "interactive",
+      "result": "회색 바탕 큰 검정 'uncut' 로고, 분류 4개(Sans 66, Serif 27, Mono 23, Display 47). 서체마다 라이선스 요약(예: Le Murmure SIL OFL 1.1, 상업 사용 가능)",
+      "where": "홈 → Display 목록(47개 이름) → /display/le-murmure/",
+      "action": "홈에서 DISPLAY 줄을 누르고 Le Murmure 상세로 이동",
+      "before": "분류 4줄만 보임",
+      "after": "Le Murmure 견본 숫자·문장, 굵기 1개, 라이선스 OFL 요약, 비슷한 서체 Gloock·Ribes·Slibinas·Solide Mirage"
+    },
+    {
+      "url": "https://www.sandollcloud.com/",
+      "mode": "visual",
+      "result": "흰 바탕 검색창 '무료로 쓸 수 있는 폰트를 안내해 볼까요?', 아래 큰 배너",
+      "where": "홈 첫 화면"
+    },
+    {
+      "url": "https://fonts.google.com/",
+      "mode": "blocked",
+      "result": "이번에는 다시 열지 않음. 기존 기록 있음",
+      "where": "미열람(12-17)"
+    }
+  ],
+  "analysis": {
+    "intent": "무료 서체 출처를 한글·영문·실험 성격별로 나눠 준다고 해석했다.",
+    "layout": "장마다 위 3/4 사이트 화면 캡처, 아래 1/4 사이트 이름과 두 줄 설명.",
+    "type": "설명은 한글 산세리프 작은 글자, 이름만 굵게.",
+    "color": "흰 바탕, 캡처 색만 다르다.",
+    "metrics": "눈대중 캡처는 판 높이의 약 70%.",
+    "strength": "Uncut처럼 서체마다 라이선스를 요약해 주는 곳을 알려 준다.",
+    "weakness": "DaFont처럼 개인용 한정 서체가 섞인 곳도 같은 무게로 소개한다.",
+    "apply": "영문 음반 제목 후보는 Uncut Display·Open Foundry에서 OFL만 고르고, 고른 서체는 USABLE에 라이선스와 함께 추가한 뒤 쓴다.",
+    "avoid": "DaFont의 개인용 서체는 결과물에 쓰지 않는다.",
+    "fit": "포스터·음반 제목 서체 고르기",
+    "compare": "fonts/USABLE.md 허용 목록 원칙과 맞다. 새 서체는 목록에 넣은 뒤 쓴다."
+  },
+  "remaining": "DaFont·Full Auto Foundry·Google Fonts는 이번에 다시 열지 않았고, Fontshare는 화면이 그려지지 않았다. 다음에 네 곳을 다시 연다."
+}
