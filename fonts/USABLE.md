@@ -109,5 +109,8 @@
 | Stylish | SIL OFL | (original) | 한글 · 가벼운 붓 고딕 · 감성 제목 |
 | Yeon Sung | SIL OFL | (original) | 한글 · 굵은 붓 손글씨 · 전통·음식 |
 | Black And White Picture | SIL OFL | (original) | 한글 · 낡은 필름 자막처럼 얼룩진 글자 · 레트로 영화·음반 |
+| Galmuri | SIL OFL 1.1 | (original) | 한글 · 픽셀 제목과 짧은 라벨. Galmuri11 권장 · [공식 배포](https://github.com/quiple/galmuri) |
 
 한글은 위 목록의 "한글 ·" 줄에서 고른다. 역할(본문·명조·굵은 제목·손글씨)과 영문 짝은 [KOREAN.md](KOREAN.md)를 본다. 한 결과물에 한글은 두 가족까지 쓴다.
+
+해외 서체의 한글 지원과 무료 한글 조합은 [한영 조합표](PAIRINGS-KO.md)를 본다.
