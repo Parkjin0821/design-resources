@@ -52,18 +52,18 @@
       "items": 24
     },
     "websites": {
-      "collections": 14,
-      "items": 70
+      "collections": 15,
+      "items": 71
     }
   },
-  "total_collections": 105,
-  "total_items": 804,
-  "usable_fonts": 62,
+  "total_collections": 106,
+  "total_items": 805,
+  "usable_fonts": 104,
   "catalog": {
     "groups": 30,
     "subgroups": 190,
     "posts": 167,
-    "pending": 89,
+    "pending": 90,
     "unclassified": 56,
     "structured": 50,
     "historical_only": 61

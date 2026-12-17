@@ -5,8 +5,9 @@
 기존 기록은 간접 근거다. 원본 기록 완료도 외부 사이트 조작이나 자산 사용 허가를 보증하지 않는다.
 대기 건수는 신규·부분 확인·영상 재확인·주소 오류를 센다. 기존 자료는 선택할 때 다시 연다.
 
-## 분석 대기 (89)
+## 분석 대기 (90)
 
+- 주소 확인 필요 · 2026-12-17-bulnabang-club · [websites/collections/2026-12-17-bulnabang-club.md](../websites/collections/2026-12-17-bulnabang-club.md)
 - 미분석 · [DZKKkj7AIfA](https://www.instagram.com/p/DZKKkj7AIfA/) · [inbox/DZKKkj7AIfA.json](../inbox/DZKKkj7AIfA.json)
 - 미분석 · [Da0nDMgOUZ-](https://www.instagram.com/reel/Da0nDMgOUZ-/) · [inbox/Da0nDMgOUZ-.json](../inbox/Da0nDMgOUZ-.json)
 - 미분석 · [DbYXDX8swj8](https://www.instagram.com/reel/DbYXDX8swj8/) · [inbox/DbYXDX8swj8.json](../inbox/DbYXDX8swj8.json)
@@ -101,6 +102,7 @@
 
 | 게시물 ID | 분야 및 상세 | 확인 근거 |
 |---|---|---|
+| 2026-12-17-bulnabang-club | [websites](../websites/collections/2026-12-17-bulnabang-club.md) | 주소 확인 필요 |
 | Da0nDMgOUZ- | [수집함](../inbox/Da0nDMgOUZ-.json) | 미분석 |
 | DbYXDX8swj8 | [수집함](../inbox/DbYXDX8swj8.json) | 미분석 |
 | DdO2sdrTP7R | [수집함](../inbox/DdO2sdrTP7R.json) | 미분석 |

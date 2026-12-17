@@ -2,6 +2,8 @@
 
 폰트. 유료 원본과 무료 대체 폰트, 라이선스 상태
 
+- [한글 무료 서체 43가족(피그마 기준)](KOREAN.md)
+
 ## Collections
 
 - [2026-11-18 · Brand fonts Part 3](collections/2026-11-18-brand-fonts-part3.md) (@osheacreations, 5 items)

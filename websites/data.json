@@ -513,6 +513,21 @@
       ],
       "notes": "9 slides: cover, five screen-recording slides (number tag, site name, browser card, first line of the prompt), how-to, recap, comment CTA. All five prompts are Premium and locked on getlayers.ai; only the one-line description is public.",
       "added": "2026-12-14"
+    },
+    {
+      "id": "2026-12-17-bulnabang-club",
+      "title": "Bulnabang Club — 음반·영상 모음 사이트",
+      "source_url": "https://bulnabang-club.vercel.app/",
+      "author": "zln02",
+      "posted": "",
+      "items": [
+        {
+          "name": "Bulnabang Club",
+          "url": "https://bulnabang-club.vercel.app/",
+          "what": "Three vinyl records on one page; full-width Anton title cut by a draggable record; per-record ground colour, Anton + Bodoni Moda Italic pairing",
+          "access": "Open (checked 2026-12-17)"
+        }
+      ]
     }
   ]
 }
