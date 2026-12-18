@@ -12,6 +12,7 @@
 | Atkinson Hyperlegible Next | SIL OFL | (original) | high-legibility sans for low vision |
 | Audiowide | SIL OFL (Google Fonts) | Banuk | techno display sans, rounded edges, slanted accents |
 | Baloo 2 | SIL OFL (Google Fonts) | Zunero Club | Playful geometric |
+| Barrio | SIL OFL (Google Fonts) | (original) | hand-lettered bold uppercase display, one weight, Latin only (no Hangul) |
 | Barlow Condensed | SIL OFL (Google Fonts) | Agency Fonts | narrow square condensed sans (name ambiguous; closest match Agency FB, proprietary) |
 | Bebas Neue | SIL OFL (Google Fonts) | iNSANE | condensed display sans |
 | Bodoni Moda | SIL OFL (Google Fonts) | THE PICNIC CLUB | tall condensed serif |
