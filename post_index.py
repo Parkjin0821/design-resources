@@ -1,4 +1,4 @@
-"""Connect Instagram shortcodes to saved evidence. No network access."""
+"""Connect Instagram and Threads post IDs to saved evidence. No network access."""
 import re
 from evidence import load, require, review, valid_labels
 from urllib.parse import urlsplit
@@ -6,9 +6,25 @@ from urllib.parse import urlsplit
 HOSTS = {"instagram.com", "www.instagram.com", "m.instagram.com", "instagr.am", "www.instagr.am"}
 # /p/ID, /reel/ID, /reels/ID, /tv/ID, and the same after a user name (/name/p/ID).
 POST_PATH = re.compile(r"/(?:[A-Za-z0-9._]+/)?(?:p|reels?|tv)/([A-Za-z0-9_-]+)/?")
+THREADS_HOSTS = {"threads.com", "www.threads.com", "threads.net", "www.threads.net"}
+# /@name/post/ID. Threads addresses always carry the author, so it stays in the standard form.
+THREADS_PATH = re.compile(r"/@([A-Za-z0-9._]+)/post/([A-Za-z0-9_-]+)/?")
+
+
+def threads_post(url):
+    parsed = urlsplit(url.strip())
+    if parsed.scheme not in {"https", "http"} or parsed.hostname not in THREADS_HOSTS:
+        return None
+    match = THREADS_PATH.fullmatch(parsed.path)
+    if not match:
+        raise ValueError(f"Check Threads URL: {url}")
+    return match[1], match[2]
 
 
 def shortcode(url):
+    threads = threads_post(url)
+    if threads:
+        return threads[1]
     parsed = urlsplit(url.strip())
     if parsed.scheme not in {"https", "http"} or parsed.hostname not in HOSTS:
         raise ValueError(f"Check Instagram URL: {url}")
@@ -26,6 +42,9 @@ HISTORY = {"DgIQT2MCIrD": (7, 0), "DgIzvLpkVAE": (9, 5), "DgWuqpxFR2F": (5, 0)}
 
 
 def canonical(url):
+    threads = threads_post(url)
+    if threads:
+        return f"https://www.threads.com/@{threads[0]}/post/{threads[1]}"
     key = shortcode(url)
     kind = urlsplit(url).path.rstrip("/").split("/")[-2]
     if kind == "reels":

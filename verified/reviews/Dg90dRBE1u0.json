@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-17",
+  "title": "Wide fonts — raktimcreates",
+  "labels": [
+    "폰트/디스플레이",
+    "폰트/영문",
+    "타이포그래피/조판",
+    "#라이선스미확인"
+  ],
+  "total": 7,
+  "videos": 0,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "흰 바탕 위 굵고 넓은 검정 'WIDE FONTS' 2줄, 아래 흰 옷 인물 여럿이 주황 횡단보도를 건너는 생성 이미지."
+    },
+    {
+      "n": 2,
+      "type": "image",
+      "observed": "검정 바탕 위 흰 'DISMA NTLE' 2줄로 끊은 넓은 대문자, 아래 흰 언덕과 작은 인물 하나, 'Font: Dismantle'."
+    },
+    {
+      "n": 3,
+      "type": "image",
+      "observed": "같은 틀에 'EXALT ED EX' 가는 넓은 대문자, 'Font: Exalted Ex'."
+    },
+    {
+      "n": 4,
+      "type": "image",
+      "observed": "같은 틀에 'STRET CH PRO' 아주 넓고 굵은 대문자, 'Font: Stretch Pro'."
+    },
+    {
+      "n": 5,
+      "type": "image",
+      "observed": "같은 틀에 'JOY RIDE' 넓고 둥근 굵은 대문자, 'Font: Joyride Wide'."
+    },
+    {
+      "n": 6,
+      "type": "image",
+      "observed": "같은 틀에 'NOKIA'는 굵게, 'EXPAND'는 가는 윤곽으로 두 줄, 'Font: Nokia Expanded'."
+    },
+    {
+      "n": 7,
+      "type": "image",
+      "observed": "흰 바탕 흑백 손이 'Comment' 'Now' 키를 누르고 필기체 'fonts' 댓글 유도."
+    }
+  ],
+  "caption": "Comment \"FONTS\" and I'll send you these Wide fonts (댓글 유도, 배포처 링크 없음)",
+  "links": [],
+  "analysis": {
+    "intent": "넓은 서체는 단어를 억지로 두 줄로 끊어도 덩어리로 읽힌다는 것을 보여 준다고 해석했다.",
+    "layout": "세로 판 위 2/3 지점에 2줄 제목, 아래 1/4은 검은 하늘·흰 언덕 사진, 작은 인물 하나로 크기 대비.",
+    "type": "단어를 글자 수 반으로 잘라 2줄(DISMA/NTLE) 가운데 정렬, 자간 좁게.",
+    "color": "검정·흰색 두 가지, 위 작은 빨강 계정 표시만 색.",
+    "metrics": "눈대중 제목 폭은 판 폭의 약 85%, 언덕 위 인물은 판 높이의 약 3%.",
+    "strength": "거대한 글자와 아주 작은 인물로 크기 차이가 크다.",
+    "weakness": "서체 라이선스·배포처를 밝히지 않는다. Nokia Expanded는 회사 전용 서체로 알려져 쓰면 안 된다.",
+    "apply": "음반 커버에서 넓은 제목을 단어 중간에서 2줄로 끊고 그 아래 작은 인물 하나로 크기 대비.",
+    "avoid": "여기 나온 서체 파일은 라이선스를 확인하기 전까지 쓰지 않는다. 대신 uncut.wtf·USABLE의 OFL 넓은 체.",
+    "fit": "영문 음반 표지·9:16 모션 첫 장",
+    "compare": "basedgrid Syne(넓은 체)과 같은 계열. 우리 허용 목록 기준을 우선한다."
+  },
+  "remaining": ""
+}
