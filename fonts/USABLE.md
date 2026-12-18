@@ -79,7 +79,7 @@
 | Asta Sans | SIL OFL | (original) | 한글 · 넓은 자간, 기하학적 둥근 고딕, 가벼운 인상 (42dot) · 모빌리티·기술 브랜드, 영문 섞인 제목 |
 | Gowun Dodum | SIL OFL | (original) | 한글 · 획 끝이 붓처럼 살짝 부드러움, 따뜻함 · 에세이, 짧은 본문 |
 | Nanum Gothic Coding | SIL OFL | (original) | 한글 · 고정폭 · 코드, 표의 숫자 |
-| Orbit | SIL OFL | (original) | 한글 · 고정폭처럼 넓은 칸, 기하학적 · 기술·레트로 컴퓨터 느낌의 라벨 |
+| Orbit | SIL OFL | (original) | 한글 · 고정폭처럼 넓은 칸, 기하학적 · 기술·레트로 컴퓨터 느낌의 큰 글자 · 작은 글씨 금지(TASTE 2026-12-17) |
 | Noto Serif KR | SIL OFL | (original) | 한글 · 표준 명조, 굵은 것까지 고름 · 책·보고서 본문, 명조 제목 |
 | Nanum Myeongjo | SIL OFL | (original) | 한글 · 익숙한 명조, 영문이 약함 · 오래된 양식 |
 | Hahmlet | SIL OFL | (original) | 한글 · 현대적인 명조, 획 대비 큼, 영문이 넓음 · 잡지 제목, 음반 해설지 |
@@ -87,8 +87,8 @@
 | Song Myung | SIL OFL | (original) | 한글 · 무겁고 고전적인 붓 명조 · 큰 제목, 영화·음반 제목 |
 | Diphylleia | SIL OFL | (original) | 한글 · 가늘고 대비 큰 장식 명조 · 큰 제목, 우아한 표지 |
 | Grandiflora One | SIL OFL | (original) | 한글 · 머리카락처럼 가는 선, 장식적 · 아주 큰 제목에만 (작으면 안 보임) |
-| Black Han Sans | SIL OFL | (original) | 한글 · 네모난 아주 굵은 고딕, 포스터 글자 · 포스터·커버 제목 |
-| Gasoek One | SIL OFL | (original) | 한글 · 가장 무거움, 속 공간이 거의 닫힘, 넓음 · 짧은 단어 하나를 크게 |
+| Black Han Sans | SIL OFL | (original) | 한글 · 네모난 아주 굵은 고딕, 포스터 글자 · 짧은 굵은 문구 · 음반·포스터 제목 금지(TASTE 2026-12-17) |
+| Gasoek One | SIL OFL | (original) | 한글 · 가장 무거움, 속 공간이 거의 닫힘, 넓음 · 짧은 단어 하나를 크게 · 음반·포스터 제목 금지(TASTE 2026-12-17) |
 | Do Hyeon | SIL OFL | (original) | 한글 · 굵고 각진 기하학 고딕 · 제목, 스티커 |
 | Jua | SIL OFL | (original) | 한글 · 둥근 굵은 고딕, 친근함 · 식음료·어린이 |
 | Bagel Fat One | SIL OFL | (original) | 한글 · 둥글고 뚱뚱함, 귀여움 · 귀여운 로고·굿즈 |
