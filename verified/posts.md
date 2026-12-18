@@ -5,7 +5,7 @@
 기존 기록은 간접 근거다. 원본 기록 완료도 외부 사이트 조작이나 자산 사용 허가를 보증하지 않는다.
 대기 건수는 신규·부분 확인·영상 재확인·주소 오류를 센다. 기존 자료는 선택할 때 다시 연다.
 
-## 분석 대기 (101)
+## 분석 대기 (107)
 
 - 주소 확인 필요 · 2026-12-17-bulnabang-club · [websites/collections/2026-12-17-bulnabang-club.md](../websites/collections/2026-12-17-bulnabang-club.md)
 - 미분석 · [DZKKkj7AIfA](https://www.instagram.com/p/DZKKkj7AIfA/) · [inbox/DZKKkj7AIfA.json](../inbox/DZKKkj7AIfA.json)
@@ -44,6 +44,7 @@
 - 부분 확인 · 8/8장 · 영상 0/0 · [Dg5u-T8DJMM](https://www.instagram.com/p/Dg5u-T8DJMM/) · [verified/reviews/Dg5u-T8DJMM.json](../verified/reviews/Dg5u-T8DJMM.json)
 - 부분 확인 · 9/9장 · 영상 5/5 · [Dg5wvlcEcvi](https://www.instagram.com/p/Dg5wvlcEcvi/) · [verified/reviews/Dg5wvlcEcvi.json](../verified/reviews/Dg5wvlcEcvi.json)
 - 부분 확인 · 1/1장 · 영상 0/1 · [Dg68Pv7xm9M](https://www.instagram.com/reel/Dg68Pv7xm9M/) · [verified/reviews/Dg68Pv7xm9M.json](../verified/reviews/Dg68Pv7xm9M.json)
+- 미분석 · [Dg79-KqiAMs](https://www.instagram.com/p/Dg79-KqiAMs/) · [inbox/Dg79-KqiAMs.json](../inbox/Dg79-KqiAMs.json)
 - 미분석 · [Dg7KkqPoaTQ](https://www.instagram.com/reel/Dg7KkqPoaTQ/) · [inbox/Dg7KkqPoaTQ.json](../inbox/Dg7KkqPoaTQ.json)
 - 미분석 · [Dg7UkLhE7Q4](https://www.instagram.com/p/Dg7UkLhE7Q4/) · [inbox/Dg7UkLhE7Q4.json](../inbox/Dg7UkLhE7Q4.json)
 - 미분석 · [Dg7lFx9kROJ](https://www.instagram.com/p/Dg7lFx9kROJ/) · [inbox/Dg7lFx9kROJ.json](../inbox/Dg7lFx9kROJ.json)
@@ -107,7 +108,12 @@
 - 부분 확인 · 1/1장 · 영상 1/1 · [DhBktfSkYei](https://www.threads.com/@flandra_uiux/post/DhBktfSkYei) · [verified/reviews/DhBktfSkYei.json](../verified/reviews/DhBktfSkYei.json)
 - 부분 확인 · 1/1장 · 영상 1/1 · [DhBpmQhEdH-](https://www.threads.com/@zaydenf9/post/DhBpmQhEdH-) · [verified/reviews/DhBpmQhEdH-.json](../verified/reviews/DhBpmQhEdH-.json)
 - 부분 확인 · 1/1장 · 영상 1/1 · [DhCH0rvAkhi](https://www.instagram.com/reel/DhCH0rvAkhi/) · [verified/reviews/DhCH0rvAkhi.json](../verified/reviews/DhCH0rvAkhi.json)
+- 미분석 · [DhCvGvtxmuY](https://www.instagram.com/reel/DhCvGvtxmuY/) · [inbox/DhCvGvtxmuY.json](../inbox/DhCvGvtxmuY.json)
+- 미분석 · [DhCwFWfjrGG](https://www.threads.com/@sajibrahmanx/post/DhCwFWfjrGG) · [inbox/DhCwFWfjrGG.json](../inbox/DhCwFWfjrGG.json)
 - 부분 확인 · 1/1장 · 영상 1/1 · [DhDbHVej1Xt](https://www.threads.com/@mazharadesign/post/DhDbHVej1Xt) · [verified/reviews/DhDbHVej1Xt.json](../verified/reviews/DhDbHVej1Xt.json)
+- 미분석 · [DhDkPZXpRCX](https://www.instagram.com/p/DhDkPZXpRCX/) · [inbox/DhDkPZXpRCX.json](../inbox/DhDkPZXpRCX.json)
+- 미분석 · [DhEIJK7CHgP](https://www.threads.com/@oversightstudio/post/DhEIJK7CHgP) · [inbox/DhEIJK7CHgP.json](../inbox/DhEIJK7CHgP.json)
+- 미분석 · [DhEtWbnpGpb](https://www.instagram.com/reel/DhEtWbnpGpb/) · [inbox/DhEtWbnpGpb.json](../inbox/DhEtWbnpGpb.json)
 
 ## 전체
 
@@ -169,6 +175,7 @@
 | Dg5wvlcEcvi | [수집함](../inbox/Dg5wvlcEcvi.json) | [부분 확인 · 9/9장 · 영상 5/5](reviews/Dg5wvlcEcvi.json) |
 | Dg68Pv7xm9M | [수집함](../inbox/Dg68Pv7xm9M.json) | [부분 확인 · 1/1장 · 영상 0/1](reviews/Dg68Pv7xm9M.json) |
 | Dg71a12jQsU | [수집함](../inbox/Dg71a12jQsU.json) | [원본 기록 완료 · 14/14장 · 영상 0/0](reviews/Dg71a12jQsU.json) |
+| Dg79-KqiAMs | [수집함](../inbox/Dg79-KqiAMs.json) | 미분석 |
 | Dg7KkqPoaTQ | [수집함](../inbox/Dg7KkqPoaTQ.json) | 미분석 |
 | Dg7lFx9kROJ | [수집함](../inbox/Dg7lFx9kROJ.json) | 미분석 |
 | Dg7UkLhE7Q4 | [수집함](../inbox/Dg7UkLhE7Q4.json) | 미분석 |
@@ -297,5 +304,10 @@
 | DhBktfSkYei | [수집함](../inbox/DhBktfSkYei.json) | [부분 확인 · 1/1장 · 영상 1/1](reviews/DhBktfSkYei.json) |
 | DhBpmQhEdH- | [수집함](../inbox/DhBpmQhEdH-.json) | [부분 확인 · 1/1장 · 영상 1/1](reviews/DhBpmQhEdH-.json) |
 | DhCH0rvAkhi | [수집함](../inbox/DhCH0rvAkhi.json) | [부분 확인 · 1/1장 · 영상 1/1](reviews/DhCH0rvAkhi.json) |
+| DhCvGvtxmuY | [수집함](../inbox/DhCvGvtxmuY.json) | 미분석 |
+| DhCwFWfjrGG | [수집함](../inbox/DhCwFWfjrGG.json) | 미분석 |
 | DhDbHVej1Xt | [수집함](../inbox/DhDbHVej1Xt.json) | [부분 확인 · 1/1장 · 영상 1/1](reviews/DhDbHVej1Xt.json) |
+| DhDkPZXpRCX | [수집함](../inbox/DhDkPZXpRCX.json) | 미분석 |
+| DhEIJK7CHgP | [수집함](../inbox/DhEIJK7CHgP.json) | 미분석 |
+| DhEtWbnpGpb | [수집함](../inbox/DhEtWbnpGpb.json) | 미분석 |
 | DZKKkj7AIfA | [수집함](../inbox/DZKKkj7AIfA.json) | 미분석 |
