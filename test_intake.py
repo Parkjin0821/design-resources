@@ -4,7 +4,7 @@ import tempfile
 import unittest
 
 from receive import receive
-from post_index import build, shortcode
+from post_index import build, canonical, shortcode
 
 
 class IntakeTest(unittest.TestCase):
@@ -49,6 +49,23 @@ class IntakeTest(unittest.TestCase):
         for url in ["https://www.instagram.com/share/p/BAbc/", "https://example.com/p/Ab_1-/",
                     "https://www.instagram.com/stories/user/123/"]:
             self.assertRaises(ValueError, shortcode, url)
+
+    def test_threads_forms(self):
+        standard = "https://www.threads.com/@some.user/post/Ab_1-"
+        for url in [standard, standard + "/", standard + "?xmt=x", "http://threads.com/@some.user/post/Ab_1-",
+                    "https://www.threads.net/@some.user/post/Ab_1-/"]:
+            self.assertEqual(shortcode(url), "Ab_1-", url)
+            self.assertEqual(canonical(url), standard, url)
+        for url in ["https://www.threads.com/@some.user", "https://www.threads.com/post/Ab_1-",
+                    "https://www.threads.com/@some.user/post/Ab_1-/media"]:
+            self.assertRaises(ValueError, shortcode, url)
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            receive(root, standard + "?xmt=secret")
+            note = root / "inbox/Ab_1-.json"
+            self.assertEqual(json.loads(note.read_text(encoding="utf8")), {"url": standard})
+            self.assertIn("이미 저장됨", receive(root, "https://threads.net/@some.user/post/Ab_1-"))
+            self.assertIn("미분석 · [Ab_1-]", build(root))
 
     def test_collector_save_is_unread(self):
         """A collection saved the usual way, with no evidence note, is listed for analysis."""

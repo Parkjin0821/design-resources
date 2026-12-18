@@ -1,4 +1,4 @@
-"""Accept one public Instagram link. Never fetch or classify unseen media."""
+"""Accept one public Instagram or Threads link. Never fetch or classify unseen media."""
 import argparse
 import json
 from pathlib import Path
