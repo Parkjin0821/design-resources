@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-18",
+  "title": "패션 일 하는 사람이 저장할 사이트 7 — lookbox._",
+  "labels": [
+    "디자인리소스/도구",
+    "웹디자인/인터랙티브",
+    "3D디자인/웹",
+    "색상/팔레트",
+    "#패션"
+  ],
+  "total": 8,
+  "videos": 7,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "위 절반 패션 역사 연표 그림과 '패션 사이트 07' 숫자 배지, 아래 절반 3D 스커트 도구 화면 위 흰 굵은 한글 두 줄."
+    },
+    {
+      "n": 2,
+      "type": "video",
+      "duration_ms": 16600,
+      "watched_ms": 16600,
+      "observed": "3D 스커트 뷰어(일본어 UI): 체크 플리츠 스커트와 오른쪽 슬라이더 패널, 아래 절반에 사이트명과 한글 설명.",
+      "change": "슬라이더를 움직이자 주름과 퍼짐이 바뀌고 끝에서 바람에 날리듯 퍼진다."
+    },
+    {
+      "n": 3,
+      "type": "video",
+      "duration_ms": 14033,
+      "watched_ms": 14033,
+      "observed": "Tagwalk: 'Every look. Every Season.' 검색창과 최신 컬렉션 사진 줄.",
+      "change": "중간에 검색창에 키워드를 치자 자동완성 목록이 펼쳐진다."
+    },
+    {
+      "n": 4,
+      "type": "video",
+      "duration_ms": 14100,
+      "watched_ms": 14100,
+      "observed": "FIT 패션 역사 연표: 홈 그림 카드에서 1920-1929 개요로 들어감.",
+      "change": "흑백 사진 개요에서 WOMENSWEAR 글과 드레스 사진으로 스크롤해 내려간다."
+    },
+    {
+      "n": 5,
+      "type": "video",
+      "duration_ms": 12233,
+      "watched_ms": 12233,
+      "observed": "Coolors: 세로 색 띠 5칸 팔레트와 칸 아래 HEX 값.",
+      "change": "스페이스바를 누를 때마다 다섯 색이 통째로 바뀐다(빨강·초록 계열 → 올리브·갈색 → 분홍·청록)."
+    },
+    {
+      "n": 6,
+      "type": "video",
+      "duration_ms": 14833,
+      "watched_ms": 14833,
+      "observed": "Patterninja: 레몬 그림 반복 패턴과 오른쪽 색 선택 패널.",
+      "change": "패턴 바탕색이 빨강에서 초록, 파랑으로 바뀐다."
+    },
+    {
+      "n": 7,
+      "type": "video",
+      "duration_ms": 14133,
+      "watched_ms": 14133,
+      "observed": "FreeSewing: 옷본 디자인 목록 그림 격자.",
+      "change": "목록을 스크롤해 내려가 코트 옷본 상세로 넘어간다."
+    },
+    {
+      "n": 8,
+      "type": "video",
+      "duration_ms": 15067,
+      "watched_ms": 15067,
+      "observed": "Vintage Fashion Guild 라벨 자료: 소개 글과 검색 막대.",
+      "change": "브랜드 항목을 열자 설명 글과 연도별 라벨 사진 띠가 나온다."
+    }
+  ],
+  "caption": "에디터가 3D 스커트 뷰어와 함께 저장해 둘 패션 사이트 7곳. 설치가 필요 없는 브라우저 도구이고 마지막은 옷 안쪽 라벨로 빈티지 연식을 가늠하는 자료집이라는 설명.",
+  "links": [
+    {
+      "url": "https://aki-maron.site/skirt",
+      "mode": "blocked",
+      "result": "일본어 로그인 창(X 팔로워 한정 공개 안내, ID·비밀번호). 아무것도 입력하지 않음.",
+      "where": "첫 화면",
+      "look": "게시물 영상 2장의 슬라이더 조작으로만 확인"
+    },
+    {
+      "url": "https://tag-walk.com/",
+      "mode": "visual",
+      "result": "/en/로 이동, 'Two ways to search by image' 안내 창 뒤에 컬렉션 사진 줄.",
+      "where": "홈 첫 화면",
+      "look": "이미지로 비슷한 룩 찾기",
+      "tags": [
+        "#이미지검색"
+      ],
+      "reuse": "무드보드 수집"
+    },
+    {
+      "url": "https://fashionhistory.fitnyc.edu/",
+      "mode": "visual",
+      "result": "검정 머리 띠와 큰 그림 카드(1905년 초상화 꼬리표).",
+      "where": "홈 첫 화면",
+      "look": "연대별 개요 → 남녀 복식 글",
+      "tags": [
+        "#연표"
+      ],
+      "reuse": "시대 고증 참고"
+    },
+    {
+      "url": "https://coolors.co/",
+      "mode": "visual",
+      "result": "'The super fast color palettes generator!' 제목과 팔레트 카드 더미, Start the Generator 버튼, 광고.",
+      "where": "홈 첫 화면",
+      "look": "생성기에서 스페이스바로 5색 바꾸기",
+      "tags": [
+        "#5색팔레트"
+      ],
+      "reuse": "시안 색 후보 뽑기"
+    },
+    {
+      "url": "https://patterninja.com/",
+      "mode": "visual",
+      "result": "게시물 표기 patternninja는 접속 안 됨. 레몬 패턴 바탕 위 첫 방문 안내(이미지 조합 패턴, 고해상도 다운로드).",
+      "where": "앱 첫 화면",
+      "look": "패턴 반복 단위와 바탕색 바꾸기",
+      "tags": [
+        "#반복패턴"
+      ],
+      "reuse": "포장지·배경 무늬"
+    },
+    {
+      "url": "https://freesewing.org/",
+      "mode": "visual",
+      "result": "freesewing.eu로 이동. 해골 로고, 'Free Bespoke Sewing Patterns', 오픈소스·광고 없음 설명.",
+      "where": "홈 첫 화면",
+      "look": "디자인 목록 → 옷본 상세",
+      "tags": [
+        "#오픈소스"
+      ]
+    },
+    {
+      "url": "https://vintagefashionguild.org/",
+      "mode": "visual",
+      "result": "보라 로고, 후원 모금 배너, RESOURCES 메뉴. 쿠키 창은 누르지 않음.",
+      "where": "홈 첫 화면",
+      "look": "Resources → Labels 자료",
+      "tags": [
+        "#라벨아카이브"
+      ]
+    }
+  ],
+  "analysis": {
+    "intent": "패션 실무자가 바로 쓰는 무료 브라우저 도구를 영상 시연으로 보여 준다고 해석했다.",
+    "layout": "2~8장 공통: 위 절반 사이트 녹화, 아래 절반 같은 사이트 정지 화면 위 큰 번호·사이트명·한글 2~3줄·주소.",
+    "type": "흰 굵은 한글 고딕 제목과 가는 본문, 번호는 둥근 사각 배지.",
+    "color": "바탕은 각 사이트 화면 색을 그대로 쓰고 글자는 흰색만.",
+    "metrics": "눈대중 위 녹화와 아래 설명 영역이 약 50:50.",
+    "strength": "도구마다 실제 조작 장면(슬라이더, 검색, 스페이스바)을 보여 줘 쓰임새가 바로 이해된다.",
+    "weakness": "스커트 뷰어는 로그인 전용이라 게시물만 보고는 쓸 수 없고, 한 사이트는 주소가 틀리게 적혔다.",
+    "apply": "도구 소개 카드뉴스는 위에 조작 녹화, 아래에 이름·한 줄 용도·정확한 주소를 두는 2단 틀을 쓴다.",
+    "avoid": "주소를 이미지 글자로만 적지 않는다. 오타가 나도 고칠 수 없다.",
+    "fit": "도구·자료 소개 카드뉴스, 패션 상세페이지 사전 조사",
+    "compare": "ANALYSIS의 실제 조작 확인 원칙과 맞는다. 다만 이번 확인은 대부분 첫 화면까지다."
+  },
+  "remaining": "외부 6곳(tag-walk, FIT 연표, coolors, patterninja, freesewing, vintagefashionguild)은 첫 화면만 보고 끝까지 스크롤·하위 메뉴를 열지 않았다. 스커트 뷰어는 로그인 막힘. 다음에 각 사이트의 볼 위치(연대별 개요, 생성기, Labels 자료)를 열어 확인한다."
+}

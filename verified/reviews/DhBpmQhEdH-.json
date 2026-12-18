@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-18",
+  "title": "프롬프트로 만든 3D 히어로 — 스레드 zaydenf9",
+  "labels": [
+    "AI디자인/프롬프트",
+    "웹디자인/섹션",
+    "웹인터랙션/커서",
+    "디자인리소스/템플릿"
+  ],
+  "total": 1,
+  "videos": 1,
+  "slides": [
+    {
+      "n": 1,
+      "type": "video",
+      "duration_ms": 5453,
+      "watched_ms": 5453,
+      "observed": "가로 히어로 녹화: 흰 초대형 굵은 산세리프 제목이 양 끝으로 벌어지고 가운데 옆얼굴 인물 사진, 왼쪽 아래 소개 문장, 오른쪽 아래 반투명 카드와 버튼.",
+      "change": "인물 위 반투명 유리 튜브가 커서를 따라 하트처럼 휘며 무지개 굴절 색이 바뀐다. 글자와 사진은 그대로."
+    }
+  ],
+  "caption": "'It's over.' Claude가 프롬프트 하나로 3D 웹·스크롤 애니메이션·UI를 만든다며 한 프롬프트 사이트만 이 품질을 낸다고 홍보. 댓글에 '쓸모없는 웹디자인, 바로 떠난다', '쓸모 있는 내용을 빼먹는다'는 반응.",
+  "links": [
+    {
+      "url": "https://promptify.website/",
+      "mode": "interactive",
+      "result": "'Powerful AI Prompts Library For Impressive Websites.' 검정 바탕 흰 큰 제목과 노랑 강조, 프롬프트 36개(Websites 0, Dashboards 0), 업종 필터. 첫 카드가 영상 속 히어로와 같음. 끝까지 스크롤해 하단 메뉴 확인.",
+      "action": "업종 필터 Fashion을 누름",
+      "before": "전체 36개 카드",
+      "after": "11개(Creative Sliding, Fashion Hero section, Creative Hero Section 등)로 줄어듦",
+      "where": "홈 → 업종 필터 → 맨 아래",
+      "look": "업종 필터별 히어로 카드",
+      "tags": [
+        "#유리튜브커서",
+        "#프롬프트판매"
+      ]
+    }
+  ],
+  "analysis": {
+    "intent": "과장 문구로 프롬프트 판매 사이트를 홍보한다고 해석했다(첫 카드가 영상과 같아 작성자 측 홍보로 추정).",
+    "layout": "제목 두 단어를 화면 양 끝으로 벌리고 가운데에 사진, 네 모서리에 작은 정보.",
+    "type": "아주 굵은 산세리프 초대형 제목과 가는 메뉴·소개 문장.",
+    "color": "붉은 갈색 사진에 무지갯빛 굴절 한 가지 효과.",
+    "metrics": "눈대중 제목 높이는 화면 높이의 약 15%, 튜브는 사진 폭의 약 60%.",
+    "strength": "커서를 따라오는 굴절 효과 하나로 첫 화면 인상이 강하다.",
+    "weakness": "댓글 지적처럼 효과가 내용보다 앞서고, 정보는 네 모서리 작은 글자뿐이다.",
+    "apply": "히어로 효과는 하나만 쓰고 그 아래 바로 실제 내용(작업·연락)을 둔다.",
+    "avoid": "'It's over' 같은 과장 문구와 내용 없는 효과 중심 첫 화면은 피한다.",
+    "fit": "웹 히어로 효과 참고(한정적으로)",
+    "compare": "TASTE의 AI 티 금지 원칙(의미 없는 효과)과 부딪친다. 효과 한 점만 참고한다."
+  },
+  "remaining": "promptify.website의 Pricing·Request prompt·Websites 하위 쪽과 약관은 열지 않았다. 아래 '관련 스레드'는 다른 계정 글이라 범위에서 뺐다."
+}

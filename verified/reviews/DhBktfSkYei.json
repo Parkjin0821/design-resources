@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-18",
+  "title": "AI로 디자인할 때 쓸 링크 5 — 스레드 flandra_uiux",
+  "labels": [
+    "디자인리소스/템플릿",
+    "웹디자인/섹션",
+    "UI디자인/컴포넌트",
+    "AI디자인/프롬프트"
+  ],
+  "total": 1,
+  "videos": 1,
+  "slides": [
+    {
+      "n": 1,
+      "type": "video",
+      "duration_ms": 9200,
+      "watched_ms": 9200,
+      "observed": "어두운 바탕 2열×3행 격자에 사이트 히어로 미리보기 6개(초록 유리창, 붉은 원 터널, 흩어진 카드, 3D 책, 음반 슬리브, 필름 띠).",
+      "change": "칸마다 따로 다른 히어로로 바뀐다(신호·라디오·소금·대본·구름 방·레코드 회사 등). 9.2초 끝까지 연속 재생."
+    }
+  ],
+  "caption": "AI로 디자인한다면 이 링크를 가져가라: 같은 사이트의 AI 디자인 라이브러리, 인터랙티브 섹션, 웹 템플릿, React 컴포넌트, Claude 영상 스킬 다섯 주소. 댓글에 '링크는 지름길이고 취향이 최종 관문'이라는 반응과 제작사 계정의 감사 댓글.",
+  "links": [
+    {
+      "url": "https://supply.madebyoversight.com/",
+      "mode": "text",
+      "result": "'Your AI can code. Now it can design.' 섹션 76개·템플릿 196개, 대부분 PRO, 자체 섹션 51개 Lighthouse 중앙값 100/83/100/100(12-16 측정 표기), 코드 비교 슬라이더, 구독 $15/월부터. 끝까지 스크롤해 하단 메뉴(Licence·Terms 등) 확인.",
+      "where": "홈 첫 화면 → 맨 아래",
+      "look": "코드 비교 슬라이더와 Lighthouse 수치",
+      "tags": [
+        "#프롬프트판매",
+        "#코드비교슬라이더"
+      ]
+    },
+    {
+      "url": "https://supply.madebyoversight.com/sections",
+      "mode": "interactive",
+      "result": "필터 Light 37·Dark 17·3D&WebGL 22·Heroes 10·Portfolio 18·Pricing 7·Scroll stories 12·404 pages 7, 41개 무료.",
+      "action": "무료 Collage 미리보기를 열고 Tablet에서 Phone으로 전환",
+      "before": "태블릿: 미색 바탕 가운데 사진에서 가는 선으로 사진 8장이 연결된 지도형",
+      "after": "폰: 같은 구성이 세로로 좁아지고 메뉴가 한 줄, 아래 URBAN/RANDOM 토글",
+      "where": "섹션 목록 → 무료 Collage 라이브 미리보기",
+      "look": "같은 섹션의 태블릿·폰 배치 차이",
+      "tags": [
+        "#사진지도형히어로",
+        "#반응형전환"
+      ],
+      "reuse": "포트폴리오 첫 화면 사진 배치"
+    },
+    {
+      "url": "https://supply.madebyoversight.com/templates",
+      "mode": "text",
+      "result": "템플릿 196개(AI prompt 22·Webflow 193·Framer 13·HTML 192), 업종 Technology 108·Portfolio & Agency 54 등.",
+      "where": "목록 첫 부분",
+      "look": "업종별 개수"
+    },
+    {
+      "url": "https://supply.madebyoversight.com/components",
+      "mode": "text",
+      "result": "React 컴포넌트 300개(무료 30), 6분류×50, 전체 $39/월.",
+      "where": "목록 첫 부분",
+      "look": "분류 이름"
+    },
+    {
+      "url": "https://supply.madebyoversight.com/videos",
+      "mode": "visual",
+      "result": "Claude로 설명 영상을 만드는 스킬, $9.99/월, 스타일 6개(무료 1, Blender 필요 2), 본인 영상 조회수 주장.",
+      "where": "첫 화면",
+      "look": "스타일 목록",
+      "tags": [
+        "#설명영상스킬"
+      ]
+    }
+  ],
+  "analysis": {
+    "intent": "같은 회사 상품 다섯 쪽을 '링크 모음'으로 소개하는 홍보 글이라고 해석했다(제작사 계정 감사 댓글로 추정).",
+    "layout": "영상은 2×3 균등 격자, 칸마다 다른 시점에 다른 히어로로 바뀐다.",
+    "type": "히어로마다 큰 제목 한 단어(세리프·산세리프 섞임), 격자 틀 자체엔 글자 없음.",
+    "color": "어두운 틀에 히어로 사진 색만 보인다.",
+    "metrics": "눈대중 칸 하나가 화면의 약 1/6, 칸마다 2~4초에 한 번 바뀜.",
+    "strength": "섹션 미리보기에서 기기 폭을 바꿔 볼 수 있어 반응형 배치를 바로 비교할 수 있다.",
+    "weakness": "대부분 유료이고, '링크 모음'처럼 보이지만 한 회사 상품뿐이다.",
+    "apply": "웹 시안 보고 때 같은 섹션을 데스크톱·태블릿·폰으로 바꿔 보는 미리보기 칸을 둔다.",
+    "avoid": "유료 프롬프트로 만든 섹션을 그대로 시안에 쓰지 않는다.",
+    "fit": "웹 섹션 배치 참고, 반응형 시안 보고",
+    "compare": "workflows/website의 기기별 확인과 맞다. 사진 지도형 히어로는 포트폴리오 참고로 적합."
+  },
+  "remaining": "/templates·/components·/videos는 첫 부분만 읽고 끝까지 스크롤하지 않았고 가격·라이선스 쪽은 열지 않았다. 아래 '관련 스레드'는 다른 계정 글이라 범위에서 뺐다."
+}

@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-18",
+  "title": "Fine Acts 사이트 Awwwards 오늘의 사이트 — holographik.co",
+  "labels": [
+    "웹디자인/브랜드",
+    "디자인스튜디오/수상작",
+    "웹인터랙션/마이크로인터랙션",
+    "#사회적임팩트"
+  ],
+  "total": 6,
+  "videos": 6,
+  "slides": [
+    {
+      "n": 1,
+      "type": "video",
+      "duration_ms": 11967,
+      "watched_ms": 11967,
+      "observed": "흰 바탕 위아래 초대형 검정 굵은 산세리프 'SITE OF' / 'THE DAY', 가운데 기기 목업 사진 콜라주.",
+      "change": "목업 7~8장이 겹쳐 돌다가 중간에 노트북 두 장으로 정리되고 끝에서 다시 콜라주가 된다."
+    },
+    {
+      "n": 2,
+      "type": "video",
+      "duration_ms": 12500,
+      "watched_ms": 12500,
+      "observed": "파란 이젤 위 검정 노트북에 FINE ACTS 로고.",
+      "change": "로고 글자가 하나씩 뒤집힌 뒤 분홍·주황 띠 홈을 스크롤하고 노랑·초록 지그재그 휴대폰 인용 화면을 거쳐 이젤로 돌아온다."
+    },
+    {
+      "n": 3,
+      "type": "video",
+      "duration_ms": 3800,
+      "watched_ms": 3800,
+      "observed": "파란 배경에 무늬 니트 소매 손이 노트북 키보드에 얹힌 장면, 화면은 검정.",
+      "change": "손 위치만 조금 움직이고 화면 내용은 끝까지 나오지 않는 짧은 연결 컷이다."
+    },
+    {
+      "n": 4,
+      "type": "video",
+      "duration_ms": 6250,
+      "watched_ms": 6250,
+      "observed": "노랑 홈 'A global creative studio for social impact' 큰 글자와 아래 흰 목록.",
+      "change": "목록 줄이 하나씩 진해진 뒤 사진과 빨강·분홍·파랑 띠의 About 페이지로 넘어간다."
+    },
+    {
+      "n": 5,
+      "type": "video",
+      "duration_ms": 16300,
+      "watched_ms": 16300,
+      "observed": "흰 그릇 위 휴대폰 목업, 검정 메뉴 화면(Work About Services Journal Contact 크게).",
+      "change": "노랑 본문 → 언론 로고와 아코디언 → 연도 타임라인·이사회 사진을 거쳐 메뉴로 돌아온다."
+    },
+    {
+      "n": 6,
+      "type": "video",
+      "duration_ms": 11100,
+      "watched_ms": 11100,
+      "observed": "노랑 바탕 1장과 같은 'SITE OF THE DAY' 틀, 노란 격자 위 휴대폰.",
+      "change": "분홍·초록 면 노트북, 하늘·주황 면 태블릿으로 바탕색이 장면마다 통째로 바뀌고 제목은 잘려 지나간다."
+    }
+  ],
+  "caption": "Fine Acts 사이트가 Awwwards Site of the Day와 Developer Award를 받음. 브랜드 가이드는 이미 있었고 웹·모션에서 살리는 작업, 통계 카운터와 맨 아래 돌림판이 시작점을 제시한다는 설명.",
+  "links": [
+    {
+      "url": "https://fineacts.co/",
+      "mode": "interactive",
+      "result": "노랑 홈 큰 글자, 오른쪽 세로 Awwwards 배지. 페이지 높이 약 8823px. 맨 아래 초대형 'FINE ACTS'와 구호 한 줄.",
+      "action": "돌림판 가운데 Spin 버튼을 누름",
+      "before": "Art Action / Climate & Environment",
+      "after": "Capacity Building / Community & Care",
+      "where": "홈 첫 화면 → 맨 아래 돌림판 구역",
+      "look": "돌림판 두 개(분야·주제)가 짝을 바꿔 시작점을 고른다",
+      "tags": [
+        "#돌림판",
+        "#노랑단색홈"
+      ],
+      "reuse": "많은 항목 중 하나를 골라 주는 진입 장치"
+    }
+  ],
+  "analysis": {
+    "intent": "수상 소식을 알리며 브랜드 색과 움직임을 기기 목업으로 보여 준다고 해석했다.",
+    "layout": "수상 틀(위아래 초대형 제목)과 기기 목업 장면을 번갈아 둔다. 목업 바탕은 단색 면 두 개로 나뉜다.",
+    "type": "제목은 아주 굵은 산세리프 대문자로 판 폭을 채우고, 사이트 안은 큰 문장형 제목과 가는 목록.",
+    "color": "노랑 주색에 분홍·주황·초록·파랑 면을 장면마다 하나씩 더한다.",
+    "metrics": "눈대중 'SITE OF / THE DAY' 글자 높이는 판 높이의 약 20%씩.",
+    "strength": "돌림판처럼 실제로 누를 수 있는 장치가 단체 성격(참여)을 보여 준다.",
+    "weakness": "게시물이 말한 통계 카운터는 사이트에서 찾지 못했고 중간 사진은 늦게 떴다.",
+    "apply": "항목이 많은 사이트는 맨 아래에 '골라 주기' 장치를 두고 결과를 바로 해당 목록으로 잇는다.",
+    "avoid": "수상 틀의 배지·로고를 그대로 따라 하지 않는다.",
+    "fit": "단체·스튜디오 웹, 포트폴리오 끝부분",
+    "compare": "TASTE의 과한 카드·그림자 금지와 맞게 면 분할과 큰 글자로 끝낸다."
+  },
+  "remaining": "fineacts.co의 Work·About·Services·Journal 하위 쪽은 열지 않았고, 게시물이 말한 통계 카운터는 화면에서 찾지 못했다. 다음에 하위 메뉴와 카운터 위치를 확인한다. 소리는 끄고 봄."
+}

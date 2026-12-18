@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-18",
+  "title": "2027 디자인 트렌드(캔바) — nonsans_mag",
+  "labels": [
+    "디자인트렌드/연도별",
+    "SNS디자인/카드뉴스",
+    "그래픽디자인/콜라주"
+  ],
+  "total": 8,
+  "videos": 0,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "하늘색 바탕 반투명 유리 질감 3D 컴퓨터와 픽셀 격자 숫자판 위 검정 픽셀 붓질, 위 NONSANS 로고, 아래 흰 굵은 한글 3줄 질문형 제목."
+    },
+    {
+      "n": 2,
+      "type": "image",
+      "observed": "보라 그라데이션 바탕 캔바 2027 트렌드 표지 그림(콜라주 인물·스티커)과 한글 설명 3줄."
+    },
+    {
+      "n": 3,
+      "type": "image",
+      "observed": "Archive Era: 인물 사진과 스크랩북 페이지, 검색어 증가율 Keepsake +123%, Scrapbooking +94%, Junk Journal +249%."
+    },
+    {
+      "n": 4,
+      "type": "image",
+      "observed": "Slow Burn: 레이스 손그림 액자와 사진 둘레를 소용돌이 선으로 감싼 그림, 공예 종이·붓질 검색어."
+    },
+    {
+      "n": 5,
+      "type": "image",
+      "observed": "Rebel by Design: 고양이 사진 위 네온 콜라주, 형광 연두 'Rebel' 스티커, 펑크 포스터·맥시멀 검색어."
+    },
+    {
+      "n": 6,
+      "type": "image",
+      "observed": "Wonderstruck: 반짝이 하트 액자 풍경, 몽환 들판 'Golden Soft Hour', 무지갯빛·골든아워 검색어."
+    },
+    {
+      "n": 7,
+      "type": "image",
+      "observed": "Codebreaking: 어안렌즈 인물, 파란 3D 키캡, 홀로그램 스티커, 바이브코딩·픽셀아트 검색어."
+    },
+    {
+      "n": 8,
+      "type": "image",
+      "observed": "1장 바탕을 어둡게 깔고 흰 굵은 NONSANS와 매거진 소개 한 줄, 팔로우 권유."
+    }
+  ],
+  "caption": "캔바가 검색 데이터로 뽑은 2027 디자인 키워드 다섯 개(Archive Era, Slow Burn, Rebel by Design, Wonderstruck, Codebreaking)를 한글로 소개. AI로 다 비슷해 보이니 직접 만들자는 맥락.",
+  "links": [
+    {
+      "url": "https://www.canva.com/design-trends/",
+      "mode": "text",
+      "result": "'Design Trends — Hold that prompt…' 다섯 트렌드 카드와 한 줄 설명(Codebreaking = 표현적 인터페이스·비트맵 서체·빛나는 그라데이션). Archive Era 검색 증가율 +123/+94/+249%가 게시물과 같음. 쿠키 창은 누르지 않음.",
+      "where": "홈 첫 화면 → 다섯 트렌드 카드 → Archive Era 구역",
+      "look": "트렌드별 검색어와 증가율",
+      "tags": [
+        "#검색량근거"
+      ],
+      "reuse": "트렌드 근거 문장"
+    }
+  ],
+  "analysis": {
+    "intent": "공식 트렌드 보고서를 매거진 톤으로 옮겨 저장을 유도한다고 해석했다.",
+    "layout": "3~7장 공통: 위 2/3 예시 그림 2~3장, 바탕은 같은 그림을 흐리게 확대, 아래 영문 키워드+괄호 한글, 검색어 알약, 본문 3줄.",
+    "type": "영문 키워드는 흰 굵은 산세리프, 한글 본문은 가는 고딕.",
+    "color": "장마다 예시 그림을 흐린 배경색으로 써서 색이 장마다 달라진다.",
+    "metrics": "눈대중 예시 그림 영역은 판 높이의 약 60%.",
+    "strength": "검색어 증가율 숫자를 붙여 트렌드 주장의 근거를 보여 준다(원문 수치와 일치 확인).",
+    "weakness": "예시 그림 출처를 오른쪽 아래 작은 '캔바 홈페이지'로만 적는다.",
+    "apply": "트렌드 카드뉴스는 키워드마다 근거 수치 하나를 알약 꼬리표로 붙인다.",
+    "avoid": "캔바 예시 그림을 그대로 옮기지 않는다.",
+    "fit": "트렌드 조사 카드뉴스, 시안 방향 근거",
+    "compare": "손맛·기록 흐름(Archive Era, Slow Burn)은 TASTE의 손글씨·기록 선호와 맞는다."
+  },
+  "remaining": "canva.com 트렌드별 Discover more 하위 쪽 다섯 개는 열지 않았다. 다음에 각 트렌드 쪽의 예시와 서체 안내를 본다."
+}

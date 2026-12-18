@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-18",
+  "title": "2027 굵은 포스터 스타일 5 — basedgrid",
+  "labels": [
+    "포스터/그래픽",
+    "디자인트렌드/스타일별",
+    "타이포그래피/실험",
+    "질감·효과/왜곡"
+  ],
+  "total": 7,
+  "videos": 1,
+  "slides": [
+    {
+      "n": 1,
+      "type": "video",
+      "duration_ms": 5999,
+      "watched_ms": 5999,
+      "observed": "짙은 밤색 바탕 위 흰 굵은 산세리프 '5 bold poster styles for 2027' 세 줄과 아래 상자.",
+      "change": "상자 안에서 연두 일그러진 'ACID ACID' 줄과 분홍 '2027 ★' 줄이 서로 반대 방향으로 흘러간다."
+    },
+    {
+      "n": 2,
+      "type": "image",
+      "observed": "01 Hypercolor: 어울리지 않는 색이 시선을 끈다, 용도 SNS 광고·음악·행사. 아래 분홍·연두, 빨강·연두 'YES', 주황·보라 'HEAT WAVE' 포스터가 옆으로 잘려 이어짐."
+    },
+    {
+      "n": 3,
+      "type": "image",
+      "observed": "02 Acid Graphics: 검정 위 네온과 휜 글자, 용도 클럽·음악·굿즈. 녹아내린 연두 글자, 은색 액체 'MELT', 빨강 'STAY LOUD' 예시."
+    },
+    {
+      "n": 4,
+      "type": "image",
+      "observed": "03 Punk Grunge: 거친 질감과 글자, 용도 공연 포스터·의류·스케이트. 흑백 복사기 질감 'D.I.Y.', 빨강 'NOISE' 예시."
+    },
+    {
+      "n": 5,
+      "type": "image",
+      "observed": "04 Signal Graphics: 90년대 TV 채널 식별 화면 같은 굵은 막대·도형, 용도 모션·방송. 무지개 막대 '9', 노을 사진 'ON AIR', 4색 블록 'STAY TUNED' 예시."
+    },
+    {
+      "n": 6,
+      "type": "image",
+      "observed": "05 Blotch: 녹아내린 잉크 얼룩 글자, 용도 로고·포스터. 검정 얼룩, 빨강 'ink', 분홍 액체 'Blot' 예시."
+    },
+    {
+      "n": 7,
+      "type": "image",
+      "observed": "All 5 styles: 01~05 목록과 예시 포스터 다섯 장이 한 줄로."
+    }
+  ],
+  "caption": "2027년을 차지할 굵은 포스터 스타일 5개, 저장 권유. 태그 typography hypercolor acidgraphics grunge.",
+  "links": [],
+  "analysis": {
+    "intent": "포스터 스타일을 이름·설명·용도·예시로 정리한 트렌드 목록이라고 해석했다.",
+    "layout": "위 절반 번호·제목·설명·용도, 아래 절반 세로 포스터 3~4장이 판 밖으로 넘치게 가로로 이어진다.",
+    "type": "제목은 흰 굵은 산세리프, 번호와 'Best for'는 작은 회색.",
+    "color": "틀은 짙은 밤색 하나로 고정하고 색은 예시 포스터에서만 나온다.",
+    "metrics": "눈대중 예시 포스터 줄은 판 높이의 약 45%.",
+    "strength": "틀 색을 죽여 스타일마다 다른 예시 색이 잘 비교된다.",
+    "weakness": "예시 포스터의 작가 표기가 없어 원작 확인이 안 된다.",
+    "apply": "스타일 비교판은 무채색 틀에 예시를 판 밖으로 넘치게 배치해 '더 있다'는 느낌을 준다.",
+    "avoid": "출처 없는 예시 포스터를 무드보드 밖에서 쓰지 않는다. 산성 그래픽은 한 점 강조로 남발하지 않는다.",
+    "fit": "포스터 시안 방향 탐색",
+    "compare": "workflows/poster의 잉크 폭·한 점 강조 금지와 함께 본다. Blotch·Punk Grunge는 TASTE의 손맛 선호와 맞는다."
+  },
+  "remaining": ""
+}
