@@ -15,6 +15,8 @@
 
 영문 필기체나 블랙레터의 획 연결을 한글에 그대로 옮기기 어렵다. 필기체는 획의 속도와 대비를, 블랙레터는 각과 수직감을 빌린다. 제목 자체가 작품인 경우에는 실제 문구를 한 덩어리로 조판하거나 글자를 직접 그려 비교한다.
 
+Black Han Sans·Gasoek One은 음반·포스터 제목에, Orbit은 작은 글씨에 쓰지 않는다([TASTE](../TASTE.md) 2026-12-17). 그래서 아래 표의 굵은 영문 제목체에는 좁고 단단한 Wanted Sans, 넓고 둥근 SUIT, 넓은 기술 느낌은 Asta Sans를 가장 굵은 굵기로 짝지었다. 음반·포스터 제목은 직접 그린 글자를 먼저 검토한다.
+
 Galmuri는 [공식 배포처와 라이선스](https://github.com/quiple/galmuri)를 참고한다. Galmuri7에는 한글이 없다. 표에서 사용하는 한글 후보는 [제작용 목록](USABLE.md)과 [한글 가이드](KOREAN.md)에서 찾을 수 있다.
 
 ## 제작용 항목 전체
@@ -22,14 +24,14 @@ Galmuri는 [공식 배포처와 라이선스](https://github.com/quiple/galmuri)
 | 영문·혼용 항목 | 한글 | 추천 한글 짝 |
 |---|---|---|
 | [Amatic SC](https://fonts.google.com/specimen/Amatic+SC) | 한글 서브셋 없음 | Hi Melody |
-| [Anton](https://fonts.google.com/specimen/Anton) | 한글 서브셋 없음 | Black Han Sans |
+| [Anton](https://fonts.google.com/specimen/Anton) | 한글 서브셋 없음 | Wanted Sans |
 | [Archivo](https://fonts.google.com/specimen/Archivo) | 한글 서브셋 없음 | Wanted Sans |
-| [Archivo Black](https://fonts.google.com/specimen/Archivo+Black) | 한글 서브셋 없음 | Gasoek One |
+| [Archivo Black](https://fonts.google.com/specimen/Archivo+Black) | 한글 서브셋 없음 | SUIT |
 | [Atkinson Hyperlegible Next](https://fonts.google.com/specimen/Atkinson+Hyperlegible+Next) | 한글 서브셋 없음 | Wanted Sans |
-| [Audiowide](https://fonts.google.com/specimen/Audiowide) | 한글 서브셋 없음 | Orbit |
+| [Audiowide](https://fonts.google.com/specimen/Audiowide) | 한글 서브셋 없음 | Asta Sans |
 | [Baloo 2](https://fonts.google.com/specimen/Baloo+2) | 한글 서브셋 없음 | Dongle |
 | [Barlow Condensed](https://fonts.google.com/specimen/Barlow+Condensed) | 한글 서브셋 없음 | Wanted Sans |
-| [Bebas Neue](https://fonts.google.com/specimen/Bebas+Neue) | 한글 서브셋 없음 | Black Han Sans |
+| [Bebas Neue](https://fonts.google.com/specimen/Bebas+Neue) | 한글 서브셋 없음 | Wanted Sans |
 | [Bodoni Moda](https://fonts.google.com/specimen/Bodoni+Moda) | 한글 서브셋 없음 | Diphylleia |
 | [Bricolage Grotesque](https://fonts.google.com/specimen/Bricolage+Grotesque) | 한글 서브셋 없음 | Gothic A1 |
 | [Caveat](https://fonts.google.com/specimen/Caveat) | 한글 서브셋 없음 | Nanum Pen Script |
@@ -53,11 +55,11 @@ Galmuri는 [공식 배포처와 라이선스](https://github.com/quiple/galmuri)
 | [Jost](https://fonts.google.com/specimen/Jost) | 한글 서브셋 없음 | Asta Sans |
 | [Luckiest Guy](https://fonts.google.com/specimen/Luckiest+Guy) | 한글 서브셋 없음 | Kirang Haerang |
 | [Marcellus](https://fonts.google.com/specimen/Marcellus) | 한글 서브셋 없음 | Hahmlet |
-| [Michroma](https://fonts.google.com/specimen/Michroma) | 한글 서브셋 없음 | Orbit |
+| [Michroma](https://fonts.google.com/specimen/Michroma) | 한글 서브셋 없음 | Asta Sans |
 | [Monsieur La Doulaise](https://fonts.google.com/specimen/Monsieur+La+Doulaise) | 한글 서브셋 없음 | Diphylleia |
 | [Montserrat](https://fonts.google.com/specimen/Montserrat) | 한글 서브셋 없음 | Asta Sans |
 | [Mountains of Christmas](https://fonts.google.com/specimen/Mountains+of+Christmas) | 한글 서브셋 없음 | Kirang Haerang |
-| [Orbitron](https://fonts.google.com/specimen/Orbitron) | 한글 서브셋 없음 | Orbit |
+| [Orbitron](https://fonts.google.com/specimen/Orbitron) | 한글 서브셋 없음 | Asta Sans |
 | [Oswald](https://fonts.google.com/specimen/Oswald) | 한글 서브셋 없음 | Wanted Sans |
 | [Parisienne](https://fonts.google.com/specimen/Parisienne) | 한글 서브셋 없음 | Nanum Pen Script |
 | [Patrick Hand](https://fonts.google.com/specimen/Patrick+Hand) | 한글 서브셋 없음 | Nanum Pen Script |
@@ -71,17 +73,17 @@ Galmuri는 [공식 배포처와 라이선스](https://github.com/quiple/galmuri)
 | [Roboto Slab](https://fonts.google.com/specimen/Roboto+Slab) | 한글 서브셋 없음 | Noto Serif KR |
 | [Rubik Glitch](https://fonts.google.com/specimen/Rubik+Glitch) | 한글 서브셋 없음 | Black And White Picture |
 | [Rubik Wet Paint](https://fonts.google.com/specimen/Rubik+Wet+Paint) | 한글 서브셋 없음 | East Sea Dokdo |
-| [Russo One](https://fonts.google.com/specimen/Russo+One) | 한글 서브셋 없음 | Gasoek One |
+| [Russo One](https://fonts.google.com/specimen/Russo+One) | 한글 서브셋 없음 | SUIT |
 | [Rye](https://fonts.google.com/specimen/Rye) | 한글 서브셋 없음 | Song Myung |
 | [Shrikhand](https://fonts.google.com/specimen/Shrikhand) | 한글 서브셋 없음 | Bagel Fat One |
 | [Space Grotesk](https://fonts.google.com/specimen/Space+Grotesk) | 한글 서브셋 없음 | Asta Sans |
 | [Space Mono](https://fonts.google.com/specimen/Space+Mono) | 한글 서브셋 없음 | Nanum Gothic Coding |
-| [Unbounded](https://fonts.google.com/specimen/Unbounded) | 한글 서브셋 없음 | Gasoek One |
+| [Unbounded](https://fonts.google.com/specimen/Unbounded) | 한글 서브셋 없음 | SUIT |
 | [VT323](https://fonts.google.com/specimen/VT323) | 한글 서브셋 없음 | Galmuri |
 | [Zilla Slab](https://fonts.google.com/specimen/Zilla+Slab) | 한글 서브셋 없음 | Noto Serif KR |
 | [Teko](https://fonts.google.com/specimen/Teko) | 한글 서브셋 없음 | Wanted Sans |
 | [Exo 2](https://fonts.google.com/specimen/Exo+2) | 한글 서브셋 없음 | Do Hyeon |
-| [Unbounded Bold](https://fonts.google.com/specimen/Unbounded) | 한글 서브셋 없음 | Gasoek One |
+| [Unbounded Bold](https://fonts.google.com/specimen/Unbounded) | 한글 서브셋 없음 | SUIT |
 | [Instrument Serif Italic](https://fonts.google.com/specimen/Instrument+Serif) | 한글 서브셋 없음 | Hahmlet |
 
 ## 수집 원본 조회
