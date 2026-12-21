@@ -5,7 +5,7 @@
 첫 분류가 주 분야다. 다른 분류는 함께 검색할 활용 후보이며 제작 근거는 원본에서 확인한다.
 한 게시물이 여러 분야에 표시된다. 괄호 안은 각 분야에서 찾을 수 있는 게시물 수다.
 
-게시물 191건 · 대분류 30개 · 세부 분류 190개
+게시물 195건 · 대분류 30개 · 세부 분류 190개
 
 [포스터](#c1) | [웹디자인](#c2) | [UI디자인](#c3) | [UX디자인](#c4) | [포트폴리오](#c5) | [상세페이지](#c6) | [브랜딩](#c7) | [타이포그래피](#c8) | [폰트](#c9) | [모션그래픽](#c10) | [웹인터랙션](#c11) | [3D디자인](#c12) | [그래픽디자인](#c13) | [아이콘](#c14) | [일러스트](#c15) | [사진](#c16) | [색상](#c17) | [그리드·레이아웃](#c18) | [질감·효과](#c19) | [편집디자인](#c20) | [패키지디자인](#c21) | [SNS디자인](#c22) | [발표자료](#c23) | [데이터시각화](#c24) | [공간디자인](#c25) | [AI디자인](#c26) | [디자인스킬](#c27) | [디자인리소스](#c28) | [디자인트렌드](#c29) | [디자인스튜디오](#c30)
 
@@ -614,7 +614,7 @@ Claude · GPT · Codex · Figma · MCP · 플러그인
 
 <a id="c31"></a>
 
-## 분류 전 (58)
+## 분류 전 (62)
 
 
 
@@ -622,12 +622,15 @@ Claude · GPT · Codex · Figma · MCP · 플러그인
 |---|---|---|
 | [DZKKkj7AIfA](../inbox/DZKKkj7AIfA.json) |  | [DZKKkj7AIfA](https://www.instagram.com/p/DZKKkj7AIfA/) |
 | [DbYXDX8swj8](../inbox/DbYXDX8swj8.json) |  | [DbYXDX8swj8](https://www.instagram.com/reel/DbYXDX8swj8/) |
+| [Dc0hEvGIerx](../inbox/Dc0hEvGIerx.json) |  | [Dc0hEvGIerx](https://www.instagram.com/reel/Dc0hEvGIerx/) |
 | [DdO2sdrTP7R](../inbox/DdO2sdrTP7R.json) |  | [DdO2sdrTP7R](https://www.instagram.com/reel/DdO2sdrTP7R/) |
 | [De17DNpueQM](../inbox/De17DNpueQM.json) |  | [De17DNpueQM](https://www.instagram.com/reel/De17DNpueQM/) |
 | [DeZLTwLoss7](../inbox/DeZLTwLoss7.json) |  | [DeZLTwLoss7](https://www.instagram.com/reel/DeZLTwLoss7/) |
 | [Deby7NmBP9-](../inbox/Deby7NmBP9-.json) |  | [Deby7NmBP9-](https://www.instagram.com/reel/Deby7NmBP9-/) |
+| [DeuOaVaNGnc](../inbox/DeuOaVaNGnc.json) |  | [DeuOaVaNGnc](https://www.instagram.com/reel/DeuOaVaNGnc/) |
 | [DfUWhmJht-u](../inbox/DfUWhmJht-u.json) |  | [DfUWhmJht-u](https://www.instagram.com/reel/DfUWhmJht-u/) |
 | [Df_huzjt-H6](../inbox/Df_huzjt-H6.json) |  | [Df_huzjt-H6](https://www.instagram.com/reel/Df_huzjt-H6/) |
+| [DfaOaFjJCQi](../inbox/DfaOaFjJCQi.json) |  | [DfaOaFjJCQi](https://www.instagram.com/reel/DfaOaFjJCQi/) |
 | [DfgmH_WiGfP](../inbox/DfgmH_WiGfP.json) |  | [DfgmH_WiGfP](https://www.instagram.com/p/DfgmH_WiGfP/) |
 | [DfhtAvJEc_Z](../inbox/DfhtAvJEc_Z.json) |  | [DfhtAvJEc_Z](https://www.instagram.com/p/DfhtAvJEc_Z/) |
 | [DfmUw6fh7Tb](../inbox/DfmUw6fh7Tb.json) |  | [DfmUw6fh7Tb](https://www.instagram.com/reel/DfmUw6fh7Tb/) |
@@ -678,3 +681,4 @@ Claude · GPT · Codex · Figma · MCP · 플러그인
 | [DhDkPZXpRCX](../inbox/DhDkPZXpRCX.json) |  | [DhDkPZXpRCX](https://www.instagram.com/p/DhDkPZXpRCX/) |
 | [DhEIJK7CHgP](../inbox/DhEIJK7CHgP.json) |  | [DhEIJK7CHgP](https://www.threads.com/@oversightstudio/post/DhEIJK7CHgP) |
 | [DhEtWbnpGpb](../inbox/DhEtWbnpGpb.json) |  | [DhEtWbnpGpb](https://www.instagram.com/reel/DhEtWbnpGpb/) |
+| [DhMxrZHEcOt](../inbox/DhMxrZHEcOt.json) |  | [DhMxrZHEcOt](https://www.instagram.com/p/DhMxrZHEcOt/) |
