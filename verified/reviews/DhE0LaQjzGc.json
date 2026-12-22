@@ -1,0 +1,827 @@
+{
+  "date": "2026-12-22",
+  "title": "웹사이트 레퍼런스 100 — 브랜드빌더 영상",
+  "labels": [
+    "디자인리소스/도구",
+    "디자인리소스/라이브러리",
+    "SNS디자인/릴스",
+    "#사이트100"
+  ],
+  "total": 1,
+  "videos": 1,
+  "slides": [
+    {
+      "n": 1,
+      "type": "video",
+      "duration_ms": 15836,
+      "watched_ms": 0,
+      "observed": "720×1280. 흰 모눈 바탕에 노랑·검정 브랜드. '100 웹사이트 레퍼런스 -by Brandbuilder-' 화면에 검색창·분류 알약·북마크가 있고, 10분류(영감·UI/UX·글꼴·색·목업·일러스트·아이콘·스톡·모션·3D)를 2열 카드(이니셜 네모·이름·한 줄·주소)로 스크롤해 보임. 뒤에는 Behance 카드 누름 → '새 창으로 열림' 알림, 검색창에 '폰트' 입력 장면. 아래 굵은 한 줄 자막과 진행 막대."
+    }
+  ],
+  "caption": "'웹사이트 레퍼런스 100'을 인스타그램 댓글을 달면 보내준다는 글. 댓글·DM은 하지 않음. 영상의 이름·분류·순서는 창고에 이미 있는 @uxintace '웹사이트 100곳'(2026-11-26 수집, 2026-12-14 전부 확인, verified/07-templates-top100-websites.md)과 같음. 공개 프로필·링크 모음·홈페이지에서는 목록을 찾지 못함.",
+  "links": [
+    {
+      "url": "https://www.behance.net/",
+      "mode": "blocked",
+      "result": "01 영감. 브라우저 응답 오류·다른 도구 403으로 못 엶(2026-12-22). 2026-12-14 기록에는 열림.",
+      "where": "다음에 홈 다시 열기",
+      "look": "포트폴리오 사례",
+      "tags": [
+        "#포트폴리오"
+      ],
+      "reuse": "사례 구성"
+    },
+    {
+      "url": "https://dribbble.com/",
+      "mode": "visual",
+      "result": "01 영감. Mona Sans, 가입 유도 벽. /search/album-cover 에 앨범 커버 시안 격자.",
+      "where": "/search/album-cover",
+      "look": "앨범 커버 시안",
+      "tags": [
+        "#앨범커버"
+      ],
+      "reuse": "커버 시안 비교"
+    },
+    {
+      "url": "https://www.awwwards.com/",
+      "mode": "visual",
+      "result": "01 영감. Inter Tight, Site of the Day 제목 126px. /websites/portfolio/ 수상작 격자.",
+      "where": "/websites/portfolio/",
+      "look": "움직이는 수상 포트폴리오",
+      "tags": [
+        "#수상작",
+        "#포트폴리오"
+      ],
+      "reuse": "포트폴리오 개편"
+    },
+    {
+      "url": "https://www.siteinspire.com/",
+      "mode": "visual",
+      "result": "01 영감. Scto Grotesk A, 흰 바탕 웹 갤러리. /websites/category/portfolio 분류 격자.",
+      "where": "/websites/category/portfolio",
+      "look": "분류별로 고른 포트폴리오 사이트",
+      "tags": [
+        "#갤러리",
+        "#포트폴리오"
+      ],
+      "reuse": "포트폴리오 구도"
+    },
+    {
+      "url": "https://collectui.com/",
+      "mode": "visual",
+      "result": "01 영감. Geist 44px, 광고 창. /designs/music-player-ui-design-inspiration 재생 화면 시안.",
+      "where": "/designs/music-player-ui-design-inspiration",
+      "look": "음악 재생 화면",
+      "tags": [
+        "#음악플레이어"
+      ],
+      "reuse": "음반 웹 체험"
+    },
+    {
+      "url": "https://www.lapa.ninja/",
+      "mode": "blocked",
+      "result": "01 영감. Cloudflare 'Sorry, you have been blocked'(403)로 못 봄. 2026-12-14 기록에는 열림.",
+      "where": "다음에 홈 다시 열기",
+      "look": "랜딩페이지 모음",
+      "tags": [
+        "#랜딩갤러리"
+      ],
+      "reuse": "첫 화면 구도"
+    },
+    {
+      "url": "https://www.figma.com/",
+      "mode": "visual",
+      "result": "02 도구. figmaSans 72px. /templates/ 템플릿 300개+. /community 는 403.",
+      "where": "/templates/",
+      "look": "템플릿 분류",
+      "tags": [
+        "#디자인도구"
+      ],
+      "reuse": "장표·화면 틀"
+    },
+    {
+      "url": "https://www.framer.com/",
+      "mode": "visual",
+      "result": "02 도구. GT Walsheim 54px. /marketplace/templates/ 무료·$19~$129 템플릿.",
+      "where": "/marketplace/templates/",
+      "look": "웹 템플릿 격자",
+      "tags": [
+        "#웹빌더"
+      ],
+      "reuse": "포트폴리오 구도"
+    },
+    {
+      "url": "https://www.protopie.io/",
+      "mode": "visual",
+      "result": "02 도구. Figtree 62px. /plans 무료 $0, Basic $25, Pro $47.",
+      "where": "/plans",
+      "look": "조건부 상호작용 프로토타입",
+      "tags": [
+        "#프로토타입"
+      ],
+      "reuse": "웹 체험 시험"
+    },
+    {
+      "url": "https://www.uxpin.com/",
+      "mode": "visual",
+      "result": "02 도구. soleil 44px. /pricing $29·$40.",
+      "where": "/pricing",
+      "look": "React 부품 기반 설계",
+      "tags": [
+        "#코드기반"
+      ],
+      "reuse": "부품 설계"
+    },
+    {
+      "url": "https://mockflow.com/",
+      "mode": "visual",
+      "result": "02 도구. Cal Sans 76px. 무료는 개인·비영리만, $9·$14.",
+      "where": "/pricing/",
+      "look": "와이어프레임 도구",
+      "tags": [
+        "#와이어프레임"
+      ],
+      "reuse": "화면 뼈대"
+    },
+    {
+      "url": "https://balsamiq.com/",
+      "mode": "visual",
+      "result": "02 도구. Lexend 70px. 14일 체험, $16부터. /product/.",
+      "where": "/product/",
+      "look": "손그림풍 와이어프레임",
+      "tags": [
+        "#손그림와이어"
+      ],
+      "reuse": "빠른 배치안"
+    },
+    {
+      "url": "https://www.canva.com/",
+      "mode": "blocked",
+      "result": "영상에는 이니셜 카드만 보임(이름은 기존 100곳 목록의 순서로 추정). 02 도구. Cloudflare 확인 화면(403)으로 못 봄. 2026-12-14 기록에는 열림.",
+      "where": "다음에 홈 다시 열기",
+      "look": "템플릿 도구",
+      "tags": [
+        "#템플릿"
+      ],
+      "reuse": "간단한 홍보물"
+    },
+    {
+      "url": "https://www.adobe.com/express/",
+      "mode": "blocked",
+      "result": "영상에는 이니셜 카드만 보임(이름은 기존 100곳 목록의 순서로 추정). 02 도구. 'Access Denied'(403)로 못 봄. 2026-12-14 기록에는 열림.",
+      "where": "다음에 홈 다시 열기",
+      "look": "빠른 제작 앱",
+      "tags": [
+        "#템플릿"
+      ],
+      "reuse": "SNS 제작"
+    },
+    {
+      "url": "https://fonts.google.com/",
+      "mode": "visual",
+      "result": "03 글꼴. ?lang=ko_Kore 에서 한글 41가족(Noto Sans KR, 나눔고딕, 송명, Gasoek One 등) 확인. 무료.",
+      "where": "/?lang=ko_Kore",
+      "look": "한글 글꼴 견본",
+      "tags": [
+        "#한글글꼴"
+      ],
+      "reuse": "음반 글꼴 고르기"
+    },
+    {
+      "url": "https://www.fontshare.com/",
+      "mode": "visual",
+      "result": "03 글꼴. ITF 무료 글꼴 100종·짝 59개. /fonts/satoshi 184px 견본과 License 탭.",
+      "where": "/fonts/satoshi",
+      "look": "큰 견본과 사용 조건",
+      "tags": [
+        "#산세리프",
+        "#무료글꼴"
+      ],
+      "reuse": "영문 표제·본문"
+    },
+    {
+      "url": "https://velvetyne.fr/",
+      "mode": "blocked",
+      "result": "03 글꼴. 확인일에는 홈·/fonts/ 모두 'EN GRÈVE' 파업 안내(/greve/)만 나와 글꼴을 볼 수 없음. 안내는 프랑스 고교생 파업 지지와 외부 후원 링크(누르지 않음).",
+      "where": "다음에 /fonts/ 다시 열기",
+      "look": "실험적인 자유 글꼴",
+      "tags": [
+        "#실험글꼴"
+      ],
+      "reuse": "음반 표제"
+    },
+    {
+      "url": "https://fonts.adobe.com/",
+      "mode": "visual",
+      "result": "03 글꼴. adobe-clean 60px. 구독에 포함, 상업 사용 가능. /fonts 목록.",
+      "where": "/fonts",
+      "look": "구독 글꼴 목록",
+      "tags": [
+        "#구독글꼴"
+      ],
+      "reuse": "인쇄물 글꼴"
+    },
+    {
+      "url": "https://getwhatfont.com/",
+      "mode": "visual",
+      "result": "03 글꼴. 글의 chengyinliu.com/whatfont.html 이 여기로 감. Bricolage Grotesque 81px, 무료 브라우저 확장(사용자 300만 표기). /support/ 아이폰·아이패드 사용법.",
+      "where": "홈 → /support/",
+      "look": "웹페이지 글꼴 이름 알아내기(확장은 설치 안 함)",
+      "tags": [
+        "#글꼴식별"
+      ],
+      "reuse": "레퍼런스 글꼴 확인"
+    },
+    {
+      "url": "https://fontjoy.com/",
+      "mode": "interactive",
+      "result": "03 글꼴. Generate 단추로 세 글꼴 조합이 바뀜. 검정 바탕, 'Font pairing made simple' 84px, /pairing/ 원리 설명.",
+      "action": "Generate 단추 클릭",
+      "before": "Montserrat · Lora · Hind Madurai",
+      "after": "Source Sans Pro · Trirong · Amiko",
+      "where": "홈 Generate → /pairing/",
+      "look": "대비를 조절해 뽑는 조합",
+      "tags": [
+        "#폰트조합"
+      ],
+      "reuse": "영문 짝 찾기"
+    },
+    {
+      "url": "https://www.dafont.com/",
+      "mode": "visual",
+      "result": "영상에는 이니셜 카드만 보임(이름은 기존 100곳 목록의 순서로 추정). 03 글꼴. Arial, 분류·작가별 무료 글꼴. 항목마다 'Free for personal use'·'Donationware' 표기(상업 사용은 따로 확인 필요). /new.php 신규 목록. 'PC APP STORE' 설치 광고 있음(누르지 않음).",
+      "where": "/new.php",
+      "look": "새로 올라온 장식 글꼴",
+      "tags": [
+        "#장식글꼴",
+        "#개인용"
+      ],
+      "reuse": "시안 견본만"
+    },
+    {
+      "url": "https://www.typewolf.com/",
+      "mode": "visual",
+      "result": "영상에는 이니셜 카드만 보임(이름은 기존 100곳 목록의 순서로 추정). 03 글꼴. Domaine 계열, 분홍빛 회색 rgb(230,221,222) 바탕. 쓰인 사례와 글꼴 이름을 함께 적음. /site-of-the-day.",
+      "where": "/site-of-the-day",
+      "look": "사이트에 실제 쓰인 글꼴 짝",
+      "tags": [
+        "#사용사례",
+        "#폰트조합"
+      ],
+      "reuse": "글꼴 짝 정하기"
+    },
+    {
+      "url": "https://coolors.co/",
+      "mode": "visual",
+      "result": "04 색. Inter, 제목 110px·자간 -3.85px. /palettes/trending 팔레트 목록.",
+      "where": "/palettes/trending",
+      "look": "인기 팔레트",
+      "tags": [
+        "#팔레트"
+      ],
+      "reuse": "앨범 색"
+    },
+    {
+      "url": "https://colorhunt.co/",
+      "mode": "visual",
+      "result": "04 색. 4색 팔레트 격자, /palettes/popular.",
+      "where": "/palettes/popular",
+      "look": "4색 묶음",
+      "tags": [
+        "#팔레트"
+      ],
+      "reuse": "카드뉴스 색"
+    },
+    {
+      "url": "https://www.khroma.co/",
+      "mode": "visual",
+      "result": "04 색. Graphik. /train 에서 좋아하는 색 50개를 고르면 취향 팔레트를 만듦(고르지는 않음).",
+      "where": "/train",
+      "look": "취향 학습 색 고르기",
+      "tags": [
+        "#AI팔레트"
+      ],
+      "reuse": "색 취향 찾기"
+    },
+    {
+      "url": "https://www.happyhues.co/",
+      "mode": "visual",
+      "result": "04 색. proxima-nova 56px. /palettes/4 를 고르면 페이지 전체 색이 그 팔레트로 바뀜.",
+      "where": "/palettes/4",
+      "look": "색 역할(배경·제목·단추)을 실제 화면에 적용",
+      "tags": [
+        "#색역할"
+      ],
+      "reuse": "웹 색 배정"
+    },
+    {
+      "url": "https://colors.muz.li/",
+      "mode": "visual",
+      "result": "04 색. Poppins 58px/200. /color-palette-generator/845ec2 에서 유사·단색·삼각 조합과 UI 미리보기(/explore 는 404).",
+      "where": "/color-palette-generator/<색코드>",
+      "look": "한 색에서 뽑는 조합",
+      "tags": [
+        "#색조합"
+      ],
+      "reuse": "보조색 정하기"
+    },
+    {
+      "url": "http://colormind.io/",
+      "mode": "visual",
+      "result": "04 색. Quicksand, 검정 바탕 5색 생성. /template/material-dashboard/ 화면에 적용해 봄.",
+      "where": "/template/material-dashboard/",
+      "look": "생성한 색을 화면에 적용",
+      "tags": [
+        "#AI팔레트"
+      ],
+      "reuse": "화면 색 시험"
+    },
+    {
+      "url": "https://brandcolors.net/",
+      "mode": "visual",
+      "result": "04 색. 500개 이상 브랜드의 색 코드 목록(긴 한 쪽). /about.",
+      "where": "홈 목록",
+      "look": "브랜드 공식 색 값",
+      "tags": [
+        "#브랜드색"
+      ],
+      "reuse": "색 겹침 확인"
+    },
+    {
+      "url": "https://colors.eva.design/",
+      "mode": "visual",
+      "result": "04 색. 한 색을 넣으면 100~900 단계와 성공·정보·경고·위험 색을 만드는 딥러닝 도구.",
+      "where": "홈 첫 화면",
+      "look": "색 단계표",
+      "tags": [
+        "#색단계"
+      ],
+      "reuse": "한 색의 밝기 단계"
+    },
+    {
+      "url": "https://uicolors.app/",
+      "mode": "visual",
+      "result": "04 색. Tailwind 11단계 색 생성과 UI 미리보기, 평생 Pro $39 안내.",
+      "where": "/generate/<색코드>",
+      "look": "색 단계가 화면에 쓰이는 모습",
+      "tags": [
+        "#색단계",
+        "#Tailwind"
+      ],
+      "reuse": "웹 색 토큰"
+    },
+    {
+      "url": "https://mycolor.space/",
+      "mode": "visual",
+      "result": "04 색. 색 하나를 넣으면 여러 조합·그라데이션. ?hex=%23845EC2&sub=1 결과 쪽 확인.",
+      "where": "/?hex=%23845EC2&sub=1",
+      "look": "한 색에서 나온 조합 묶음",
+      "tags": [
+        "#색조합"
+      ],
+      "reuse": "보조색"
+    },
+    {
+      "url": "https://www.mockupworld.co/",
+      "mode": "visual",
+      "result": "05 목업. 무료 PSD 4,600개 이상(페이지 표기). /free/category/books/ 200개 이상. 광고 있음.",
+      "where": "/free/category/books/",
+      "look": "무료 인쇄물 목업",
+      "tags": [
+        "#무료목업"
+      ],
+      "reuse": "음반 책자 보여주기"
+    },
+    {
+      "url": "https://www.ls.graphics/",
+      "mode": "visual",
+      "result": "05 목업. 월 $9부터, /free-mockups 무료 1,721개 표기.",
+      "where": "/free-mockups",
+      "look": "밝은 3D 기기·패키지 목업",
+      "tags": [
+        "#3D목업"
+      ],
+      "reuse": "굿즈 보여주기"
+    },
+    {
+      "url": "https://mockuuups.studio/",
+      "mode": "visual",
+      "result": "05 목업. 브라우저에서 만드는 목업 5,300개+. /print-mockups/ 인쇄물, 큰 제목 99px.",
+      "where": "/print-mockups/",
+      "look": "손·책상 위 인쇄물 사진 목업",
+      "tags": [
+        "#사진목업"
+      ],
+      "reuse": "포스터 걸린 모습"
+    },
+    {
+      "url": "https://screely.com/",
+      "mode": "blocked",
+      "result": "05 목업. Plesk 기본 서버 화면만 나와 서비스가 없음. 2026-12-14 기록에도 닫힘.",
+      "where": "열지 않아도 됨",
+      "look": "없어진 화면 갈무리 도구",
+      "tags": [
+        "#닫힘"
+      ],
+      "reuse": "없음"
+    },
+    {
+      "url": "https://angle.sh/",
+      "mode": "visual",
+      "result": "영상에는 이니셜 카드만 보임(이름은 기존 100곳 목록의 순서로 추정). 05 목업. Sketch·Figma·XD용 벡터 기기 목업(8,488개 표기), 전체 $79. /mockups/.",
+      "where": "/mockups/",
+      "look": "기기 목업",
+      "tags": [
+        "#기기목업"
+      ],
+      "reuse": "앱 화면 보여주기"
+    },
+    {
+      "url": "https://artboard.studio/",
+      "mode": "visual",
+      "result": "영상에는 이니셜 카드만 보임(이름은 기존 100곳 목록의 순서로 추정). 05 목업. Vend Sans 61px·자간 -2px. 무료 요금제, Lite $9·Pro $19(연 결제). /poster-mockup 은 액자·거리·손에 든 포스터, 상업 라이선스 포함 표기.",
+      "where": "/poster-mockup",
+      "look": "포스터·영상 목업",
+      "tags": [
+        "#포스터목업",
+        "#영상목업"
+      ],
+      "reuse": "음반 포스터 걸린 모습"
+    },
+    {
+      "url": "https://storyset.com/",
+      "mode": "visual",
+      "result": "06 일러스트. Proxima Nova, 스타일·색·배경을 바꾸고 움직임을 넣는 벡터 그림. /people. 2026-12-14에는 502였으나 오늘 열림.",
+      "where": "/people",
+      "look": "색을 바꾸는 일러스트",
+      "tags": [
+        "#편집일러스트"
+      ],
+      "reuse": "안내 그림"
+    },
+    {
+      "url": "https://undraw.co/",
+      "mode": "visual",
+      "result": "06 일러스트. Mulish. /license: 상업 사용·무표기 가능, AI 학습·유사 서비스·묶음 재배포 금지.",
+      "where": "/license",
+      "look": "단색 선 그림",
+      "tags": [
+        "#벡터일러스트"
+      ],
+      "reuse": "안내 그림"
+    },
+    {
+      "url": "https://blush.design/",
+      "mode": "blocked",
+      "result": "06 일러스트. Vercel Security Checkpoint(429)로 못 봄. 2026-12-14 기록에도 막힘.",
+      "where": "다음에 홈 다시 열기",
+      "look": "조합형 일러스트",
+      "tags": [
+        "#일러스트"
+      ],
+      "reuse": "안내 그림"
+    },
+    {
+      "url": "https://lukaszadam.com/",
+      "mode": "visual",
+      "result": "06 일러스트. Recoleta 58px·Jost. /illustrations CC0 SVG, 무표기 상업 사용.",
+      "where": "/illustrations",
+      "look": "손맛 있는 무료 SVG",
+      "tags": [
+        "#CC0"
+      ],
+      "reuse": "소품 그림"
+    },
+    {
+      "url": "https://www.drawkit.com/",
+      "mode": "visual",
+      "result": "영상에는 이니셜 카드만 보임(이름은 기존 100곳 목록의 순서로 추정). 06 일러스트. Inter 72px. 2D·3D 그림·아이콘·움직임, 무료와 Pro. /illustration-types/all.",
+      "where": "/illustration-types/all",
+      "look": "손그림풍 2D·3D 묶음",
+      "tags": [
+        "#일러스트묶음"
+      ],
+      "reuse": "안내 그림"
+    },
+    {
+      "url": "https://www.manypixels.co/gallery",
+      "mode": "visual",
+      "result": "영상에는 이니셜 카드만 보임(이름은 기존 100곳 목록의 순서로 추정). 06 일러스트. Manrope 64px, 무료 그림 2만+ 안내, 개인·상업 무료. /illustrations 는 구독형 제작 서비스 안내.",
+      "where": "홈 갤러리",
+      "look": "색 바꾸는 무료 그림",
+      "tags": [
+        "#무료일러스트"
+      ],
+      "reuse": "안내 그림"
+    },
+    {
+      "url": "https://www.flaticon.com/",
+      "mode": "blocked",
+      "result": "07 아이콘. 403 보안 필터로 못 봄. 2026-12-14 기록에는 열림.",
+      "where": "다음에 홈 다시 열기",
+      "look": "아이콘 대량 모음",
+      "tags": [
+        "#아이콘"
+      ],
+      "reuse": "안내 아이콘"
+    },
+    {
+      "url": "https://icons8.com/",
+      "mode": "blocked",
+      "result": "07 아이콘. Cloudflare 확인 화면(403)으로 못 봄. 2026-12-14 기록에는 열림.",
+      "where": "다음에 홈 다시 열기",
+      "look": "아이콘·일러스트",
+      "tags": [
+        "#아이콘"
+      ],
+      "reuse": "안내 아이콘"
+    },
+    {
+      "url": "https://lucide.dev/",
+      "mode": "visual",
+      "result": "07 아이콘. Inter, 선 아이콘 2,204개 검색. /license ISC(일부 MIT).",
+      "where": "/license",
+      "look": "한 굵기의 선 아이콘",
+      "tags": [
+        "#선아이콘",
+        "#ISC"
+      ],
+      "reuse": "웹 단추"
+    },
+    {
+      "url": "https://www.svgrepo.com/",
+      "mode": "visual",
+      "result": "07 아이콘. 50만 개+ SVG, 아이콘마다 라이선스가 다름(/page/licensing/). 'PC APP STORE' 설치 광고가 화면을 가림(누르지 않음).",
+      "where": "/page/licensing/",
+      "look": "출처별 라이선스 표",
+      "tags": [
+        "#SVG",
+        "#광고주의"
+      ],
+      "reuse": "아이콘 찾기"
+    },
+    {
+      "url": "https://thenounproject.com/",
+      "mode": "visual",
+      "result": "07 아이콘. Arbeit, 1천만 개 표기. /search/icons/?q=music 음악 기호. 무료 내려받기와 유료 로열티 프리 라이선스 안내. 쿠키 안내 동의 안 함.",
+      "where": "/search/icons/?q=music",
+      "look": "음악 주제 픽토그램",
+      "tags": [
+        "#픽토그램"
+      ],
+      "reuse": "음반 소품 기호"
+    },
+    {
+      "url": "https://iconoir.com/",
+      "mode": "visual",
+      "result": "07 아이콘. Inter 82px·자간 -2.4px, 1,671개(변형 포함), MIT·가입·표기 없음. /docs/introduction.",
+      "where": "/docs/introduction",
+      "look": "가는 선 아이콘",
+      "tags": [
+        "#선아이콘",
+        "#MIT"
+      ],
+      "reuse": "웹 단추"
+    },
+    {
+      "url": "https://phosphoricons.com/",
+      "mode": "visual",
+      "result": "영상에는 이니셜 카드만 보임(이름은 기존 100곳 목록의 순서로 추정). 07 아이콘. Manrope, 굵기·색·크기를 화면에서 바꿈, MIT. 한 쪽짜리 사이트.",
+      "where": "홈 아이콘 격자",
+      "look": "굵기를 바꿔 보는 아이콘 모음",
+      "tags": [
+        "#아이콘굵기",
+        "#MIT"
+      ],
+      "reuse": "화면 기호"
+    },
+    {
+      "url": "https://heroicons.com/",
+      "mode": "visual",
+      "result": "영상에는 이니셜 카드만 보임(이름은 기존 100곳 목록의 순서로 추정). 07 아이콘. Inter, 316개 Outline·Solid·Mini·Micro, MIT. 한 쪽짜리.",
+      "where": "홈 아이콘 격자",
+      "look": "Tailwind 팀 아이콘",
+      "tags": [
+        "#선아이콘",
+        "#MIT"
+      ],
+      "reuse": "웹 단추"
+    },
+    {
+      "url": "https://www.pexels.com/",
+      "mode": "blocked",
+      "result": "08 스톡. Cloudflare 확인 화면(403)으로 못 봄. 2026-12-14 기록에는 열림.",
+      "where": "다음에 홈 다시 열기",
+      "look": "무료 사진·영상",
+      "tags": [
+        "#스톡"
+      ],
+      "reuse": "배경 자료"
+    },
+    {
+      "url": "https://unsplash.com/",
+      "mode": "blocked",
+      "result": "08 스톡. 'Access Denied'(403)로 못 봄. 2026-12-14 기록에는 열림.",
+      "where": "다음에 홈 다시 열기",
+      "look": "무료 사진",
+      "tags": [
+        "#스톡"
+      ],
+      "reuse": "배경 자료"
+    },
+    {
+      "url": "https://www.videvo.net/",
+      "mode": "blocked",
+      "result": "08 스톡. freepik.com/videos 로 넘어간 뒤 403. 2026-12-14 기록에는 magnific.com/videos 로 바뀌었다고 적힘.",
+      "where": "바뀐 주소로 다시 열기",
+      "look": "영상 소재(서비스 통합)",
+      "tags": [
+        "#주소바뀜"
+      ],
+      "reuse": "모션 배경"
+    },
+    {
+      "url": "https://lifeofvids.com/",
+      "mode": "blocked",
+      "result": "08 스톡. 접속 시간 초과(브라우저·다른 도구 모두). 2026-12-14 기록에도 닫힘.",
+      "where": "열지 않아도 됨",
+      "look": "없어진 영상 사이트",
+      "tags": [
+        "#닫힘"
+      ],
+      "reuse": "없음"
+    },
+    {
+      "url": "https://www.shopify.com/stock-photos",
+      "mode": "visual",
+      "result": "08 스톡. 글의 Burst. ShopifySans, 검정 바탕, 개인·상업 무료·무표기 안내. /music 음악 사진(CC0 언급).",
+      "where": "/stock-photos/music",
+      "look": "음악 주제 사진",
+      "tags": [
+        "#CC0",
+        "#음악사진"
+      ],
+      "reuse": "음반 자료 사진"
+    },
+    {
+      "url": "https://mazwai.com/",
+      "mode": "blocked",
+      "result": "08 스톡. freepik.com/videos 로 넘어간 뒤 403. 2026-12-14 기록에는 magnific.com/videos.",
+      "where": "바뀐 주소로 다시 열기",
+      "look": "영상 소재(서비스 통합)",
+      "tags": [
+        "#주소바뀜"
+      ],
+      "reuse": "모션 배경"
+    },
+    {
+      "url": "https://pixabay.com/",
+      "mode": "blocked",
+      "result": "영상에는 이니셜 카드만 보임(이름은 기존 100곳 목록의 순서로 추정). 08 스톡. Cloudflare 확인 화면(403)으로 못 봄. 2026-12-14 기록에는 열림.",
+      "where": "다음에 홈 다시 열기",
+      "look": "무료 사진·영상·음악",
+      "tags": [
+        "#스톡"
+      ],
+      "reuse": "배경 자료"
+    },
+    {
+      "url": "https://mixkit.co/",
+      "mode": "visual",
+      "result": "영상에는 이니셜 카드만 보임(이름은 기존 100곳 목록의 순서로 추정). 08 스톡. Grold 72px·자간 -4.3px. 영상·음악·효과음·편집 템플릿. /license: 종류마다 라이선스가 다르고 일부 영상은 Restricted. 쿠키 안내 동의 안 함.",
+      "where": "/license/",
+      "look": "음악·영상 편집 템플릿",
+      "tags": [
+        "#영상템플릿",
+        "#음악"
+      ],
+      "reuse": "음반 영상 시안 자료"
+    },
+    {
+      "url": "https://lottiefiles.com/",
+      "mode": "visual",
+      "result": "09 모션. DM Sans 96px·자간 -4.8px. /featured-free-animations 무료 Lottie 격자.",
+      "where": "/featured-free-animations",
+      "look": "가벼운 벡터 움직임",
+      "tags": [
+        "#Lottie"
+      ],
+      "reuse": "웹 마이크로 움직임"
+    },
+    {
+      "url": "https://rive.app/",
+      "mode": "visual",
+      "result": "09 모션. Orbitron 48px, 검정 바탕, 상태에 반응하는 2D·3D 움직임. /community/files/ 마켓.",
+      "where": "/community/files/",
+      "look": "조작에 반응하는 움직임 파일",
+      "tags": [
+        "#상태기계",
+        "#인터랙션"
+      ],
+      "reuse": "음반 웹 체험 캐릭터"
+    },
+    {
+      "url": "https://loading.io/",
+      "mode": "blocked",
+      "result": "09 모션. Cloudflare 'Sorry, you have been blocked'(403). 2026-12-14 기록에는 열림.",
+      "where": "다음에 홈 다시 열기",
+      "look": "로딩 움직임 생성",
+      "tags": [
+        "#로딩"
+      ],
+      "reuse": "로딩 화면"
+    },
+    {
+      "url": "https://www.keyshapeapp.com/",
+      "mode": "visual",
+      "result": "09 모션. Helvetica, 맥용 2D 벡터 움직임 도구(SVG·GIF·영상 내보내기, 14일 체험). /blog 1.16(2026-09-22)까지.",
+      "where": "/blog",
+      "look": "SVG 움직임 제작 기능",
+      "tags": [
+        "#SVG애니메이션"
+      ],
+      "reuse": "로고 움직임"
+    },
+    {
+      "url": "https://jitter.video/",
+      "mode": "visual",
+      "result": "영상에는 이니셜 카드만 보임(이름은 기존 100곳 목록의 순서로 추정). 09 모션. TWK Lausanne 200px급 숫자. /templates/ 무료 모션 템플릿, 상업 사용 가능 안내.",
+      "where": "/templates/",
+      "look": "글자 중심 모션 템플릿",
+      "tags": [
+        "#키네틱타이포",
+        "#모션템플릿"
+      ],
+      "reuse": "음반 티저"
+    },
+    {
+      "url": "https://www.haikuanimator.com/",
+      "mode": "visual",
+      "result": "영상에는 이니셜 카드만 보임(이름은 기존 100곳 목록의 순서로 추정). 09 모션. Poppins 66px, 'Free and open source forever', 타임라인·코드 방식. /blog 는 2021년 오픈소스 전환까지.",
+      "where": "/blog/",
+      "look": "코드로 내보내는 움직임",
+      "tags": [
+        "#오픈소스모션"
+      ],
+      "reuse": "웹 움직임"
+    },
+    {
+      "url": "https://spline.design/",
+      "mode": "visual",
+      "result": "10 3D. Geist 72px·자간 -4.32px, 브라우저 3D 도구. /examples 영상 예시 약 30개.",
+      "where": "/examples",
+      "look": "웹에 붙이는 3D 장면",
+      "tags": [
+        "#웹3D"
+      ],
+      "reuse": "포스터·웹 소품"
+    },
+    {
+      "url": "https://www.blender.org/",
+      "mode": "blocked",
+      "result": "10 3D. 확인 화면('Just a moment', 403)에 막힘. 2026-12-14 기록에도 막힘.",
+      "where": "다음에 홈 다시 열기",
+      "look": "오픈소스 3D",
+      "tags": [
+        "#3D도구"
+      ],
+      "reuse": "렌더"
+    },
+    {
+      "url": "https://sketchfab.com/",
+      "mode": "visual",
+      "result": "영상에는 이니셜 카드만 보임(이름은 기존 100곳 목록의 순서로 추정). 10 3D. Open Sans, 3D 모델 보기·거래. /3d-models 주간 인기 목록(라이선스·내려받기 필터).",
+      "where": "/3d-models (Popular)",
+      "look": "돌려 보는 3D 모델",
+      "tags": [
+        "#3D모델"
+      ],
+      "reuse": "소품 찾기"
+    },
+    {
+      "url": "https://www.vectary.com/",
+      "mode": "visual",
+      "result": "영상에는 이니셜 카드만 보임(이름은 기존 100곳 목록의 순서로 추정). 10 3D. Fira Sans 60px. /pricing 무료 $0, Starter 월 $15, Team 월 $150. 쿠키 창은 동의하지 않음.",
+      "where": "/pricing/",
+      "look": "브라우저 3D·AR",
+      "tags": [
+        "#웹3D"
+      ],
+      "reuse": "굿즈 3D"
+    }
+  ],
+  "analysis": {
+    "intent": "목록을 미끼로 인스타그램 댓글과 팔로우를 모으려는 홍보 영상",
+    "layout": "위 고정 머리(로고·'웹사이트 100'), 가운데 앱 화면 같은 둥근 창 안의 2열 카드 스크롤, 아래 한 줄 자막과 진행 막대. 분류가 바뀔 때 '04/10' 검정 알약",
+    "type": "굵은 고딕 한글 자막에 핵심어만 노란 상자, 카드 이름은 굵게·설명은 회색 작게",
+    "color": "흰 모눈 바탕, 노랑 한 색, 검정, 옅은 회색 네 가지",
+    "metrics": "영상 15.836초·720×1280, 카드 2열. 눈대중: 창이 세로의 약 55%, 자막 글자 높이 약 1.8%, 분류 10개(영상 표기 100곳 중 화면에 나온 것 70곳)",
+    "strength": "자료 목록을 앱 화면처럼 보여 줘 '검색·북마크가 된다'는 점이 바로 보임. 자막이 한 줄씩이라 소리 없이 이해됨",
+    "weakness": "댓글을 달아야 목록을 주고, 이미 공개된 목록과 같음. 영상만으로는 30곳을 알 수 없고 닫힌 곳(Screely, Life of Vids)이 그대로 있음",
+    "apply": "작업 소개 영상에서 고정 머리 + 창 안 스크롤 + 한 줄 자막 구조",
+    "avoid": "확인 안 한 옛 목록을 새 자료처럼 내기, 댓글 조건",
+    "fit": "정보형 릴스 구성 참고. 사이트 목록 자체는 기존 기록을 씀",
+    "compare": "TASTE의 '원본 확인' 기준으로 새 정보가 없음. 노랑+검정 2색 틀은 선명하지만 음반 작업 방향과는 거리"
+  },
+  "remaining": "영상 1개는 정지 장면 60개로만 봄(재생 0ms). 100곳 중 화면에 나오지 않은 30곳은 열지 않음(2026-12-14 기록에 있음). 이니셜 카드 16곳은 이름이 추정. 접근 차단·닫힘 17곳: Behance, Lapa Ninja, Canva, Adobe Express, Velvetyne, Screely, Blush, Flaticon, Icons8, Pexels, Unsplash, Videvo, Life of Vids, Mazwai, Pixabay, Loading.io, Blender."
+}

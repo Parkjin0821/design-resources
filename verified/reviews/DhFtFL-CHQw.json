@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-22",
+  "title": "2027 그래픽·브랜딩 트렌드 TOP 4 (국문) — designpick.daily",
+  "labels": [
+    "디자인트렌드/연도별",
+    "디자인트렌드/스타일별",
+    "타이포그래피/실험",
+    "#2027"
+  ],
+  "total": 1,
+  "videos": 0,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "거의 검정(#0d0d0d 추정) 바탕에 살구색(#f2a46b 추정) 알약 꼬리표, 흰·살구 두 색 큰 제목, 번호 원 넷이 붙은 4행 목록과 아래 계정 이름."
+    }
+  ],
+  "caption": "2027 그래픽·브랜딩 트렌드 4: ①의도된 아날로그(스캐너 노이즈·종이 질감·손그림 타이포) ②흙빛(테라코타·세이지·딥 올리브)에 '2027 올해의 색 Luminous Blue' 포인트 ③개성 있는 표현적 타이포 ④로고보다 컬러·타입·레이아웃·모션을 문서화하는 브랜드 시스템. 자료 링크 첨부.",
+  "links": [
+    {
+      "url": "https://link.inpock.co.kr/designpick",
+      "mode": "text",
+      "result": "디자인픽 링크 모음 26개: Mobbin, Refero, Savee, Recent, Landbook, Fonts In Use, Awwwards, Fontshare, Phosphor Icons, unDraw, Shapefest, Haikei, Texturelabs, Unblast, Shots, MockUPhone, Ls.graphics, Pixeden, MockupWorld, Figma 플러그인(Iconify, Unsplash, Icons8 BG Remover, Content Reel, Lorem Ipsum, LottieFiles, Figma to Code).",
+      "where": "링크 허브 전체 목록",
+      "look": "영감·글꼴·질감·목업 자료 이름",
+      "tags": [
+        "#링크허브",
+        "#자료목록"
+      ],
+      "reuse": "참고 자료 찾기"
+    },
+    {
+      "url": "https://fontsinuse.com/",
+      "mode": "text",
+      "result": "허브에서 한 곳을 골라 연 글꼴 사용 사례 아카이브. 주제(Art, Event, Film/TV 등)와 글꼴별로 찾는다.",
+      "where": "첫 화면 Topics",
+      "look": "주제별 사례 수",
+      "tags": [
+        "#사용사례",
+        "#글꼴검색"
+      ],
+      "reuse": "음반·공연 포스터의 실제 글꼴 사례"
+    },
+    {
+      "url": "https://www.wgsn.com/en/wgsn/press/press-releases/wgsn-and-coloro-reveal-colour-year-2027-luminous-blue-and-s-s-27-key",
+      "mode": "blocked",
+      "result": "WGSN 보도자료는 403. 검색 결과(WWD 등 2차)로는 Luminous Blue는 Pantone이 아니라 WGSN·Coloro의 2027년 색(Coloro 125-28-38)이다.",
+      "where": "보도자료",
+      "look": "열지 못함",
+      "tags": [
+        "#차단",
+        "#올해의색"
+      ],
+      "reuse": "색 출처 구분"
+    }
+  ],
+  "analysis": {
+    "intent": "네 흐름을 한 장에 압축해 저장하게 하고 링크 모음으로 데려가는 게시물이라고 해석했다.",
+    "layout": "꼬리표 → 큰 제목 → 번호 4행 → 계정의 위에서 아래 흐름. 왼쪽 정렬선이 하나다.",
+    "type": "굵은 고딕 제목과 작은 설명 두 단계. 흐름 3이 말하는 표현적 타이포는 정작 이 판에 없다.",
+    "color": "검정 바탕에 흰 글과 살구 한 색. 값은 눈대중이다.",
+    "metrics": "눈대중 656×820(4:5). 제목 영역 약 25%, 4행 목록 약 60%.",
+    "strength": "한 장에 네 흐름과 구체 재료(스캐너 노이즈, 흙빛, 키네틱)가 들어 있다.",
+    "weakness": "'올해의 색'이라 쓴 Luminous Blue는 WGSN·Coloro의 선정이고 Pantone 2027은 Aqua Splash인데 주체를 밝히지 않았다. 근거와 예시 그림이 없다.",
+    "apply": "음반 작업 방향 메모에 ①과 ③을 시험 축으로 둔다: 스캔 질감 사진 + 큰 표현적 글자 + 반복 모션. ④는 음반 한 장의 색·글자·움직임 규칙표로 만든다.",
+    "avoid": "흙빛+파랑 한 점 조합을 모든 작업에 반복하지 않는다. 설명 목록 구조를 시안으로 옮기지 않는다.",
+    "fit": "음반·브랜드 작업의 방향 체크리스트.",
+    "compare": "TASTE의 '한 점 강조색을 넣지 않기'와 ②의 '파랑 한 점'이 부딪친다. 메모의 손글씨 글꼴 금지에 따라 ①의 손맛은 글꼴이 아니라 직접 그린 글자로 낸다."
+  },
+  "remaining": "게시물 1장·캡션·분석은 끝. Luminous Blue 원문(WGSN)은 403으로 못 읽어 2차 검색 결과로만 주체를 확인했다. 링크 허브의 26개 중 Fonts In Use 한 곳만 열었다."
+}

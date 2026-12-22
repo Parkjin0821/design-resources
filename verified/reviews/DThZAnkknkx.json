@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-22",
+  "title": "lucide-animated — shadcn·Tailwind용 움직이는 아이콘",
+  "labels": [
+    "아이콘/애니메이션",
+    "아이콘/라이브러리",
+    "웹인터랙션/호버",
+    "웹인터랙션/마이크로인터랙션",
+    "#React"
+  ],
+  "total": 1,
+  "videos": 1,
+  "slides": [
+    {
+      "n": 1,
+      "type": "video",
+      "duration_ms": 16133,
+      "watched_ms": 0,
+      "observed": "lucide-animated.com 어두운 화면 녹화. 큰 제목 'Beautifully crafted animated icons*', MIT, 'Crafted with Motion & Lucide', pnpm/npm/yarn/bun 탭과 설치 명령, 만든 이 인용문, GitHub 별 약 6,099가 보이고 아래는 7열 아이콘 격자다.",
+      "change": "프레임 표본 기준: 0.3~1.8초 격자까지 빠르게 스크롤 → 칸에 커서를 올리면 작은 단추 3개가 뜨고 선이 다시 그려진다. attach-file 2.9초에 사라졌다 3.0~3.3초(약 0.4초)에 다시 그림, atom 3.9~4.8초에 점→타원 순서(약 0.9초), 5.5초 at-sign, 6.5초 banana, 8.0~8.5초 battery 채움, 11초 다시 스크롤, 12.5초 box, 13.5초 bot-message."
+    }
+  ],
+  "caption": "원저자 busu.ing의 글을 옮긴 한국어 게시물. 작은 애니메이션 디테일을 좋아하면 shadcn/ui·Tailwind에서 바로 쓰는 패키지가 있다며, lucide-animated는 Lucide 아이콘에 Framer Motion 움직임을 입힌 MIT 라이선스 React 아이콘 350개 이상 라이브러리라고 답글에 설명했다.",
+  "links": [
+    {
+      "url": "https://lucide-animated.com/",
+      "mode": "interactive",
+      "result": "접속 200. 밝은 판(242,242,242), 사이트 CSS의 글꼴 선언은 gtCinetype·andaleMono 계열, 설치 명령 탭, GitHub 별 8,391(현재 값), a-arrow-down~zap-off 7열 격자. 'activity' 칸에서 직접 확인. bell·atom 칸은 가상 목록이라 자동 선택에 실패했다.",
+      "action": "'activity' 아이콘 칸에 마우스를 올렸다",
+      "before": "심전도 모양 선이 완성된 채 멈춰 있다",
+      "after": "선이 점으로 줄었다가 왼쪽에서 오른쪽으로 약 0.5초 동안 다시 그려진다",
+      "where": "홈 → 7열 격자 칸에 커서",
+      "look": "선이 지워졌다가 왼쪽부터 다시 그려지는 0.5초",
+      "tags": [
+        "#선그리기",
+        "#호버한번"
+      ],
+      "reuse": "음반 웹의 재생·공유 단추, 영상 자막의 작은 표시"
+    },
+    {
+      "url": "https://github.com/pqoqubbw/icons",
+      "mode": "text",
+      "result": "README 확인: lucide-animated 저장소, MIT, TypeScript 99.7%. Svelte·Vue·Angular·Flutter용 다른 구현 링크와 '개인·상업 사용 가능, 예제·데모는 재배포·재판매 금지' 약관이 있다.",
+      "where": "README → Terms of Use",
+      "look": "재배포 금지 범위",
+      "tags": [
+        "#라이선스",
+        "#프레임워크별"
+      ],
+      "reuse": "Vue·Svelte 프로젝트의 같은 움직임"
+    },
+    {
+      "url": "https://lucide.dev/",
+      "mode": "visual",
+      "result": "접속 200. Inter, ISC 라이선스, 색·선 두께 2px·크기 24px·비확대 선 조절판과 JS/React/Vue/Svelte 패키지 안내. 원 아이콘의 정지 상태 기준이다.",
+      "where": "홈 조절판",
+      "look": "선 두께를 크기와 따로 고정하는 옵션",
+      "tags": [
+        "#선두께2px",
+        "#24px격자"
+      ],
+      "reuse": "아이콘 한 벌 통일 규칙"
+    },
+    {
+      "url": "https://ui.shadcn.com/",
+      "mode": "visual",
+      "result": "접속 200. Geist, 금융 카드 부품 모음과 'Built by shadcn at Vercel', GitHub 131k. 게시물이 말한 설치 대상이다.",
+      "where": "홈 부품 견본",
+      "look": "카드·입력·표의 기본 간격",
+      "tags": [
+        "#컴포넌트"
+      ],
+      "reuse": "UI 시제품 부품"
+    },
+    {
+      "url": "https://tailwindcss.com/",
+      "mode": "visual",
+      "result": "접속 200. v4.3, 큰 제목 96px, inter·plexMono, 후원사 격자와 반응형·필터·다크 모드 시연 구역.",
+      "where": "홈 → 기능 시연 구역",
+      "look": "코드와 결과를 나란히 놓는 배치",
+      "tags": [
+        "#유틸리티CSS",
+        "#코드옆결과"
+      ],
+      "reuse": "기술 소개 페이지 구성"
+    },
+    {
+      "url": "https://motion.dev/",
+      "mode": "interactive",
+      "result": "접속 200. 어두운 바탕, TASA Orbiter + Geist Mono, Layout·Gesture·Scroll·Spring 시연과 코드, 스프링 손잡이(강성 200·감쇠 18·질량 1), 유료 Motion+.",
+      "action": "Spring 구역의 Stiffness 손잡이를 방향키로 15번 오른쪽으로 옮겼다",
+      "before": "Stiffness 200, 아래 코드도 stiffness: 200",
+      "after": "Stiffness 350으로 바뀌고 아래 useSpring 코드의 값도 350으로 함께 바뀐다. 노란 상자의 따라오기 느낌은 판정하지 않았다",
+      "where": "홈 → Spring 구역 손잡이",
+      "look": "스프링 값과 곡선의 대응",
+      "tags": [
+        "#스프링",
+        "#제스처"
+      ],
+      "reuse": "앨범 카드 끌기·튕김"
+    },
+    {
+      "url": "https://animations.dev/",
+      "mode": "text",
+      "result": "접속 200. Emil Kowalski의 유료 강좌(Animation Theory·CSS·Motion·Good vs Great)와 리뷰용 AI 스킬 15개 안내. 지금은 모집 마감, 2027년에 연다고 적혀 있다. 가입하지 않았다.",
+      "where": "홈 → 모듈 목록·FAQ",
+      "look": "움직임 검수 항목의 이름",
+      "tags": [
+        "#움직임검수"
+      ],
+      "reuse": "내 움직임 점검표"
+    }
+  ],
+  "analysis": {
+    "intent": "shadcn·Tailwind 작업자에게 '누르거나 올릴 때 다시 그려지는 아이콘'을 무료로 알려 주는 소개 글로 해석했다.",
+    "layout": "사이트는 가운데 정렬 머리 + 설치 명령 + 7열 정사각 격자다. 칸마다 여백이 커서 움직임이 겹치지 않는다.",
+    "type": "큰 제목은 고정폭 느낌의 산세리프, 명령은 고정폭이다. 설치 명령이 제목 바로 아래 있어 읽고 바로 복사하게 된다.",
+    "color": "녹화는 검정 바탕에 흰 선 한 색이다. 색 대신 선이 다시 그려지는 것이 신호다.",
+    "metrics": "측정: 영상 16.133초(640×350), 사이트 격자 7열. 눈대중: 한 아이콘 다시 그리기 약 0.4초(attach-file), atom 약 0.9초.",
+    "strength": "움직임이 커서를 올린 칸에서만 일어나 목록이 시끄럽지 않고, MIT라 바로 써 볼 수 있다.",
+    "weakness": "녹화 해상도(640×350)가 낮아 선 끝 모양을 판단하기 어렵다. 마우스 없는 화면에서는 호버 움직임이 보이지 않는다.",
+    "apply": "음반 웹의 단추는 누를 때 선을 0.4~0.5초 다시 그리는 방식을 쓴다. 터치에서는 누름에 연결하고 움직임 줄이기 설정을 따른다.",
+    "avoid": "모든 아이콘을 계속 반복시키거나 0.9초짜리 긴 움직임을 자주 누르는 단추에 쓰지 않는다.",
+    "fit": "React 웹의 상태 아이콘, 작은 단추 피드백",
+    "compare": "취향의 '음반 작업 = 정지 커버 + 반복 움직임 + 손으로 만지는 웹' 중 만지는 부분에 맞는다. 장식용 상시 반복은 맞지 않는다."
+  },
+  "remaining": "영상은 프레임 표본만 보았고(watched_ms 0) 처음부터 이어 재생하지 않았다."
+}

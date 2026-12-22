@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-22",
+  "title": "로고 그리기 전에 여는 브랜딩 참고 7곳 — Jeremy Mura 카드",
+  "labels": [
+    "브랜딩/로고",
+    "디자인스튜디오/아카이브",
+    "SNS디자인/카드뉴스",
+    "브랜딩/아이덴티티",
+    "모션그래픽/로고",
+    "#로고리서치"
+  ],
+  "total": 9,
+  "videos": 1,
+  "slides": [
+    {
+      "n": 1,
+      "type": "video",
+      "duration_ms": 6121,
+      "watched_ms": 0,
+      "observed": "표지 영상 720×900. 검정 점 바탕 위쪽에 점묘 로고(Nike·Target·Apple·Mastercard·McDonald's·Spotify·Pepsi·Instagram)를 두른 회전 구가 6×3 격자로 펴졌다 다시 말림. 가운데 흰 3줄 제목 'Logo / Inspiration / Sites', 주황 'Swipe →' 알약, 아래 Jeremymura.com·2026."
+    },
+    {
+      "n": 2,
+      "type": "image",
+      "observed": "검정 점 바탕, 좌상단 로고·우상단 진행 점. Brrranding — 'BRRRANDING' 초압축 대문자 화면 갈무리, 설명 '전 세계 브랜딩 작업을 주간 메일로', 아래 brrranding.com · Free."
+    },
+    {
+      "n": 3,
+      "type": "image",
+      "observed": "검정 점 바탕, 좌상단 로고·우상단 진행 점. BP&O — Richard Baird의 비평, 겨자색 바탕 주황 'Death Valley' 로션 패키지 갈무리, bpando.org · Free."
+    },
+    {
+      "n": 4,
+      "type": "image",
+      "observed": "검정 점 바탕, 좌상단 로고·우상단 진행 점. Brand New — 'BrandNew' 검정 로고와 날짜 빨강 글, '옛 로고 옆에 새 로고' 설명, underconsideration.com/brandnew · Free."
+    },
+    {
+      "n": 5,
+      "type": "image",
+      "observed": "검정 점 바탕, 좌상단 로고·우상단 진행 점. Logobook — 흰 바탕 모양·사물·자연·동물·글자 분류 아이콘 갈무리, '모양·사물·글자·업종으로 정리한 수천 개 마크', logobook.com · Free."
+    },
+    {
+      "n": 6,
+      "type": "image",
+      "observed": "검정 점 바탕, 좌상단 로고·우상단 진행 점. Logoinspo — 검정 갤러리 갈무리(1,200+ 로고, 스타일·색·업종 필터), logoinspo.com · Free."
+    },
+    {
+      "n": 7,
+      "type": "image",
+      "observed": "검정 점 바탕, 좌상단 로고·우상단 진행 점. Brand Archive — 흰 화면 갈무리(Applications 1681·Logos 1557·Art Direction), brandarchive.xyz · Free."
+    },
+    {
+      "n": 8,
+      "type": "image",
+      "observed": "검정 점 바탕, 좌상단 로고·우상단 진행 점. The Brand Identity — 'Zetafonts at 25' 세리프 큰 기사 제목 갈무리, '좋은 브랜드 뒤 스튜디오의 긴 글·인터뷰', the-brandidentity.com · Free."
+    },
+    {
+      "n": 9,
+      "type": "image",
+      "observed": "검정 점 바탕, 좌상단 로고·우상단 진행 점. 마지막 'Want My Full List?' 흰 가운데 제목, 'DM the word MEGA' 주황 알약, 휴대폰 목업 안 'Mega Design' 목록(ALL 273, FREE 146, PAID 46)."
+    }
+  ],
+  "caption": "로고를 그리기 전에 업계에 이미 있는 것을 보고 뻔한 방향을 피하려고 여는 7곳(Brrranding, BP&O, Brand New, Logobook, Logoinspo, Brand Archive, The Brand Identity). 'MEGA'를 DM하면 200개+ 목록을 보내준다고 함(DM은 하지 않음).",
+  "links": [
+    {
+      "url": "https://brrranding.com/",
+      "mode": "visual",
+      "result": "장 2. 검정 바탕, 제목 108px급. 278 프로젝트·136 로고·212 색 조합·91 글꼴(페이지 표기). /fonts 는 브랜드에 쓰인 글꼴 91종과 사용처·제작사 링크.",
+      "where": "홈 → /fonts",
+      "look": "브랜드에 실제 쓰인 글꼴과 사용처",
+      "tags": [
+        "#사용글꼴",
+        "#색조합"
+      ],
+      "reuse": "음반 글꼴 고르기"
+    },
+    {
+      "url": "https://bpando.org/",
+      "mode": "visual",
+      "result": "장 3. neue-haas-grotesk 제목, ff-meta-serif 본문, 흰 바탕 비평. /logos 는 검정 로고 격자. BP&O Plus 연 £50·월 £6.",
+      "where": "홈 → /logos",
+      "look": "로고만 검정으로 모은 격자",
+      "tags": [
+        "#로고격자"
+      ],
+      "reuse": "마크 형태 비교"
+    },
+    {
+      "url": "https://www.underconsideration.com/brandnew/",
+      "mode": "visual",
+      "result": "장 4. 옛 로고와 새 로고를 나란히 둔 비평, Alaska 글꼴. 유료 구독(카드의 'Free'와 달리 전문은 구독).",
+      "where": "홈 → /archives/category/industry/entertainment",
+      "look": "리브랜딩 전후 비교",
+      "tags": [
+        "#리브랜딩비교"
+      ],
+      "reuse": "업종별 변화"
+    },
+    {
+      "url": "https://logobook.com/",
+      "mode": "visual",
+      "result": "장 5. kamerik 글꼴, 흰 바탕. 모양·사물·자연·업종·글자 분류. /shapes/ 로 모양별 마크.",
+      "where": "홈 → /shapes/",
+      "look": "모양 분류로 찾는 마크",
+      "tags": [
+        "#형태분류"
+      ],
+      "reuse": "로고 겹침 확인"
+    },
+    {
+      "url": "https://logoinspo.com/",
+      "mode": "visual",
+      "result": "장 6. Geist Mono, 검정 바탕, 로고 1,200개 이상. /app-icons 는 앱 아이콘 60,000개 이상.",
+      "where": "홈 → /app-icons",
+      "look": "색·스타일·업종 필터 갤러리",
+      "tags": [
+        "#필터갤러리"
+      ],
+      "reuse": "아이콘 비교"
+    },
+    {
+      "url": "https://brandarchive.xyz/",
+      "mode": "visual",
+      "result": "장 7. 고딕 산세리프, Applications 1688·Logos 1564·Art Direction 1296(확인일, 카드의 1681/1557보다 늘어남). 일부 PRO 잠금. /browse/featured.",
+      "where": "홈 → /browse/featured",
+      "look": "로고·적용물·아트 디렉션 묶음",
+      "tags": [
+        "#적용물",
+        "#아트디렉션"
+      ],
+      "reuse": "음반 굿즈 적용"
+    },
+    {
+      "url": "https://the-brandidentity.com/",
+      "mode": "visual",
+      "result": "장 8. NB International Pro·Times Now. 긴 글·인터뷰·새 글꼴 소식, /features. 유료 모션 After Effects 템플릿($49~$79)도 팖.",
+      "where": "홈 → /features",
+      "look": "스튜디오 인터뷰와 긴 기사",
+      "tags": [
+        "#인터뷰",
+        "#모션템플릿"
+      ],
+      "reuse": "작업 과정 글"
+    },
+    {
+      "url": "https://megadesign.site/",
+      "mode": "visual",
+      "result": "장 9의 'Mega Design' 목록. DM 없이 공개돼 있음: 299개(FREE 157·무료 등급 95·유료 47·오픈소스 33), 글꼴 25·글자 영감 11·브랜드 24·스톡 38·목업 20·색 14·UI 55·AI 27·모션 13 등. Geist Pixel. 안의 개별 도구는 열지 않음.",
+      "where": "홈 → MOTION·FONTS 분류",
+      "look": "분류와 가격 필터가 있는 도구 목록",
+      "tags": [
+        "#도구목록"
+      ],
+      "reuse": "모션 도구 고르기"
+    },
+    {
+      "url": "https://www.jeremymura.com/",
+      "mode": "visual",
+      "result": "카드 하단 서명 주소. Geist 65px·자간 -1.95px, 아래에 약 300px 'Jeremy' 글자. /logos 는 로고 작업 격자.",
+      "where": "홈 → /logos",
+      "look": "화면 폭을 채우는 이름 글자",
+      "tags": [
+        "#초대형워드마크"
+      ],
+      "reuse": "포트폴리오 끝 화면"
+    }
+  ],
+  "analysis": {
+    "intent": "브랜딩 디자이너가 리서치 습관을 보여 주며 팔로우·DM을 얻으려는 카드",
+    "layout": "움직이는 표지 → 사이트당 1장(이름·두 줄 설명·갈무리·주소) 7장 → DM 유도 1장. 7장의 구조가 완전히 같음",
+    "type": "큰 제목은 굵은 산세리프 흰색, 설명·주소·서명은 고정폭 글꼴",
+    "color": "거의 검정 점 바탕에 흰 글자, 강조는 주황 알약 하나",
+    "metrics": "눈대중: 4:5 656×820, 제목 높이 약 4.5%, 갈무리 폭 약 77%·높이 약 47%, 9장",
+    "strength": "같은 틀 반복이라 비교가 쉽고 갈무리가 커서 사이트 모습이 바로 보임",
+    "weakness": "'Free'로 적은 곳 중 유료 잠금(Brand New 구독, BP&O Plus, Brand Archive PRO)이 있음",
+    "apply": "작업 설명 카드를 이름 - 두 줄 - 큰 화면 - 주소 순으로 고정",
+    "avoid": "목록만 모은 카드에서 끝내지 않기. DM 유도 장",
+    "fit": "음반 작업 과정 카드, 참고처 정리",
+    "compare": "TASTE의 '원본을 한 장씩' 기준으로 전 장 확인. 검정+흰+주황의 절제된 틀은 참고, 음반 작업은 색을 더 씀"
+  },
+  "remaining": "표지 영상 1개는 여섯 구간 정지 장면으로만 봄(재생 0ms)."
+}

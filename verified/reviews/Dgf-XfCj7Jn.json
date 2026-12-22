@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-22",
+  "title": "After Effects로 15초에 만드는 Spotify 고리 애니메이션",
+  "labels": [
+    "모션그래픽/기법",
+    "모션그래픽/키네틱타이포",
+    "질감·효과/왜곡",
+    "디자인리소스/도구",
+    "#AfterEffects",
+    "#Echo",
+    "#Colorama"
+  ],
+  "total": 1,
+  "videos": 1,
+  "slides": [
+    {
+      "n": 1,
+      "type": "video",
+      "duration_ms": 24285,
+      "watched_ms": 0,
+      "observed": "세로 영상(720×1280). 모니터를 휴대폰으로 찍은 완성 장면 뒤 After Effects 작업 녹화가 이어지고 큰 타이머(00:00.16~00:17.81)가 화면에 붙어 '15초'를 증명한다. 단계마다 'First create a circle' 같은 짧은 영어 지시가 있고 설정 창의 값이 보인다.",
+      "change": "프레임 표본 기준: 0~4.6초 손가락이 Spotify 로고 단추를 누르고 파랑·초록 고리 물결 → 3.5초 '(WITHOUT AI)' → 원 만들기(Size 2476.6, Stroke 195.4) → Echo(시간 −1.433초, 8회, 세기 1.00, 감쇠 1.00, Add) → Fast Box Blur(25.0, 3회, 가로세로) → Colorama(Phase=Intensity, Wrap: 미색·민트·보라파랑·보라·검정, 'Spotify 색에 맞출 수 있다') → 18.0~18.5초 깃털 삼각 마스크 두 개로 고리를 호로 → Scatter 112.0 Both → Noise HLS 위상 8×+216.4° → 23~24.2초 'Follow for more tips'."
+    }
+  ],
+  "caption": "'AI 없이 Spotify 애니메이션을 15초에 만든 방법'이라는 한 줄의 영상 글이다. 작성자 덧글(2026-12-05)에 만드는 법이 있다. After Effects 레이어를 위에서부터 조정 레이어(Colorama), 원형 셰이프 프리컴프(안에 Echo와 Fast Box Blur를 건 원), 검정 솔리드로 쌓는다. Colorama가 검정에서 흰색까지의 단계에 색을 입히므로, 검정 위 흰 원을 흐리면 색 번짐이 생긴다고 설명했다(직접 해 보지는 않았다).",
+  "links": [
+    {
+      "url": "https://www.adobe.com/products/aftereffects.html",
+      "mode": "blocked",
+      "result": "403 'Access Denied'로 열리지 않았다. 우회하지 않았다.",
+      "where": "열지 못함",
+      "look": "After Effects 제품 쪽",
+      "tags": [
+        "#AfterEffects"
+      ],
+      "reuse": "효과 이름 확인용"
+    },
+    {
+      "url": "https://helpx.adobe.com/after-effects/using/time-effects.html",
+      "mode": "blocked",
+      "result": "Echo가 속한 시간 효과 설명서. 403 'Access Denied'로 열리지 않았다.",
+      "where": "열지 못함",
+      "look": "Echo 설정 설명",
+      "tags": [
+        "#Echo"
+      ],
+      "reuse": "값의 의미 확인용"
+    },
+    {
+      "url": "https://helpx.adobe.com/after-effects/using/color-correction-effects.html",
+      "mode": "blocked",
+      "result": "Colorama가 속한 색 보정 설명서. 403 'Access Denied'로 열리지 않았다.",
+      "where": "열지 못함",
+      "look": "Colorama 설정 설명",
+      "tags": [
+        "#Colorama"
+      ],
+      "reuse": "값의 의미 확인용"
+    },
+    {
+      "url": "https://developer.spotify.com/documentation/design",
+      "mode": "text",
+      "result": "Spotify 디자인·브랜딩 지침을 읽었다. Spotify가 제공한 앨범 아트는 원형 그대로 두고 움직이거나 왜곡·덮어쓰지 않으며 모서리는 작은 화면 4px·큰 화면 8px로, 콘텐츠에는 전체 로고로 출처를 밝히라고 적혀 있다.",
+      "where": "Design & Branding → Attribution, Using our content",
+      "look": "음반 웹에 Spotify를 붙일 때의 금지 항목",
+      "tags": [
+        "#브랜드규정",
+        "#앨범아트규정"
+      ],
+      "reuse": "음반 포트폴리오의 스트리밍 링크·임베드"
+    }
+  ],
+  "analysis": {
+    "intent": "AI 없이도 기본 효과 몇 개로 브랜드풍 고리 움직임을 빠르게 만든다는 팁 영상으로 팔로우를 늘리려는 것으로 해석했다.",
+    "layout": "세로 화면 안에서 완성 → 과정 → 값 → 구호 순서. 타이머와 지시 글이 화면 위에 고정돼 따라 하기 쉽다.",
+    "type": "지시는 굵은 흰 산세리프 짧은 영어다. 타이머는 큰 숫자. 글꼴 이름은 확인할 수 없다.",
+    "color": "검정 위 미색·민트·보라파랑·보라의 순환 색, 완성 장면은 파랑·초록 고리다.",
+    "metrics": "측정: 영상 24.285초, 화면 속 설정 값 Size 2476.6·Stroke 195.4·Echo −1.433초 8회·Blur 25.0·Scatter 112.0(판독). 눈대중: 마스크 적용 약 18.0~18.5초.",
+    "strength": "원 → Echo → 흐림 → Colorama → 마스크 → 거칠기의 순서가 값과 함께 보여 그대로 재현할 수 있다.",
+    "weakness": "값은 이 합성 크기에 맞춘 것이라 크기가 다르면 달라진다. Spotify 로고·색 사용 권한은 다루지 않는다. 설명서는 열지 못해 효과 뜻을 확인하지 못했다.",
+    "apply": "앨범 반복 영상의 소리 파형 느낌: 곡의 색 세 개를 Colorama에 넣고 원 + Echo 고리를 느리게 돌려 커버 뒤에 둔다. 같은 원리는 웹의 canvas 동심 고리로도 만든다.",
+    "avoid": "Spotify 로고를 내 작업의 장식으로 쓰거나 제공받은 앨범 아트를 움직이지 않는다.",
+    "fit": "앨범·곡 반복 배경, 음악 앱풍 로고 모션",
+    "compare": "취향의 '음반은 커버 + 반복 움직임'에 맞는 재료다. 박자에 맞춘 확대 대신 느린 고리 회전으로 쓴다."
+  },
+  "remaining": "영상은 프레임 표본만 보았고(watched_ms 0) 처음부터 이어 재생하지 않았다. After Effects 공식 설명 3쪽은 403으로 열지 못했다."
+}

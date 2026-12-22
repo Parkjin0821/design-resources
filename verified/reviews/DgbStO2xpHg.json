@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-22",
+  "title": "AI 티를 없앤다는 부품·그라데이션 라이브러리 5곳",
+  "labels": [
+    "UI디자인/컴포넌트",
+    "디자인리소스/라이브러리",
+    "3D디자인/셰이더",
+    "색상/그라데이션",
+    "AI디자인/프롬프트",
+    "#UI부품"
+  ],
+  "total": 1,
+  "videos": 1,
+  "slides": [
+    {
+      "n": 1,
+      "type": "video",
+      "duration_ms": 6000,
+      "watched_ms": 0,
+      "observed": "960×720 화면에 어두운 UI 부품이 3열로 쌓여 위로 흐름: 영화표(Neon Harbor·IMAX), 온도 다이얼, SleepTracker, PlasmaOrb, ActivityRings, RevenueChart($2,104,380), WindCompass, NowPlaying, GlassKeys, EffortSlider, AccordionGallery(조각상·크롬 구). 부품마다 이름표. 어느 라이브러리 화면인지는 표시 없음."
+    }
+  ],
+  "caption": "'AI 슬롭을 없애는 라이브러리 5곳'이라며 horizonx.so, grainient.supply, uiarc.dev, uberdesigner.ai, bencho.dev 를 나열(2026-12-02). 다른 사람 댓글에 useplanes.com, veloxthemes.com 언급.",
+  "links": [
+    {
+      "url": "https://horizonx.so/",
+      "mode": "visual",
+      "result": "셰이더 배경·질감·목업·Figma 키트·React 부품. Inter 56px·자간 -2.8px, 흰 바탕. /shaders 251개, 화면에서 값을 바꾸는 편집기가 붙음(직접 바꾸지는 않음: 흐르는 그라데이션·디더·인쇄·유리). 월 $24.99, 사이버위크 연 $149.90(정가 $299.88), 상업 라이선스, 내려받기 제한 있음.",
+      "where": "홈 → /shaders",
+      "look": "값을 바로 바꾸는 WebGL 배경",
+      "tags": [
+        "#셰이더배경",
+        "#디더"
+      ],
+      "reuse": "음반 모션 루프·웹 배경"
+    },
+    {
+      "url": "https://grainient.supply/",
+      "mode": "visual",
+      "result": "그라데이션·노이즈 질감 모음. 검정 바탕, SF Pro Rounded. 노이즈 387·부드러운 556·움직이는 102개(페이지 표기). /collections 에 묶음. 유료 $13~$759, 'full commercial rights' 표기.",
+      "where": "홈 → /collections",
+      "look": "거친 입자 그라데이션 묶음",
+      "tags": [
+        "#그레인",
+        "#움직이는그라데이션"
+      ],
+      "reuse": "음반 커버 바탕"
+    },
+    {
+      "url": "https://uiarc.dev/",
+      "mode": "visual",
+      "result": "shadcn·Next.js용 움직이는 React 부품. Geist, 220 컴포넌트·110 블록. 핵심은 무료 오픈소스, Pro $249 평생. /components/button 에 shadcn add 명령과 llms.txt.",
+      "where": "홈 → /components/button",
+      "look": "누름·대기 상태까지 있는 단추 부품",
+      "tags": [
+        "#마이크로인터랙션",
+        "#shadcn"
+      ],
+      "reuse": "웹 체험의 재생 단추"
+    },
+    {
+      "url": "https://uberdesigner.ai/",
+      "mode": "visual",
+      "result": "웹 템플릿·부품을 Claude·Codex용 프롬프트 + Vite 프로젝트 + Figma 파일로 배포. Instrument Sans 64px·자간 -1.92px. 147 웹사이트·432 화면·무료 템플릿 106(페이지 표기), 무료 하루 3 프롬프트, 월 $29·연 $249. /library 는 영상 썸네일 격자.",
+      "where": "홈 → /library",
+      "look": "움직이는 썸네일로 고르는 템플릿 격자",
+      "tags": [
+        "#프롬프트템플릿"
+      ],
+      "reuse": "포트폴리오 섹션 구도 참고"
+    },
+    {
+      "url": "https://bencho.dev/",
+      "mode": "visual",
+      "result": "화면에서 바로 만지는 React 블록. Plus Jakarta Sans 52px. /blocks 무료 44개(Pro 212개 이상), Pro 연 €79 또는 평생 €129, 상업 사용에 출처 표기 불필요, MCP, 누름 소리.",
+      "where": "홈 → /blocks",
+      "look": "수치를 바꾸며 만지는 부품",
+      "tags": [
+        "#조작부품",
+        "#소리"
+      ],
+      "reuse": "음반 웹 체험의 조작 장치"
+    },
+    {
+      "url": "https://useplanes.com/",
+      "mode": "visual",
+      "result": "게시자가 아닌 사람의 댓글에 있던 곳. 검정 바탕, 'UI library for you and your agent.' 89.6px·자간 -4.48px, 크롬 질감 'PLANES' 대형 글자. 250개 이상 React·Motion 부품. 겨울 할인 평생 $99부터(2026-12-31까지 표기).",
+      "where": "홈 첫 화면 → 맨 아래 크롬 글자",
+      "look": "금속 반사 질감의 초대형 글자",
+      "tags": [
+        "#크롬타이포",
+        "#초대형워드마크"
+      ],
+      "reuse": "음반 로고 질감"
+    },
+    {
+      "url": "https://veloxthemes.com/",
+      "mode": "visual",
+      "result": "게시자가 아닌 사람의 댓글에 있던 곳. 옅은 회색 rgb(241,241,241) 바탕, Geist 48px·자간 -1.92px. AI 에이전트용 웹 섹션·부품(React·HTML·Figma). 겨울 30% 할인 연 $118.30(이후 $169), 평생 $230.30, 둘러보기는 무료.",
+      "where": "홈 → Showcase 띠",
+      "look": "가운데 한 장을 크게 둔 물결 캐러셀",
+      "tags": [
+        "#캐러셀"
+      ],
+      "reuse": "작업 넘겨 보기"
+    }
+  ],
+  "analysis": {
+    "intent": "'AI 티를 없앤다'는 말로 저장을 얻으려는 목록 글",
+    "layout": "첫 줄 한 문장, 번호 1~5에 이름과 주소. 영상은 부품 격자 3열이 세로로 흐름",
+    "type": "영상 속 부품은 산세리프, 큰 숫자가 주인공인 카드가 많음",
+    "color": "짙은 회색 바탕에 부품마다 다른 진한 색(남색·보라·청록·주황)",
+    "metrics": "영상 6.000초·960×720, 눈대중 3열이고 한 열이 폭의 약 31%",
+    "strength": "다섯 곳이 셰이더·그라데이션·부품·프롬프트로 재료가 다름",
+    "weakness": "영상 화면의 출처가 없고 좋은 것은 대부분 유료 잠금",
+    "apply": "음반 웹 체험·모션 루프에 셰이더 배경과 그레인 그라데이션 후보",
+    "avoid": "대시보드풍 부품 카드 격자를 음반 화면에 옮기지 않음",
+    "fit": "음반 웹 체험·포트폴리오의 배경과 조작 부품",
+    "compare": "TASTE가 AI 티라고 지적한 보라 빛·카드 남용에 영상 화면이 가까움. 재료만 골라 씀"
+  },
+  "remaining": "영상 1개는 여섯 구간 정지 장면으로만 봄(재생 0ms). 영상에 나온 부품 모음이 어느 사이트 것인지 확인 못함."
+}

@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-22",
+  "title": "벤토 카드를 더 잘 만드는 팁(표지 + 조언 4장)",
+  "labels": [
+    "UI디자인/컴포넌트",
+    "그리드·레이아웃/모듈",
+    "SNS디자인/카드뉴스",
+    "질감·효과/노이즈",
+    "#벤토"
+  ],
+  "total": 5,
+  "videos": 0,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "표지. 검정 둥근 판에 Figma 아이콘이 든 '5 Tips with examples' 알약, 큰 흰 산세리프 세 줄 'Here's how to stop Designing Sh*ty bento cards'(가운데 'Designing Sh*ty'는 기울인 회색 형광 상자), 굽은 화살표, 아래 기운 카드 더미 'FEATURE / 02 · Fast 7-day Payouts'에 Figma 선택 상자와 회전 커서, 주황·구리색 번짐."
+    },
+    {
+      "n": 2,
+      "type": "image",
+      "observed": "'Advice 1' 알약, 'Focus on legibility first,' 큰 제목과 회색 설명 'No matter how pretty it is — if it's hard to read, it fails.', 아래 벤토 화면에 Figma 검사 말풍선(p 16px · 줄간격 129% · 자간 0%)과 파란 점선 연결. 'Keep 100% of Your Profits' 등 카드, 일부는 흐리게."
+    },
+    {
+      "n": 3,
+      "type": "image",
+      "observed": "'Advice 2 · Break the Grid (Intentionally)'. 대칭은 지루하니 한 블록을 비켜 놓으라는 설명. 벤토 네 칸 중 오른쪽 'Community Feedback' 카드 하나(파란 그라데이션 머리, 별점 후기 두 장 겹침)만 위아래 두 칸 높이로 밝게 두고 'Pros & Cons' 등 세 칸은 어둡고 흐리게, 오른쪽에 아래를 가리키는 굽은 화살표."
+    },
+    {
+      "n": 4,
+      "type": "image",
+      "observed": "'Advice 3 · Add Some Texture'. Figma 채우기 패널(방사 그라데이션, 흰→크림→테라코타→검정)과 Texture 효과 패널(Size 10, Radius 14.9, Clip to shape 해제)을 화면에 띄우고 거친 빛 테두리를 가진 'Fast 7-day Payouts' 카드를 크게 보여 준다."
+    },
+    {
+      "n": 5,
+      "type": "image",
+      "observed": "'Advice 4 · Merge your bentos'. 카드가 다음 카드로 흘러가게 하라는 설명. '229 Leagues'(청록 숫자)와 'No Time Limits' 두 카드를 광택 파란 3D 관 하나가 가로질러 이어지고 다른 카드는 흐리다."
+    }
+  ],
+  "caption": "웹사이트용 벤토 카드를 더 잘 디자인하는 쉬운 팁 5가지라고 소개하는 영어 글이다. 링크는 없다.",
+  "links": [
+    {
+      "url": "https://help.figma.com/hc/en-us/articles/360041488473-Apply-shadow-or-blur-effects",
+      "mode": "text",
+      "result": "4장에 보인 Texture 효과의 공식 설명을 확인했다. 'Effects to layers' 문서의 Texture 절: 물체 가장자리를 거칠게 일그러뜨리며 Size(X·Y), Radius, Clip to shape를 설정한다. Glass·Shadow·Noise 절도 같이 있다.",
+      "where": "문서 → Texture 절",
+      "look": "가장자리 질감의 설정 이름과 값",
+      "tags": [
+        "#가장자리질감",
+        "#노이즈",
+        "#유리효과"
+      ],
+      "reuse": "앨범 커버의 거친 가장자리, 포스터 도형"
+    }
+  ],
+  "analysis": {
+    "intent": "Figma로 벤토 카드를 만드는 사람에게 읽힘·격자 깨기·질감·카드 연결의 네 가지 처방을 그림으로 보여 주는 카드뉴스로 해석했다.",
+    "layout": "매 장이 '알약 번호 → 제목 → 회색 설명 → 예시 화면'의 같은 순서다. 예시는 판 아래 60% 안팎을 차지하고, 말하는 대상만 밝게 남긴다.",
+    "type": "제목 흰 굵은 산세리프, 설명 회색 보통 굵기. 표지는 한 단어 묶음만 기울인 회색 상자에 넣어 초점을 만든다. 글꼴 이름은 확인하지 못했다.",
+    "color": "거의 검정 바탕(#0D~#242224)에 흰 글자, 구리·주황 번짐과 마지막 장의 파란 3D 관만 색이다.",
+    "metrics": "측정: 5장 820×820, 1장 팔레트 #141416 23%·#231F20 21%. 눈대중: 표지 제목 글자 높이 약 62px(폭의 7.6%), 본문 장 제목 약 48px·설명 약 28px, 3장의 솟은 카드 폭 약 28%(435~662px)·높이 약 48%(348~741px).",
+    "strength": "조언 하나를 한 장에 하나의 눈에 보이는 예시로 증명하고, 흐림·밝기로 시선을 고정한다.",
+    "weakness": "표지는 '5 Tips'라고 하지만 본문은 조언 4개뿐이다. 흐리게 처리한 카드 안 작은 글자는 읽을 수 없고, 검정 위 구리 빛은 흔한 다크 랜딩 톤이다.",
+    "apply": "포트폴리오의 작업 목록 격자에서 한 칸만 키워 규칙을 깨고, 두 칸을 이어 주는 선 하나(가사 줄, 음원 파형)로 흐름을 만든다. 설명 카드뉴스는 '말하는 대상만 밝게' 방식을 쓴다.",
+    "avoid": "번짐·질감·3D 관을 이유 없이 쌓지 않는다. 표지의 개수 약속과 본문 장수를 어긋나게 하지 않는다.",
+    "fit": "벤토 랜딩 제작 팁형 카드뉴스, 작업 격자 구성",
+    "compare": "취향 카드뉴스 기준(1080×1350, 쪽당 주장 하나, 표지 40자 안)과 비교하면 '한 장 한 주장'은 맞고 비율 1:1·표지 글자 수는 다르다."
+  },
+  "remaining": ""
+}

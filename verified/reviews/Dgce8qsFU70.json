@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-22",
+  "title": "오픈소스 3D 아이콘 3dicons.co — chaeumbooks",
+  "labels": [
+    "아이콘/3D",
+    "3D디자인/렌더링",
+    "디자인리소스/도구",
+    "#CC0"
+  ],
+  "total": 1,
+  "videos": 1,
+  "slides": [
+    {
+      "n": 1,
+      "type": "video",
+      "duration_ms": 66000,
+      "watched_ms": 0,
+      "observed": "6개 시점 정지 화면만 봤다. ①주황-빨강 그라데이션 위 브라우저 창에 3dicons 첫 화면(1500+ 아이콘, Download all·Donate, PRO 띠) ②편집기 로딩 ③파란 동전 $(#285AC7)의 색·재질 조절판(Solid/Gradient/Noise, 거칠기·금속감·반사) ④동전을 빨강으로 바꾸고 클리어코트·무지갯빛·발광·유리 스위치 ⑤내보내기 크기 400~4096px(큰 값은 잠금) ⑥비율 1:1·16:9, 투명/장면 배경, PNG 받기."
+    }
+  ],
+  "caption": "오픈소스 3D 아이콘 무료 사이트 3dicons.co. 피그마 연동 가능하고 오픈소스라 상업 그래픽에도 쓸 수 있다고 소개.",
+  "links": [
+    {
+      "url": "https://3dicons.co/",
+      "mode": "text",
+      "result": "현재 첫 화면: 3D 아이콘 1400+ 렌더·200종(게시 영상에는 1500+), 제작 @realvjy/Overlayz Studio. 쿠키 배너는 누르지 않았다.",
+      "where": "첫 화면 소개·FAQ·바닥글",
+      "look": "아이콘 수와 구성, 제작 주체",
+      "tags": [
+        "#점토3D",
+        "#동일카메라"
+      ],
+      "reuse": "굿즈·앱 빈 화면 그림"
+    },
+    {
+      "url": "https://3dicons.co/about",
+      "mode": "text",
+      "result": "초기 판을 Creative Commons CC0로 공개, 개인·상업 사용·편집·리믹스·재배포 가능.",
+      "where": "About 3dicons 첫 문단",
+      "look": "CC0 문구",
+      "tags": [
+        "#CC0"
+      ],
+      "reuse": "저작자 표시 없이 쓰는 3D 소품"
+    },
+    {
+      "url": "https://3dicons.co/pro",
+      "mode": "text",
+      "result": "무료: 아이콘 라이브러리, PNG 800px까지, 기본 재질. Pro 평생 $99: 4096px, 프리미엄 재질, 자체 텍스처, Comic·Riso·Sketch·Holographic. 결제 화면은 열지 않았다.",
+      "where": "Pro → Free, or Pro 비교",
+      "look": "재질 견본 띠(금·크롬·유리·대리석 등)",
+      "tags": [
+        "#재질프리셋",
+        "#유료해상도"
+      ],
+      "reuse": "음반 소품 재질 참고"
+    },
+    {
+      "url": "https://3dicons.co/figma",
+      "mode": "text",
+      "result": "Figma 플러그인과 파일 제공, 플러그인 원본은 GitHub 공개. 설치하지 않았다.",
+      "where": "Figma 쪽",
+      "look": "플러그인 설치·파일 버튼",
+      "tags": [
+        "#피그마플러그인"
+      ],
+      "reuse": "시안에 바로 넣기"
+    },
+    {
+      "url": "https://app.3dicons.co/",
+      "mode": "visual",
+      "result": "편집기: 라이브러리/업로드, 재질 프리셋 일부 잠금, Sign in은 누르지 않았다.",
+      "where": "편집기 첫 화면",
+      "look": "재질 조절 항목",
+      "tags": [
+        "#재질조절",
+        "#투명배경"
+      ],
+      "reuse": "3D 소품의 색 맞추기"
+    },
+    {
+      "url": "https://github.com/realvjy/3dicons",
+      "mode": "text",
+      "result": "저장소에 CC0-1.0 license 표시. LICENSE 파일 확인.",
+      "where": "저장소 → LICENSE",
+      "look": "CC0-1.0",
+      "tags": [
+        "#CC0"
+      ],
+      "reuse": "조건 근거"
+    },
+    {
+      "url": "https://github.com/realvjy/3dicons/blob/develop/LICENSE",
+      "mode": "text",
+      "result": "Creative Commons Zero v1.0 Universal: 상업·수정·배포 가능, 상표·특허권은 포함 안 됨.",
+      "where": "LICENSE 요약 칸",
+      "look": "Limitations 항목",
+      "tags": [
+        "#CC0"
+      ],
+      "reuse": "조건 근거"
+    }
+  ],
+  "analysis": {
+    "intent": "받아 쓰는 사이트를 화면 녹화로 보여 주어 '바로 색 바꿔 받을 수 있다'를 알리는 소개라고 해석했다.",
+    "layout": "브라우저 창 녹화 그대로. 편집기는 가운데 큰 아이콘, 옆 조절판, 아래 내보내기 순이다(정지 화면 기준).",
+    "type": "사이트 UI의 작은 산세리프. 게시물 자체 글자 디자인은 없다.",
+    "color": "첫 장면만 주황-빨강 그라데이션, 편집기는 중립 회색에 아이콘 색이 주인공이다. 값은 눈대중이다.",
+    "metrics": "영상 약 66초(파일 이름 표기, 추정). 내보내기 선택지 400·800·1200·2400·3600·4096px, 무료는 800px까지(사이트 표기).",
+    "strength": "CC0라 조건이 단순하고 색·재질·비율·투명 배경을 직접 맞출 수 있다.",
+    "weakness": "점토형 3D 아이콘은 흔한 인상이 강하고 무료 해상도 800px는 인쇄에 모자란다. 4096px는 유료다.",
+    "apply": "음반 모션에서 작은 소품(동전·마이크 등)을 시험할 때 CC0 원본을 쓰고 재질·색을 앨범 팔레트로 바꾼다.",
+    "avoid": "아이콘을 그대로 커버 주인공으로 올리지 않는다(AI·템플릿 티).",
+    "fit": "웹의 빈 상태 그림, 모션 소품 시안.",
+    "compare": "TASTE의 '제품·소품을 스티커처럼 얹지 않기'에 따라 장면 안에 조명과 그림자를 맞춰 넣을 때만 쓴다."
+  },
+  "remaining": "영상은 6개 시점 정지 화면만 봤고 연속 재생하지 않았다. 사이트의 조건(CC0)은 확인했으며 Figma 플러그인 설치·내려받기는 하지 않았다."
+}

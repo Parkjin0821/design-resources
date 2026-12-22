@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-22",
+  "title": "브랜딩 과제용 디자인 사이트 5곳 카드 — 디자인캠퍼스",
+  "labels": [
+    "브랜딩/리브랜딩",
+    "SNS디자인/카드뉴스",
+    "디자인스튜디오/아카이브",
+    "타이포그래피/폰트조합",
+    "#과제리서치"
+  ],
+  "total": 1,
+  "videos": 0,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "4:5(656×820) 짙은 회색 판. 좌상단 연두 '브랜딩편'과 흰 굵은 제목 '디자인 과제 살리는 사이트'. 아래 5줄은 왼쪽 실제 화면 갈무리(약 195×120px), 오른쪽 연두 번호 01~05·흰 이름·회색 용도 한 줄(Brand New, 디자인 나침반, Abduzeedo, 노트폴리오, Fontjoy). 좌하단 연두 DESIGN CAMPUS 로고."
+    }
+  ],
+  "caption": "브랜딩 과제 때 로고부터 그리기 전에 저장해 두고 리서치마다 꺼내 쓰라는 글. 댓글에서 150곳 모음(designcampus.kr)으로 안내(2026-12-13).",
+  "links": [
+    {
+      "url": "https://www.underconsideration.com/brandnew/",
+      "mode": "visual",
+      "result": "아이덴티티 비평 매체. 제목 글꼴 Alaska, 옅은 회색 바탕, 날짜별 글. /archives/category/industry/entertainment 는 업종별 리브랜딩 목록. 글 전문은 유료 구독(구독 안내 확인, 가입 안 함).",
+      "where": "홈 → /archives/category/industry/entertainment",
+      "look": "옛 로고와 새 로고를 나란히 놓은 비교",
+      "tags": [
+        "#리브랜딩비교"
+      ],
+      "reuse": "음반사·아티스트 로고 변화 조사"
+    },
+    {
+      "url": "https://designcompass.org/",
+      "mode": "visual",
+      "result": "국내 디자인·브랜드 매체. 검정 rgb(26,26,28) 바탕, Inter/Pretendard. /brands/ 는 브랜드별 기록, /brands/kakao/ 는 '시각 정체성'을 포함한 브랜드 보고서(제목 48px). Plus 유료 잠금이 있음.",
+      "where": "홈 → /brands/ → /brands/kakao/",
+      "look": "한 브랜드를 정체성·사업까지 묶은 한국어 정리",
+      "tags": [
+        "#브랜드리포트"
+      ],
+      "reuse": "과제 배경 조사"
+    },
+    {
+      "url": "https://abduzeedo.com/",
+      "mode": "visual",
+      "result": "2006년부터의 시각 작업 매체. neue-haas-grotesk, 흰 바탕, 첫 화면 'abduzeedo' 글자가 약 317px로 폭을 채움. /tags/typography 글 목록. 본문 사이에 제3자 광고('PC APP STORE … Get the App … 3 Steps', Tripo 3D)가 끼어 있어 누르지 않음.",
+      "where": "홈 → /tags/typography",
+      "look": "화면 폭을 채우는 소문자 워드마크와 작업 모음",
+      "tags": [
+        "#초대형워드마크",
+        "#광고주의"
+      ],
+      "reuse": "포스터 표제 크기 감각"
+    },
+    {
+      "url": "https://notefolio.net/",
+      "mode": "visual",
+      "result": "국내 창작자 작업 공개 공간, Pretendard. 첫 화면은 배너와 작업 격자, 더 깊이 보려면 로그인. 작업 쪽 /jisu000/451456 에서 앨범 디자인 개인작업(1990년대 미국 서부풍, 도장 질감)의 커버·CD·스티커·포토북(180×110mm, 26p) 패키지를 긴 세로 스크롤로 확인.",
+      "where": "홈 → /jisu000/451456 (Unconditional 앨범디자인)",
+      "look": "국내 음반 패키지 작업의 구성물과 보여주는 순서",
+      "tags": [
+        "#앨범패키지",
+        "#긴상세페이지"
+      ],
+      "reuse": "포트폴리오의 음반 작업 상세"
+    },
+    {
+      "url": "https://fontjoy.com/",
+      "mode": "interactive",
+      "result": "글꼴 조합 추천. 검정 rgb(34,34,34) 바탕, 'Font pairing made simple' 84px. Generate를 누르면 제목·부제·본문 조합이 바뀜. /pairing/ 은 원리 설명(딥러닝으로 글꼴을 지도에 놓고 비슷함·대비를 고름). 영문 조합만 확인.",
+      "action": "Generate 단추 클릭",
+      "before": "Montserrat · Lora · Hind Madurai",
+      "after": "Source Sans Pro · Trirong · Amiko",
+      "where": "홈 Generate → /pairing/",
+      "look": "대비를 막대로 조절해 뽑는 세 글꼴 조합",
+      "tags": [
+        "#폰트조합"
+      ],
+      "reuse": "영문 부제·본문 짝 찾기"
+    },
+    {
+      "url": "https://designcampus.kr/",
+      "mode": "visual",
+      "result": "디자인 뉴스·추천 작업·사이트·전시 일정·공모전 모음. 흰 바탕, Noto Sans KR·IBM Plex Sans KR. /#library(도서관)는 분야 태그로 거르는 사이트 모음, 확인일 표기 170곳(글에는 150곳). 모음 안의 개별 사이트는 열지 않음.",
+      "where": "홈 → /#library",
+      "look": "분야 태그로 거르는 한국어 사이트 모음",
+      "tags": [
+        "#사이트모음"
+      ],
+      "reuse": "분야별 참고처 찾기"
+    }
+  ],
+  "analysis": {
+    "intent": "브랜딩 과제를 하는 학생의 저장·팔로우를 얻고 자사 모음 사이트로 보내려는 카드",
+    "layout": "위 2단 제목, 아래 5행 반복(왼쪽 화면 갈무리·오른쪽 번호·이름·용도), 맨 아래 로고",
+    "type": "굵은 산세리프 흰 제목, 번호와 분류어는 연두, 용도는 작은 회색",
+    "color": "짙은 회색 바탕에 연두 한 색과 흰색",
+    "metrics": "눈대중: 4:5 656×820, 다섯 행이 세로의 약 75%, 갈무리 폭 약 30%, 제목 글자 높이 약 4%",
+    "strength": "이름 옆에 '언제 쓰는지' 한 줄이 있고 실제 화면을 붙여 알아보기 쉬움",
+    "weakness": "갈무리가 작아 화면 안 내용은 읽히지 않고 그림에는 주소가 없음(주소는 본문 글에만 있음)",
+    "apply": "참고처 목록에 '언제 쓰나' 한 줄을 붙이는 방식",
+    "avoid": "같은 크기 5행 반복은 주인공이 없어 포스터에는 쓰지 않음",
+    "fit": "음반 작업에서는 로고·글꼴 조합을 정하는 단계",
+    "compare": "TASTE의 '한 요소가 주인공' 규칙과 다른 안내용 목록판. 연두 한 색 강조는 TASTE가 피하라는 방식"
+  },
+  "remaining": ""
+}

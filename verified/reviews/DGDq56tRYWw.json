@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-22",
+  "title": "AnimatedIcons — 웹용 애니메이션 아이콘 모음 소개",
+  "labels": [
+    "아이콘/애니메이션",
+    "아이콘/라이브러리",
+    "웹인터랙션/마이크로인터랙션",
+    "디자인리소스/무료소스",
+    "#로티"
+  ],
+  "total": 1,
+  "videos": 1,
+  "slides": [
+    {
+      "n": 1,
+      "type": "video",
+      "duration_ms": 9448,
+      "watched_ms": 0,
+      "observed": "animatedicons.co를 브라우저에서 녹화했다. 연회색 바탕, 왼쪽 6열×4행 아이콘 격자와 검색·All/Free/Pro 탭, 오른쪽에 'Icon - Hacker' 패널(Two Tone/Normal/Gray Tone/Dark 스타일, 색 견본, 'Stroke Width 25%' 손잡이, Lottie JSON·SVG·PNG·GIF·Embed 내려받기)이 있다.",
+      "change": "프레임 표본 기준: 0~0.8초 Hacker 아이콘에 커서 → 1.5~1.9초 손이 타자하는 그림이 깜빡임 → 2.0초 'Hey' 패널로 바뀌고 손 흔들기(약 ±20°, 주기 약 1.2초) → 4.1초 Normal 스타일 → 5.0~5.5초 Gray Tone(선 50%) → 6.9초 Dark → 7.5~8.0초 내려받기 단추까지 스크롤 → 8.5~9.4초 SVG·GIF 단추에 커서."
+    }
+  ],
+  "caption": "스페인어 글. 웹에 쓸 움직이는 아이콘 500개 이상이 4가지 스타일로 있고 상업·개인용 무료이며 색과 선 두께를 바꿔 SVG·Lottie로 받는다고 소개하고 animatedicons.co 주소를 남겼다.",
+  "links": [
+    {
+      "url": "https://animatedicons.co/icons/minimalistic?type=free",
+      "mode": "interactive",
+      "result": "접속 200. 연회색 바탕에 검색과 All/Free/Pro 탭, 파랑·검정 두 톤 선 아이콘 격자가 스크롤할수록 더 불려 나온다(Open Door부터 Notification·Contact까지 확인). 아이콘은 SVG로 그려지며 'Open Door' 칸에 커서를 올려 움직임을 확인했다. 로그인·내려받기는 누르지 않았다.",
+      "action": "'Open Door' 아이콘 칸에 마우스를 올렸다",
+      "before": "두 문짝이 반쯤 열린 채 멈춰 있다",
+      "after": "약 1초 안에 문이 닫혔다가 다시 활짝 열린다",
+      "where": "목록 → 아래로 계속 스크롤",
+      "look": "아이콘이 가만히 있을 때의 두 톤 선 품질",
+      "tags": [
+        "#선아이콘",
+        "#두톤",
+        "#로티"
+      ],
+      "reuse": "웹·앱 빈 상태, 발표 화면의 작은 움직임"
+    },
+    {
+      "url": "https://animatedicons.co/",
+      "mode": "visual",
+      "result": "접속 200. Satoshi, 큰 제목 72px '4000+ Animated Icons for the Modern Web'. 색·선 두께·속도 조정, 고르기→조정→내려받기 3단계, Lottie JSON·SVG·PNG 안내, 저작권 표기 'Pixel True Design Studios'. 게시물의 '500개'와 달리 현재 화면은 4000+라고 적는다.",
+      "where": "홈 첫 화면부터 바닥글까지",
+      "look": "어두운·흰 둥근 구역을 번갈아 쌓는 순서",
+      "tags": [
+        "#둥근구역",
+        "#3단계안내"
+      ],
+      "reuse": "자료 소개 랜딩의 구역 순서"
+    },
+    {
+      "url": "https://animatedicons.co/license",
+      "mode": "text",
+      "result": "라이선스 글을 읽었다. 상업·개인용에 출처 표기와 비용 없이 쓸 수 있으나, 비슷한 서비스를 만들거나 묶음으로 재배포하는 것은 금지라고 적혀 있다.",
+      "where": "License 쪽 Summary",
+      "look": "재배포 금지 조항",
+      "tags": [
+        "#라이선스"
+      ],
+      "reuse": "아이콘을 템플릿에 묶어 팔 때 확인"
+    },
+    {
+      "url": "https://airbnb.io/lottie/",
+      "mode": "text",
+      "result": "lottie.airbnb.tech 문서로 넘어간다. After Effects 지원 기능 표와 Web 등 플랫폼 문서, GIF(2배 이상 용량)·PNG 연속(30~50배)보다 가볍다는 대안 비교를 읽었다. Source Sans Pro.",
+      "where": "Lottie Docs → Supported After Effects features",
+      "look": "어떤 AE 효과가 Lottie로 나가는지",
+      "tags": [
+        "#로티",
+        "#AE내보내기"
+      ],
+      "reuse": "음반 웹의 가벼운 반복 그래픽"
+    }
+  ],
+  "analysis": {
+    "intent": "웹 제작자가 바로 가져다 쓸 수 있는 무료 움직임 아이콘을 알려 주려는 소개 글로 해석했다.",
+    "layout": "녹화 화면은 왼쪽 약 2/3 격자, 오른쪽 약 1/3 설정 패널의 도구형 2단 구성이다.",
+    "type": "사이트 UI는 작은 산세리프 중심이라 글자보다 아이콘과 설정 값이 주인공이다. 홈 큰 제목은 Satoshi 72px(사이트 CSS 선언값).",
+    "color": "연회색·흰 바탕에 검정 선, 파랑 한 가지를 보조로 쓰고 Dark 스타일을 고르면 아이콘 면이 어두워진다.",
+    "metrics": "측정: 영상 9.448초(1278×720), 사이트 제목 72px. 눈대중: 손 흔들기 회전 약 ±20°, 주기 약 1.2초, 격자 6열×4행.",
+    "strength": "한 화면에서 스타일·색·선 두께를 바꾸고 바로 형식을 골라 받는 흐름이 보인다.",
+    "weakness": "작은 아이콘 움직임은 녹화 크기에서 잘 안 보이고, 게시물의 개수(500+)와 사이트의 현재 개수(4000+)가 다르다.",
+    "apply": "내 음반 웹의 재생·다음·저장 같은 작은 단추에만 선 아이콘 + 한 번짜리 움직임을 쓴다. 색·두께는 한 값으로 맞춘다.",
+    "avoid": "아이콘마다 계속 도는 움직임을 켜거나, 여러 스타일을 한 화면에 섞지 않는다.",
+    "fit": "웹·앱 UI의 작은 상태 표현, 발표 화면 보조",
+    "compare": "취향의 '뜻 없는 장식 금지'와 맞추려면 상태가 바뀔 때만 움직여야 한다. 포스터·커버의 주인공 요소로는 쓰지 않는다."
+  },
+  "remaining": "영상은 프레임 표본만 보았고(watched_ms 0) 처음부터 이어 재생하지 않았다."
+}

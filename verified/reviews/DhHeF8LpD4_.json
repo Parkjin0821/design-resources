@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-22",
+  "title": "여행 커머스 THE WAVE KOREA 회사 소개서 표지 (액터코퍼레이션)",
+  "labels": [
+    "발표자료/PPT",
+    "3D디자인/렌더링",
+    "브랜딩/아이덴티티",
+    "#3D목업",
+    "#유리재질"
+  ],
+  "total": 1,
+  "videos": 0,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "하늘색 3D 장면: 유리 구, 무지갯빛 유리 파도, 부채꼴 파란 유리판 사이에 기울인 16:9 표지. 알약 'PLAN · SAIL · STAY', 'The World is a Great Playground / THE WAVE KOREA', 크루즈 여정을 기획·운영한다는 한글 한 줄, 'COMPANY PROFILE 2026' 막대, 닻·나침반 3D, 남색→청록 파도, 아래 작은 연락처."
+    }
+  ],
+  "caption": "액터코퍼레이션이 여행 커머스 더웨이브코리아의 PPT를 디자인했다는 작업 소개(2026-12-18).",
+  "links": [
+    {
+      "url": "https://www.instagram.com/actorcorp/",
+      "mode": "visual",
+      "result": "공개 프로필: 로고·브랜딩·UX/UI·패키지·3D·모션·포스터·PPT 등 범위와 actorcorp.com. 로그인 창이 떠 첫 화면만.",
+      "where": "프로필 첫 화면",
+      "look": "회사 사이트 주소",
+      "tags": [
+        "#프로필링크"
+      ],
+      "reuse": "작성자 추적용"
+    },
+    {
+      "url": "https://www.actorcorp.com/",
+      "mode": "visual",
+      "result": "검정 첫 화면에 83px 굵은 영문이 타자처럼 바뀌고 회전하는 원형 글+아래 화살표, 이어 2열 작업 타일, 서비스는 Design·Marketing·Development 표. Pretendard.",
+      "where": "첫 화면 → Work → Services 표",
+      "look": "원형 회전 글과 서비스 표",
+      "tags": [
+        "#회전원형글",
+        "#타자효과",
+        "#서비스표"
+      ],
+      "reuse": "포트폴리오 첫 화면·소개 구역"
+    },
+    {
+      "url": "https://www.actorcorp.com/work.html",
+      "mode": "visual",
+      "result": "서비스·지역 필터와 2열 큰 타일. 음반 패키지·아트워크·포스터·모션 작업이 많고 WAVE TOUR 로고 작업이 있다.",
+      "where": "Work 목록 → 음반·공연 작업",
+      "look": "2열 타일 아래 작업명 + 한 줄 범위",
+      "tags": [
+        "#2열작업타일",
+        "#음반아트워크"
+      ],
+      "reuse": "포트폴리오 작업 목록, 음반 작업 참고"
+    },
+    {
+      "url": "https://thewavekorea.com/",
+      "mode": "blocked",
+      "result": "표지의 연락처 도메인으로 접속했으나 주소를 찾을 수 없었다(ERR_NAME_NOT_RESOLVED). www와 http도 같았다.",
+      "where": "첫 화면",
+      "look": "접속 불가",
+      "tags": [
+        "#접근제한"
+      ],
+      "reuse": "없음"
+    }
+  ],
+  "analysis": {
+    "intent": "크루즈 전문 기업의 규모감을 3D 장면에 얹은 표지로 보이려는 것.",
+    "layout": "기울인 표지가 가운데, 둘레에 유리 소품. 표지 안은 알약 → 2줄 영문 → 설명 → 연도 막대.",
+    "type": "굵은 영문 제목과 작은 한글 설명. 서체 미확인.",
+    "color": "하늘색·남색·청록 한 계열.",
+    "metrics": "눈대중: 표지 장이 화면 폭의 70% 안팎, 색 계열 1개, 그림 1장.",
+    "strength": "파도·닻·나침반이 사업 주제와 이어지고 색을 한 계열로 묶었다.",
+    "weakness": "유리 구·판 장식이 표지 내용과 경쟁하고 연락처가 작다.",
+    "apply": "소개서 표지를 홍보 그림으로 낼 때 주제와 이어지는 소품만으로 장면을 만든다.",
+    "avoid": "뜻 없는 유리 구, 떠다니는 물체 남발.",
+    "fit": "작업 소개 썸네일, 회사·제품 소개 표지.",
+    "compare": "오려 붙인 듯한 배치를 싫어하는 취향상 바닥과 빛이 있는 장면이 필요하다."
+  },
+  "remaining": "의뢰사 사이트(thewavekorea.com)는 주소를 찾을 수 없어 보지 못했다."
+}

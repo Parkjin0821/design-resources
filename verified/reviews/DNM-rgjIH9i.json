@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-22",
+  "title": "Motion Graphics Pitch Deck 템플릿 (SlideStack)",
+  "labels": [
+    "발표자료/피치덱",
+    "디자인리소스/템플릿",
+    "#보라그라데이션",
+    "#표지와내지모음"
+  ],
+  "total": 1,
+  "videos": 0,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "4:5 한 장. 짙은 보라 제목 띠에 흰 대문자 'MOTION GRAPHICS PITCH DECK PRESENTATION', 그 아래 '20 + modern slides' 띠, 큰 표지 장(보라 그라데이션, 노랑·흰 'Motion Graphics', 모니터와 손 평면 일러스트), 아래 예시 4장 2×2(원형 사진, 문제 제기 + 사진, 사선 화살표 연혁, 500k·250k 수치 카드). 망점과 갈매기표 장식."
+    }
+  ],
+  "caption": "모션 그래픽 피치덱 템플릿 소개: 20장 넘는 구성, 선명한 색, 고칠 수 있는 차트와 기기 목업, PowerPoint·Google Slides·Canva에서 편집 가능.",
+  "links": [
+    {
+      "url": "https://slidestack.com/templates/motion-graphics-pitch-deck-presentation",
+      "mode": "visual",
+      "result": "유료(Premium) 템플릿. 2025-08-10 공개, 2026-10-26 수정, 16:9 1920×1080, 마스터 슬라이드, 아이콘 1500개 이상, 기기 목업, 고칠 수 있는 차트·지도. 내려받기는 로그인 필요. 본문 Lato.",
+      "where": "상세 첫 화면 → 특징 목록",
+      "look": "한 벌을 한 장으로 보여 주는 표지 그림",
+      "tags": [
+        "#큰표지작은내지"
+      ],
+      "reuse": "작업물 소개 썸네일"
+    },
+    {
+      "url": "https://slidestack.com/templates/category/business",
+      "mode": "visual",
+      "result": "업종·색 필터와 3열 썸네일. 썸네일은 왼쪽 색 판 제목 + 오른쪽 장 모음이 반복된다.",
+      "where": "Business 분류 목록",
+      "look": "색 필터가 있는 목록",
+      "tags": [
+        "#색필터",
+        "#3열썸네일"
+      ],
+      "reuse": "아카이브 필터"
+    },
+    {
+      "url": "https://slidestack.com/",
+      "mode": "visual",
+      "result": "파랑 검색 머리와 Featured·Popular·New 목록.",
+      "where": "홈 위에서 아래로",
+      "look": "검색 중심 첫 화면",
+      "tags": [
+        "#검색머리"
+      ],
+      "reuse": "자료실 첫 화면"
+    },
+    {
+      "url": "https://workspace.google.com/products/slides/",
+      "mode": "text",
+      "result": "Google Slides 제품 소개 쪽이 열리는 것을 확인. 템플릿을 편집할 도구 안내이며 디자인 참고로는 쓰지 않았다.",
+      "where": "제품 첫 화면",
+      "look": "편집 도구 확인",
+      "tags": [
+        "#편집도구"
+      ],
+      "reuse": "참고 낮음"
+    },
+    {
+      "url": "https://www.microsoft.com/ko-kr/microsoft-365/powerpoint",
+      "mode": "text",
+      "result": "PowerPoint 제품 소개 쪽이 열리는 것을 확인. 편집 도구 안내.",
+      "where": "제품 첫 화면",
+      "look": "편집 도구 확인",
+      "tags": [
+        "#편집도구"
+      ],
+      "reuse": "참고 낮음"
+    },
+    {
+      "url": "https://www.canva.com/presentations/",
+      "mode": "blocked",
+      "result": "사람 확인 화면(403)이 떠 내용을 보지 못했다. 우회하지 않았다.",
+      "where": "접속 첫 화면",
+      "look": "접근 제한",
+      "tags": [
+        "#접근제한"
+      ],
+      "reuse": "없음"
+    }
+  ],
+  "analysis": {
+    "intent": "템플릿 한 벌의 분위기와 장 종류를 한 장에 보여 팔려는 소개 그림.",
+    "layout": "위 제목 띠 → 장수 띠 → 큰 표지 1장 → 내지 4장 2×2.",
+    "type": "흰 대문자 제목, 장 안은 굵은 고딕. 서체 미확인.",
+    "color": "짙은 보라 바탕에 노랑·흰 강조, 보라 그라데이션.",
+    "metrics": "눈대중: 큰 표지 폭은 그림의 90% 안팎, 아래 내지 4장은 각 45% 안팎. 4:5 (1080×1350).",
+    "strength": "큰 표지 1 + 작은 내지 4로 한 벌의 범위가 바로 보인다.",
+    "weakness": "보라 그라데이션·평면 일러스트·망점·갈매기표가 겹쳐 상투적이다.",
+    "apply": "덱 작업을 소개할 때 '큰 표지 + 내지 4' 모아 보기를 작업 카드에 쓴다.",
+    "avoid": "보라 그라데이션, 뜻 없는 장식 도형.",
+    "fit": "템플릿·발표 작업 모아 보기 썸네일.",
+    "compare": "취향이 피하라는 보라 그라데이션과 상투 장식에 해당한다."
+  },
+  "remaining": "Canva 발표자료 쪽은 사람 확인(403)에 막혀 보지 못했다."
+}

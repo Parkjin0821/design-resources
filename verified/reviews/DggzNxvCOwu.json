@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-22",
+  "title": "제안서를 처음부터 만들지 말라는 발표 템플릿 5곳",
+  "labels": [
+    "발표자료/PPT",
+    "디자인리소스/템플릿",
+    "발표자료/제안서",
+    "#무료템플릿"
+  ],
+  "total": 1,
+  "videos": 0,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "첨부 사진·영상이 없는 글 게시물이라 글 자체를 1장으로 셈. 번호 1~5에 Slidesgo, SlidesCarnival, Pitch, PresentationGO, SlidesMania 와 한 줄 특징(100% 무료, 100개+, 가입 없이 3,600개+, 다운로드 제한 없음). 주소 없음."
+    }
+  ],
+  "caption": "클라이언트 제안서를 처음부터 디자인하지 말고 다섯 곳의 템플릿을 쓰라는 글(2026-12-04).",
+  "links": [
+    {
+      "url": "https://slidesgo.com/",
+      "mode": "visual",
+      "result": "Freepik 계열 발표 템플릿. Inter 44px·자간 -1.1px. /themes 는 1,762쪽 중 1쪽, /pricing 유료 구독. 무료 사용은 출처 표기 필수(terms-conditions 7.4). 쿠키 안내는 동의하지 않음.",
+      "where": "홈 → /themes → /terms-conditions",
+      "look": "주제별 16:9 표지 격자",
+      "tags": [
+        "#발표템플릿",
+        "#표기필수"
+      ],
+      "reuse": "장표 구성 참고"
+    },
+    {
+      "url": "https://www.slidescarnival.com/",
+      "mode": "visual",
+      "result": "Poppins 40px. 'Free for any use, no registration' 안내. 이용 약관의 템플릿 라이선스는 CC BY 4.0(출처·링크 표기, 상업 사용 가능), 운영은 Canva Pty Ltd.",
+      "where": "홈 → /terms-of-use 의 Templates License",
+      "look": "분위기별 무료 장표",
+      "tags": [
+        "#CCBY",
+        "#발표템플릿"
+      ],
+      "reuse": "장표 구성 참고"
+    },
+    {
+      "url": "https://pitch.com/",
+      "mode": "visual",
+      "result": "발표 협업 도구. 제목 Mark Pro Bold 180px·자간 -7.2px, 흰 바탕. /templates 에 무료 템플릿, /templates/Design-Portfolio-… 는 무료 디자이너 포트폴리오 장표. 글의 '무료 100개+'는 개수를 세지 않음.",
+      "where": "홈 → /templates/Design-Portfolio-4mkELV2TMKDP5VhYaD4XTSx6",
+      "look": "420px급 큰 글자를 쓰는 포트폴리오 장표",
+      "tags": [
+        "#초대형제목",
+        "#포트폴리오장표"
+      ],
+      "reuse": "PDF 포트폴리오 구성"
+    },
+    {
+      "url": "https://www.presentationgo.com/",
+      "mode": "visual",
+      "result": "Space Grotesk 48px, 3,700개 이상(페이지 표기), 도해 중심, 템플릿 분류 725개. 약관: 템플릿은 출처 표기 필수, 되팔기·재배포 금지, AI 이미지는 표기 없이 무료. 광고·쿠키 안내 있음(동의 안 함).",
+      "where": "홈 → /presentation/category/templates/ → /terms-conditions/",
+      "look": "편집 가능한 도해·인포그래픽",
+      "tags": [
+        "#도해",
+        "#표기필수"
+      ],
+      "reuse": "보고서 도해"
+    },
+    {
+      "url": "https://slidesmania.com/",
+      "mode": "visual",
+      "result": "Slackey 로고체, 흰 바탕의 발표 템플릿. 저작권 안내: 개인·교육·업무 발표는 무료, SLIDESMANIA.COM 글자를 남겨야 하고 판매·재배포 금지.",
+      "where": "홈 → /copyright-and-legal-information/#license",
+      "look": "학교 수업용 분위기 템플릿",
+      "tags": [
+        "#교육용템플릿"
+      ],
+      "reuse": "교육 자료"
+    }
+  ],
+  "analysis": {
+    "intent": "제안서를 빨리 만들고 싶은 사람에게 저장을 얻으려는 목록",
+    "layout": "명령형 첫 줄, 번호 1~5에 이름 - 특징, 마지막에 '바로 써봐'",
+    "type": "글 게시물이라 글꼴 선택은 없음",
+    "color": "게시물 자체는 색이 없는 글",
+    "metrics": "글 1개·이름 5곳. 직접 센 수치: 연 곳 5/5, 페이지 표기 3,700개+(글은 3,600개+), 눈대중 1440×900",
+    "strength": "무료·가입 조건을 한 줄로 알려 줌",
+    "weakness": "'100% 무료'와 달리 출처 표기·글자 남기기 조건이 있고 일부는 구독제. 글에는 조건이 없음",
+    "apply": "템플릿을 받을 때 라이선스 조건을 먼저 적어 둠",
+    "avoid": "남의 템플릿을 그대로 제안서에 쓰지 않음(정해진 서식이 있으면 서식이 우선)",
+    "fit": "개인 작업의 장표 구도 참고 정도",
+    "compare": "서식이 정해진 문서에는 그대로 쓰지 않음. 음반 작업과는 관련이 적음"
+  },
+  "remaining": ""
+}

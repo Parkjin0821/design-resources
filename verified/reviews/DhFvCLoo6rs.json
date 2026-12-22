@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-22",
+  "title": "2027 Graphic & Branding Trends (영문) — designpick.lab",
+  "labels": [
+    "디자인트렌드/연도별",
+    "디자인트렌드/스타일별",
+    "브랜딩/아이덴티티",
+    "#2027"
+  ],
+  "total": 1,
+  "videos": 0,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "거의 검정 바탕의 영문판. 살구 알약과 번호 원, 흰·살구 큰 제목, 'Intentional Analog / Earthen Glow / Expressive Type / Brand System' 네 행과 아래 영문 계정 이름."
+    }
+  ],
+  "caption": "Earth tones over neon, systems over logos. 네 흐름(아날로그 결, 흙빛+Luminous Blue 한 점, 표현적 타이포, 브랜드 시스템)을 영어로 정리하고 같은 링크 모음을 붙였다. 국문판(designpick.daily)과 같은 내용.",
+  "links": [
+    {
+      "url": "https://link.inpock.co.kr/designpick",
+      "mode": "text",
+      "result": "디자인픽 링크 모음 26개: Mobbin, Refero, Savee, Recent, Landbook, Fonts In Use, Awwwards, Fontshare, Phosphor Icons, unDraw, Shapefest, Haikei, Texturelabs, Unblast, Shots, MockUPhone, Ls.graphics, Pixeden, MockupWorld, Figma 플러그인(Iconify, Unsplash, Icons8 BG Remover, Content Reel, Lorem Ipsum, LottieFiles, Figma to Code).",
+      "where": "링크 허브 전체 목록",
+      "look": "영감·글꼴·질감·목업 자료 이름",
+      "tags": [
+        "#링크허브",
+        "#자료목록"
+      ],
+      "reuse": "참고 자료 찾기"
+    },
+    {
+      "url": "https://fontsinuse.com/",
+      "mode": "text",
+      "result": "허브에서 한 곳을 골라 연 글꼴 사용 사례 아카이브. 주제(Art, Event, Film/TV 등)와 글꼴별로 찾는다.",
+      "where": "첫 화면 Topics",
+      "look": "주제별 사례 수",
+      "tags": [
+        "#사용사례",
+        "#글꼴검색"
+      ],
+      "reuse": "음반·공연 포스터의 실제 글꼴 사례"
+    },
+    {
+      "url": "https://www.wgsn.com/en/wgsn/press/press-releases/wgsn-and-coloro-reveal-colour-year-2027-luminous-blue-and-s-s-27-key",
+      "mode": "blocked",
+      "result": "WGSN 보도자료는 403. 검색 결과(WWD 등 2차)로는 Luminous Blue는 Pantone이 아니라 WGSN·Coloro의 2027년 색(Coloro 125-28-38)이다.",
+      "where": "보도자료",
+      "look": "열지 못함",
+      "tags": [
+        "#차단",
+        "#올해의색"
+      ],
+      "reuse": "색 출처 구분"
+    }
+  ],
+  "analysis": {
+    "intent": "국문 카드의 영어판으로 해외 독자에게 같은 요약을 내보낸 것이라고 해석했다.",
+    "layout": "국문판과 같은 위→아래 구조. 언어만 바뀌고 정렬선은 그대로다.",
+    "type": "영문 굵은 산세리프 제목과 작은 설명. 영문이라 줄 길이가 국문판보다 고르게 끊긴다.",
+    "color": "검정·흰색·살구(#f2a46b 추정) 세 색.",
+    "metrics": "눈대중 656×820(4:5), 4행 목록이 판의 약 60%.",
+    "strength": "같은 틀을 두 언어로 내는 방법을 보여 준다. 'color roles'처럼 시스템 항목이 구체적이다.",
+    "weakness": "예시 그림이 없고 Luminous Blue의 선정 주체를 밝히지 않았다.",
+    "apply": "포트폴리오의 영문 큰 제목·국문 설명 짝을 만들 때 같은 격자를 두 언어에 쓰는 예로 본다.",
+    "avoid": "국문판과 영문판을 두 건의 다른 근거로 세지 않는다.",
+    "fit": "두 언어 게시물·포트폴리오 설명.",
+    "compare": "TASTE·메모의 '포트폴리오 큰 제목은 영문' 방향과 맞는다. 한 점 강조색 권고는 TASTE와 부딪친다."
+  },
+  "remaining": "게시물 1장·캡션·분석은 끝. Luminous Blue 원문(WGSN)은 403으로 못 읽었고 링크 허브는 Fonts In Use 한 곳만 열었다."
+}

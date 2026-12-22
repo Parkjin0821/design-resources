@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-22",
+  "title": "AI 디자인 레퍼런스 사이트 TOP10 표 카드",
+  "labels": [
+    "SNS디자인/카드뉴스",
+    "디자인리소스/도구",
+    "UX디자인/탐색",
+    "#레퍼런스목록"
+  ],
+  "total": 1,
+  "videos": 1,
+  "slides": [
+    {
+      "n": 1,
+      "type": "video",
+      "duration_ms": 10728,
+      "watched_ms": 0,
+      "observed": "720×1280 영상이지만 여섯 구간 장면이 모두 같은 정지 카드. 좌상단 남색 'MR.K DATA LAB · AI-001' 배지, 제목 'AI 디자인 레퍼런스 사이트 TOP 10', 오른쪽 캐릭터, 가운데 10행 표(순위·사이트·특징·용도·무료·한국어·상업 사용·대상·별점), 아래 'AI 활용 TIP' 5칸과 댓글 유도. 표의 사이트: Pinterest, Behance, Dribbble, Awwwards, UI8, Muzli(muzli.design), Collect UI, Land-book, SaaSpirate, Mobbin."
+    }
+  ],
+  "caption": "글은 'AI-005 AI 디자인 레퍼런스 사이트 TOP10(실무편)'과 추천 TOP5(Pinterest·Behance·Dribbble·Awwwards·UI8)인데 카드에는 'AI-001'이라 번호가 어긋남(2026-12 게시).",
+  "links": [
+    {
+      "url": "https://www.pinterest.com/",
+      "mode": "visual",
+      "result": "Pin Sans, 흰 바탕. 첫 화면과 /ideas/ 모두 가입·로그인 벽(다시 열 때 /ideas/ 429). 카드의 '부분 무료' 표기.",
+      "where": "홈 → /ideas/",
+      "look": "로그인해야 쓰는 이미지 수집판",
+      "tags": [
+        "#무드보드"
+      ],
+      "reuse": "음반 분위기 판"
+    },
+    {
+      "url": "https://www.behance.net/",
+      "mode": "blocked",
+      "result": "2026-12-22 브라우저에서 응답 오류(ERR_HTTP_RESPONSE_CODE_FAILURE), 다른 가져오기 도구는 403. 창고의 2026-12-14 기록에는 열림으로 되어 있음.",
+      "where": "다음에 홈 다시 열기",
+      "look": "포트폴리오 사례",
+      "tags": [
+        "#포트폴리오"
+      ],
+      "reuse": "사례 구성"
+    },
+    {
+      "url": "https://dribbble.com/",
+      "mode": "visual",
+      "result": "Mona Sans, 가입 유도 벽. /search/album-cover 는 앨범 커버 시안 격자(짧은 영상 섞임).",
+      "where": "/search/album-cover",
+      "look": "앨범 커버 시안들",
+      "tags": [
+        "#앨범커버"
+      ],
+      "reuse": "커버 시안 비교"
+    },
+    {
+      "url": "https://www.awwwards.com/",
+      "mode": "visual",
+      "result": "Inter Tight, Site of the Day 제목 126px('AUTOPILOT', 확인일). /websites/portfolio/ 에 수상 포트폴리오 격자.",
+      "where": "홈 → /websites/portfolio/",
+      "look": "움직임이 있는 수상 포트폴리오",
+      "tags": [
+        "#수상작",
+        "#포트폴리오"
+      ],
+      "reuse": "음반 포트폴리오 개편"
+    },
+    {
+      "url": "https://ui8.net/",
+      "mode": "blocked",
+      "result": "Cloudflare '사람인지 확인' 화면(403)이라 내용은 못 봄. 확인 과정은 누르지 않음. 카드에는 'UI 키트·아이콘·템플릿, 부분 무료'.",
+      "where": "다음에 홈 다시 열기",
+      "look": "유료 UI 키트",
+      "tags": [
+        "#UI키트"
+      ],
+      "reuse": "화면 부품"
+    },
+    {
+      "url": "https://muz.li/inspiration/",
+      "mode": "visual",
+      "result": "카드에 적힌 muzli.design 은 주소가 풀리지 않음. 실제 Muzli는 muz.li. 제목 Instrument Serif 48px, 영감 모음 70개 이상.",
+      "where": "muz.li/inspiration/",
+      "look": "매일 갱신되는 영감 묶음",
+      "tags": [
+        "#세리프제목",
+        "#영감모음"
+      ],
+      "reuse": "주제별 묶음 탐색"
+    },
+    {
+      "url": "https://collectui.com/",
+      "mode": "visual",
+      "result": "Geist 44px, 가입 광고 창. /designs/music-player-ui-design-inspiration 에 음악 재생 화면 시안 모음.",
+      "where": "/designs/music-player-ui-design-inspiration",
+      "look": "재생 화면 시안",
+      "tags": [
+        "#음악플레이어"
+      ],
+      "reuse": "음반 웹 체험의 재생 장치"
+    },
+    {
+      "url": "https://land-book.com/",
+      "mode": "blocked",
+      "result": "Cloudflare '사람인지 확인' 화면(403)이라 내용은 못 봄. 창고의 2026-12-14 기록에는 열림(랜딩·포트폴리오 갤러리).",
+      "where": "다음에 홈 다시 열기",
+      "look": "랜딩 갤러리",
+      "tags": [
+        "#랜딩갤러리"
+      ],
+      "reuse": "첫 화면 구도"
+    },
+    {
+      "url": "https://saaspirate.com/",
+      "mode": "visual",
+      "result": "카드는 'SaaS 디자인 레퍼런스'라고 했지만 실제는 SaaS 평생 이용권·할인 거래 목록. /deals 도 거래 목록. 디자인 참고처가 아님.",
+      "where": "홈 → /deals",
+      "look": "소프트웨어 할인 목록(디자인 자료 아님)",
+      "tags": [
+        "#잘못분류"
+      ],
+      "reuse": "쓰지 않음"
+    },
+    {
+      "url": "https://mobbin.com/",
+      "mode": "visual",
+      "result": "saans 80px, 앱·웹 실제 화면 60만 장 이상(페이지 표기), 더 보려면 가입. /explore/mobile 격자.",
+      "where": "/explore/mobile",
+      "look": "실제 앱 화면과 흐름",
+      "tags": [
+        "#실제화면"
+      ],
+      "reuse": "화면 흐름 참고"
+    }
+  ],
+  "analysis": {
+    "intent": "시리즈 카드로 저장·댓글을 얻으려는 정보형 카드",
+    "layout": "로고 배지·제목·캐릭터 머리, 10행 표, 활용 팁 5칸, 댓글 유도의 네 층",
+    "type": "굵은 고딕 제목(남색·파랑 2색), 표 안은 아주 작은 글자",
+    "color": "흰 바탕에 남색·노랑·파랑, 순위 번호는 색 원",
+    "metrics": "영상 10.728초·720×1280, 표 10행·열 9개. 눈대중: 카드 안 가장 작은 글자가 높이의 약 0.8%로 휴대폰에서 읽기 어려움",
+    "strength": "무료·한국어·상업 사용을 한 표로 비교함",
+    "weakness": "muzli.design은 없는 주소, SaaSpirate는 디자인 자료가 아님, 번호 AI-001/005 불일치, '상업 사용 ○'는 레퍼런스 사이트에 맞지 않는 표시(남의 작업은 그대로 못 씀)",
+    "apply": "비교표를 만들 때 직접 확인한 날짜와 조건 칸을 둠",
+    "avoid": "확인 안 한 표를 그대로 믿고 옮기는 것, 한 장에 글자를 가득 채우는 구성",
+    "fit": "참고처 비교표의 틀로만",
+    "compare": "TASTE의 '큰 글자 하나·짧은 글'과 반대인 빽빽한 정보 카드. 수치·주소는 검증 후에만 씀"
+  },
+  "remaining": "영상 1개는 여섯 구간 정지 장면으로만 봄(재생 0ms). Behance·UI8·Land-book 세 곳은 접근 차단이라 내용 미확인."
+}

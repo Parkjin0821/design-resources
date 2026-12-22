@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-22",
+  "title": "Canva 2027 시각 트렌드 5 — medianna_marketing",
+  "labels": [
+    "디자인트렌드/연도별",
+    "디자인트렌드/스타일별",
+    "그래픽디자인/콜라주",
+    "#2027"
+  ],
+  "total": 5,
+  "videos": 0,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "'Canva Design Trends 2027' 머리, Archive Era. 가족 사진·박물관 표·편지·압화·레이스를 겹친 스크랩 콜라주 아래 큰 제목과 기울인 설명."
+    },
+    {
+      "n": 2,
+      "type": "image",
+      "observed": "Codebreaking. 유리 재질 복고 컴퓨터, 픽셀 아트, 숫자 격자, 키캡을 연보라 바탕에 배치."
+    },
+    {
+      "n": 3,
+      "type": "image",
+      "observed": "Rebel by Design. 찢은 펑크 콜라주, 형광 분홍·산성 노랑 위 흑백 인물."
+    },
+    {
+      "n": 4,
+      "type": "image",
+      "observed": "Slow Burn. 인물 사진 위 십자수, 레이스, 백합을 분홍 톤으로 덮었다."
+    },
+    {
+      "n": 5,
+      "type": "image",
+      "observed": "Wonderstruck. 드레스 차림으로 달리는 사람의 필름 사진에 나비·버섯·말·반짝임을 얹고 옅은 노랑을 깔았다."
+    }
+  ],
+  "caption": "(러시아어) Canva가 2027년 시각 트렌드 5가지를 발표했다며 어느 것이 좋은지 묻는 글.",
+  "links": [
+    {
+      "url": "https://www.canva.com/newsroom/news/canva-2027-design-trends/",
+      "mode": "blocked",
+      "result": "Canva 공식 발표 쪽은 403(확인 화면). 우회하지 않았다.",
+      "where": "Newsroom",
+      "look": "열지 못함",
+      "tags": [
+        "#차단"
+      ],
+      "reuse": "해당 없음"
+    },
+    {
+      "url": "https://www.canva.com/design-trends/",
+      "mode": "blocked",
+      "result": "Canva 트렌드 쪽도 403 확인 화면이었다.",
+      "where": "design-trends",
+      "look": "열지 못함",
+      "tags": [
+        "#차단"
+      ],
+      "reuse": "해당 없음"
+    },
+    {
+      "url": "https://www.smartcompany.com.au/marketing/perfect-is-out-canva-five-big-design-trends-for-2027/",
+      "mode": "text",
+      "result": "2차 보도: 5개 이름(Archive Era, Codebreaking, Slow Burn, Rebel by Design, Wonderstruck)이 게시물과 일치. 검색 증가 예: junk journal +249%, vibe coding +334%, craft paper +196%, punk poster +31%, whimsy +720%.",
+      "where": "기사 본문 1~5 절",
+      "look": "흐름별 검색어 증가",
+      "tags": [
+        "#2차보도"
+      ],
+      "reuse": "흐름 이름과 근거 확인"
+    }
+  ],
+  "analysis": {
+    "intent": "발표 자료를 장당 하나씩 옮겨 고르게 하는 소식형 게시물이라고 해석했다.",
+    "layout": "장마다 머리 → 그림(약 60%) → 큰 이름 → 기울인 설명 → 작성자 표시의 같은 틀.",
+    "type": "굵은 영문 큰 제목과 기울인 작은 설명의 두 단계. 흐름의 차이는 글꼴보다 그림이 맡는다.",
+    "color": "흐름마다 그림 색이 다르다: 갈색 기록물, 연보라, 형광 분홍·노랑, 분홍, 옅은 노랑. 값은 눈대중이다.",
+    "metrics": "눈대중 820×820. 그림 영역 약 60%, 장 수 5개(흐름당 1장).",
+    "strength": "같은 틀에서 그림만 바꿔 흐름 차이가 분명하다. Archive Era·Slow Burn은 실제 재료 질감이 구체적이다.",
+    "weakness": "설명이 짧고 적용 예가 없다. 공식 원문 대신 캡처를 옮긴 것이어서 수치는 원문 확인이 필요하다.",
+    "apply": "음반 커버·속지: Archive Era(가족 사진·표·편지)는 회상 곡, Rebel(찢은 콜라주)은 힙합 싱글, Codebreaking(픽셀·격자)은 전자음 곡의 모션 소재로 시험한다.",
+    "avoid": "다섯 흐름의 장식을 한 화면에 섞지 않는다. 반짝임·스티커를 뜻 없이 얹지 않는다.",
+    "fit": "무드보드, 음반별 방향 정하기.",
+    "compare": "TASTE의 '낙서·배지·반짝이를 덧붙여 고치지 않기'에 비춰 Wonderstruck 장식은 콘셉트가 있을 때만 쓴다."
+  },
+  "remaining": "게시물 5장·캡션·분석은 끝. Canva 공식 발표 쪽은 403 확인 화면이라 읽지 못했고 이름은 2차 보도로만 대조했다."
+}

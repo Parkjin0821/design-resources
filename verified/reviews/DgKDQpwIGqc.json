@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-22",
+  "title": "Presenton: 주제나 문서로 PPTX를 만드는 오픈소스 도구",
+  "labels": [
+    "디자인리소스/도구",
+    "AI디자인/워크플로",
+    "발표자료/PPT",
+    "#오픈소스",
+    "#로컬AI"
+  ],
+  "total": 1,
+  "videos": 0,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "예시 장 12개를 4열×3행으로 모은 그림. 흰 바탕에 보라 강조, 번호가 붙은 제품 개요·목차·문제·해결·명언(어둡게 누른 사진)·시장 규모 막대(파랑·빨강·초록이 부딪힘)·경쟁 우위·비교표·검증·성과 150+·200+·95%·팀."
+    }
+  ],
+  "caption": "별 1.2만 개의 무료 앱 Presenton 소개: 주제 한 줄이나 문서로 고칠 수 있는 PPTX·PDF 생성, 한국어 지원, ChatGPT 계정 로그인 또는 Ollama 로컬 모델, 데스크톱 앱은 베타. 온라인 AI를 쓰면 문서가 그 회사로 가니 사내 자료는 로컬 모델을 쓰고, 숫자·내용은 발표 전에 직접 확인하라고 적었다. 답글에 GitHub·설치 주소와 Apache-2.0.",
+  "links": [
+    {
+      "url": "https://github.com/presenton/presenton",
+      "mode": "visual",
+      "result": "별 12.4k, 포크 1.9k, Apache-2.0, 확인 전날 커밋, electron 0.9.13-beta. Docker 자가 설치 또는 Mac·Windows·Linux 앱. Ollama·LM Studio·OpenAI·Gemini 등 연결, 글·문서·내 PowerPoint 디자인에서 생성, 고칠 수 있는 PPTX 내보내기와 API.",
+      "where": "저장소 README",
+      "look": "지원 모델과 내보내기 방식",
+      "tags": [
+        "#오픈소스",
+        "#PPTX생성"
+      ],
+      "reuse": "발표 초안 뼈대"
+    },
+    {
+      "url": "https://presenton.ai/download",
+      "mode": "visual",
+      "result": "Windows(Microsoft Store)·macOS·Linux(deb, AppImage) 베타 설치 안내, 데스크톱 무료·사용 제한 없음이라는 문답. 설치 파일은 받지 않았다.",
+      "where": "내려받기 쪽 → 문답",
+      "look": "설치 조건",
+      "tags": [
+        "#설치안내"
+      ],
+      "reuse": "도구 검토"
+    },
+    {
+      "url": "https://presenton.ai/",
+      "mode": "visual",
+      "result": "오픈소스 AI 발표자료 도구 소개, 클라우드판과 설치판 비교. 쿠키 배너는 동의하지 않았다.",
+      "where": "홈 첫 화면 → 비교",
+      "look": "두 판의 차이",
+      "tags": [
+        "#AI발표"
+      ],
+      "reuse": "도구 검토"
+    },
+    {
+      "url": "https://ollama.com/",
+      "mode": "visual",
+      "result": "내 PC나 클라우드에서 모델을 돌리는 도구. Pro 연 결제 월 16.67달러, Max 100달러 표기.",
+      "where": "홈 → 가격",
+      "look": "로컬 모델 연결",
+      "tags": [
+        "#로컬AI"
+      ],
+      "reuse": "사내 자료용 생성"
+    },
+    {
+      "url": "https://chatgpt.com/",
+      "mode": "blocked",
+      "result": "403으로 접속이 막혔다. 우회하지 않았다.",
+      "where": "첫 화면",
+      "look": "접근 제한",
+      "tags": [
+        "#접근제한"
+      ],
+      "reuse": "없음"
+    }
+  ],
+  "analysis": {
+    "intent": "보고서 초안·회의 자료처럼 뼈대부터 필요한 발표를 무료로 만드는 도구를 알리려는 것.",
+    "layout": "12장 예시를 번호 격자로 모아 피치덱 순서를 보여 준다.",
+    "type": "영문 산세리프 제목과 작은 본문. 서체 미확인.",
+    "color": "흰 바탕에 보라 강조, 차트만 파랑·빨강·초록.",
+    "metrics": "눈대중: 787×584 그림에 4열×3행, 칸 하나 폭 23% 안팎. GitHub 별 12.4k 확인.",
+    "strength": "문제→해결→시장→경쟁→지표→팀 순서가 갖춰져 있다.",
+    "weakness": "예시 디자인은 흔한 템플릿 수준이고 차트 색이 부딪힌다.",
+    "apply": "사내 자료는 로컬 모델로 초안 뼈대만 만든 뒤 정해진 양식으로 옮긴다(설치는 따로 확인 후).",
+    "avoid": "사내 자료를 온라인 AI에 넣기, 생성 숫자 검수 없이 쓰기.",
+    "fit": "발표 초안 만들기.",
+    "compare": "AI 티를 피하는 취향상 결과 디자인은 그대로 쓰지 않는다."
+  },
+  "remaining": "chatgpt.com은 403으로 열지 못했고 Presenton은 설치·실행하지 않아 결과 품질은 확인하지 못했다."
+}

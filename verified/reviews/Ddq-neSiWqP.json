@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-22",
+  "title": "PPT 레퍼런스 사이트 7곳 (ppt_hunter)",
+  "labels": [
+    "디자인리소스/도구",
+    "발표자료/피치덱",
+    "발표자료/PPT",
+    "포트폴리오/취업",
+    "#레퍼런스사이트",
+    "#IR실물"
+  ],
+  "total": 8,
+  "videos": 0,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "표지. 검정→주황 그라데이션, 초록 알약 '피피티 꿀팁', 초록·주황·흰 3줄 '피피티 고인물만 아는 / 레퍼런스 사이트 모음집', 3D 엄지."
+    },
+    {
+      "n": 2,
+      "type": "image",
+      "observed": "흰 장: 검정 제목 막대 '1. KIND.KRX', 사이트 화면, 홈→상장법인상세정보→IR자료실 경로 2줄, 옅은 살구색 큰 01."
+    },
+    {
+      "n": 3,
+      "type": "image",
+      "observed": "2. 38커뮤니케이션: IR자료실(IPO) 화면과 첫 번째보다 질이 좋다는 2줄, 02."
+    },
+    {
+      "n": 4,
+      "type": "image",
+      "observed": "3. 노트폴리오: UI/UX 분류 작품 격자 화면, 03."
+    },
+    {
+      "n": 5,
+      "type": "image",
+      "observed": "4. 핀터레스트: '포트폴리오' 검색 화면, 한국 사람이 잘 만든다는 말, 04."
+    },
+    {
+      "n": 6,
+      "type": "image",
+      "observed": "5. 비핸스: UI/UX 작품 화면, 05."
+    },
+    {
+      "n": 7,
+      "type": "image",
+      "observed": "6. 29CM: PT 구역 화면, 06."
+    },
+    {
+      "n": 8,
+      "type": "image",
+      "observed": "7. 플러스엑스: 배치·그래프·표가 좋다는 설명과 작업 화면, 07."
+    }
+  ],
+  "caption": "좋은 레퍼런스를 AI에 넣으면 좋다는 짧은 글(2026-09-24).",
+  "links": [
+    {
+      "url": "https://kind.krx.co.kr/",
+      "mode": "visual",
+      "result": "한국거래소 공시 홈. 오늘 공시 목록과 아래 IR자료실 묶음. 나눔고딕.",
+      "where": "홈 → 아래 IR자료실 묶음",
+      "look": "IR 자료가 모이는 입구",
+      "tags": [
+        "#공시",
+        "#IR실물"
+      ],
+      "reuse": "IR 조사 출발점"
+    },
+    {
+      "url": "https://kind.krx.co.kr/corpgeneral/irschedule.do?method=searchIRScheduleMain&gubun=iRMaterials",
+      "mode": "visual",
+      "result": "IR자료실: 시장·회사·제목·기간 검색과 번호·회사명·일자·제목·첨부 표(860건, 58쪽). 첨부는 받지 않았다.",
+      "where": "IR일정/IR자료실 → 검색 표",
+      "look": "업종·회사별 실제 IR 자료 찾기",
+      "tags": [
+        "#IR실물",
+        "#검색표"
+      ],
+      "reuse": "사업계획서·IR 장 순서 조사"
+    },
+    {
+      "url": "https://www.38.co.kr/",
+      "mode": "visual",
+      "result": "촘촘한 옛 포털형 비상장·공모 정보 홈(굴림).",
+      "where": "홈 → IPO 메뉴",
+      "look": "IR 자료 입구",
+      "tags": [
+        "#공모정보"
+      ],
+      "reuse": "IR 조사"
+    },
+    {
+      "url": "http://www.38.co.kr/html/ipo/ir_data.php",
+      "mode": "visual",
+      "result": "IR자료실(IPO): 회사명·코드·날짜가 붙은 파란 상자 목록이 날짜순으로 10쪽 넘게 이어진다. 파일은 열지 않았다.",
+      "where": "IR자료실(IPO) 목록",
+      "look": "상장 직전 회사의 IR 덱",
+      "tags": [
+        "#IR실물"
+      ],
+      "reuse": "투자 발표 장 구성 조사"
+    },
+    {
+      "url": "https://notefolio.net/",
+      "mode": "visual",
+      "result": "국내 창작자 작품 모음(Pretendard). 홍보 팝업은 '닫기'로 닫았다.",
+      "where": "홈 작품 격자",
+      "look": "국내 작품 동향",
+      "tags": [
+        "#작품격자"
+      ],
+      "reuse": "포트폴리오 조사"
+    },
+    {
+      "url": "https://notefolio.net/?keywords=UI%2FUX",
+      "mode": "visual",
+      "result": "UI/UX 검색: 정사각 썸네일 4열과 조회·좋아요 수.",
+      "where": "UI/UX 분류 목록",
+      "look": "작업 표지 만드는 법",
+      "tags": [
+        "#4열정사각"
+      ],
+      "reuse": "작업 썸네일"
+    },
+    {
+      "url": "https://kr.pinterest.com/search/pins/?q=%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4",
+      "mode": "visual",
+      "result": "'포트폴리오' 검색 결과가 로그인 창 뒤로 첫 화면만 보였다. 로그인하지 않았고 내려 보지 못했다.",
+      "where": "검색 첫 화면",
+      "look": "핀 표지 모음",
+      "tags": [
+        "#핀모음"
+      ],
+      "reuse": "표지 아이디어"
+    },
+    {
+      "url": "https://www.behance.net/galleries/ui-ux",
+      "mode": "blocked",
+      "result": "접속 오류(ERR_HTTP_RESPONSE_CODE_FAILURE)로 열리지 않았다. 홈도 같았다.",
+      "where": "UI/UX 갤러리 주소",
+      "look": "접근 제한",
+      "tags": [
+        "#접근제한"
+      ],
+      "reuse": "없음"
+    },
+    {
+      "url": "https://www.29cm.co.kr/",
+      "mode": "visual",
+      "result": "편집 매장 홈. 29CM 전용 서체, Special-Order·Showcase·PT·29Magazine 큰 영문 메뉴와 잡지식 상품 카드. 바닥글에 자동화 도구 대리 활동 제한 안내가 있다.",
+      "where": "홈 첫 화면",
+      "look": "큰 영문 메뉴 네 개",
+      "tags": [
+        "#초대형메뉴",
+        "#편집숍카드"
+      ],
+      "reuse": "포트폴리오 상단 메뉴"
+    },
+    {
+      "url": "https://www.29cm.co.kr/store/pt/history",
+      "mode": "visual",
+      "result": "PT 지난 목록: HISTORY·NOW·COMING 탭 아래 2열 큰 사진 배너, 가운데 흰 브랜드 글자만. 첫 화면까지만 보고 멈췄다.",
+      "where": "PT → HISTORY 탭",
+      "look": "사진 위 브랜드 글자 하나",
+      "tags": [
+        "#사진위워드마크",
+        "#2열배너"
+      ],
+      "reuse": "작업 목록, 음반 커버 묶음"
+    },
+    {
+      "url": "https://www.plus-ex.com/",
+      "mode": "visual",
+      "result": "국내 디자인 회사. 파랑·노랑 도형 위 초대형 압축 'SHOWROOM / ENTER', 147 경험 배지, 01/10 장 넘김. Roboto + Noto Sans KR.",
+      "where": "홈 첫 화면 → 장 넘김",
+      "look": "초대형 압축 영문 입장 화면",
+      "tags": [
+        "#초대형압축영문",
+        "#장번호"
+      ],
+      "reuse": "포트폴리오 첫 화면"
+    },
+    {
+      "url": "https://www.plus-ex.com/experience",
+      "mode": "visual",
+      "result": "왼쪽에 ALL·BX·UX 초대형 필터(선택은 채움, 나머지는 외곽선), 세로로 긴 타일 4열, '147 eXperience'와 수상 수.",
+      "where": "Experience 목록",
+      "look": "글자 필터 + 세로 타일",
+      "tags": [
+        "#외곽선대채움필터",
+        "#4열세로타일"
+      ],
+      "reuse": "포트폴리오 작업 목록"
+    }
+  ],
+  "analysis": {
+    "intent": "실제 투자·제안에 쓰인 자료와 좋은 화면을 찾는 곳을 한 번에 알려 주려는 것.",
+    "layout": "표지 뒤 7장이 같은 틀: 검정 제목 막대(번호·이름) → 사이트 화면 → 2줄 설명 → 옅은 큰 번호.",
+    "type": "표지는 굵은 고딕 3줄, 내지는 막대 속 흰 글. 서체 미확인.",
+    "color": "표지 검정→주황 + 초록, 내지 흰 바탕·검정 막대·살구 번호.",
+    "metrics": "눈대중: 제목 막대는 장 높이의 12%, 사이트 화면 44%, 번호 01~07, 8장 4:5.",
+    "strength": "실제 IR 자료가 모이는 곳 두 군데를 넣어 시안 모음만 보는 한계를 넘는다.",
+    "weakness": "고른 기준 설명이 2줄뿐이고 캡처가 작아 글자는 안 보인다.",
+    "apply": "IR·사업계획서를 만들기 전에 같은 업종 실물을 먼저 보고 장 순서·표 방식을 숫자로 적는다.",
+    "avoid": "남의 IR 내용·그림 복사, 받은 자료의 저장소 업로드.",
+    "fit": "PPT 조사 출발점과 포트폴리오 개편.",
+    "compare": "실물 자료를 먼저 보는 취향·작업 순서와 맞는다."
+  },
+  "remaining": "Behance는 접속 오류로 보지 못했고 Pinterest는 로그인 창 때문에 첫 화면만 봤다. KIND·38의 첨부 IR 파일은 열지 않았다. 29CM은 자동화 도구 제한 안내가 있어 PT 지난 목록 첫 화면에서 멈췄다."
+}

@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-22",
+  "title": "포스터 레퍼런스를 찾을 때 먼저 여는 사이트 5곳",
+  "labels": [
+    "포스터/타이포그래피",
+    "디자인스튜디오/아카이브",
+    "포스터/영화",
+    "#포스터아카이브",
+    "#색검색"
+  ],
+  "total": 1,
+  "videos": 0,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "첨부 사진·영상이 없는 글 게시물이라 글 자체를 1장으로 셈. 번호 1~5로 사이트 이름과 한 줄 설명(글자 포스터 전문, 독일어권 수상 포스터, 1912년부터의 영화 포스터, 색으로 찾기, 뉴욕 포스터 박물관). 주소 없이 이름만."
+    }
+  ],
+  "caption": "디자이너라면 저장해 두라며 포스터 레퍼런스를 찾을 때 먼저 여는 곳 5곳을 소개(2026-12-12).",
+  "links": [
+    {
+      "url": "https://www.typographicposters.com/",
+      "mode": "visual",
+      "result": "2008년부터 모은 글자·그래픽 포스터 모음. 첫 화면은 여백 없는 포스터 벽, 본문 Meta/Meta Serif 17px 흑백. /archive 는 12,363점·45개국(페이지 표기), 색 띠 필터와 기법 필터(움직이는 포스터 포함), 점마다 작가·제목·연도·나라·인쇄 방식·판형(F4 895×1280, A0 841×1189 등) 표기. 검색과 모음 만들기는 로그인 필요.",
+      "where": "홈 → /archive (위 색 띠 필터, 아래로 내려 격자)",
+      "look": "판형·인쇄 방식까지 적힌 최신 글자 포스터 1만 점대",
+      "tags": [
+        "#글자초대형",
+        "#스위스포스터",
+        "#색필터"
+      ],
+      "reuse": "음반 커버·공연 포스터의 글자 배치"
+    },
+    {
+      "url": "https://100-beste-plakate.de/",
+      "mode": "visual",
+      "result": "독일·오스트리아·스위스 올해의 포스터 100선. 회색 rgb(230,230,230) 바탕, Helvetica Now Display, 큰 글 83px/400. 2027 공모 접수 2027-01-17까지라는 안내. /plakate/filter/jahr:2025/ 는 4열 수상작에 제목·디자이너·나라·연도.",
+      "where": "홈 → 'Plakate' → jahr:2025 필터",
+      "look": "해마다 뽑힌 실물 인쇄 포스터의 현재 경향",
+      "tags": [
+        "#스위스그리드",
+        "#실험타이포"
+      ],
+      "reuse": "공연·전시 포스터, 음반 뒷면"
+    },
+    {
+      "url": "http://www.impawards.com/",
+      "mode": "visual",
+      "result": "영화 포스터 모음. 1912년 자료부터라고 적힘. 검정 바탕에 연두 링크, Helvetica/Arial 14px. /designers/index.html 은 포스터 제작사·작가별 작품 수 목록. 광고가 섞여 있음.",
+      "where": "홈 → /designers/index.html (제작사 이름 옆 작품 수)",
+      "look": "한 영화의 여러 판 포스터와 만든 회사",
+      "tags": [
+        "#키아트",
+        "#판본비교"
+      ],
+      "reuse": "음반 티저를 여러 판으로 나눌 때"
+    },
+    {
+      "url": "https://www.designspiration.com/",
+      "mode": "visual",
+      "result": "이미지·색 검색 모음. Inter, 큰 제목 48px·자간 -2px. 아래로 더 보려면 가입하라는 벽. /color/ad8272/ 처럼 색 코드 주소로 그 색의 모음이 열림(가입 벽 전까지만).",
+      "where": "/color/<6자리 색코드>/",
+      "look": "색 코드 하나로 묶인 작업",
+      "tags": [
+        "#색검색",
+        "#무드보드"
+      ],
+      "reuse": "앨범 색 정하기"
+    },
+    {
+      "url": "https://posterhouse.org/",
+      "mode": "visual",
+      "result": "뉴욕 포스터 박물관. 제목 Futura Maxi 52px, 본문 Tiempos Text 20px, 흰 바탕. 전시 'Sculpting Sound: Günther Kieser's Music Posters'(2026-11-12~2027-04-11)의 Selected Images 8점: Fleetwood Mac 1970(인형 얼굴), Braun HiFi 1980(음향기기로 조립한 기타), Miles Davis Group 1970(얼굴 위 채색), Jefferson Airplane 1968(입이 놀이시설 입구), Berliner Jazztage '77(날개로 가린 얼굴), Grateful Dead 1970(모자 쓴 해골 가면), Santana 1971(못으로 덮인 나비), David Bowie 1983(자기 위에 겹쳐 투사). 소개글은 입체 모형·콜라주를 직접 만들었다고 설명.",
+      "where": "홈 'On View' → /exhibition/sculpting-sound-gunther-kiesers-music-posters/ 중간 Selected Images(위에서 약 3,000px)",
+      "look": "손으로 만든 모형·콜라주를 찍어 주인공 하나로 세우고 가수 이름 글자를 얹음",
+      "tags": [
+        "#음악포스터",
+        "#모형촬영",
+        "#콜라주"
+      ],
+      "reuse": "음반 커버의 주인공 사물 만들기, 공연 포스터"
+    }
+  ],
+  "analysis": {
+    "intent": "포스터 작업 전에 저장해 둘 곳을 짧게 알려 저장·팔로우를 얻으려는 글",
+    "layout": "첫 줄 '저장해둬', 둘째 줄 주제, 번호 1~5에 이름 - 한 줄 특징",
+    "type": "글 게시물이라 글꼴 선택은 없음. 번호와 붙임표로만 위계를 만듦",
+    "color": "게시물 자체는 색이 없는 글",
+    "metrics": "글 1개·이름 5곳·주소 0개. 직접 확인한 수치: typographicposters 12,363점·45개국(페이지 표기), 화면은 1440×900에서 눈대중",
+    "strength": "다섯 곳의 쓰임(글자·수상작·영화·색·박물관)이 겹치지 않음",
+    "weakness": "주소가 없어 이름으로 찾아야 하고, 두 곳은 가입·회원 기능이 있음",
+    "apply": "음반 포스터 시안 전에 typographicposters 색 필터와 Poster House 음악 포스터전을 먼저 봄",
+    "avoid": "영화 키아트의 인물 합성 관습을 음반에 그대로 옮기지 않음",
+    "fit": "음반 포스터·커버 작업의 첫 조사",
+    "compare": "TASTE의 '큰 글자 하나가 주인공'·'레퍼런스 표 먼저' 규칙에 바로 쓰는 재료"
+  },
+  "remaining": ""
+}

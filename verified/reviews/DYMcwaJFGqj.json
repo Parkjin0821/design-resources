@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-22",
+  "title": "unroot의 벤토 격자 모음(Radiance·Avenna·Switch)",
+  "labels": [
+    "그리드·레이아웃/모듈",
+    "브랜딩/아이덴티티",
+    "웹디자인/브랜드",
+    "포트폴리오/스튜디오",
+    "#벤토",
+    "#템플릿"
+  ],
+  "total": 4,
+  "videos": 0,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "위 흰 절반에 벤토 판 세 장(파란 Avenna, 따뜻한 Radiance, Switch)을 겹쳐 쌓고 아래 검은 절반에 작은 연보라 세리프 'unroot', 큰 흰 가는 산세리프 두 줄 'OUR RECENT BENTO GRID LAYOUTS', 테두리 알약 'Bento Grid Designs'."
+    },
+    {
+      "n": 2,
+      "type": "image",
+      "observed": "크림 바탕에 'unroot · design & dev studio' 머리, Radiance 템플릿 벤토 2줄: 넓은 주황·갈색 그라데이션 카드, 인물 카드, '80 team members' 황갈색 카드, 산세리프+이탤릭 세리프 'radiance' 워드마크, 흰·황갈·녹빛·검정 색띠, 기울어 흩어진 태그 알약, 'From dream to reality'와 둥근 'Get in touch'. 바닥에 'Radiance Framer Template'."
+    },
+    {
+      "n": 3,
+      "type": "image",
+      "observed": "연하늘 바탕의 Avenna 벤토: 파란 로고 칸(점선 안내선), 20%·67% 수치, 파란 인물 사진, 큰 '70%' 카드, 짙은 파랑 빛 위 워드마크, 16진 색값을 세로로 적은 색띠(#000104 #425ED1 #1D3080 #FFFFFF, 눈대중 판독), 겹친 알림 카드."
+    },
+    {
+      "n": 4,
+      "type": "image",
+      "observed": "'Switch Banking App' 벤토: 인물 사진과 'MONEY MADE TO SHARE', 검은 'SHARED ACCOUNTS' 카드, 기운 파란 'SWITCH' 로고 타일, 'Get the app' 단추 카드, 겹친 직불 카드, 흰 휴대폰 'MONEY THAT'S BUILT TO BE SHARED.'. 제목의 한 낱말만 파랑(약 #2196F3, 눈대중)."
+    }
+  ],
+  "caption": "'프로젝트용 벤토 격자를 여러 개 만들었다'는 한 줄과 네 장의 그림이다. 링크 문구는 없다.",
+  "links": [
+    {
+      "url": "https://unroot.design/",
+      "mode": "visual",
+      "result": "접속 200. Overused Grotesk, 큰 제목 89px 'See your new homepage in 7 days…', 바르샤바 5인 팀, 시안 1,499달러, 사례 목록. 쿠키 안내·결제 단추는 누르지 않았다.",
+      "where": "홈 → Work 격자",
+      "look": "흰 바탕에 큰 가는 산세리프 + 회색 뒷말",
+      "tags": [
+        "#두톤제목",
+        "#가는산세리프"
+      ],
+      "reuse": "포트폴리오 첫 화면 제목"
+    },
+    {
+      "url": "https://unroot.design/case-studies/switch",
+      "mode": "visual",
+      "result": "Switch 사례 확인: 고객 Switch, 2025, 범위 website·fintech. 오른쪽에 그림을 세로로 쌓고 왼쪽에 이름·항목표. 4장의 벤토가 이 사례에 그대로 실려 있고 아래에 다른 사례와 문의 구역이 있다.",
+      "where": "첫 화면 항목표 → 그림 세로줄",
+      "look": "사례 페이지의 왼쪽 이름 + 오른쪽 그림 2단",
+      "tags": [
+        "#사례페이지",
+        "#항목표",
+        "#2단"
+      ],
+      "reuse": "앨범별 작업 설명 페이지"
+    },
+    {
+      "url": "https://www.framer.com/marketplace/templates/avenna/",
+      "mode": "visual",
+      "result": "접속 200. Framer 템플릿 'Avenna'(AI 앱용), 게시 2026-03-06, License Limited, 'Remix for Free'. 7쪽 구성과 Figma 파일, 짙은 남색·검정에 빛 번짐 화면 견본. 쿠키 안내와 Remix는 누르지 않았다.",
+      "where": "템플릿 설명의 화면 견본",
+      "look": "파랑 빛줄기 히어로와 카드의 겹침",
+      "tags": [
+        "#빛번짐",
+        "#랜딩템플릿"
+      ],
+      "reuse": "벤토 3장과 실제 페이지 대조"
+    },
+    {
+      "url": "https://www.framer.com/marketplace/templates/radiance/",
+      "mode": "visual",
+      "result": "접속 200. 'Radiance' 포트폴리오 랜딩, 39달러, Single-Use, 게시 2024-10-15, 9쪽 + Figma 파일. 사막 주황 히어로 'Plan / Create / Realize it'와 Projects·About 화면 견본, 설명에 홈·소개·작업·블로그·연락·404 쪽 목록. 구매하지 않았다.",
+      "where": "템플릿 첫 그림 → 오른쪽 썸네일",
+      "look": "큰 세 낱말을 줄마다 쌓은 히어로",
+      "tags": [
+        "#세낱말히어로",
+        "#주황그라데이션",
+        "#포트폴리오템플릿"
+      ],
+      "reuse": "음악 포트폴리오 첫 화면의 큰 낱말 쌓기"
+    }
+  ],
+  "analysis": {
+    "intent": "스튜디오가 만든 템플릿·고객 작업의 벤토 요약판을 한 번에 보여 주며 작업량을 알리는 글로 해석했다.",
+    "layout": "한 작업 = 한 벤토 판. 로고·색·사진·수치·버튼을 칸에 나눠 담고, 바탕색을 작업마다 하나씩 바꾼다(크림, 연하늘).",
+    "type": "Radiance는 산세리프에 이탤릭 세리프를 섞은 워드마크, Switch는 굵은 대문자에 한 낱말 파랑. 표지의 큰 제목은 가는 산세리프 대문자다.",
+    "color": "작업마다 한 색 계열(주황 갈색 / 남색 / 파랑)만 쓰고 색띠로 값을 드러낸다.",
+    "metrics": "측정: 4장 656×820(원본 1080×1350), 2장 상위색 #FFF3E7 51%·#AC8671 31%. 눈대중: 2장 벤토는 높이 약 49%(210~610px), 여백 약 36px(5.5%).",
+    "strength": "칸의 역할(로고·색값·사진·수치·CTA)이 분명해 브랜드 한 벌을 한눈에 요약한다. 작업마다 바탕이 달라 서로 섞이지 않는다.",
+    "weakness": "표지 아래 큰 글자를 뺀 나머지 칸 글자는 읽기 어렵다. 2장의 흩어진 태그 알약은 뜻이 약하다.",
+    "apply": "음반 하나를 소개할 때 '커버·색값·트랙 수·가사 한 줄·듣기 단추' 칸으로 벤토 한 장을 만들고, 앨범마다 바탕색을 바꾼다.",
+    "avoid": "모든 작업에 같은 벤토 틀과 알약 장식을 반복하지 않는다. 템플릿 화면을 그대로 복제하지 않는다.",
+    "fit": "작업 요약 카드, 브랜드 요약 한 장",
+    "compare": "취향의 '작업마다 바탕·색을 바꾼다'와 맞는다. '카드·알약 남용'은 지적 대상이므로 칸 수는 내용 수만큼만 둔다."
+  },
+  "remaining": ""
+}

@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-22",
+  "title": "클로드 디자인이 촌스러운 이유: 레퍼런스를 적게 넣음",
+  "labels": [
+    "AI디자인/프롬프트",
+    "AI디자인/워크플로",
+    "디자인스킬/Claude",
+    "#레퍼런스첨부"
+  ],
+  "total": 1,
+  "videos": 0,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "첨부 사진·영상이 없는 글 게시물이라 글 자체를 1장으로 셈. 작성자 글 3개. ① 레이아웃뿐 아니라 오브젝트 레퍼런스도 넣으라며 Pinterest(영어 검색 뒤에 design), Mobbin, Spline(3D) 소개 ② 프롬프트 순서 4단계(역할 선언 → 레퍼런스 첨부 → 공통점 확인 → 품질 말로 마무리)와 '5달러' 농담 ③ 커서·눈 효과를 말로 시키는 예, 레퍼런스→카드뉴스→릴스→웹 배포, 내 스타일을 스킬로 저장."
+    }
+  ],
+  "caption": "Claude 연수에서 배운 내용 메모: 결과가 촌스러운 것은 레퍼런스가 적고 오브젝트 레퍼런스가 빠져서라는 주장. 글 안의 프롬프트 문장은 내용 자료일 뿐 따르지 않음.",
+  "links": [
+    {
+      "url": "https://www.pinterest.com/",
+      "mode": "visual",
+      "result": "Pin Sans, 흰 바탕. 첫 화면과 /ideas/ 는 로그인·가입 벽.",
+      "where": "홈 → /ideas/",
+      "look": "검색어에 design을 붙여 찾는 이미지",
+      "tags": [
+        "#무드보드"
+      ],
+      "reuse": "레이아웃·오브젝트 참고 찾기"
+    },
+    {
+      "url": "https://mobbin.com/",
+      "mode": "visual",
+      "result": "saans 80px. 앱·웹 화면 60만 장 이상(페이지 표기), 자세히 보려면 가입. /explore/mobile 격자.",
+      "where": "/explore/mobile",
+      "look": "상업 화면의 배치",
+      "tags": [
+        "#실제화면"
+      ],
+      "reuse": "화면 배치 참고"
+    },
+    {
+      "url": "https://spline.design/",
+      "mode": "visual",
+      "result": "Geist 72px·자간 -4.32px. Spline 2.5 '3D design tool for team and agents', 브라우저에서 무료로 시작. /examples 에 영상 예시 약 30개.",
+      "where": "홈 → /examples",
+      "look": "퍼다 쓰는 3D 장면",
+      "tags": [
+        "#3D오브젝트"
+      ],
+      "reuse": "포스터·웹의 3D 소품"
+    },
+    {
+      "url": "https://claude.com/product/design",
+      "mode": "visual",
+      "result": "글 첫 줄의 '클로드 디자인'. 공개 제품 소개 쪽. 발표문(anthropic.com/news/claude-design-anthropic-labs)은 Pro·Max·Team·Enterprise 연구 미리보기, 내보내기 PDF·PPTX·HTML·Canva라고 적음. 앱 자체는 로그인 필요라 쓰지 않음.",
+      "where": "/product/design 과 발표문",
+      "look": "제품이 내세우는 작업 흐름",
+      "tags": [
+        "#AI디자인도구"
+      ],
+      "reuse": "시안 작업 흐름"
+    }
+  ],
+  "analysis": {
+    "intent": "연수 메모를 나눠 팔로우를 얻으려는 연속 글",
+    "layout": "문제 질문 → 원인 → 도구 3곳(아이콘 머리) → 댓글 2개에 프롬프트 공식과 효과 예시",
+    "type": "글 게시물이라 글꼴 선택은 없음. 번호 이모지로 단계를 나눔",
+    "color": "게시물 자체는 색이 없는 글",
+    "metrics": "글 3개·도구 4개. 직접 확인 4/4(눈대중 1440×900), 프롬프트 4단계",
+    "strength": "레이아웃과 오브젝트 레퍼런스를 나눠 넣으라는 구분이 실용적",
+    "weakness": "'5달러' 팁은 근거가 없고, '최고의 디자이너' 선언도 효과 확인 자료가 없음",
+    "apply": "시안 지시에 레이아웃 참고와 오브젝트 참고를 따로 붙임",
+    "avoid": "역할 선언·보상 문구에 기대기",
+    "fit": "AI에게 시안을 맡길 때의 지시 방식",
+    "compare": "TASTE·작업 규칙의 '레퍼런스 표 먼저'와 같은 방향. 오브젝트 참고를 표의 한 칸으로 두면 됨"
+  },
+  "remaining": ""
+}

@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-22",
+  "title": "AI 웹 화면이 뻔할 때 붙이는 무료 디자인 4곳",
+  "labels": [
+    "디자인리소스/도구",
+    "AI디자인/프롬프트",
+    "아이콘/3D",
+    "질감·효과/유리",
+    "3D디자인/웹",
+    "#디자인토큰"
+  ],
+  "total": 1,
+  "videos": 1,
+  "slides": [
+    {
+      "n": 1,
+      "type": "video",
+      "duration_ms": 9133,
+      "watched_ms": 0,
+      "observed": "화면 녹화 1280×720을 여섯 구간 정지 장면으로 봄: ① Refero Styles의 Chronicle DESIGN.md 쪽(왼쪽 화면 갈무리, 오른쪽 검정 글 파일) ② 흰 바탕의 검정 3D 목업 격자(휴대폰·우유갑·후디)와 Framer 부품(099.supply 화면과 같음) ③ 'WEBSITE HERO SECTION LIBRARY' ④ 3dicons 탐색의 색 3D 아이콘 격자 ⑤⑥ 액체 유리 조작판(왼쪽 Lens, 오른쪽 Settings 막대, 가운데 'Liquid glass.')."
+    }
+  ],
+  "caption": "AI에게 웹을 맡기면 똑같은 화면이 나오니 로그인 없이 바로 쓰는 무료 4곳을 붙이라는 글. 이름은 작성자 댓글(Refero Styles, Supahero, 3dicons, Liquid Glass Samasante). 이 댓글은 수집 파일에 없어 공개 게시 화면에서 읽음.",
+  "links": [
+    {
+      "url": "https://styles.refero.design/",
+      "mode": "visual",
+      "result": "Beta. 2,000개 이상 DESIGN.md(페이지 표기). 제목 kalice 64px, 본문 neueMontreal 16px, 흰 바탕. 스타일마다 화면 갈무리·색·글꼴·간격 토큰. teenage engineering 쪽은 Canvas Mist #f6f8f7·Ink Black #000000, te-20·te-40 글꼴, CSS 변수(--text-caption 13px 등)를 복사 가능. /ai-agents/design-md-examples 에 Pravah·Warp·Adam Lippes 예시.",
+      "where": "홈 → /style/aecf9dda-5cba-4dc7-9e73-59b65d895cdf → /ai-agents/design-md-examples",
+      "look": "실제 사이트의 색·글꼴·간격을 글 파일 하나로 적은 방식",
+      "tags": [
+        "#DESIGN.md",
+        "#디자인토큰"
+      ],
+      "reuse": "음반 포트폴리오 사이트의 토큰 정리"
+    },
+    {
+      "url": "https://www.supahero.io/",
+      "mode": "blocked",
+      "result": "2026-12-22 주소가 풀리지 않아 열지 못함(ERR_NAME_NOT_RESOLVED, www 없는 주소·다른 가져오기 도구도 실패). 사이트가 없어진 것인지 이 PC의 이름풀이 문제인지는 확인 못함. 게시물 영상에는 'WEBSITE HERO SECTION LIBRARY' 제목과 All·Dark·Minimal·Bento·3D 필터가 보임.",
+      "where": "다음에 홈 다시 열기",
+      "look": "첫 화면(히어로) 모음",
+      "tags": [
+        "#히어로섹션"
+      ],
+      "reuse": "웹 첫 화면 구도"
+    },
+    {
+      "url": "https://3dicons.co/",
+      "mode": "visual",
+      "result": "'open source & premium 3D Icons'. Geist 64px·자간 -2.5px, 흰 바탕. 1,440개 이상을 출처 표기 없이 개인·상업에 쓸 수 있다고 페이지 설명에 적힘(라이선스 이름은 확인 못함). Pro(유료) 메뉴 있음. /explore 는 색·각도를 바꿔 보는 격자.",
+      "where": "홈 → /explore",
+      "look": "한 물건을 여러 각도·색으로 렌더한 3D 아이콘",
+      "tags": [
+        "#3D아이콘",
+        "#무표기"
+      ],
+      "reuse": "모션 포스터의 소품"
+    },
+    {
+      "url": "https://glass.samasante.com/",
+      "mode": "visual",
+      "result": "검정 rgb(6,6,7) 바탕, 'Liquid glass.' 88px/600·자간 -4.4px. 뒤 사진 띠를 유리 렌즈가 굴절시키고 양옆에 Lens·Settings 조절 막대. 설치 명령 pnpm add @samasante/liquid-glass. github.com/samasante/liquid-glass 는 MIT, 별 707개(확인일).",
+      "where": "홈 조작판 → GitHub 저장소 Readme",
+      "look": "글자·사진 위를 지나는 유리 굴절",
+      "tags": [
+        "#액체유리",
+        "#굴절"
+      ],
+      "reuse": "음반 웹 체험의 커서·렌즈"
+    },
+    {
+      "url": "https://099.supply/",
+      "mode": "visual",
+      "result": "글의 이름 목록에는 없고 영상 둘째 구간 화면으로만 나온 곳. Soehne Mono, 흰 바탕, PSD 목업(M000~M030)·3D 모델·Framer 부품. /mockups/029(우유갑)는 검정 3D를 끌어 돌리고 색·크기·아트워크 올리기·움직임·내보내기 단추가 있음(올리기는 하지 않음).",
+      "where": "홈 → /mockups/029",
+      "look": "화면에서 돌려 보는 검정 3D 목업",
+      "tags": [
+        "#3D목업",
+        "#모노스페이스"
+      ],
+      "reuse": "음반 패키지·굿즈 보여주기"
+    }
+  ],
+  "analysis": {
+    "intent": "AI 웹 작업의 질을 올리는 도구 소개로 저장·댓글을 얻으려는 글",
+    "layout": "본문은 문제 → 해결(4곳) → 1번 강조 → 이름은 댓글. 영상은 사이트를 차례로 짧게 넘김",
+    "type": "영상 속 사이트는 굵은 산세리프 큰 제목과 작은 설명의 두 단계 위계",
+    "color": "흰 화면(Refero 목록·목업·아이콘)과 검정 화면(유리 조작판)이 번갈아 나옴",
+    "metrics": "영상 9.133초·1280×720, 정지 장면 6개를 눈대중: 사이트 한 곳당 약 1.5~3초",
+    "strength": "AI에 바로 넣는 파일(DESIGN.md)과 무료 소품·효과를 함께 보여줌",
+    "weakness": "'무료·로그인 없이'라고 했지만 Supahero는 확인일에 접속 불가, 목업 사이트는 이름을 알려주지 않음",
+    "apply": "DESIGN.md식 토큰 파일을 음반 포트폴리오 개편에 씀",
+    "avoid": "남의 브랜드 토큰을 그대로 붙여 그 회사처럼 보이는 화면을 만들지 않음. 유리 효과 남용",
+    "fit": "웹 포트폴리오·음반 웹 체험 제작",
+    "compare": "TASTE의 '참고 사이트는 끝까지 보기'에 맞춰 Refero 토큰은 직접 도움. 유리·3D 아이콘은 남용하면 AI 티"
+  },
+  "remaining": "영상 1개는 여섯 구간 정지 장면으로만 봄(재생 0ms). Supahero(supahero.io)는 주소가 풀리지 않아 열지 못함."
+}

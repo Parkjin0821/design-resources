@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-22",
+  "title": "디자이너가 레퍼런스를 찾는 사이트 3곳",
+  "labels": [
+    "브랜딩/로고",
+    "디자인스튜디오/아카이브",
+    "디자인리소스/템플릿",
+    "#로고아카이브"
+  ],
+  "total": 1,
+  "videos": 0,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "첨부 사진·영상이 없는 글 게시물이라 글 자체를 1장으로 셈. 번호 1~3에 The Brand Identity(최근 브랜드 작업·인터뷰·새 글꼴), LogoLounge(로고 45만+, 제작자 표기, 20년 넘게 트렌드 리포트), Savee(단어·색·이미지 검색, 무료 저장 150개)와 주소."
+    }
+  ],
+  "caption": "디자이너가 레퍼런스를 찾는 곳 3곳을 주소와 특징으로 소개.",
+  "links": [
+    {
+      "url": "https://the-brandidentity.com/",
+      "mode": "visual",
+      "result": "NB International Pro·Times Now. 최근 브랜드 작업, 인터뷰, 글꼴 소식, /features 긴 기사. 모션 After Effects 템플릿 판매($49~$79).",
+      "where": "홈 → /features",
+      "look": "브랜드 작업과 만든 사람 이야기",
+      "tags": [
+        "#인터뷰",
+        "#모션템플릿"
+      ],
+      "reuse": "작업 설명 글"
+    },
+    {
+      "url": "https://www.logolounge.com/",
+      "mode": "visual",
+      "result": "Inter 68px. 로고 모음은 가입·로그인 필요. /trends 는 2003~2026 연간 로고 트렌드 리포트를 무료로 열람.",
+      "where": "홈 → /trends",
+      "look": "해마다의 로고 흐름",
+      "tags": [
+        "#트렌드리포트"
+      ],
+      "reuse": "로고 방향 정하기"
+    },
+    {
+      "url": "https://savee.com/",
+      "mode": "visual",
+      "result": "saveeFont 96px·자간 -5.76px. 이미지 수집판(단어·색 검색), 무료 저장 150개, Pro 월 $9, Team 석당 $12. marketplace.savee.com 에 Figma Motion·After Effects 템플릿 100개 이상($39~$59).",
+      "where": "홈 → /popular/ → marketplace.savee.com",
+      "look": "움직이는 템플릿 판매 목록",
+      "tags": [
+        "#무드보드",
+        "#모션템플릿"
+      ],
+      "reuse": "음반 모션 참고"
+    }
+  ],
+  "analysis": {
+    "intent": "저장해 둘 곳을 짧게 정리한 정보 글",
+    "layout": "첫 줄 주제, 번호 3개에 이름·주소·특징 두세 줄",
+    "type": "글 게시물이라 글꼴 선택은 없음",
+    "color": "게시물 자체는 색이 없는 글",
+    "metrics": "글 1개·사이트 3곳 모두 열람(눈대중 1440×900), 로고 45만+(글 표기), 저장 150개(확인)",
+    "strength": "주소와 무료 한도를 함께 적음",
+    "weakness": "LogoLounge 검색은 회원 기능이라는 말이 없음",
+    "apply": "로고 작업 전에 LogoLounge 트렌드와 Savee 모션 템플릿 확인",
+    "avoid": "트렌드 리포트의 유행 형태를 그대로 따라 하기",
+    "fit": "음반 로고·모션 작업의 조사",
+    "compare": "TASTE의 음반·모션 방향에는 Savee 모션 템플릿이 직접 도움. 유료는 사지 않고 구성만 봄"
+  },
+  "remaining": ""
+}

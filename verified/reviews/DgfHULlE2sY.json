@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-22",
+  "title": "무료 한글 명조 5선 — mokuworks.kr",
+  "labels": [
+    "폰트/세리프",
+    "폰트/한글",
+    "타이포그래피/한글",
+    "#명조"
+  ],
+  "total": 6,
+  "videos": 0,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "흰 바탕에 빨강(#a42018 추정) '서강체 SOGANG UNIVERSITY'와 학교 건물 선화."
+    },
+    {
+      "n": 2,
+      "type": "image",
+      "observed": "서강체 28pt·18pt 본문 견본. 한글과 라틴이 같은 굵기 인상으로 섞인다."
+    },
+    {
+      "n": 3,
+      "type": "image",
+      "observed": "회색(#6b6a65 추정) 바탕에 흰색·베이지 고운바탕 'Hangeul & Latin'."
+    },
+    {
+      "n": 4,
+      "type": "image",
+      "observed": "검은 바탕에 흰 옵티크 디스플레이 'Optique Display'. 획 대비가 크고 끝이 뾰족하다."
+    },
+    {
+      "n": 5,
+      "type": "image",
+      "observed": "검은 바탕에 옅은 노랑(#fdea85 추정) 둥켈세리프를 아주 크게, 녹색(#52d060 추정) 꼬리표 상자를 곁들인다."
+    },
+    {
+      "n": 6,
+      "type": "image",
+      "observed": "검은 바탕에 흰 AG 최정호 스크린 견본, 밝은 녹색 가리키는 손 그림, '3종 Regular SemiBold Bold' 표기."
+    }
+  ],
+  "caption": "유명한 것(나눔명조 등)과 자간이 엉성한 것을 빼고 고른 무료 명조 5개: 서강체, 고운바탕, 옵티크 디스플레이, 둥켈세리프, AG 최정호 스크린. 서강체는 한글-라틴 조화를 칭찬했고, 5개 중 3개는 Adobe 구독자 전용이라고 마지막에 밝혔다.",
+  "links": [
+    {
+      "url": "https://www.sogang.ac.kr/ko/symbol/typeface",
+      "mode": "text",
+      "result": "서강체 공식 안내: 다운로드 ZIP·매뉴얼북 링크. 화면에는 이용 조건 문구가 없고 하단은 All rights reserved. 내려받지 않았다.",
+      "where": "학교 소개 → 상징 → 서체",
+      "look": "내릿점·꺾임돌기 설명",
+      "tags": [
+        "#대학전용서체",
+        "#알바트로스내릿점"
+      ],
+      "reuse": "학교 상징을 획에 넣는 방식"
+    },
+    {
+      "url": "https://www.sogang.ac.kr/intro/symbol/s_sogangfont01.html",
+      "mode": "text",
+      "result": "서체 구조 설명과 윈도우 TTF·MAC OTF·매뉴얼 PDF 링크. 조건 원문은 매뉴얼 파일 안으로 보여 확인하지 못했다.",
+      "where": "서강체 구조 설명",
+      "look": "제목·본문 겸용 설명",
+      "tags": [
+        "#겸용명조"
+      ],
+      "reuse": "조건 확인 전 참고만"
+    },
+    {
+      "url": "https://freefontpick.tdtd.io/font/529",
+      "mode": "text",
+      "result": "2차 정리: 개인·기업 상업 사용 무료, 글꼴 유료 판매·왜곡 변형 금지. 포장·임베딩·BI/CI는 '확인 필요'. 한글 2,350자 1굵기, 파일에는 2023 서강대 저작권·투게더그룹 제작 표기.",
+      "where": "글꼴 상세 → 라이선스 요약",
+      "look": "확인 필요 항목",
+      "tags": [
+        "#조건확인필요"
+      ],
+      "reuse": "로고·웹 임베딩 전 확인"
+    },
+    {
+      "url": "https://fonts.google.com/specimen/Gowun+Batang",
+      "mode": "text",
+      "result": "고운바탕(류양희). 라이선스 탭에서 SIL OFL 1.1, © 2021 Gowun Batang Project 확인. USABLE에 있다.",
+      "where": "Specimen → License 탭",
+      "look": "굵기 2종",
+      "tags": [
+        "#OFL",
+        "#바탕"
+      ],
+      "reuse": "본문·속지"
+    },
+    {
+      "url": "https://fonts.google.com/specimen/Gowun+Batang/license",
+      "mode": "text",
+      "result": "SIL Open Font License 1.1 전문.",
+      "where": "License 탭",
+      "look": "OFL 전문",
+      "tags": [
+        "#OFL"
+      ],
+      "reuse": "조건 근거"
+    },
+    {
+      "url": "https://fonts.google.com/specimen/Gowun+Dodum",
+      "mode": "text",
+      "result": "본문에 사촌으로 언급된 고운돋움. 같은 디자이너의 인문주의 산세리프.",
+      "where": "Specimen",
+      "look": "고운바탕 짝",
+      "tags": [
+        "#돋움"
+      ],
+      "reuse": "작은 글씨"
+    },
+    {
+      "url": "https://fonts.adobe.com/fonts/optique-display",
+      "mode": "visual",
+      "result": "Noh 옵티크 디스플레이(노은유·노타입) 2종(Regular·Bold). Adobe Fonts 안에서는 로고·웹·영상 사용 가능, 앱 임베드·자체 서버 호스팅은 제작사에서 따로 구매. 구독 조건이므로 '무료'가 아니다.",
+      "where": "글꼴 쪽 → 라이선싱 정보",
+      "look": "뾰족한 붓 끝과 높은 대비",
+      "tags": [
+        "#고대비명조",
+        "#구독글꼴"
+      ],
+      "reuse": "차가운 곡의 표제"
+    },
+    {
+      "url": "https://fonts.adobe.com/fonts/dunkel-serif",
+      "mode": "text",
+      "result": "둥켈세리프(함민주). Adobe Fonts 구독으로 상업 사용. 별도 EULA PDF가 링크돼 있으나 열지 않았다.",
+      "where": "글꼴 쪽",
+      "look": "초대형 표제용 형태",
+      "tags": [
+        "#세리프초대형",
+        "#구독글꼴"
+      ],
+      "reuse": "포스터 표제"
+    },
+    {
+      "url": "https://fonts.adobe.com/fonts/dunkel-sans",
+      "mode": "text",
+      "result": "함께 언급된 둥켈산스. 둥근체·가변형 가족이 따로 있다.",
+      "where": "글꼴 쪽",
+      "look": "산세리프 짝",
+      "tags": [
+        "#구독글꼴"
+      ],
+      "reuse": "표제 짝"
+    },
+    {
+      "url": "https://fonts.adobe.com/fonts/ag-choijeongho-screen",
+      "mode": "visual",
+      "result": "AG 최정호 스크린(AG 타이포그라피연구소). Adobe Fonts에는 게시물 글의 설명처럼 Regular 1종만 있다(그림의 '3종'은 전체 가족).",
+      "where": "글꼴 쪽 → 1 글꼴",
+      "look": "본문용 복각 명조",
+      "tags": [
+        "#복각명조",
+        "#구독글꼴"
+      ],
+      "reuse": "속지 본문"
+    },
+    {
+      "url": "https://helpx.adobe.com/kr/fonts/using/font-licensing.html",
+      "mode": "blocked",
+      "result": "Adobe 글꼴 라이선스 도움말은 403 Access Denied. 글꼴 쪽의 요약 문구만 확인했다.",
+      "where": "도움말",
+      "look": "열지 못함",
+      "tags": [
+        "#차단"
+      ],
+      "reuse": "해당 없음"
+    },
+    {
+      "url": "https://hangeul.naver.com/fonts/search?f=nanum",
+      "mode": "text",
+      "result": "제외 예로 든 나눔명조의 네이버 글꼴 목록(Regular·Bold·Extra Bold).",
+      "where": "글꼴 검색 → 나눔",
+      "look": "나눔명조 굵기",
+      "tags": [
+        "#나눔"
+      ],
+      "reuse": "대체 본문"
+    }
+  ],
+  "analysis": {
+    "intent": "흔한 명조를 빼고 '써 보면 좋은' 것을 취향까지 곁들여 고른 추천이라고 해석했다.",
+    "layout": "글꼴마다 그림 한두 장, 검정·회색 바탕의 견본이 대부분이다. 순번은 답글 글이 잡는다.",
+    "type": "서강체(간결한 부리), 고운바탕(부드러운 공예감), 옵티크(날카로운 대비), 둥켈(넓고 강한 표제), 최정호(단정한 본문)로 성격이 겹치지 않는다.",
+    "color": "검정 바탕에 흰 글이 중심이고 둥켈만 옅은 노랑·녹색을 쓴다. 값은 눈대중이다.",
+    "metrics": "눈대중 그림 크기 320~820px 폭. 서강체 견본 28pt·18pt(화면 표기). 5종 중 Adobe 전용 3종(게시물 표기).",
+    "strength": "고른 기준과 쓰면 안 되는 상황까지 말해 줘 선택에 도움이 된다. 한글-라틴 조화를 따로 평가했다.",
+    "weakness": "'무료'라는 제목이지만 셋은 유료 구독이 전제다. 라이선스 문구는 거의 없다.",
+    "apply": "음반 표제 후보에 옵티크·둥켈세리프(구독 중일 때), 속지 본문에 고운바탕을 둔다. 한글과 영문 곡명이 섞이면 서강체의 라틴 조화를 비교한다.",
+    "avoid": "구독이 끊기면 못 쓰는 글꼴을 웹 자체 호스팅에 넣지 않는다. 대학 전용서체를 로고로 쓰지 않는다.",
+    "fit": "음반 표제·속지, 전시 홍보물.",
+    "compare": "TASTE의 '흔한 무료 굵은 제목체 피하기'와 잘 맞는 후보들이다. 어두운 화면 위 명조 제목이 궁서체 같다는 지적이 있어 산세리프와 나란히 확인한다."
+  },
+  "remaining": "게시물 6장·캡션·분석은 끝. 서강체 공식 이용 조건은 매뉴얼 파일(PDF) 안이라 열지 않아 2차 정리로만 확인했고, Adobe 라이선스 도움말은 403, 둥켈 EULA PDF는 열지 않았다."
+}

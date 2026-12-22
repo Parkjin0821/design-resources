@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-22",
+  "title": "Lucide 무료 상업용 SVG 아이콘 — cheoeum.ai",
+  "labels": [
+    "아이콘/라이브러리",
+    "아이콘/라인",
+    "디자인리소스/라이브러리",
+    "#ISC"
+  ],
+  "total": 2,
+  "videos": 0,
+  "slides": [
+    {
+      "n": 1,
+      "type": "image",
+      "observed": "Lucide 첫 화면 캡처. 왼쪽에 'Beautiful & consistent icons'(& 뒤 강조는 산호색 #d9736f 추정), 판 번호 v1.17.0, 버튼과 '1714 icons' 검색칸, 오른쪽에 선 아이콘을 등각 격자로 깔았다."
+    },
+    {
+      "n": 2,
+      "type": "image",
+      "observed": "'Customizer' 조절판을 잘라 보인 화면. Color #000000, Stroke width 2px, Size 52px, Absolute stroke width 스위치가 있고 산호색 테두리를 둘렀다."
+    }
+  ],
+  "caption": "아무 아이콘이나 쓰면 청구서를 받을 수 있으니 ISC 라이선스의 Lucide를 추천. 크기·색·선 굵기를 조절해 SVG로 받고 React에서는 컴포넌트로 쓰며, Claude Code·Codex에 'lucide-react로 넣어 달라'고 하면 잘 적용된다. 채움형이 공식 지원되지 않는 점은 아쉽다고 적었다.",
+  "links": [
+    {
+      "url": "https://lucide.dev/",
+      "mode": "text",
+      "result": "첫 화면 v1.95.0, 검색칸 2204 icons(게시물 캡처의 1714보다 늘었다). 메뉴에 'MCP SOON' 표시.",
+      "where": "첫 화면",
+      "look": "아이콘 수와 판",
+      "tags": [
+        "#선아이콘",
+        "#24px격자"
+      ],
+      "reuse": "포트폴리오 웹 UI 아이콘"
+    },
+    {
+      "url": "https://lucide.dev/license",
+      "mode": "text",
+      "result": "ISC License © 2026 Lucide contributors: 고지를 포함하면 사용·복제·수정·배포 가능. Feather에서 온 아이콘은 MIT © Cole Bemis로 따로 표기.",
+      "where": "License 쪽 전문",
+      "look": "고지 포함 조건과 Feather 파생 MIT",
+      "tags": [
+        "#ISC",
+        "#MIT"
+      ],
+      "reuse": "배포물에 고지 넣는 법"
+    },
+    {
+      "url": "https://lucide.dev/icons/",
+      "mode": "text",
+      "result": "분류별 개수와 조절판(색, 선 2px, 크기 24px, Non-scaling stroke)을 확인.",
+      "where": "Icons → 분류 목록과 왼쪽 조절판",
+      "look": "선 굵기 고정 옵션",
+      "tags": [
+        "#선굵기고정"
+      ],
+      "reuse": "모션에서 확대해도 선 굵기 유지"
+    },
+    {
+      "url": "https://lucide.dev/guide/react/",
+      "mode": "text",
+      "result": "lucide-react 안내 쪽. 색·크기·선 굵기·접근성·채움 아이콘 조합 항목이 있다.",
+      "where": "Guide → React",
+      "look": "설치와 속성 목록",
+      "tags": [
+        "#React아이콘"
+      ],
+      "reuse": "웹 구현"
+    },
+    {
+      "url": "https://react.dev/learn",
+      "mode": "text",
+      "result": "React 공식 빠른 시작 v19.3. 아이콘 조건과는 무관한 도구 확인용.",
+      "where": "Learn → Quick Start",
+      "look": "컴포넌트 작성법",
+      "tags": [
+        "#React"
+      ],
+      "reuse": "웹 구현"
+    },
+    {
+      "url": "https://claude.com/claude-code",
+      "mode": "text",
+      "result": "Claude Code 제품 쪽(한국어). 쿠키 안내는 누르지 않았다.",
+      "where": "제품 소개 첫 화면",
+      "look": "도구 이름 확인",
+      "tags": [
+        "#코딩에이전트"
+      ],
+      "reuse": "구현 도구"
+    },
+    {
+      "url": "https://code.claude.com/docs/en/overview",
+      "mode": "text",
+      "result": "Claude Code 문서 개요 쪽을 열었다. 아이콘 관련 조건은 없다.",
+      "where": "Docs → Overview",
+      "look": "하위 문서 확인",
+      "tags": [
+        "#문서"
+      ],
+      "reuse": "구현 도구"
+    },
+    {
+      "url": "https://openai.com/codex/",
+      "mode": "blocked",
+      "result": "자동 접속에 403(대기 화면)이 떠서 내용을 읽지 못했다. 우회하지 않았다.",
+      "where": "Codex 소개",
+      "look": "열지 못함",
+      "tags": [
+        "#차단"
+      ],
+      "reuse": "해당 없음"
+    }
+  ],
+  "analysis": {
+    "intent": "'무료 아이콘도 조건을 확인해야 한다'는 경고로 시작해 한 가지 안전한 라이브러리를 권하는 정보 글이라고 해석했다.",
+    "layout": "사이트 첫 화면 한 장과 조절판 한 장. 편집 디자인은 없고 캡처를 그대로 보인다.",
+    "type": "캡처 속 큰 영문 산세리프 제목 2~3줄과 작은 설명. 게시물 자체에는 글자 디자인이 없다.",
+    "color": "흰 바탕, 검정 선 아이콘, 강조는 산호색(#d9736f 추정) 하나다.",
+    "metrics": "눈대중 첫 장은 820×336px 가로 캡처로 왼쪽 글 45%·오른쪽 격자 55%. 조절판 기본값 2px 선, 24px 크기(사이트 표기).",
+    "strength": "라이선스 이름과 쓰는 법을 함께 적어 바로 적용할 수 있다. 사이트 원문이 그 주장과 맞는다.",
+    "weakness": "Feather 파생분이 MIT로 따로 표기된다는 점과 고지 포함 의무는 빠졌다. 채움형이 없다.",
+    "apply": "음악 포트폴리오의 재생·넘김·확대 버튼은 Lucide 한 가족으로 선 굵기를 맞춘다. 배포할 때 ISC·MIT 고지를 함께 둔다.",
+    "avoid": "아이콘을 장식으로 늘어놓거나 앨범 커버의 주인공으로 삼지 않는다.",
+    "fit": "포트폴리오 웹의 조작 버튼, 영상 플레이어 UI.",
+    "compare": "TASTE의 '작업이 주인공'과 맞춰 아이콘은 작고 조용하게 둔다. 색 강조선 금지 원칙과 부딪치지 않는다."
+  },
+  "remaining": "게시물 2장·캡션·분석은 끝. 본문에 나온 Codex 소개 쪽은 자동 접속 차단(403)으로 읽지 못했다."
+}
