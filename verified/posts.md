@@ -5,7 +5,7 @@
 기존 기록은 간접 근거다. 원본 기록 완료도 외부 사이트 조작이나 자산 사용 허가를 보증하지 않는다.
 대기 건수는 신규·부분 확인·영상 재확인·주소 오류를 센다. 기존 자료는 선택할 때 다시 연다.
 
-## 분석 대기 (111)
+## 분석 대기 (117)
 
 - 주소 확인 필요 · 2026-12-17-bulnabang-club · [websites/collections/2026-12-17-bulnabang-club.md](../websites/collections/2026-12-17-bulnabang-club.md)
 - 미분석 · [DZKKkj7AIfA](https://www.instagram.com/p/DZKKkj7AIfA/) · [inbox/DZKKkj7AIfA.json](../inbox/DZKKkj7AIfA.json)
@@ -117,7 +117,13 @@
 - 미분석 · [DhDkPZXpRCX](https://www.instagram.com/p/DhDkPZXpRCX/) · [inbox/DhDkPZXpRCX.json](../inbox/DhDkPZXpRCX.json)
 - 미분석 · [DhEIJK7CHgP](https://www.threads.com/@oversightstudio/post/DhEIJK7CHgP) · [inbox/DhEIJK7CHgP.json](../inbox/DhEIJK7CHgP.json)
 - 미분석 · [DhEtWbnpGpb](https://www.instagram.com/reel/DhEtWbnpGpb/) · [inbox/DhEtWbnpGpb.json](../inbox/DhEtWbnpGpb.json)
+- 미분석 · [DhGCnEVmw1K](https://www.instagram.com/p/DhGCnEVmw1K/) · [inbox/DhGCnEVmw1K.json](../inbox/DhGCnEVmw1K.json)
+- 미분석 · [DhK2NyshCR9](https://www.instagram.com/reel/DhK2NyshCR9/) · [inbox/DhK2NyshCR9.json](../inbox/DhK2NyshCR9.json)
+- 미분석 · [DhL1iyQB51s](https://www.instagram.com/reel/DhL1iyQB51s/) · [inbox/DhL1iyQB51s.json](../inbox/DhL1iyQB51s.json)
+- 미분석 · [DhLutakt2-g](https://www.instagram.com/reel/DhLutakt2-g/) · [inbox/DhLutakt2-g.json](../inbox/DhLutakt2-g.json)
+- 미분석 · [DhMjjDNHan1](https://www.instagram.com/p/DhMjjDNHan1/) · [inbox/DhMjjDNHan1.json](../inbox/DhMjjDNHan1.json)
 - 미분석 · [DhMxrZHEcOt](https://www.instagram.com/p/DhMxrZHEcOt/) · [inbox/DhMxrZHEcOt.json](../inbox/DhMxrZHEcOt.json)
+- 미분석 · [DhN36OiIhbO](https://www.instagram.com/reel/DhN36OiIhbO/) · [inbox/DhN36OiIhbO.json](../inbox/DhN36OiIhbO.json)
 
 ## 전체
 
@@ -317,5 +323,11 @@
 | DhDkPZXpRCX | [수집함](../inbox/DhDkPZXpRCX.json) | 미분석 |
 | DhEIJK7CHgP | [수집함](../inbox/DhEIJK7CHgP.json) | 미분석 |
 | DhEtWbnpGpb | [수집함](../inbox/DhEtWbnpGpb.json) | 미분석 |
+| DhGCnEVmw1K | [수집함](../inbox/DhGCnEVmw1K.json) | 미분석 |
+| DhK2NyshCR9 | [수집함](../inbox/DhK2NyshCR9.json) | 미분석 |
+| DhL1iyQB51s | [수집함](../inbox/DhL1iyQB51s.json) | 미분석 |
+| DhLutakt2-g | [수집함](../inbox/DhLutakt2-g.json) | 미분석 |
+| DhMjjDNHan1 | [수집함](../inbox/DhMjjDNHan1.json) | 미분석 |
 | DhMxrZHEcOt | [수집함](../inbox/DhMxrZHEcOt.json) | 미분석 |
+| DhN36OiIhbO | [수집함](../inbox/DhN36OiIhbO.json) | 미분석 |
 | DZKKkj7AIfA | [수집함](../inbox/DZKKkj7AIfA.json) | 미분석 |
