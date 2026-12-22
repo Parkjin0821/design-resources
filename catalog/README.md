@@ -11,7 +11,7 @@
 
 <a id="c1"></a>
 
-## 포스터 (29)
+## 포스터 (30)
 
 영화 · 전시 · 공연 · 행사 · 광고 · 타이포그래피 · 그래픽 · 실험 · 카페
 
@@ -46,6 +46,7 @@
 | [Font pairings — raktimcreates](../verified/reviews/DgzpoB6ka-W.json) | 타이포그래피/폰트조합 · 폰트/필기체 · 질감·효과/노이즈 · 포스터/타이포그래피 · #리소질감 · #USABLE일부일치 | [DgzpoB6ka-W](https://www.instagram.com/p/DgzpoB6ka-W/) |
 | [2027 굵은 포스터 스타일 5 — basedgrid](../verified/reviews/DhBaVsrEtLw.json) | 포스터/그래픽 · 디자인트렌드/스타일별 · 타이포그래피/실험 · 질감·효과/왜곡 | [DhBaVsrEtLw](https://www.instagram.com/p/DhBaVsrEtLw/) |
 | [모션은 연출이다 — 3D 쇼릴과 BRITISH PUNK 모션 포스터](../verified/reviews/DhDjEkvOymD.json) | 모션그래픽/모션포스터 · 모션그래픽/영상 · 포스터/타이포그래피 · 포트폴리오/디자이너 · #듀오톤 · #하프톤 · #쇼릴 | [DhDjEkvOymD](https://www.threads.com/@bento_gugapimentel/post/DhDjEkvOymD) |
+| [2027 디자인 트렌드 10가지(손맛) 예시 40장 릴스](../verified/reviews/DhNmqveB7n6.json) | 디자인트렌드/연도별 · 디자인트렌드/스타일별 · 그래픽디자인/콜라주 · 타이포그래피/레터링 · 포스터/타이포그래피 · #손맛 · #스크랩북 · #글자주인공 | [DhNmqveB7n6](https://www.instagram.com/reel/DhNmqveB7n6/) |
 
 <a id="c2"></a>
 
@@ -84,7 +85,7 @@
 
 <a id="c3"></a>
 
-## UI디자인 (24)
+## UI디자인 (27)
 
 모바일 · 웹 · 대시보드 · 관리자 · SaaS · 컴포넌트 · 디자인시스템
 
@@ -95,6 +96,7 @@
 | [모아 놓은 대시보드 UI 6종](../verified/reviews/DUdJ__fDWRc.json) | UI디자인/대시보드 · UI디자인/웹 · 데이터시각화/차트 · 그리드·레이아웃/모듈 · #일정관리 · #의료 · #에너지 | [DUdJ__fDWRc](https://www.threads.com/@sandro.ieva/post/DUdJ__fDWRc) |
 | [SilentArc — 잠수함 관제 분석기의 모바일 화면](../verified/reviews/DV8pcc4jQG1.json) | UI디자인/모바일 · UI디자인/대시보드 · 데이터시각화/지도 · 3D디자인/웹 · #전술UI · #다크UI · #손목업 | [DV8pcc4jQG1](https://www.threads.com/@sogaso/post/DV8pcc4jQG1) |
 | [SaaS 영업 분석용 벤토 2×2](../verified/reviews/DZkTYqMDKCD.json) | UI디자인/SaaS · 웹디자인/섹션 · 그리드·레이아웃/비대칭 · 그리드·레이아웃/모듈 · #벤토 · #다크UI | [DZkTYqMDKCD](https://www.threads.com/@alimlife_/post/DZkTYqMDKCD) |
+| [AI 티 빼는 PPT: 참고 이미지와 디자인 시스템 카드뉴스](../verified/reviews/Dc_IYIgEs_G.json) | 발표자료/PPT · AI디자인/워크플로 · 디자인스킬/Claude · SNS디자인/카드뉴스 · UI디자인/디자인시스템 · 디자인리소스/템플릿 · #강조색1개 · #참고이미지첨부 | [Dc_IYIgEs_G](https://www.instagram.com/p/Dc_IYIgEs_G/) |
 | [5 Claude Skills for UI/UX — nishakumari.design](../verified/reviews/DfXiVmvkmAP.json) | 디자인스킬/Claude · UX디자인/접근성 · UI디자인/디자인시스템 · SNS디자인/카드뉴스 · #완성전점검 | [DfXiVmvkmAP](https://www.instagram.com/p/DfXiVmvkmAP/) |
 | [Claude x Figma design skills — designer.nowb](../verified/reviews/Dg59y9CmK54.json) | 디자인스킬/Figma · 디자인스킬/Claude · UX디자인/사용흐름 · UI디자인/디자인시스템 · SNS디자인/카드뉴스 · #상태화면 · #한국어 | [Dg59y9CmK54](https://www.instagram.com/p/Dg59y9CmK54/) |
 | [Anti-slop UI libraries Part 3 — craftwork.design](../verified/reviews/Dg71a12jQsU.json) | UI디자인/컴포넌트 · 디자인리소스/라이브러리 · 웹인터랙션/마이크로인터랙션 · UI디자인/디자인시스템 · SNS디자인/카드뉴스 · #React · #shadcn · #다크모드 · #픽셀 | [Dg71a12jQsU](https://www.instagram.com/p/Dg71a12jQsU/) |
@@ -105,6 +107,7 @@
 | [벤토 대시보드 리디자인 — 어두운 차분한 안과 이전 안](../verified/reviews/DgU4Dj5EyqS.json) | UI디자인/대시보드 · 그리드·레이아웃/모듈 · 색상/컬러시스템 · 데이터시각화/통계 · #벤토 · #리디자인 | [DgU4Dj5EyqS](https://www.threads.com/@named_aditya/post/DgU4Dj5EyqS) |
 | [Sites for design engineers — kalypsodesigns](../verified/reviews/DgUhUxYknTW.json) | 디자인리소스/도구 · 디자인스킬/Claude · UI디자인/컴포넌트 · 웹인터랙션/마이크로인터랙션 · SNS디자인/카드뉴스 | [DgUhUxYknTW](https://www.instagram.com/p/DgUhUxYknTW/) |
 | [Design Skills for Claude — Noah Elhadedy](../verified/reviews/DgUq4wjF199.json) | 디자인스킬/Claude · UI디자인/웹 · SNS디자인/카드뉴스 · #스킬목록 | [DgUq4wjF199](https://www.instagram.com/p/DgUq4wjF199/) |
+| [대시보드 스킬을 통계 장표에 쓰기(질문별 배치 8가지) 릴스](../verified/reviews/DgZnRjMB5fu.json) | 발표자료/PPT · 데이터시각화/차트 · UI디자인/대시보드 · 디자인스킬/Claude · #질문별배치 · #결론형제목 · #강조색1개 | [DgZnRjMB5fu](https://www.instagram.com/reel/DgZnRjMB5fu/) |
 | [6 more UI libraries worth bookmarking — griffinwooldridge1](../verified/reviews/DgasK1njUq6.json) | UI디자인/컴포넌트 · UI디자인/대시보드 · 웹인터랙션/마이크로인터랙션 · 데이터시각화/차트 · SNS디자인/카드뉴스 | [DgasK1njUq6](https://www.instagram.com/p/DgasK1njUq6/) |
 | [AI 티를 없앤다는 부품·그라데이션 라이브러리 5곳](../verified/reviews/DgbStO2xpHg.json) | UI디자인/컴포넌트 · 디자인리소스/라이브러리 · 3D디자인/셰이더 · 색상/그라데이션 · AI디자인/프롬프트 · #UI부품 | [DgbStO2xpHg](https://www.threads.com/@marcelodesignxh/post/DgbStO2xpHg) |
 | [7 UI skills for Claude](../verified/02-websites-ui-design.md#ig-DgcKnFDCHDc) | 디자인스킬/Claude · UI디자인/웹 · 아이콘/라이브러리 | [DgcKnFDCHDc](https://www.instagram.com/p/DgcKnFDCHDc/) |
@@ -114,6 +117,7 @@
 | [브라우저에서 다듬는 라이브 UI 도구 — horizonx.so](../verified/reviews/DhB2eU8z29n.json) | 디자인리소스/라이브러리 · UI디자인/컴포넌트 · 웹인터랙션/캐러셀 · 3D디자인/웹 | [DhB2eU8z29n](https://www.instagram.com/reel/DhB2eU8z29n/) |
 | [AI로 디자인할 때 쓸 링크 5 — 스레드 flandra_uiux](../verified/reviews/DhBktfSkYei.json) | 디자인리소스/템플릿 · 웹디자인/섹션 · UI디자인/컴포넌트 · AI디자인/프롬프트 | [DhBktfSkYei](https://www.threads.com/@flandra_uiux/post/DhBktfSkYei) |
 | [Twist Band — 물결치며 도는 3D 카드 캐러셀](../verified/reviews/DhMIUqmBzDE.json) | 웹인터랙션/캐러셀 · 웹인터랙션/드래그 · 3D디자인/웹 · UI디자인/컴포넌트 · #3D링 · #관성 · #깊이감 | [DhMIUqmBzDE](https://www.threads.com/@marcelodesignxh/post/DhMIUqmBzDE) |
+| [AI 에이전트 화면용 UI 움직임 라이브러리 7종 카드뉴스](../verified/reviews/DhNE-vSiBlr.json) | 웹인터랙션/마이크로인터랙션 · 디자인리소스/라이브러리 · UI디자인/컴포넌트 · 모션그래픽/기법 · #움직임라이브러리 · #실물질감UI · #영상카드뉴스 | [DhNE-vSiBlr](https://www.instagram.com/p/DhNE-vSiBlr/) |
 
 <a id="c4"></a>
 
@@ -193,7 +197,7 @@
 
 <a id="c8"></a>
 
-## 타이포그래피 (24)
+## 타이포그래피 (26)
 
 조판 · 레터링 · 실험 · 폰트조합 · 한글 · 위계
 
@@ -201,6 +205,7 @@
 |---|---|---|
 | [Departure Mono 글꼴 소개 사이트의 세계관](../verified/reviews/DWHNcEWly_J.json) | 타이포그래피/폰트조합 · 폰트/영문 · 웹디자인/인터랙티브 · 웹인터랙션/마이크로인터랙션 · #픽셀글꼴 · #고정폭 · #레트로SF | [DWHNcEWly_J](https://www.threads.com/@aureliengmz/post/DWHNcEWly_J) |
 | [HS활공명조 무료 본문 명조 공개 — hyunsokism](../verified/reviews/DWyha7KAS8M.json) | 폰트/세리프 · 폰트/한글 · 타이포그래피/한글 · SNS디자인/카드뉴스 · #본문용명조 | [DWyha7KAS8M](https://www.threads.com/@hyunsokism/post/DWyha7KAS8M) |
+| [클로드 PPT 단계별: 참고 장, 디자인 스킬, 지침 파일 추출 릴스](../verified/reviews/Db4mKA6MRIS.json) | 발표자료/PPT · AI디자인/워크플로 · 디자인스킬/Claude · 색상/컬러시스템 · 타이포그래피/위계 · #디자인지침추출 · #수치화된규칙 | [Db4mKA6MRIS](https://www.instagram.com/reel/Db4mKA6MRIS/) |
 | [무료 폰트 기본 10종 + 손글씨 3종 — glitter_ai_factory](../verified/reviews/Dcg-OmUE6qx.json) | 폰트/한글 · 타이포그래피/폰트조합 · SNS디자인/카드뉴스 · #무료폰트 | [Dcg-OmUE6qx](https://www.threads.com/@glitter_ai_factory/post/Dcg-OmUE6qx) |
 | [재미있는 디스플레이 서체 모음 PART 12 — jiacreate·funfonts.zip](../verified/reviews/Df-Qd8ciATr.json) | 폰트/디스플레이 · 타이포그래피/실험 · SNS디자인/카드뉴스 · #개인용서체 | [Df-Qd8ciATr](https://www.instagram.com/p/Df-Qd8ciATr/) |
 | [Visual hierarchy 6 ways](../verified/01-design-skills-icons.md#ig-DfTr86vkwrr) | 타이포그래피/위계 · 그리드·레이아웃/공간구성 | [DfTr86vkwrr](https://www.instagram.com/p/DfTr86vkwrr/) |
@@ -223,6 +228,7 @@
 | [2027 굵은 포스터 스타일 5 — basedgrid](../verified/reviews/DhBaVsrEtLw.json) | 포스터/그래픽 · 디자인트렌드/스타일별 · 타이포그래피/실험 · 질감·효과/왜곡 | [DhBaVsrEtLw](https://www.instagram.com/p/DhBaVsrEtLw/) |
 | [2027 브랜딩 6방향 — leonoraestudio](../verified/reviews/DhBeQvzFJfb.json) | 디자인트렌드/연도별 · 브랜딩/아이덴티티 · 타이포그래피/레터링 · SNS디자인/카드뉴스 | [DhBeQvzFJfb](https://www.instagram.com/p/DhBeQvzFJfb/) |
 | [2027 그래픽·브랜딩 트렌드 TOP 4 (국문) — designpick.daily](../verified/reviews/DhFtFL-CHQw.json) | 디자인트렌드/연도별 · 디자인트렌드/스타일별 · 타이포그래피/실험 · #2027 | [DhFtFL-CHQw](https://www.threads.com/@designpick.daily/post/DhFtFL-CHQw) |
+| [2027 디자인 트렌드 10가지(손맛) 예시 40장 릴스](../verified/reviews/DhNmqveB7n6.json) | 디자인트렌드/연도별 · 디자인트렌드/스타일별 · 그래픽디자인/콜라주 · 타이포그래피/레터링 · 포스터/타이포그래피 · #손맛 · #스크랩북 · #글자주인공 | [DhNmqveB7n6](https://www.instagram.com/reel/DhNmqveB7n6/) |
 
 <a id="c9"></a>
 
@@ -281,7 +287,7 @@
 
 <a id="c10"></a>
 
-## 모션그래픽 (17)
+## 모션그래픽 (18)
 
 모션포스터 · 로고 · 키네틱타이포 · 영상 · 인트로 · 도구 · 기법
 
@@ -303,11 +309,12 @@
 | [모션은 연출이다 — 3D 쇼릴과 BRITISH PUNK 모션 포스터](../verified/reviews/DhDjEkvOymD.json) | 모션그래픽/모션포스터 · 모션그래픽/영상 · 포스터/타이포그래피 · 포트폴리오/디자이너 · #듀오톤 · #하프톤 · #쇼릴 | [DhDjEkvOymD](https://www.threads.com/@bento_gugapimentel/post/DhDjEkvOymD) |
 | [mo1로 만든 3D 모션 저널 책(와이어프레임 ↔ 렌더 동기)](../verified/reviews/DhDkcwUDdtS.json) | 모션그래픽/도구 · 모션그래픽/영상 · 3D디자인/렌더링 · AI디자인/워크플로 · 그래픽디자인/콜라주 · #3D책 · #루프 · #와이어프레임비교 | [DhDkcwUDdtS](https://www.threads.com/@prosku.a/post/DhDkcwUDdtS) |
 | [로고 그리기 전에 여는 브랜딩 참고 7곳 — Jeremy Mura 카드](../verified/reviews/DhHzKf3ibsF.json) | 브랜딩/로고 · 디자인스튜디오/아카이브 · SNS디자인/카드뉴스 · 브랜딩/아이덴티티 · 모션그래픽/로고 · #로고리서치 | [DhHzKf3ibsF](https://www.instagram.com/p/DhHzKf3ibsF/) |
+| [AI 에이전트 화면용 UI 움직임 라이브러리 7종 카드뉴스](../verified/reviews/DhNE-vSiBlr.json) | 웹인터랙션/마이크로인터랙션 · 디자인리소스/라이브러리 · UI디자인/컴포넌트 · 모션그래픽/기법 · #움직임라이브러리 · #실물질감UI · #영상카드뉴스 | [DhNE-vSiBlr](https://www.instagram.com/p/DhNE-vSiBlr/) |
 | [진재 스튜디오 브랜드 아이덴티티 — won_.ii_graphic](../verified/reviews/DhNn4Rok8ji.json) | 브랜딩/BI · 브랜딩/로고 · 브랜딩/아이덴티티 · 모션그래픽/로고 · #사진관 | [DhNn4Rok8ji](https://www.threads.com/@won_.ii_graphic/post/DhNn4Rok8ji) |
 
 <a id="c11"></a>
 
-## 웹인터랙션 (29)
+## 웹인터랙션 (30)
 
 페이지전환 · 스크롤 · 호버 · 커서 · 드래그 · 패럴랙스 · 마이크로인터랙션 · 캐러셀
 
@@ -341,6 +348,7 @@
 | [프롬프트로 만든 3D 히어로 — 스레드 zaydenf9](../verified/reviews/DhBpmQhEdH-.json) | AI디자인/프롬프트 · 웹디자인/섹션 · 웹인터랙션/커서 · 디자인리소스/템플릿 | [DhBpmQhEdH-](https://www.threads.com/@zaydenf9/post/DhBpmQhEdH-) |
 | [프롬프트로 붙이는 모바일 반응형 히어로 — hurmadevai](../verified/reviews/DhCH0rvAkhi.json) | 디자인리소스/템플릿 · 웹디자인/섹션 · 웹인터랙션/캐러셀 · AI디자인/프롬프트 | [DhCH0rvAkhi](https://www.instagram.com/reel/DhCH0rvAkhi/) |
 | [Twist Band — 물결치며 도는 3D 카드 캐러셀](../verified/reviews/DhMIUqmBzDE.json) | 웹인터랙션/캐러셀 · 웹인터랙션/드래그 · 3D디자인/웹 · UI디자인/컴포넌트 · #3D링 · #관성 · #깊이감 | [DhMIUqmBzDE](https://www.threads.com/@marcelodesignxh/post/DhMIUqmBzDE) |
+| [AI 에이전트 화면용 UI 움직임 라이브러리 7종 카드뉴스](../verified/reviews/DhNE-vSiBlr.json) | 웹인터랙션/마이크로인터랙션 · 디자인리소스/라이브러리 · UI디자인/컴포넌트 · 모션그래픽/기법 · #움직임라이브러리 · #실물질감UI · #영상카드뉴스 | [DhNE-vSiBlr](https://www.instagram.com/p/DhNE-vSiBlr/) |
 | [Claude Code·Codex로 개발한 웹 IR 덱·회사소개서 (매니패스트)](../verified/reviews/DhPCU8-FxGR.json) | 발표자료/피치덱 · 웹인터랙션/마이크로인터랙션 · AI디자인/워크플로 · 웹디자인/인터랙티브 · #웹덱 · #덱안데모 · #한영전환 | [DhPCU8-FxGR](https://www.threads.com/@yesleocan/post/DhPCU8-FxGR) |
 
 <a id="c12"></a>
@@ -376,7 +384,7 @@
 
 <a id="c13"></a>
 
-## 그래픽디자인 (17)
+## 그래픽디자인 (18)
 
 콜라주 · 합성 · 패턴 · 추상 · 벡터 · 실험 · 기하 · 스타일
 
@@ -399,6 +407,7 @@
 | [10 portfolio website I love this week — dailywebdesign](../verified/reviews/Dgz3X-ODAmj.json) | 포트폴리오/디자이너 · 웹디자인/인터랙티브 · 그래픽디자인/콜라주 · #음반참고 | [Dgz3X-ODAmj](https://www.instagram.com/p/Dgz3X-ODAmj/) |
 | [2027 디자인 트렌드(캔바) — nonsans_mag](../verified/reviews/DhAVujgkjrw.json) | 디자인트렌드/연도별 · SNS디자인/카드뉴스 · 그래픽디자인/콜라주 | [DhAVujgkjrw](https://www.instagram.com/p/DhAVujgkjrw/) |
 | [mo1로 만든 3D 모션 저널 책(와이어프레임 ↔ 렌더 동기)](../verified/reviews/DhDkcwUDdtS.json) | 모션그래픽/도구 · 모션그래픽/영상 · 3D디자인/렌더링 · AI디자인/워크플로 · 그래픽디자인/콜라주 · #3D책 · #루프 · #와이어프레임비교 | [DhDkcwUDdtS](https://www.threads.com/@prosku.a/post/DhDkcwUDdtS) |
+| [2027 디자인 트렌드 10가지(손맛) 예시 40장 릴스](../verified/reviews/DhNmqveB7n6.json) | 디자인트렌드/연도별 · 디자인트렌드/스타일별 · 그래픽디자인/콜라주 · 타이포그래피/레터링 · 포스터/타이포그래피 · #손맛 · #스크랩북 · #글자주인공 | [DhNmqveB7n6](https://www.instagram.com/reel/DhNmqveB7n6/) |
 
 <a id="c14"></a>
 
@@ -451,7 +460,7 @@
 
 <a id="c17"></a>
 
-## 색상 (15)
+## 색상 (16)
 
 팔레트 · 조합 · 그라데이션 · 색보정 · 컬러시스템
 
@@ -461,6 +470,7 @@
 | [바이오 IR 덱 리디자인 (이노그라운드)](../verified/reviews/DODSQ1mEg-p.json) | 발표자료/피치덱 · 그리드·레이아웃/편집 · 색상/컬러시스템 · #IR · #전후비교 | [DODSQ1mEg-p](https://www.instagram.com/p/DODSQ1mEg-p/) |
 | [금융 벤토 카드 UI — 색만 다른 세 가지 안](../verified/reviews/DO_uMnODt8U.json) | UI디자인/모바일 · UI디자인/컴포넌트 · 데이터시각화/차트 · 색상/조합 · #핀테크 · #벤토 | [DO_uMnODt8U](https://www.threads.com/@webdesign.uiux/post/DO_uMnODt8U) |
 | [빨간색 PPT 색 조합 (미스터 피피티)](../verified/reviews/DQRYo3EE3i9.json) | 색상/조합 · 발표자료/PPT · #빨강 · #차콜 · #색번호표기 | [DQRYo3EE3i9](https://www.instagram.com/p/DQRYo3EE3i9/) |
+| [클로드 PPT 단계별: 참고 장, 디자인 스킬, 지침 파일 추출 릴스](../verified/reviews/Db4mKA6MRIS.json) | 발표자료/PPT · AI디자인/워크플로 · 디자인스킬/Claude · 색상/컬러시스템 · 타이포그래피/위계 · #디자인지침추출 · #수치화된규칙 | [Db4mKA6MRIS](https://www.instagram.com/reel/Db4mKA6MRIS/) |
 | [Best Color Combos — branzonedesignschool](../verified/reviews/DfAADt9DSct.json) | 색상/조합 · #HEX · #대비 · #2색조합 | [DfAADt9DSct](https://www.instagram.com/p/DfAADt9DSct/) |
 | [패션 일 하는 사람이 저장할 사이트 7 — lookbox._](../verified/reviews/Dg-I5ogGOma.json) | 디자인리소스/도구 · 웹디자인/인터랙티브 · 3D디자인/웹 · 색상/팔레트 · #패션 | [Dg-I5ogGOma](https://www.instagram.com/p/Dg-I5ogGOma/) |
 | [Best Color Combo Part 15 — 346eur](../verified/reviews/DgAW3lVEREJ.json) | 색상/조합 · 포스터/그래픽 · #HEX · #반반분할 | [DgAW3lVEREJ](https://www.instagram.com/p/DgAW3lVEREJ/) |
@@ -536,7 +546,7 @@
 
 <a id="c22"></a>
 
-## SNS디자인 (41)
+## SNS디자인 (43)
 
 카드뉴스 · 피드 · 스토리 · 릴스 · 썸네일 · 배너
 
@@ -545,8 +555,10 @@
 | [2월의 PPT 트렌드 디자인 모음 (bysu.ppt)](../verified/reviews/DGh3foVRl8w.json) | 발표자료/PPT · SNS디자인/카드뉴스 · 그리드·레이아웃/편집 · 디자인트렌드/연도별 · #손그림동그라미 · #선택틀 | [DGh3foVRl8w](https://www.instagram.com/p/DGh3foVRl8w/) |
 | [벤토 카드를 더 잘 만드는 팁(표지 + 조언 4장)](../verified/reviews/DUGEdKPDQdQ.json) | UI디자인/컴포넌트 · 그리드·레이아웃/모듈 · SNS디자인/카드뉴스 · 질감·효과/노이즈 · #벤토 | [DUGEdKPDQdQ](https://www.threads.com/@clinton_the_uiux_guy/post/DUGEdKPDQdQ) |
 | [HS활공명조 무료 본문 명조 공개 — hyunsokism](../verified/reviews/DWyha7KAS8M.json) | 폰트/세리프 · 폰트/한글 · 타이포그래피/한글 · SNS디자인/카드뉴스 · #본문용명조 | [DWyha7KAS8M](https://www.threads.com/@hyunsokism/post/DWyha7KAS8M) |
+| [클로드 2단계 PPT(내용 기획 따로, 디자인 규칙 따로) 카드뉴스](../verified/reviews/DX8EQObmWih.json) | 발표자료/PPT · AI디자인/워크플로 · AI디자인/프롬프트 · 디자인스킬/Claude · SNS디자인/카드뉴스 · #2단계작업 · #프로젝트지침 | [DX8EQObmWih](https://www.instagram.com/p/DX8EQObmWih/) |
 | [PPT·카드뉴스 예시를 눌러 배치 프롬프트를 복사하는 갤러리](../verified/reviews/DZXmCwJk6QE.json) | 디자인리소스/템플릿 · 발표자료/PPT · SNS디자인/카드뉴스 · AI디자인/프롬프트 · #예시갤러리 | [DZXmCwJk6QE](https://www.threads.com/@kimju.zip/post/DZXmCwJk6QE) |
 | [You just don't know these websites — matcreates](../verified/reviews/Da0nDMgOUZ-.json) | 디자인리소스/도구 · SNS디자인/릴스 · 폰트/영문 | [Da0nDMgOUZ-](https://www.instagram.com/reel/Da0nDMgOUZ-/) |
+| [AI 티 빼는 PPT: 참고 이미지와 디자인 시스템 카드뉴스](../verified/reviews/Dc_IYIgEs_G.json) | 발표자료/PPT · AI디자인/워크플로 · 디자인스킬/Claude · SNS디자인/카드뉴스 · UI디자인/디자인시스템 · 디자인리소스/템플릿 · #강조색1개 · #참고이미지첨부 | [Dc_IYIgEs_G](https://www.instagram.com/p/Dc_IYIgEs_G/) |
 | [무료 폰트 기본 10종 + 손글씨 3종 — glitter_ai_factory](../verified/reviews/Dcg-OmUE6qx.json) | 폰트/한글 · 타이포그래피/폰트조합 · SNS디자인/카드뉴스 · #무료폰트 | [Dcg-OmUE6qx](https://www.threads.com/@glitter_ai_factory/post/Dcg-OmUE6qx) |
 | [재미있는 디스플레이 서체 모음 PART 12 — jiacreate·funfonts.zip](../verified/reviews/Df-Qd8ciATr.json) | 폰트/디스플레이 · 타이포그래피/실험 · SNS디자인/카드뉴스 · #개인용서체 | [Df-Qd8ciATr](https://www.instagram.com/p/Df-Qd8ciATr/) |
 | [Designer Portfolio 2026 — designer.pratham (이어지는 캐러셀 포트폴리오)](../verified/reviews/Df2lu9FDVvQ.json) | 포트폴리오/디자이너 · SNS디자인/피드 · 웹인터랙션/캐러셀 · 포스터/광고 · 그래픽디자인/콜라주 · #이어지는캐러셀 · #광고포스터 | [Df2lu9FDVvQ](https://www.instagram.com/p/Df2lu9FDVvQ/) |
@@ -586,7 +598,7 @@
 
 <a id="c23"></a>
 
-## 발표자료 (17)
+## 발표자료 (23)
 
 PPT · 제안서 · 사업계획서 · 피치덱 · 보고서
 
@@ -601,10 +613,16 @@ PPT · 제안서 · 사업계획서 · 피치덱 · 보고서
 | [빨간색 PPT 색 조합 (미스터 피피티)](../verified/reviews/DQRYo3EE3i9.json) | 색상/조합 · 발표자료/PPT · #빨강 · #차콜 · #색번호표기 | [DQRYo3EE3i9](https://www.instagram.com/p/DQRYo3EE3i9/) |
 | [실무형 보고 장표 10장 나눔 (피도리)](../verified/reviews/DSj1e-LkwZq.json) | 발표자료/보고서 · 디자인리소스/템플릿 · 데이터시각화/인포그래픽 · #개조식 · #2단장표 | [DSj1e-LkwZq](https://www.instagram.com/p/DSj1e-LkwZq/) |
 | [Gemini Canvas + Nano Banana Pro로 만드는 네오 브루탈리즘 PPT](../verified/reviews/DTrRfvVici4.json) | AI디자인/워크플로 · AI디자인/프롬프트 · 발표자료/PPT · 그리드·레이아웃/모듈 · #네오브루탈리즘 · #굵은외곽선 | [DTrRfvVici4](https://www.instagram.com/p/DTrRfvVici4/) |
+| [클로드 2단계 PPT(내용 기획 따로, 디자인 규칙 따로) 카드뉴스](../verified/reviews/DX8EQObmWih.json) | 발표자료/PPT · AI디자인/워크플로 · AI디자인/프롬프트 · 디자인스킬/Claude · SNS디자인/카드뉴스 · #2단계작업 · #프로젝트지침 | [DX8EQObmWih](https://www.instagram.com/p/DX8EQObmWih/) |
 | [PPT·카드뉴스 예시를 눌러 배치 프롬프트를 복사하는 갤러리](../verified/reviews/DZXmCwJk6QE.json) | 디자인리소스/템플릿 · 발표자료/PPT · SNS디자인/카드뉴스 · AI디자인/프롬프트 · #예시갤러리 | [DZXmCwJk6QE](https://www.threads.com/@kimju.zip/post/DZXmCwJk6QE) |
+| [기획 스킬과 디자인 스킬 두 개로 PPT 만들기 릴스](../verified/reviews/DacHV7jhe87.json) | 발표자료/PPT · AI디자인/워크플로 · 디자인스킬/Claude · AI디자인/프롬프트 · #스킬분리 · #레이아웃유형 · #글꼴파일업로드 | [DacHV7jhe87](https://www.instagram.com/reel/DacHV7jhe87/) |
+| [클로드 PPT 단계별: 참고 장, 디자인 스킬, 지침 파일 추출 릴스](../verified/reviews/Db4mKA6MRIS.json) | 발표자료/PPT · AI디자인/워크플로 · 디자인스킬/Claude · 색상/컬러시스템 · 타이포그래피/위계 · #디자인지침추출 · #수치화된규칙 | [Db4mKA6MRIS](https://www.instagram.com/reel/Db4mKA6MRIS/) |
+| [AI 티 빼는 PPT: 참고 이미지와 디자인 시스템 카드뉴스](../verified/reviews/Dc_IYIgEs_G.json) | 발표자료/PPT · AI디자인/워크플로 · 디자인스킬/Claude · SNS디자인/카드뉴스 · UI디자인/디자인시스템 · 디자인리소스/템플릿 · #강조색1개 · #참고이미지첨부 | [Dc_IYIgEs_G](https://www.instagram.com/p/Dc_IYIgEs_G/) |
 | [PPT 레퍼런스 사이트 7곳 (ppt_hunter)](../verified/reviews/Ddq-neSiWqP.json) | 디자인리소스/도구 · 발표자료/피치덱 · 발표자료/PPT · 포트폴리오/취업 · #레퍼런스사이트 · #IR실물 | [Ddq-neSiWqP](https://www.instagram.com/p/Ddq-neSiWqP/) |
+| [기존 PPTX 양식을 Claude 스킬로 저장해 같은 디자인으로 만들기 릴스](../verified/reviews/DeD0ISXyTlf.json) | 발표자료/PPT · 디자인스킬/Claude · AI디자인/워크플로 · 디자인리소스/템플릿 · #PPTX를스킬로 · #테마색 · #양식재사용 | [DeD0ISXyTlf](https://www.instagram.com/reel/DeD0ISXyTlf/) |
 | [Presenton: 주제나 문서로 PPTX를 만드는 오픈소스 도구](../verified/reviews/DgKDQpwIGqc.json) | 디자인리소스/도구 · AI디자인/워크플로 · 발표자료/PPT · #오픈소스 · #로컬AI | [DgKDQpwIGqc](https://www.threads.com/@ai_onepage/post/DgKDQpwIGqc) |
 | [사내 배포용 HTML 발표 템플릿 3가지 테마](../verified/reviews/DgRhPxNHwpd.json) | 발표자료/PPT · 그리드·레이아웃/모듈 · 색상/컬러시스템 · #HTML발표 · #테마교체 | [DgRhPxNHwpd](https://www.threads.com/@sunsunn_777/post/DgRhPxNHwpd) |
+| [대시보드 스킬을 통계 장표에 쓰기(질문별 배치 8가지) 릴스](../verified/reviews/DgZnRjMB5fu.json) | 발표자료/PPT · 데이터시각화/차트 · UI디자인/대시보드 · 디자인스킬/Claude · #질문별배치 · #결론형제목 · #강조색1개 | [DgZnRjMB5fu](https://www.instagram.com/reel/DgZnRjMB5fu/) |
 | [제안서를 처음부터 만들지 말라는 발표 템플릿 5곳](../verified/reviews/DggzNxvCOwu.json) | 발표자료/PPT · 디자인리소스/템플릿 · 발표자료/제안서 · #무료템플릿 | [DggzNxvCOwu](https://www.threads.com/@_henryoh/post/DggzNxvCOwu) |
 | [깔끔한 도식 PPT 템플릿 10장 (피공)](../verified/reviews/DgiDdUjE0lZ.json) | 발표자료/PPT · 디자인리소스/템플릿 · 데이터시각화/인포그래픽 · #도식템플릿 · #결론두줄 | [DgiDdUjE0lZ](https://www.threads.com/@pigong_ppt/post/DgiDdUjE0lZ) |
 | [여행 커머스 THE WAVE KOREA 회사 소개서 표지 (액터코퍼레이션)](../verified/reviews/DhHeF8LpD4_.json) | 발표자료/PPT · 3D디자인/렌더링 · 브랜딩/아이덴티티 · #3D목업 · #유리재질 | [DhHeF8LpD4_](https://www.instagram.com/p/DhHeF8LpD4_/) |
@@ -612,7 +630,7 @@ PPT · 제안서 · 사업계획서 · 피치덱 · 보고서
 
 <a id="c24"></a>
 
-## 데이터시각화 (10)
+## 데이터시각화 (11)
 
 차트 · 인포그래픽 · 지도 · 통계 · 스토리텔링
 
@@ -625,6 +643,7 @@ PPT · 제안서 · 사업계획서 · 피치덱 · 보고서
 | [SilentArc — 잠수함 관제 분석기의 모바일 화면](../verified/reviews/DV8pcc4jQG1.json) | UI디자인/모바일 · UI디자인/대시보드 · 데이터시각화/지도 · 3D디자인/웹 · #전술UI · #다크UI · #손목업 | [DV8pcc4jQG1](https://www.threads.com/@sogaso/post/DV8pcc4jQG1) |
 | [브랜드 하우스 프레임워크 — kind_neoguri](../verified/reviews/Dg7ctMiEV-O.json) | 브랜딩/브랜드가이드 · 브랜딩/아이덴티티 · 데이터시각화/인포그래픽 · #프레임워크 | [Dg7ctMiEV-O](https://www.threads.com/@kind_neoguri/post/Dg7ctMiEV-O) |
 | [벤토 대시보드 리디자인 — 어두운 차분한 안과 이전 안](../verified/reviews/DgU4Dj5EyqS.json) | UI디자인/대시보드 · 그리드·레이아웃/모듈 · 색상/컬러시스템 · 데이터시각화/통계 · #벤토 · #리디자인 | [DgU4Dj5EyqS](https://www.threads.com/@named_aditya/post/DgU4Dj5EyqS) |
+| [대시보드 스킬을 통계 장표에 쓰기(질문별 배치 8가지) 릴스](../verified/reviews/DgZnRjMB5fu.json) | 발표자료/PPT · 데이터시각화/차트 · UI디자인/대시보드 · 디자인스킬/Claude · #질문별배치 · #결론형제목 · #강조색1개 | [DgZnRjMB5fu](https://www.instagram.com/reel/DgZnRjMB5fu/) |
 | [6 more UI libraries worth bookmarking — griffinwooldridge1](../verified/reviews/DgasK1njUq6.json) | UI디자인/컴포넌트 · UI디자인/대시보드 · 웹인터랙션/마이크로인터랙션 · 데이터시각화/차트 · SNS디자인/카드뉴스 | [DgasK1njUq6](https://www.instagram.com/p/DgasK1njUq6/) |
 | [깔끔한 도식 PPT 템플릿 10장 (피공)](../verified/reviews/DgiDdUjE0lZ.json) | 발표자료/PPT · 디자인리소스/템플릿 · 데이터시각화/인포그래픽 · #도식템플릿 · #결론두줄 | [DgiDdUjE0lZ](https://www.threads.com/@pigong_ppt/post/DgiDdUjE0lZ) |
 | [Design Is Manipulating You — desizncircle](../verified/reviews/Dgts3n5EoSP.json) | SNS디자인/카드뉴스 · 데이터시각화/인포그래픽 · #설득디자인 · #노랑강조 · #10부연재 | [Dgts3n5EoSP](https://www.instagram.com/p/Dgts3n5EoSP/) |
@@ -639,15 +658,20 @@ PPT · 제안서 · 사업계획서 · 피치덱 · 보고서
 
 <a id="c26"></a>
 
-## AI디자인 (24)
+## AI디자인 (29)
 
 이미지생성 · 영상생성 · 프롬프트 · 워크플로
 
 | 기록 | 분류와 태그 | 원본 |
 |---|---|---|
 | [Gemini Canvas + Nano Banana Pro로 만드는 네오 브루탈리즘 PPT](../verified/reviews/DTrRfvVici4.json) | AI디자인/워크플로 · AI디자인/프롬프트 · 발표자료/PPT · 그리드·레이아웃/모듈 · #네오브루탈리즘 · #굵은외곽선 | [DTrRfvVici4](https://www.instagram.com/p/DTrRfvVici4/) |
+| [클로드 2단계 PPT(내용 기획 따로, 디자인 규칙 따로) 카드뉴스](../verified/reviews/DX8EQObmWih.json) | 발표자료/PPT · AI디자인/워크플로 · AI디자인/프롬프트 · 디자인스킬/Claude · SNS디자인/카드뉴스 · #2단계작업 · #프로젝트지침 | [DX8EQObmWih](https://www.instagram.com/p/DX8EQObmWih/) |
 | [PPT·카드뉴스 예시를 눌러 배치 프롬프트를 복사하는 갤러리](../verified/reviews/DZXmCwJk6QE.json) | 디자인리소스/템플릿 · 발표자료/PPT · SNS디자인/카드뉴스 · AI디자인/프롬프트 · #예시갤러리 | [DZXmCwJk6QE](https://www.threads.com/@kimju.zip/post/DZXmCwJk6QE) |
+| [기획 스킬과 디자인 스킬 두 개로 PPT 만들기 릴스](../verified/reviews/DacHV7jhe87.json) | 발표자료/PPT · AI디자인/워크플로 · 디자인스킬/Claude · AI디자인/프롬프트 · #스킬분리 · #레이아웃유형 · #글꼴파일업로드 | [DacHV7jhe87](https://www.instagram.com/reel/DacHV7jhe87/) |
+| [클로드 PPT 단계별: 참고 장, 디자인 스킬, 지침 파일 추출 릴스](../verified/reviews/Db4mKA6MRIS.json) | 발표자료/PPT · AI디자인/워크플로 · 디자인스킬/Claude · 색상/컬러시스템 · 타이포그래피/위계 · #디자인지침추출 · #수치화된규칙 | [Db4mKA6MRIS](https://www.instagram.com/reel/Db4mKA6MRIS/) |
+| [AI 티 빼는 PPT: 참고 이미지와 디자인 시스템 카드뉴스](../verified/reviews/Dc_IYIgEs_G.json) | 발표자료/PPT · AI디자인/워크플로 · 디자인스킬/Claude · SNS디자인/카드뉴스 · UI디자인/디자인시스템 · 디자인리소스/템플릿 · #강조색1개 · #참고이미지첨부 | [Dc_IYIgEs_G](https://www.instagram.com/p/Dc_IYIgEs_G/) |
 | [20 AI design styles](../verified/05-posters.md#ig-De1g24PjT0-) | 그래픽디자인/스타일 · AI디자인/이미지생성 · #미니멀 · #Y2K | [De1g24PjT0-](https://www.instagram.com/reel/De1g24PjT0-/) |
+| [기존 PPTX 양식을 Claude 스킬로 저장해 같은 디자인으로 만들기 릴스](../verified/reviews/DeD0ISXyTlf.json) | 발표자료/PPT · 디자인스킬/Claude · AI디자인/워크플로 · 디자인리소스/템플릿 · #PPTX를스킬로 · #테마색 · #양식재사용 | [DeD0ISXyTlf](https://www.instagram.com/reel/DeD0ISXyTlf/) |
 | [AI 웹 화면이 뻔할 때 붙이는 무료 디자인 4곳](../verified/reviews/Dg2LLxVka0-.json) | 디자인리소스/도구 · AI디자인/프롬프트 · 아이콘/3D · 질감·효과/유리 · 3D디자인/웹 · #디자인토큰 | [Dg2LLxVka0-](https://www.threads.com/@sapjil.mole/post/Dg2LLxVka0-) |
 | [Viral Website Prompts Part 28 — textura.us](../verified/reviews/Dg5wvlcEcvi.json) | 웹디자인/랜딩페이지 · AI디자인/프롬프트 · 3D디자인/파티클 · 웹인터랙션/스크롤 · 웹인터랙션/커서 · SNS디자인/카드뉴스 · #WebGL · #유료프롬프트 | [Dg5wvlcEcvi](https://www.instagram.com/p/Dg5wvlcEcvi/) |
 | [브랜드 웹디자인 2027 — studiodle](../verified/reviews/Dg68Pv7xm9M.json) | 웹디자인/브랜드 · AI디자인/이미지생성 · 웹인터랙션/스크롤 · #음반참고 | [Dg68Pv7xm9M](https://www.instagram.com/reel/Dg68Pv7xm9M/) |
@@ -672,12 +696,17 @@ PPT · 제안서 · 사업계획서 · 피치덱 · 보고서
 
 <a id="c27"></a>
 
-## 디자인스킬 (13)
+## 디자인스킬 (19)
 
 Claude · GPT · Codex · Figma · MCP · 플러그인
 
 | 기록 | 분류와 태그 | 원본 |
 |---|---|---|
+| [클로드 2단계 PPT(내용 기획 따로, 디자인 규칙 따로) 카드뉴스](../verified/reviews/DX8EQObmWih.json) | 발표자료/PPT · AI디자인/워크플로 · AI디자인/프롬프트 · 디자인스킬/Claude · SNS디자인/카드뉴스 · #2단계작업 · #프로젝트지침 | [DX8EQObmWih](https://www.instagram.com/p/DX8EQObmWih/) |
+| [기획 스킬과 디자인 스킬 두 개로 PPT 만들기 릴스](../verified/reviews/DacHV7jhe87.json) | 발표자료/PPT · AI디자인/워크플로 · 디자인스킬/Claude · AI디자인/프롬프트 · #스킬분리 · #레이아웃유형 · #글꼴파일업로드 | [DacHV7jhe87](https://www.instagram.com/reel/DacHV7jhe87/) |
+| [클로드 PPT 단계별: 참고 장, 디자인 스킬, 지침 파일 추출 릴스](../verified/reviews/Db4mKA6MRIS.json) | 발표자료/PPT · AI디자인/워크플로 · 디자인스킬/Claude · 색상/컬러시스템 · 타이포그래피/위계 · #디자인지침추출 · #수치화된규칙 | [Db4mKA6MRIS](https://www.instagram.com/reel/Db4mKA6MRIS/) |
+| [AI 티 빼는 PPT: 참고 이미지와 디자인 시스템 카드뉴스](../verified/reviews/Dc_IYIgEs_G.json) | 발표자료/PPT · AI디자인/워크플로 · 디자인스킬/Claude · SNS디자인/카드뉴스 · UI디자인/디자인시스템 · 디자인리소스/템플릿 · #강조색1개 · #참고이미지첨부 | [Dc_IYIgEs_G](https://www.instagram.com/p/Dc_IYIgEs_G/) |
+| [기존 PPTX 양식을 Claude 스킬로 저장해 같은 디자인으로 만들기 릴스](../verified/reviews/DeD0ISXyTlf.json) | 발표자료/PPT · 디자인스킬/Claude · AI디자인/워크플로 · 디자인리소스/템플릿 · #PPTX를스킬로 · #테마색 · #양식재사용 | [DeD0ISXyTlf](https://www.instagram.com/reel/DeD0ISXyTlf/) |
 | [Motion, 3D & Polish skills Part 02](../verified/01-design-skills-icons.md#ig-Df4kU6KD4ft) | 디자인스킬/Claude · 웹인터랙션/스크롤 · 3D디자인/웹 · 3D디자인/셰이더 | [Df4kU6KD4ft](https://www.instagram.com/p/Df4kU6KD4ft/) |
 | [5 Claude Skills for UI/UX — nishakumari.design](../verified/reviews/DfXiVmvkmAP.json) | 디자인스킬/Claude · UX디자인/접근성 · UI디자인/디자인시스템 · SNS디자인/카드뉴스 · #완성전점검 | [DfXiVmvkmAP](https://www.instagram.com/p/DfXiVmvkmAP/) |
 | [Claude x Figma design skills — designer.nowb](../verified/reviews/Dg59y9CmK54.json) | 디자인스킬/Figma · 디자인스킬/Claude · UX디자인/사용흐름 · UI디자인/디자인시스템 · SNS디자인/카드뉴스 · #상태화면 · #한국어 | [Dg59y9CmK54](https://www.instagram.com/p/Dg59y9CmK54/) |
@@ -686,6 +715,7 @@ Claude · GPT · Codex · Figma · MCP · 플러그인
 | [Make it move — 10 design skills](../verified/01-design-skills-icons.md#ig-DgRw-OnkTab) | 디자인리소스/도구 · 3D디자인/셰이더 · 모션그래픽/도구 · 디자인스킬/MCP | [DgRw-OnkTab](https://www.instagram.com/p/DgRw-OnkTab/) |
 | [Sites for design engineers — kalypsodesigns](../verified/reviews/DgUhUxYknTW.json) | 디자인리소스/도구 · 디자인스킬/Claude · UI디자인/컴포넌트 · 웹인터랙션/마이크로인터랙션 · SNS디자인/카드뉴스 | [DgUhUxYknTW](https://www.instagram.com/p/DgUhUxYknTW/) |
 | [Design Skills for Claude — Noah Elhadedy](../verified/reviews/DgUq4wjF199.json) | 디자인스킬/Claude · UI디자인/웹 · SNS디자인/카드뉴스 · #스킬목록 | [DgUq4wjF199](https://www.instagram.com/p/DgUq4wjF199/) |
+| [대시보드 스킬을 통계 장표에 쓰기(질문별 배치 8가지) 릴스](../verified/reviews/DgZnRjMB5fu.json) | 발표자료/PPT · 데이터시각화/차트 · UI디자인/대시보드 · 디자인스킬/Claude · #질문별배치 · #결론형제목 · #강조색1개 | [DgZnRjMB5fu](https://www.instagram.com/reel/DgZnRjMB5fu/) |
 | [7 UI skills for Claude](../verified/02-websites-ui-design.md#ig-DgcKnFDCHDc) | 디자인스킬/Claude · UI디자인/웹 · 아이콘/라이브러리 | [DgcKnFDCHDc](https://www.instagram.com/p/DgcKnFDCHDc/) |
 | [Icon MCPs for AI agents](../verified/01-design-skills-icons.md#ig-Dgwz6gZCEch) | 아이콘/MCP · 디자인스킬/MCP | [Dgwz6gZCEch](https://www.instagram.com/p/Dgwz6gZCEch/) |
 | [ESC 키 하나로 만드는 광고 — 'Motion Design' Claude 스킬 홍보](../verified/reviews/DhA-UAKsrFU.json) | 모션그래픽/영상 · 모션그래픽/기법 · 디자인스킬/Claude · 3D디자인/제품 · 색상/컬러시스템 · #색변수 · #제품분해도 · #세로영상 | [DhA-UAKsrFU](https://www.threads.com/@frames.explains/post/DhA-UAKsrFU) |
@@ -694,7 +724,7 @@ Claude · GPT · Codex · Figma · MCP · 플러그인
 
 <a id="c28"></a>
 
-## 디자인리소스 (40)
+## 디자인리소스 (43)
 
 목업 · 템플릿 · 무료소스 · 도구 · 라이브러리
 
@@ -708,7 +738,9 @@ Claude · GPT · Codex · Figma · MCP · 플러그인
 | [Lucide 무료 상업용 SVG 아이콘 — cheoeum.ai](../verified/reviews/DZCcXBskUvl.json) | 아이콘/라이브러리 · 아이콘/라인 · 디자인리소스/라이브러리 · #ISC | [DZCcXBskUvl](https://www.threads.com/@cheoeum.ai/post/DZCcXBskUvl) |
 | [PPT·카드뉴스 예시를 눌러 배치 프롬프트를 복사하는 갤러리](../verified/reviews/DZXmCwJk6QE.json) | 디자인리소스/템플릿 · 발표자료/PPT · SNS디자인/카드뉴스 · AI디자인/프롬프트 · #예시갤러리 | [DZXmCwJk6QE](https://www.threads.com/@kimju.zip/post/DZXmCwJk6QE) |
 | [You just don't know these websites — matcreates](../verified/reviews/Da0nDMgOUZ-.json) | 디자인리소스/도구 · SNS디자인/릴스 · 폰트/영문 | [Da0nDMgOUZ-](https://www.instagram.com/reel/Da0nDMgOUZ-/) |
+| [AI 티 빼는 PPT: 참고 이미지와 디자인 시스템 카드뉴스](../verified/reviews/Dc_IYIgEs_G.json) | 발표자료/PPT · AI디자인/워크플로 · 디자인스킬/Claude · SNS디자인/카드뉴스 · UI디자인/디자인시스템 · 디자인리소스/템플릿 · #강조색1개 · #참고이미지첨부 | [Dc_IYIgEs_G](https://www.instagram.com/p/Dc_IYIgEs_G/) |
 | [PPT 레퍼런스 사이트 7곳 (ppt_hunter)](../verified/reviews/Ddq-neSiWqP.json) | 디자인리소스/도구 · 발표자료/피치덱 · 발표자료/PPT · 포트폴리오/취업 · #레퍼런스사이트 · #IR실물 | [Ddq-neSiWqP](https://www.instagram.com/p/Ddq-neSiWqP/) |
+| [기존 PPTX 양식을 Claude 스킬로 저장해 같은 디자인으로 만들기 릴스](../verified/reviews/DeD0ISXyTlf.json) | 발표자료/PPT · 디자인스킬/Claude · AI디자인/워크플로 · 디자인리소스/템플릿 · #PPTX를스킬로 · #테마색 · #양식재사용 | [DeD0ISXyTlf](https://www.instagram.com/reel/DeD0ISXyTlf/) |
 | [패션 일 하는 사람이 저장할 사이트 7 — lookbox._](../verified/reviews/Dg-I5ogGOma.json) | 디자인리소스/도구 · 웹디자인/인터랙티브 · 3D디자인/웹 · 색상/팔레트 · #패션 | [Dg-I5ogGOma](https://www.instagram.com/p/Dg-I5ogGOma/) |
 | [Logos & identity — Textura Part 10 — textura.us](../verified/reviews/Dg0hGY0kVHk.json) | 브랜딩/로고 · 브랜딩/아이덴티티 · 디자인리소스/라이브러리 · #레퍼런스사이트 · #레퍼런스찾기 | [Dg0hGY0kVHk](https://www.instagram.com/p/Dg0hGY0kVHk/) |
 | [AI 웹 화면이 뻔할 때 붙이는 무료 디자인 4곳](../verified/reviews/Dg2LLxVka0-.json) | 디자인리소스/도구 · AI디자인/프롬프트 · 아이콘/3D · 질감·효과/유리 · 3D디자인/웹 · #디자인토큰 | [Dg2LLxVka0-](https://www.threads.com/@sapjil.mole/post/Dg2LLxVka0-) |
@@ -740,10 +772,11 @@ Claude · GPT · Codex · Figma · MCP · 플러그인
 | [웹사이트 레퍼런스 100 — 브랜드빌더 영상](../verified/reviews/DhE0LaQjzGc.json) | 디자인리소스/도구 · 디자인리소스/라이브러리 · SNS디자인/릴스 · #사이트100 | [DhE0LaQjzGc](https://www.threads.com/@brandbuilder_bb/post/DhE0LaQjzGc) |
 | [AI 디자인 레퍼런스 사이트 TOP10 표 카드](../verified/reviews/DhG_Xn4zD_n.json) | SNS디자인/카드뉴스 · 디자인리소스/도구 · UX디자인/탐색 · #레퍼런스목록 | [DhG_Xn4zD_n](https://www.threads.com/@mr.ko372_kr/post/DhG_Xn4zD_n) |
 | [디자이너가 레퍼런스를 찾는 사이트 3곳](../verified/reviews/DhMuvYBE8vn.json) | 브랜딩/로고 · 디자인스튜디오/아카이브 · 디자인리소스/템플릿 · #로고아카이브 | [DhMuvYBE8vn](https://www.threads.com/@glowrichstudio1/post/DhMuvYBE8vn) |
+| [AI 에이전트 화면용 UI 움직임 라이브러리 7종 카드뉴스](../verified/reviews/DhNE-vSiBlr.json) | 웹인터랙션/마이크로인터랙션 · 디자인리소스/라이브러리 · UI디자인/컴포넌트 · 모션그래픽/기법 · #움직임라이브러리 · #실물질감UI · #영상카드뉴스 | [DhNE-vSiBlr](https://www.instagram.com/p/DhNE-vSiBlr/) |
 
 <a id="c29"></a>
 
-## 디자인트렌드 (21)
+## 디자인트렌드 (22)
 
 연도별 · 스타일별 · 산업별 · 기술별
 
@@ -770,6 +803,7 @@ Claude · GPT · Codex · Figma · MCP · 플러그인
 | [Pantone 2027 Aqua Splash 업종별 팔레트 — creatifastudio](../verified/reviews/DhFmHRKEc4O.json) | 색상/팔레트 · 색상/조합 · 브랜딩/아이덴티티 · 디자인트렌드/연도별 · SNS디자인/카드뉴스 | [DhFmHRKEc4O](https://www.threads.com/@creatifastudio/post/DhFmHRKEc4O) |
 | [2027 그래픽·브랜딩 트렌드 TOP 4 (국문) — designpick.daily](../verified/reviews/DhFtFL-CHQw.json) | 디자인트렌드/연도별 · 디자인트렌드/스타일별 · 타이포그래피/실험 · #2027 | [DhFtFL-CHQw](https://www.threads.com/@designpick.daily/post/DhFtFL-CHQw) |
 | [2027 Graphic & Branding Trends (영문) — designpick.lab](../verified/reviews/DhFvCLoo6rs.json) | 디자인트렌드/연도별 · 디자인트렌드/스타일별 · 브랜딩/아이덴티티 · #2027 | [DhFvCLoo6rs](https://www.threads.com/@designpick.lab/post/DhFvCLoo6rs) |
+| [2027 디자인 트렌드 10가지(손맛) 예시 40장 릴스](../verified/reviews/DhNmqveB7n6.json) | 디자인트렌드/연도별 · 디자인트렌드/스타일별 · 그래픽디자인/콜라주 · 타이포그래피/레터링 · 포스터/타이포그래피 · #손맛 · #스크랩북 · #글자주인공 | [DhNmqveB7n6](https://www.instagram.com/reel/DhNmqveB7n6/) |
 
 <a id="c30"></a>
 
@@ -790,22 +824,17 @@ Claude · GPT · Codex · Figma · MCP · 플러그인
 
 <a id="c31"></a>
 
-## 분류 전 (78)
+## 분류 전 (70)
 
 
 
 | 기록 | 분류와 태그 | 원본 |
 |---|---|---|
-| [DX8EQObmWih](../inbox/DX8EQObmWih.json) |  | [DX8EQObmWih](https://www.instagram.com/p/DX8EQObmWih/) |
 | [DZKKkj7AIfA](../inbox/DZKKkj7AIfA.json) |  | [DZKKkj7AIfA](https://www.instagram.com/p/DZKKkj7AIfA/) |
-| [DacHV7jhe87](../inbox/DacHV7jhe87.json) |  | [DacHV7jhe87](https://www.instagram.com/reel/DacHV7jhe87/) |
-| [Db4mKA6MRIS](../inbox/Db4mKA6MRIS.json) |  | [Db4mKA6MRIS](https://www.instagram.com/reel/Db4mKA6MRIS/) |
 | [DbYXDX8swj8](../inbox/DbYXDX8swj8.json) |  | [DbYXDX8swj8](https://www.instagram.com/reel/DbYXDX8swj8/) |
 | [Dc0hEvGIerx](../inbox/Dc0hEvGIerx.json) |  | [Dc0hEvGIerx](https://www.instagram.com/reel/Dc0hEvGIerx/) |
-| [Dc_IYIgEs_G](../inbox/Dc_IYIgEs_G.json) |  | [Dc_IYIgEs_G](https://www.instagram.com/p/Dc_IYIgEs_G/) |
 | [DdO2sdrTP7R](../inbox/DdO2sdrTP7R.json) |  | [DdO2sdrTP7R](https://www.instagram.com/reel/DdO2sdrTP7R/) |
 | [De17DNpueQM](../inbox/De17DNpueQM.json) |  | [De17DNpueQM](https://www.instagram.com/reel/De17DNpueQM/) |
-| [DeD0ISXyTlf](../inbox/DeD0ISXyTlf.json) |  | [DeD0ISXyTlf](https://www.instagram.com/reel/DeD0ISXyTlf/) |
 | [DeZLTwLoss7](../inbox/DeZLTwLoss7.json) |  | [DeZLTwLoss7](https://www.instagram.com/reel/DeZLTwLoss7/) |
 | [Deby7NmBP9-](../inbox/Deby7NmBP9-.json) |  | [Deby7NmBP9-](https://www.instagram.com/reel/Deby7NmBP9-/) |
 | [DeuOaVaNGnc](../inbox/DeuOaVaNGnc.json) |  | [DeuOaVaNGnc](https://www.instagram.com/reel/DeuOaVaNGnc/) |
@@ -848,7 +877,6 @@ Claude · GPT · Codex · Figma · MCP · 플러그인
 | [DgWOlU5hsqK](../inbox/DgWOlU5hsqK.json) |  | [DgWOlU5hsqK](https://www.instagram.com/reel/DgWOlU5hsqK/) |
 | [DgX_4GPjSuE](../inbox/DgX_4GPjSuE.json) |  | [DgX_4GPjSuE](https://www.instagram.com/p/DgX_4GPjSuE/) |
 | [DgYNvvemwAr](../inbox/DgYNvvemwAr.json) |  | [DgYNvvemwAr](https://www.instagram.com/p/DgYNvvemwAr/) |
-| [DgZnRjMB5fu](../inbox/DgZnRjMB5fu.json) |  | [DgZnRjMB5fu](https://www.instagram.com/reel/DgZnRjMB5fu/) |
 | [Dg_NRX4jYWE](../inbox/Dg_NRX4jYWE.json) |  | [Dg_NRX4jYWE](https://www.instagram.com/p/Dg_NRX4jYWE/) |
 | [DgesHwbmD82](../inbox/DgesHwbmD82.json) |  | [DgesHwbmD82](https://www.instagram.com/p/DgesHwbmD82/) |
 | [Dgf1Oo-jR_X](../inbox/Dgf1Oo-jR_X.json) |  | [Dgf1Oo-jR_X](https://www.instagram.com/p/Dgf1Oo-jR_X/) |
@@ -870,7 +898,5 @@ Claude · GPT · Codex · Figma · MCP · 플러그인
 | [DhMjjDNHan1](../inbox/DhMjjDNHan1.json) |  | [DhMjjDNHan1](https://www.instagram.com/p/DhMjjDNHan1/) |
 | [DhMxrZHEcOt](../inbox/DhMxrZHEcOt.json) |  | [DhMxrZHEcOt](https://www.instagram.com/p/DhMxrZHEcOt/) |
 | [DhN36OiIhbO](../inbox/DhN36OiIhbO.json) |  | [DhN36OiIhbO](https://www.instagram.com/reel/DhN36OiIhbO/) |
-| [DhNE-vSiBlr](../inbox/DhNE-vSiBlr.json) |  | [DhNE-vSiBlr](https://www.instagram.com/p/DhNE-vSiBlr/) |
-| [DhNmqveB7n6](../inbox/DhNmqveB7n6.json) |  | [DhNmqveB7n6](https://www.instagram.com/reel/DhNmqveB7n6/) |
 | [DhODrovheUE](../inbox/DhODrovheUE.json) |  | [DhODrovheUE](https://www.instagram.com/reel/DhODrovheUE/) |
 | [DhPJ7vgEyWf](../inbox/DhPJ7vgEyWf.json) |  | [DhPJ7vgEyWf](https://www.instagram.com/p/DhPJ7vgEyWf/) |
