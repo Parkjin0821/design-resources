@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-22",
+  "title": "클로드 PPT 단계별: 참고 장, 디자인 스킬, 지침 파일 추출 릴스",
+  "labels": [
+    "발표자료/PPT",
+    "AI디자인/워크플로",
+    "디자인스킬/Claude",
+    "색상/컬러시스템",
+    "타이포그래피/위계",
+    "#디자인지침추출",
+    "#수치화된규칙"
+  ],
+  "total": 1,
+  "videos": 1,
+  "slides": [
+    {
+      "n": 1,
+      "type": "video",
+      "duration_ms": 34180,
+      "watched_ms": 0,
+      "observed": "말하는 사람 아래에 영어 연두 자막과 라임색 상자의 한글 자막. 'Level 2 screenshots / Level 3 Design skill / Level 4 Image & Video / Level 5' 카드로 단계를 보인다. 카드의 단계 이름과 말하는 내용이 어긋나는 대목이 있다(말로는 디자인 지침이 4단계).",
+      "change": "프레임 표본 기준: 1단계 '그냥 만들어줘'(100점에 3점이라고 함) → 2단계 마음에 드는 장의 캡처(남색 월간 성과 보고, 수치 카드 3개)를 던짐 → 3단계 디자인 스킬 ui-ux-pro-max의 GitHub·웹 화면과 'uipro init --ai c' → 4단계 주황 트렌드 덱을 주고 design-guideline.yaml 추출(색·글꼴·크기·자리·금지 조합) → 지침을 PPT에 적용(Apple 제품 화면이 예로 지나감) → 4단계 스킬은 댓글 뒤 전달."
+    }
+  ],
+  "caption": "Claude로 PPT 디자인하는 법을 단계별로 설명한다는 짧은 글과 댓글 안내. 핵심은 말로 설명하는 대신 마음에 드는 장을 보여 주고, 잘 만든 덱에서 디자인 지침을 뽑아 적용하라는 것이다.",
+  "links": [
+    {
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "mode": "text",
+      "result": "저장소 첫 화면과 README를 읽었다. MIT, 색 팔레트 194개, UI 스타일 80개(51개 사용 중), 글꼴 짝 74개, Python 검색 스크립트. 플러그인 마켓이나 npm CLI로 설치한다. 게시물의 '팔레트 160개'와 수치가 다르다. 웹·앱 UI용이며 PPT 전용이 아니다. 설치·실행하지 않았다.",
+      "where": "README → Features / Installation",
+      "look": "무엇이 들어 있고 무엇이 없는지",
+      "tags": [
+        "#UI데이터베이스",
+        "#팔레트검색"
+      ],
+      "reuse": "웹 화면의 색·글꼴 후보 탐색. 발표자료에는 바로 쓰지 않기"
+    },
+    {
+      "url": "https://uupm.cc/",
+      "mode": "visual",
+      "result": "소개 사이트를 끝까지 내려 봤다. 어두운 바탕에 파랑→주황 제목(Space Grotesk 72px 700), 본문 DM Sans. 화면 수치는 스타일 57·팔레트 95·글꼴 짝 56으로 README(80·194·74)와 서로 다르다. 데모 39개와 Premium 안내가 있다.",
+      "where": "홈 → 39 Website Demos Gallery",
+      "look": "데모별 스타일 이름과 색",
+      "tags": [
+        "#데모갤러리"
+      ],
+      "reuse": "랜딩 시안 방향 비교"
+    },
+    {
+      "url": "https://github.com/orioncactus/pretendard",
+      "mode": "visual",
+      "result": "추출된 지침의 본문 글꼴. README를 끝까지 봤다. Inter·본고딕·M PLUS 1p 바탕, 9굵기와 가변, SIL OFL.",
+      "where": "README → font-family / 라이선스",
+      "look": "웹폰트 적용 코드와 라이선스",
+      "tags": [
+        "#OFL",
+        "#가변글꼴"
+      ],
+      "reuse": "웹과 발표 본문"
+    },
+    {
+      "url": "https://fonts.google.com/noto/specimen/Noto+Sans+KR",
+      "mode": "visual",
+      "result": "지침의 웹 대체 글꼴. 표본과 굵기 100~900을 내려 보고 License 쪽에서 SIL OFL 1.1을 확인했다.",
+      "where": "Specimen → Styles / License",
+      "look": "굵기별 한글 모양",
+      "tags": [
+        "#가변글꼴"
+      ],
+      "reuse": "웹 대체 글꼴"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/typography/font-list/malgun-gothic",
+      "mode": "text",
+      "result": "지침의 대체 글꼴. Windows 기본 한글 글꼴로 Semilight·Regular·Bold 3종, © Microsoft. 재배포는 별도 조건(글꼴 재배포 FAQ)을 안내한다.",
+      "where": "Overview 표",
+      "look": "굵기 구성과 라이선스 안내",
+      "tags": [
+        "#시스템글꼴"
+      ],
+      "reuse": "받는 사람 PC에서 깨지지 않는 대체 글꼴"
+    },
+    {
+      "url": "https://www.apple.com/iphone-17/",
+      "mode": "visual",
+      "result": "영상에 적용 예로 지나가는 제품 화면. 지금 쪽은 보라 계열 'Magichromatic' 히어로와 색 그라데이션 대형 제목이라 영상의 'Now in Yellow' 화면과 다르다(개편된 것으로 추정).",
+      "where": "히어로 → Design / Cameras 구역",
+      "look": "한 화면에 제품 하나와 큰 제목",
+      "tags": [
+        "#제품히어로"
+      ],
+      "reuse": "제품 소개 장의 한 장 한 메시지"
+    }
+  ],
+  "analysis": {
+    "intent": "프롬프트 말재주보다 참고 장과 추출한 규칙 파일이 결과를 바꾼다는 것을 단계별로 보여 주는 영상으로 해석했다.",
+    "layout": "말하는 사람과 자막, 단계 카드. 추출 예시 덱은 주황 표지, 간지, 2열(글+차트)과 3열 본문.",
+    "type": "지침에 적힌 본문 글꼴은 Pretendard·맑은 고딕(웹은 Noto Sans KR). 960×540pt 기준의 추정 크기: 표지 88pt/800, 큰 숫자 150pt/700, 제목 24pt/800, 소제목 13pt/600, 본문 12pt 줄간격 1.5, 출처 8.5pt.",
+    "color": "primary #F37421, vivid #FF6500, 검정, 흰, 복숭아 #FCDDC9·#FBD5BD·#FDE8DB, 본문 #262626, 보조 #595959. 금지 조합: 주황 바탕 위 #595959, 복숭아 위 회색. 주황·검정 바탕 글자는 흰색이나 검정만(불투명도 0.7 이상).",
+    "metrics": "측정: 영상 34.18초. 화면에서 읽은 추정값(도구가 '추정'이라 표기): 머리말 y≈5%, 가는 선 y≈9.5%, 제목 y≈13%, 본문 y≈21%, 내용 36~92%, 2열 각 약 40%(간격 5%), 3열 각 약 27%.",
+    "strength": "색의 역할, 크기 위계, 자리, 금지 조합까지 숫자로 적은 지침은 사람이 읽고 고칠 수 있고 다른 덱에도 옮길 수 있다.",
+    "weakness": "숫자는 이미지에서 추정한 값이라 원본 PPT의 실제 값과 다를 수 있다. 말한 '센티미터 단위'와 달리 화면의 파일은 % 기준이다. 스킬은 댓글 뒤에 있고 팔레트 수 주장도 저장소와 다르다.",
+    "apply": "이미 잘 만든 덱 한 벌을 주고 색·크기·자리·금지 조합을 표로 뽑아 검토한 뒤 지침 파일로 고정한다. 원본 파일에서 읽을 수 있는 값은 파일 값을 우선한다.",
+    "avoid": "남의 덱에서 뽑은 지침을 그대로 쓰지 않는다. 스킬 설치 명령을 확인 없이 실행하지 않는다.",
+    "fit": "기존 양식이 있는 조직의 발표자료 제작",
+    "compare": "'레퍼런스를 숫자로 적고 시작한다'는 순서와 잘 맞는다. 특히 금지 조합과 자리(%) 항목을 가져온다."
+  },
+  "remaining": "영상은 프레임 표본만 보았고(watched_ms 0) 소리와 이어 재생은 확인하지 않았다. 4단계 스킬 파일은 댓글 뒤에 있어 확인하지 않았다."
+}

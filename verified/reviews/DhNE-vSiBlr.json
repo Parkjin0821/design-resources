@@ -1,0 +1,278 @@
+{
+  "date": "2026-12-22",
+  "title": "AI 에이전트 화면용 UI 움직임 라이브러리 7종 카드뉴스",
+  "labels": [
+    "웹인터랙션/마이크로인터랙션",
+    "디자인리소스/라이브러리",
+    "UI디자인/컴포넌트",
+    "모션그래픽/기법",
+    "#움직임라이브러리",
+    "#실물질감UI",
+    "#영상카드뉴스"
+  ],
+  "total": 8,
+  "videos": 7,
+  "slides": [
+    {
+      "n": 1,
+      "type": "video",
+      "duration_ms": 12000,
+      "watched_ms": 0,
+      "observed": "표지: 기울인 UI 조각 타일 벽(숫자 굴림, 조명, 지구본, 날씨 조각)이 흐르고 그 위에 고정 제목 '7 UI Motion Libraries for Your Agent'와 알약 'Interfaces that feel alive'.",
+      "change": "프레임 표본 기준: 타일만 비스듬히 이동하고 제목과 알약은 고정. 숫자 타일의 자릿수가 굴러간다(001,099에서 001,136 부근)."
+    },
+    {
+      "n": 2,
+      "type": "video",
+      "duration_ms": 6000,
+      "watched_ms": 0,
+      "observed": "'OrbUI': 어두운 사이트 목업 'Make AI interfaces feel alive'와 둥근 로딩 타일 두 줄, 타일 위의 커서. 검정 점 격자 바탕과 형광 연두 링크 아이콘.",
+      "change": "프레임 표본 기준: 타일 두 줄이 좌우로 흘러간다."
+    },
+    {
+      "n": 3,
+      "type": "video",
+      "duration_ms": 6000,
+      "watched_ms": 0,
+      "observed": "'beUI': 'Play with it' 어두운 격자에 비밀번호 보이기, 전후 비교 손잡이, 박수 단추, 끌어당기는 단추.",
+      "change": "프레임 표본 기준: 타일마다 누르기·끌기에 반응하는 상태가 바뀐다."
+    },
+    {
+      "n": 4,
+      "type": "video",
+      "duration_ms": 8100,
+      "watched_ms": 0,
+      "observed": "'Bencho': 밝은 격자에 방문 누적 막대, 맥락 사용량 175.6K, 줄무늬 정육면체, 점 뭉치, 숫자 증감기.",
+      "change": "프레임 표본 기준: 숫자가 95에서 84로 굴러가고 도형이 움직인다."
+    },
+    {
+      "n": 5,
+      "type": "video",
+      "duration_ms": 6000,
+      "watched_ms": 0,
+      "observed": "'HorizonX': 흰 히어로 'The premium UI & code library for the vibecoding era.'와 휘어진 3D 이미지 띠.",
+      "change": "프레임 표본 기준: 이미지 띠가 돌며 가장자리에 움직임 흐림이 생긴다."
+    },
+    {
+      "n": 6,
+      "type": "video",
+      "duration_ms": 9000,
+      "watched_ms": 0,
+      "observed": "'Motion Brew': 흰 카드 모음(후기 카드 더미, 지구본 카드, 입자 카드, 건강 점수, 계정 확인 진행).",
+      "change": "프레임 표본 기준: 점수가 63.6에서 88.3으로 오르고 후기 카드가 넘어간다."
+    },
+    {
+      "n": 7,
+      "type": "video",
+      "duration_ms": 8300,
+      "watched_ms": 0,
+      "observed": "'Tactile UI': 실제 장비처럼 만든 지구본, 검색 다이얼, 주행계, 플라스크 게이지(GLOBE, SEARCH DIAL, ODOMETER, VESSEL).",
+      "change": "프레임 표본 기준: 도는 지구본 → 검색 다이얼 → 주행계 → 액체가 차오르는 플라스크 순으로 화면이 바뀐다."
+    },
+    {
+      "n": 8,
+      "type": "image",
+      "observed": "마무리: 'Want all the links? / Comment / Motion'과 작성자 누끼 사진. 진행 점은 9칸이고 앞 장들의 점에는 5번째 칸이 없다."
+    }
+  ],
+  "caption": "에이전트 화면을 살아 있게 하는 UI 움직임 라이브러리 7개(OrbUI, beUI, Bencho, Transitions.dev, HorizonX, Motion Brew, Tactile UI)를 소개하고 'MOTION' 댓글을 남기면 링크를 준다(댓글 유도). Transitions.dev 장은 게시물에 없다(점은 9칸, 게시물은 8장).",
+  "links": [
+    {
+      "url": "https://orbui.dev/",
+      "mode": "visual",
+      "result": "끝까지 내려 봤다(검정 바탕, Inter 300 약 76px 제목). AI 제품용 React 부품 295개(구슬, 얼굴, 상태, 배경). 무료 25개는 로그인 뒤 복사, 나머지는 Pro. orbui.com은 다른 서비스로 넘어가니 주의.",
+      "where": "홈 → Dot Agent 데모 → Start with 25 for free",
+      "look": "듣기·생각·말하기 상태마다 점 모양이 바뀌는 방식",
+      "tags": [
+        "#파티클상태",
+        "#셰이더배경"
+      ],
+      "reuse": "음반 커버의 도는 고리·점 입자, 로딩 화면"
+    },
+    {
+      "url": "https://orbui.dev/pricing",
+      "mode": "text",
+      "result": "Orb Complete 19달러(정가 99, 10건 팔릴 때마다 오름), 팀 119달러, 1회 결제. 약관: 무료 부품은 MIT, Pro 원본의 재판매·공개 저장소 게시 금지.",
+      "where": "Pricing → Compare plans, /terms",
+      "look": "가격과 이용 조건",
+      "tags": [
+        "#라이선스"
+      ],
+      "reuse": "쓰기 전에 조건 확인"
+    },
+    {
+      "url": "https://orbui.dev/components/dot-agent",
+      "mode": "visual",
+      "result": "WebGL 점 입자 부품 상세: 점 최대 38,000개, 상태·모양·색·속도 속성, 마우스에 점이 갈라지고 끌면 관성 회전, 동작 줄이기에서는 정지. 코드는 로그인 뒤에 있다.",
+      "where": "Dot Agent → Props / Motion notes",
+      "look": "상태별 점 배치와 전환 설명",
+      "tags": [
+        "#WebGL입자"
+      ],
+      "reuse": "커버 위 점 입자 상호작용 설계"
+    },
+    {
+      "url": "https://beui.dev/",
+      "mode": "visual",
+      "result": "끝까지 봤다(어두운 바탕, Plus Jakarta Sans 48px 500). React 245개와 React Native 100개, Framer Motion+Tailwind, shadcn CLI 설치, 소리 있는 상호작용. 성탄 할인 카운트다운, Pro 249→199.20달러.",
+      "where": "홈 'Play with it' 격자와 거르개(Hover·Drag·Sound)",
+      "look": "공항 안내판, 전후 비교, 자석 단추",
+      "tags": [
+        "#전후비교손잡이",
+        "#자석단추"
+      ],
+      "reuse": "곡 목록 넘김판, 작업 전후 비교"
+    },
+    {
+      "url": "https://beui.dev/components/motion/split-flap",
+      "mode": "visual",
+      "result": "공항 안내판식 넘김 글자 부품. 속성: 한 장 넘김 0.08초, 자리 간 지연 0.03초, 한 번에 최대 10장, 소리 선택.",
+      "where": "미리보기 → API Reference",
+      "look": "넘김 시간 값",
+      "tags": [
+        "#스플릿플랩"
+      ],
+      "reuse": "음반 사이트의 곡명·날짜 전환"
+    },
+    {
+      "url": "https://bencho.dev/",
+      "mode": "visual",
+      "result": "안쪽 스크롤까지 끝까지 봤다. 흰 바탕의 부품 격자(3D 도넛, 누적 막대, 카드 넘김), Pro는 블록 210개 이상과 소리, 겨울 할인 -30%.",
+      "where": "홈 → All free blocks(/blocks, 44개)",
+      "look": "작은 조작 하나마다의 반응",
+      "tags": [
+        "#마이크로반응"
+      ],
+      "reuse": "단추·슬라이더·카드 넘김 참고"
+    },
+    {
+      "url": "https://bencho.dev/licence",
+      "mode": "text",
+      "result": "무료 블록은 MIT(상업 이용 가능, 저작권 고지 유지). Pro 블록은 완성물에는 자유롭게 쓰되 블록 자체의 재배포·템플릿화는 금지, 1인 1라이선스.",
+      "where": "Licence",
+      "look": "무료와 Pro 조건 차이",
+      "tags": [
+        "#라이선스"
+      ],
+      "reuse": "가져다 쓸 때 조건 확인"
+    },
+    {
+      "url": "https://transitions.dev/library.html",
+      "mode": "visual",
+      "result": "전환 견본을 끝까지 봤다(숫자 튀어오름, 카드 크기 변화, 연기처럼 사라짐, 3D 기울기 등, 일부 Pro). 게시물의 장에는 없고 캡션에만 이름이 있다.",
+      "where": "Library → 거르개(Effects·Texts)",
+      "look": "이름과 한 줄 설명이 붙은 작은 견본",
+      "tags": [
+        "#전환사전",
+        "#숫자굴림"
+      ],
+      "reuse": "모션 지시문에 정확한 이름 쓰기"
+    },
+    {
+      "url": "https://transitions.dev/terms.html",
+      "mode": "text",
+      "result": "전환 조각은 개인·상업 프로젝트에 횟수 제한 없이 쓸 수 있고, 모음 자체를 다시 포장해 팔거나 배포하면 안 된다.",
+      "where": "Terms & License → Using the transitions",
+      "look": "이용 범위",
+      "tags": [
+        "#라이선스"
+      ],
+      "reuse": "쓰기 전에 조건 확인"
+    },
+    {
+      "url": "https://horizonx.so/",
+      "mode": "visual",
+      "result": "끝까지 봤다(Inter 약 54px 700, 휘어진 이미지 띠). UI 키트·코드·3D·질감 모음의 구독제(첫 달 19.99달러, 이후 24.99부터), 연간 50% 할인 배너. 쿠키 동의는 누르지 않았다.",
+      "where": "홈 히어로 → Pricing",
+      "look": "3D 이미지 띠",
+      "tags": [
+        "#3D캐러셀"
+      ],
+      "reuse": "앨범 커버를 늘어놓는 방식 참고"
+    },
+    {
+      "url": "https://horizonx.so/tools",
+      "mode": "visual",
+      "result": "실시간으로 조절하는 부품(구슬, 회전 띠, 유리, 입자)과 Premium 표시. 약관: 원본 파일의 재배포 금지, 구독이 끝나면 받은 파일을 새 프로젝트에 쓸 수 없다.",
+      "where": "Tools 격자, /terms",
+      "look": "커버 회전·펼침 견본",
+      "tags": [
+        "#캐러셀",
+        "#입자"
+      ],
+      "reuse": "커버 회전 배치 아이디어"
+    },
+    {
+      "url": "https://motion-brew.com/",
+      "mode": "visual",
+      "result": "끝까지 봤다(Geist). 부품 102개 전부 MIT, 가입 불필요, 키보드와 동작 줄이기 대응을 안내한다. 카드 33, 차트 14, 글자 10 등.",
+      "where": "홈 → Components, About",
+      "look": "바로 조작되는 카드들",
+      "tags": [
+        "#MIT",
+        "#카드움직임"
+      ],
+      "reuse": "비용 없이 웹 화면에 시험"
+    },
+    {
+      "url": "https://motion-brew.com/category/cards",
+      "mode": "visual",
+      "result": "카드 부품 33종: 올리면 사진이 녹거나 삭아 사라짐, 후기 카드 더미 넘김, 지구본 카드 등.",
+      "where": "Kinds → Cards",
+      "look": "사진이 무너지는 호버",
+      "tags": [
+        "#호버왜곡"
+      ],
+      "reuse": "커버에 올렸을 때의 반응"
+    },
+    {
+      "url": "https://tactileui.dev/",
+      "mode": "visual",
+      "result": "끝까지 봤다(Instrument Sans와 IH Gloock, 밝은 회색). 핀 스크린, 조리개 열림, 주행계, 손잡이처럼 실물 장비 질감의 부품.",
+      "where": "첫 화면 Pin Screen → Play with them",
+      "look": "만지는 느낌의 물리 반응",
+      "tags": [
+        "#실물질감",
+        "#핀스크린"
+      ],
+      "reuse": "앨범 페이지의 손맛 장치"
+    },
+    {
+      "url": "https://tactileui.dev/c/all",
+      "mode": "visual",
+      "result": "367개 조각(오브젝트 42, 블록 60, 부품 237, 템플릿 28) 가운데 턴테이블, 카세트, 덱, 믹서 같은 음향 장비 모양이 있다. 일부는 로그인 전에는 녹화만 보인다.",
+      "where": "Browse everything → Turntable / Cassette / Deck",
+      "look": "음향 장비형 부품의 조작 방식",
+      "tags": [
+        "#턴테이블",
+        "#카세트"
+      ],
+      "reuse": "음반 사이트의 재생 장치 아이디어"
+    },
+    {
+      "url": "https://tactileui.dev/licence",
+      "mode": "text",
+      "result": "Pass 보유자는 완성물에 자유롭게 쓰고 원본 재배포는 금지, 1인 1라이선스. 무료 6개는 MIT, Founder Pass 99달러는 2026-12-31까지이고 이후 129달러로 적혀 있다.",
+      "where": "Licence, /docs/start-free",
+      "look": "무료 범위와 가격",
+      "tags": [
+        "#라이선스"
+      ],
+      "reuse": "쓰기 전에 조건 확인"
+    }
+  ],
+  "analysis": {
+    "intent": "움직임 라이브러리를 실제 동작 화면으로 한 장씩 보여 주고 'MOTION' 댓글을 모으는 소개 게시물로 해석했다.",
+    "layout": "표지(타일 벽과 고정 제목), 한 장에 라이브러리 하나(창 목업과 이름), 링크 안내. 머리말과 진행 점은 같은 자리.",
+    "type": "크림색 굵은 산세리프 제목. 글꼴 이름은 확인하지 않았다.",
+    "color": "검정 점 격자, 크림 글자, 형광 연두(약 #e1ee04) 하나.",
+    "metrics": "측정: 8장 중 영상 7개 12.0·6.0·6.0·8.1·6.0·9.0·8.3초, 720×900. 눈대중: 창 목업이 화면 폭의 약 85%.",
+    "strength": "같은 틀 안에서 창 내용만 바뀌어 라이브러리마다 성격 차이가 바로 비교된다.",
+    "weakness": "Transitions.dev 장이 빠졌고 링크는 댓글 뒤에 있다. 대부분 AI 제품 화면용이고 유료 단계가 있다.",
+    "apply": "음반 웹 화면의 곡 정보 전환은 스플릿 플랩·숫자 굴림, 손맛은 턴테이블·카세트형 조작, 도는 커버 고리는 점 입자 방식을 참고해 직접 만든다.",
+    "avoid": "부품을 모아 붙이기만 한 화면. 유료 원본을 공개 저장소에 올리기.",
+    "fit": "포트폴리오 사이트, 음반 랜딩 화면, 제품 데모",
+    "compare": "'정지 커버, 반복 모션, 웹 상호작용'에 바로 쓸 재료다. 다만 AI 제품풍 구슬과 보라 그라데이션은 취향과 어긋나 골라 써야 한다."
+  },
+  "remaining": "영상 7개는 프레임 표본만 보았고(watched_ms 0) 이어서 재생하지 않았다. 라이브러리 코드는 설치·시험하지 않았고 로그인해야 보이는 원본은 보지 않았다. 게시물에 빠진 5번째 장의 내용은 확인할 수 없다."
+}
