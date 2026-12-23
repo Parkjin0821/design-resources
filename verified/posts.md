@@ -5,7 +5,7 @@
 기존 기록은 간접 근거다. 원본 기록 완료도 외부 사이트 조작이나 자산 사용 허가를 보증하지 않는다.
 대기 건수는 신규·부분 확인·영상 재확인·주소 오류를 센다. 기존 자료는 선택할 때 다시 연다.
 
-## 분석 대기 (165)
+## 분석 대기 (166)
 
 - 주소 확인 필요 · 2026-12-17-bulnabang-club · [websites/collections/2026-12-17-bulnabang-club.md](../websites/collections/2026-12-17-bulnabang-club.md)
 - 부분 확인 · 1/1장 · 영상 0/1 · [DGDq56tRYWw](https://www.threads.com/@midu.dev/post/DGDq56tRYWw) · [verified/reviews/DGDq56tRYWw.json](../verified/reviews/DGDq56tRYWw.json)
@@ -170,6 +170,7 @@
 - 부분 확인 · 1/1장 · 영상 0/1 · [DhNmqveB7n6](https://www.instagram.com/reel/DhNmqveB7n6/) · [verified/reviews/DhNmqveB7n6.json](../verified/reviews/DhNmqveB7n6.json)
 - 부분 확인 · 1/1장 · 영상 0/1 · [DhNn4Rok8ji](https://www.threads.com/@won_.ii_graphic/post/DhNn4Rok8ji) · [verified/reviews/DhNn4Rok8ji.json](../verified/reviews/DhNn4Rok8ji.json)
 - 미분석 · [DhODrovheUE](https://www.instagram.com/reel/DhODrovheUE/) · [inbox/DhODrovheUE.json](../inbox/DhODrovheUE.json)
+- 미분석 · [DhP3zFAo_Rq](https://www.instagram.com/p/DhP3zFAo_Rq/) · [inbox/DhP3zFAo_Rq.json](../inbox/DhP3zFAo_Rq.json)
 - 부분 확인 · 4/4장 · 영상 0/4 · [DhPCU8-FxGR](https://www.threads.com/@yesleocan/post/DhPCU8-FxGR) · [verified/reviews/DhPCU8-FxGR.json](../verified/reviews/DhPCU8-FxGR.json)
 - 미분석 · [DhPJ7vgEyWf](https://www.instagram.com/p/DhPJ7vgEyWf/) · [inbox/DhPJ7vgEyWf.json](../inbox/DhPJ7vgEyWf.json)
 
@@ -428,6 +429,7 @@
 | DhNmqveB7n6 | [수집함](../inbox/DhNmqveB7n6.json) | [부분 확인 · 1/1장 · 영상 0/1](reviews/DhNmqveB7n6.json) |
 | DhNn4Rok8ji | [수집함](../inbox/DhNn4Rok8ji.json) | [부분 확인 · 1/1장 · 영상 0/1](reviews/DhNn4Rok8ji.json) |
 | DhODrovheUE | [수집함](../inbox/DhODrovheUE.json) | 미분석 |
+| DhP3zFAo_Rq | [수집함](../inbox/DhP3zFAo_Rq.json) | 미분석 |
 | DhPCU8-FxGR | [수집함](../inbox/DhPCU8-FxGR.json) | [부분 확인 · 4/4장 · 영상 0/4](reviews/DhPCU8-FxGR.json) |
 | DhPJ7vgEyWf | [수집함](../inbox/DhPJ7vgEyWf.json) | 미분석 |
 | DNkeALXTNOB | [수집함](../inbox/DNkeALXTNOB.json) | [원본 기록 완료 · 10/10장 · 영상 0/0](reviews/DNkeALXTNOB.json) |
