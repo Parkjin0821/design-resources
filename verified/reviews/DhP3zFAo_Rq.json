@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-25",
+  "title": "Adobe Express 2027 디자인 트렌드 7가지 카드",
+  "labels": [
+    "디자인트렌드/연도별",
+    "디자인트렌드/스타일별",
+    "SNS디자인/카드뉴스",
+    "모션그래픽/키네틱타이포",
+    "#손맛",
+    "#Adobe"
+  ],
+  "total": 9,
+  "videos": 9,
+  "slides": [
+    {
+      "n": 1,
+      "type": "video",
+      "duration_ms": 2033,
+      "watched_ms": 2033,
+      "observed": "은색 풍선 숫자 2027이 주인공인 표지. 작은 원형 배지가 붙어 있다.",
+      "change": "풍선 숫자와 제목은 그대로 있고 배지만 회전한다."
+    },
+    {
+      "n": 2,
+      "type": "video",
+      "duration_ms": 2033,
+      "watched_ms": 2033,
+      "observed": "Notes from elsewhere: 진한 빨강 바탕. 손글씨 메모지, 낙서가 가득한 빨간 초대장, 필름처럼 이은 여행 사진.",
+      "change": "약 0.3초에 'Notes from elsewhere' 글자가 하나씩 나오고 0.6초에 예시가 차례로 나타나 0.9초에 완성된 뒤 끝까지 멈춰 있다."
+    },
+    {
+      "n": 3,
+      "type": "video",
+      "duration_ms": 2033,
+      "watched_ms": 2033,
+      "observed": "Neo-lavish: 연보라 바탕. 금박 느낌 테두리의 붉은 초대장 두 장과 은빛 입체 글자의 보라색 판.",
+      "change": "약 0.3초에 'Neo-lavish' 글자가 하나씩 나오고 0.6초에 예시가 차례로 나타나 0.9초에 완성된 뒤 끝까지 멈춰 있다."
+    },
+    {
+      "n": 4,
+      "type": "video",
+      "duration_ms": 2033,
+      "watched_ms": 2033,
+      "observed": "Senses in sync: 검정 바탕. 번지는 보라 그러데이션, 파란 거친 질감, 유리처럼 비치는 사진 판.",
+      "change": "약 0.3초에 'Senses in sync' 글자가 하나씩 나오고 0.6초에 예시가 차례로 나타나 0.9초에 완성된 뒤 끝까지 멈춰 있다."
+    },
+    {
+      "n": 5,
+      "type": "video",
+      "duration_ms": 2033,
+      "watched_ms": 2033,
+      "observed": "Retro revival: 주황 바탕. 물결 줄무늬와 선글라스 인물, 둥근 옛 글자의 카페 판, 카세트가 놓인 판.",
+      "change": "약 0.3초에 'Retro revival' 글자가 하나씩 나오고 0.6초에 예시가 차례로 나타나 0.9초에 완성된 뒤 끝까지 멈춰 있다."
+    },
+    {
+      "n": 6,
+      "type": "video",
+      "duration_ms": 2033,
+      "watched_ms": 2033,
+      "observed": "Lorecore: 검정 바탕. 붉은 달과 장식 끈, 달과 숲의 콜라주, 날개를 편 불새 그림.",
+      "change": "약 0.3초에 'Lorecore' 글자가 하나씩 나오고 0.6초에 예시가 차례로 나타나 0.9초에 완성된 뒤 끝까지 멈춰 있다."
+    },
+    {
+      "n": 7,
+      "type": "video",
+      "duration_ms": 2033,
+      "watched_ms": 2033,
+      "observed": "Quirk factor: 파랑 바탕. 안경 쓴 염소, 체크무늬 속 털 달린 캐릭터, 둥근 입체 조형.",
+      "change": "약 0.3초에 'Quirk factor' 글자가 하나씩 나오고 0.6초에 예시가 차례로 나타나 0.9초에 완성된 뒤 끝까지 멈춰 있다."
+    },
+    {
+      "n": 8,
+      "type": "video",
+      "duration_ms": 2033,
+      "watched_ms": 2033,
+      "observed": "That's my type: 조금 더 진한 파랑 바탕. 원판을 따라 도는 글자, 굵은 세리프와 필기체를 섞은 판 두 장.",
+      "change": "약 0.3초에 'That's my type' 글자가 하나씩 나오고 0.6초에 예시가 차례로 나타나 0.9초에 완성된 뒤 끝까지 멈춰 있다."
+    },
+    {
+      "n": 9,
+      "type": "video",
+      "duration_ms": 2033,
+      "watched_ms": 2033,
+      "observed": "남색 방사광 바탕에 작성자 소개 카드를 둔 마무리 장.",
+      "change": "소개 카드가 뒤집히며 들어와 가운데 멈춘다."
+    }
+  ],
+  "caption": "사람 손맛이 나는 디자인을 주제로, Adobe Express가 고른 2027 트렌드 가운데 소개하고 싶은 것을 추렸다는 글. 스크랩북·질감·과감한 글자·Y2K 복고를 예로 들고 저장을 권한다.",
+  "links": [
+    {
+      "url": "https://www.adobe.com/express/learn/blog/design-trends-2027",
+      "mode": "text",
+      "result": "2026-12-17 글을 끝까지 읽었다. 트렌드는 10가지로 Notes from elsewhere, Senses in sync, Neo-lavish, That's my type, Retro revival, Lorecore, Behind the scenes, Quirk factor, Cultural remix, Manual override. 공통 주제는 사람이 만든 티가 나는 디자인이다. 항목마다 붙은 템플릿은 무료와 유료가 섞여 표시된다. 2026-12-22 기록(DhNmqveB7n6)에서는 403으로 막혔던 주소다.",
+      "where": "본문 처음부터 끝까지",
+      "look": "각 트렌드의 적용 설명, 특히 That's my type",
+      "tags": [
+        "#손맛",
+        "#글자주인공",
+        "#아날로그섞기"
+      ],
+      "reuse": "포스터·음반 시안의 방향 낱말"
+    }
+  ],
+  "analysis": {
+    "intent": "긴 원문을 저장하기 쉬운 이름표 카드로 바꿔 전달한다고 해석했다. 소리는 끄고 봤다.",
+    "layout": "위에 작은 이름표, 가운데 트렌드 이름과 기울인 예시 3장, 아래 흰 설명 상자. 이름표와 설명 상자는 처음부터 고정이다.",
+    "type": "트렌드 이름이 가장 크고 설명은 작은 고딕이다. 글꼴 이름은 확인하지 않았다.",
+    "color": "장마다 바탕색 하나를 바꾼다: 빨강·연보라·검정·주황·검정·파랑·파랑·남색.",
+    "metrics": "측정: 영상 9개가 각 2.03초, 1080×1440. 눈대중: 예시 3장의 기울기는 약 -5도, 0도, +8도.",
+    "strength": "움직임이 1초 안에 끝나 읽는 시간을 빼앗지 않는다. 설명을 고정해 둔 덕분에 바로 읽을 수 있다.",
+    "weakness": "원문 10가지 중 Behind the scenes, Cultural remix, Manual override가 빠졌는데 7가지라고 밝히지 않는다. 예시가 작아 세부를 볼 수 없다.",
+    "apply": "카드뉴스를 움직일 때 설명은 고정하고 제목 0.3초, 그림 0.6초, 완성 0.9초로 짧게 끝낸다.",
+    "avoid": "Adobe 템플릿 화면을 따라 만들거나 '올해 유행'만을 이유로 고르지 않는다.",
+    "fit": "트렌드 소개 카드뉴스, 시안 방향을 나누는 첫 회의",
+    "compare": "글자가 주인공이라는 포스터 취향과 That's my type이 맞는다. 일곱 장이 같은 틀인 점은 카드뉴스 절차의 반복 규칙과 어긋난다."
+  },
+  "remaining": ""
+}
