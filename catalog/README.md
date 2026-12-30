@@ -5,7 +5,7 @@
 첫 분류가 주 분야다. 다른 분류는 함께 검색할 활용 후보이며 제작 근거는 원본에서 확인한다.
 한 게시물이 여러 분야에 표시된다. 괄호 안은 각 분야에서 찾을 수 있는 게시물 수다.
 
-게시물 283건 · 대분류 30개 · 세부 분류 190개
+게시물 293건 · 대분류 30개 · 세부 분류 190개
 
 [포스터](#c1) | [웹디자인](#c2) | [UI디자인](#c3) | [UX디자인](#c4) | [포트폴리오](#c5) | [상세페이지](#c6) | [브랜딩](#c7) | [타이포그래피](#c8) | [폰트](#c9) | [모션그래픽](#c10) | [웹인터랙션](#c11) | [3D디자인](#c12) | [그래픽디자인](#c13) | [아이콘](#c14) | [일러스트](#c15) | [사진](#c16) | [색상](#c17) | [그리드·레이아웃](#c18) | [질감·효과](#c19) | [편집디자인](#c20) | [패키지디자인](#c21) | [SNS디자인](#c22) | [발표자료](#c23) | [데이터시각화](#c24) | [공간디자인](#c25) | [AI디자인](#c26) | [디자인스킬](#c27) | [디자인리소스](#c28) | [디자인트렌드](#c29) | [디자인스튜디오](#c30)
 
@@ -903,19 +903,23 @@ Claude · GPT · Codex · Figma · MCP · 플러그인
 
 <a id="c31"></a>
 
-## 분류 전 (62)
+## 분류 전 (72)
 
 
 
 | 기록 | 분류와 태그 | 원본 |
 |---|---|---|
+| [DPlzojrDoqj](../inbox/DPlzojrDoqj.json) |  | [DPlzojrDoqj](https://www.threads.com/@ai__frontier/post/DPlzojrDoqj) |
 | [DZKKkj7AIfA](../inbox/DZKKkj7AIfA.json) |  | [DZKKkj7AIfA](https://www.instagram.com/p/DZKKkj7AIfA/) |
 | [DbYXDX8swj8](../inbox/DbYXDX8swj8.json) |  | [DbYXDX8swj8](https://www.instagram.com/reel/DbYXDX8swj8/) |
+| [DcOGDBJMeqm](../inbox/DcOGDBJMeqm.json) |  | [DcOGDBJMeqm](https://www.instagram.com/reel/DcOGDBJMeqm/) |
 | [DdO2sdrTP7R](../inbox/DdO2sdrTP7R.json) |  | [DdO2sdrTP7R](https://www.instagram.com/reel/DdO2sdrTP7R/) |
 | [De17DNpueQM](../inbox/De17DNpueQM.json) |  | [De17DNpueQM](https://www.instagram.com/reel/De17DNpueQM/) |
 | [DeZLTwLoss7](../inbox/DeZLTwLoss7.json) |  | [DeZLTwLoss7](https://www.instagram.com/reel/DeZLTwLoss7/) |
 | [Deby7NmBP9-](../inbox/Deby7NmBP9-.json) |  | [Deby7NmBP9-](https://www.instagram.com/reel/Deby7NmBP9-/) |
+| [Df7g4aUB4H0](../inbox/Df7g4aUB4H0.json) |  | [Df7g4aUB4H0](https://www.instagram.com/reel/Df7g4aUB4H0/) |
 | [DfUWhmJht-u](../inbox/DfUWhmJht-u.json) |  | [DfUWhmJht-u](https://www.instagram.com/reel/DfUWhmJht-u/) |
+| [DfXbLoLRrSI](../inbox/DfXbLoLRrSI.json) |  | [DfXbLoLRrSI](https://www.instagram.com/reel/DfXbLoLRrSI/) |
 | [Df_huzjt-H6](../inbox/Df_huzjt-H6.json) |  | [Df_huzjt-H6](https://www.instagram.com/reel/Df_huzjt-H6/) |
 | [DfgmH_WiGfP](../inbox/DfgmH_WiGfP.json) |  | [DfgmH_WiGfP](https://www.instagram.com/p/DfgmH_WiGfP/) |
 | [DfhtAvJEc_Z](../inbox/DfhtAvJEc_Z.json) |  | [DfhtAvJEc_Z](https://www.instagram.com/p/DfhtAvJEc_Z/) |
@@ -944,6 +948,7 @@ Claude · GPT · Codex · Figma · MCP · 플러그인
 | [Dg9Zjq7EY6Z](../inbox/Dg9Zjq7EY6Z.json) |  | [Dg9Zjq7EY6Z](https://www.instagram.com/p/Dg9Zjq7EY6Z/) |
 | [Dg9_y1ORxmB](../inbox/Dg9_y1ORxmB.json) |  | [Dg9_y1ORxmB](https://www.instagram.com/reel/Dg9_y1ORxmB/) |
 | [Dg9m2AWkRQc](../inbox/Dg9m2AWkRQc.json) |  | [Dg9m2AWkRQc](https://www.instagram.com/p/Dg9m2AWkRQc/) |
+| [DgDJLxJSFfp](../inbox/DgDJLxJSFfp.json) |  | [DgDJLxJSFfp](https://www.instagram.com/reel/DgDJLxJSFfp/) |
 | [DgKOCXWE5_e](../inbox/DgKOCXWE5_e.json) |  | [DgKOCXWE5_e](https://www.instagram.com/p/DgKOCXWE5_e/) |
 | [DgNznEVjUMH](../inbox/DgNznEVjUMH.json) |  | [DgNznEVjUMH](https://www.instagram.com/p/DgNznEVjUMH/) |
 | [DgQejcZDCik](../inbox/DgQejcZDCik.json) |  | [DgQejcZDCik](https://www.instagram.com/p/DgQejcZDCik/) |
@@ -964,10 +969,15 @@ Claude · GPT · Codex · Figma · MCP · 플러그인
 | [DhIEtFXiOxS](../inbox/DhIEtFXiOxS.json) |  | [DhIEtFXiOxS](https://www.instagram.com/reel/DhIEtFXiOxS/) |
 | [DhLutakt2-g](../inbox/DhLutakt2-g.json) |  | [DhLutakt2-g](https://www.instagram.com/reel/DhLutakt2-g/) |
 | [DhPwtZKADMK](../inbox/DhPwtZKADMK.json) |  | [DhPwtZKADMK](https://www.instagram.com/reel/DhPwtZKADMK/) |
+| [DhZ-atpKWaC](../inbox/DhZ-atpKWaC.json) |  | [DhZ-atpKWaC](https://www.instagram.com/reel/DhZ-atpKWaC/) |
 | [DhZby4dktNQ](../inbox/DhZby4dktNQ.json) |  | [DhZby4dktNQ](https://www.instagram.com/p/DhZby4dktNQ/) |
+| [DhbBrpTt6PH](../inbox/DhbBrpTt6PH.json) |  | [DhbBrpTt6PH](https://www.instagram.com/reel/DhbBrpTt6PH/) |
 | [DhbFapateJF](../inbox/DhbFapateJF.json) |  | [DhbFapateJF](https://www.instagram.com/reel/DhbFapateJF/) |
 | [DhbkxNLgEUj](../inbox/DhbkxNLgEUj.json) |  | [DhbkxNLgEUj](https://www.instagram.com/reel/DhbkxNLgEUj/) |
+| [Dhd7tNsN0gj](../inbox/Dhd7tNsN0gj.json) |  | [Dhd7tNsN0gj](https://www.instagram.com/reel/Dhd7tNsN0gj/) |
 | [Dhed1BSoURF](../inbox/Dhed1BSoURF.json) |  | [Dhed1BSoURF](https://www.instagram.com/p/Dhed1BSoURF/) |
+| [DhfimCsv133](../inbox/DhfimCsv133.json) |  | [DhfimCsv133](https://www.instagram.com/reel/DhfimCsv133/) |
 | [DhfsA1MhwYc](../inbox/DhfsA1MhwYc.json) |  | [DhfsA1MhwYc](https://www.instagram.com/reel/DhfsA1MhwYc/) |
 | [DhfuwKcI9Vo](../inbox/DhfuwKcI9Vo.json) |  | [DhfuwKcI9Vo](https://www.instagram.com/p/DhfuwKcI9Vo/) |
 | [Dhg7CsAu4z3](../inbox/Dhg7CsAu4z3.json) |  | [Dhg7CsAu4z3](https://www.instagram.com/reel/Dhg7CsAu4z3/) |
+| [DhgU3eMpm1O](../inbox/DhgU3eMpm1O.json) |  | [DhgU3eMpm1O](https://www.instagram.com/reel/DhgU3eMpm1O/) |
