@@ -62,9 +62,9 @@
   "catalog": {
     "groups": 30,
     "subgroups": 190,
-    "posts": 300,
-    "pending": 189,
-    "unclassified": 79,
+    "posts": 301,
+    "pending": 190,
+    "unclassified": 80,
     "structured": 160,
     "historical_only": 61
   }
