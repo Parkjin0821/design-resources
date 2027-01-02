@@ -5,7 +5,7 @@
 기존 기록은 간접 근거다. 원본 기록 완료도 외부 사이트 조작이나 자산 사용 허가를 보증하지 않는다.
 대기 건수는 신규·부분 확인·영상 재확인·주소 오류를 센다. 기존 자료는 선택할 때 다시 연다.
 
-## 분석 대기 (191)
+## 분석 대기 (199)
 
 - 주소 확인 필요 · 2026-12-17-bulnabang-club · [websites/collections/2026-12-17-bulnabang-club.md](../websites/collections/2026-12-17-bulnabang-club.md)
 - 부분 확인 · 1/1장 · 영상 0/1 · [DGDq56tRYWw](https://www.threads.com/@midu.dev/post/DGDq56tRYWw) · [verified/reviews/DGDq56tRYWw.json](../verified/reviews/DGDq56tRYWw.json)
@@ -61,6 +61,7 @@
 - 미분석 · [Dg-bOR0CifK](https://www.instagram.com/reel/Dg-bOR0CifK/) · [inbox/Dg-bOR0CifK.json](../inbox/Dg-bOR0CifK.json)
 - 미분석 · [Dg-vJMoREWT](https://www.instagram.com/reel/Dg-vJMoREWT/) · [inbox/Dg-vJMoREWT.json](../inbox/Dg-vJMoREWT.json)
 - 미분석 · [Dg0AARCDgRD](https://www.instagram.com/p/Dg0AARCDgRD/) · [inbox/Dg0AARCDgRD.json](../inbox/Dg0AARCDgRD.json)
+- 미분석 · [Dg0CJFpCBI1](https://www.instagram.com/p/Dg0CJFpCBI1/) · [inbox/Dg0CJFpCBI1.json](../inbox/Dg0CJFpCBI1.json)
 - 부분 확인 · 7/7장 · 영상 4/4 · [Dg0hGY0kVHk](https://www.instagram.com/p/Dg0hGY0kVHk/) · [verified/reviews/Dg0hGY0kVHk.json](../verified/reviews/Dg0hGY0kVHk.json)
 - 미분석 · [Dg0pz_SDVAb](https://www.instagram.com/p/Dg0pz_SDVAb/) · [inbox/Dg0pz_SDVAb.json](../inbox/Dg0pz_SDVAb.json)
 - 부분 확인 · 1/1장 · 영상 0/1 · [Dg2LLxVka0-](https://www.threads.com/@sapjil.mole/post/Dg2LLxVka0-) · [verified/reviews/Dg2LLxVka0-.json](../verified/reviews/Dg2LLxVka0-.json)
@@ -181,6 +182,7 @@
 - 부분 확인 · 9/9장 · 영상 8/8 · [DhPJ7vgEyWf](https://www.instagram.com/p/DhPJ7vgEyWf/) · [verified/reviews/DhPJ7vgEyWf.json](../verified/reviews/DhPJ7vgEyWf.json)
 - 미분석 · [DhPwtZKADMK](https://www.instagram.com/reel/DhPwtZKADMK/) · [inbox/DhPwtZKADMK.json](../inbox/DhPwtZKADMK.json)
 - 부분 확인 · 9/9장 · 영상 0/0 · [DhSPS5BGOD-](https://www.instagram.com/p/DhSPS5BGOD-/) · [verified/reviews/DhSPS5BGOD-.json](../verified/reviews/DhSPS5BGOD-.json)
+- 미분석 · [DhTMkNdDv2e](https://www.instagram.com/p/DhTMkNdDv2e/) · [inbox/DhTMkNdDv2e.json](../inbox/DhTMkNdDv2e.json)
 - 미분석 · [DhYjkPgDrTU](https://www.threads.com/@aiuniqreate/post/DhYjkPgDrTU) · [inbox/DhYjkPgDrTU.json](../inbox/DhYjkPgDrTU.json)
 - 미분석 · [DhZ-atpKWaC](https://www.instagram.com/reel/DhZ-atpKWaC/) · [inbox/DhZ-atpKWaC.json](../inbox/DhZ-atpKWaC.json)
 - 미분석 · [DhZby4dktNQ](https://www.instagram.com/p/DhZby4dktNQ/) · [inbox/DhZby4dktNQ.json](../inbox/DhZby4dktNQ.json)
@@ -195,9 +197,15 @@
 - 미분석 · [DhfuwKcI9Vo](https://www.instagram.com/p/DhfuwKcI9Vo/) · [inbox/DhfuwKcI9Vo.json](../inbox/DhfuwKcI9Vo.json)
 - 미분석 · [Dhg7CsAu4z3](https://www.instagram.com/reel/Dhg7CsAu4z3/) · [inbox/Dhg7CsAu4z3.json](../inbox/Dhg7CsAu4z3.json)
 - 미분석 · [DhgU3eMpm1O](https://www.instagram.com/reel/DhgU3eMpm1O/) · [inbox/DhgU3eMpm1O.json](../inbox/DhgU3eMpm1O.json)
+- 미분석 · [DhiRiSCET8t](https://www.instagram.com/p/DhiRiSCET8t/) · [inbox/DhiRiSCET8t.json](../inbox/DhiRiSCET8t.json)
 - 미분석 · [Dhj66oKsxlk](https://www.instagram.com/reel/Dhj66oKsxlk/) · [inbox/Dhj66oKsxlk.json](../inbox/Dhj66oKsxlk.json)
 - 미분석 · [DhkM5mJRn9Q](https://www.instagram.com/reel/DhkM5mJRn9Q/) · [inbox/DhkM5mJRn9Q.json](../inbox/DhkM5mJRn9Q.json)
 - 미분석 · [DhkfeuGpDa-](https://www.instagram.com/reel/DhkfeuGpDa-/) · [inbox/DhkfeuGpDa-.json](../inbox/DhkfeuGpDa-.json)
+- 미분석 · [Dhkp_33gHR2](https://www.instagram.com/p/Dhkp_33gHR2/) · [inbox/Dhkp_33gHR2.json](../inbox/Dhkp_33gHR2.json)
+- 미분석 · [DhlhNStHx4r](https://www.instagram.com/p/DhlhNStHx4r/) · [inbox/DhlhNStHx4r.json](../inbox/DhlhNStHx4r.json)
+- 미분석 · [DhmodWoD7MM](https://www.instagram.com/p/DhmodWoD7MM/) · [inbox/DhmodWoD7MM.json](../inbox/DhmodWoD7MM.json)
+- 미분석 · [DhnGq_VDvLY](https://www.instagram.com/p/DhnGq_VDvLY/) · [inbox/DhnGq_VDvLY.json](../inbox/DhnGq_VDvLY.json)
+- 미분석 · [DhnJIjDI5Gt](https://www.instagram.com/p/DhnJIjDI5Gt/) · [inbox/DhnJIjDI5Gt.json](../inbox/DhnJIjDI5Gt.json)
 
 ## 전체
 
@@ -256,6 +264,7 @@
 | Dg-TaVQtw2O | [수집함](../inbox/Dg-TaVQtw2O.json) | 미분석 |
 | Dg-vJMoREWT | [수집함](../inbox/Dg-vJMoREWT.json) | 미분석 |
 | Dg0AARCDgRD | [수집함](../inbox/Dg0AARCDgRD.json) | 미분석 |
+| Dg0CJFpCBI1 | [수집함](../inbox/Dg0CJFpCBI1.json) | 미분석 |
 | Dg0hGY0kVHk | [websites](../websites/collections/2026-12-12-textura-logos-identity-part10.md) | [부분 확인 · 7/7장 · 영상 4/4](reviews/Dg0hGY0kVHk.json) · [이전 기록](02-websites-ui-design.md#ig-Dg0hGY0kVHk) |
 | Dg0pz_SDVAb | [수집함](../inbox/Dg0pz_SDVAb.json) | 미분석 |
 | Dg1FIwoivhp | [수집함](../inbox/Dg1FIwoivhp.json) | [원본 기록 완료 · 1/1장 · 영상 0/0](reviews/Dg1FIwoivhp.json) |
@@ -457,20 +466,26 @@
 | DHHpO4RAXIZ | [수집함](../inbox/DHHpO4RAXIZ.json) | [부분 확인 · 1/1장 · 영상 0/1](reviews/DHHpO4RAXIZ.json) |
 | DhHzKf3ibsF | [수집함](../inbox/DhHzKf3ibsF.json) | [부분 확인 · 9/9장 · 영상 0/1](reviews/DhHzKf3ibsF.json) |
 | DhIEtFXiOxS | [수집함](../inbox/DhIEtFXiOxS.json) | 미분석 |
+| DhiRiSCET8t | [수집함](../inbox/DhiRiSCET8t.json) | 미분석 |
 | Dhj66oKsxlk | [수집함](../inbox/Dhj66oKsxlk.json) | 미분석 |
 | DhK2NyshCR9 | [수집함](../inbox/DhK2NyshCR9.json) | [부분 확인 · 1/1장 · 영상 1/1](reviews/DhK2NyshCR9.json) |
 | DhkfeuGpDa- | [수집함](../inbox/DhkfeuGpDa-.json) | 미분석 |
 | DhKjZybkpBd | [수집함](../inbox/DhKjZybkpBd.json) | [원본 기록 완료 · 1/1장 · 영상 0/0](reviews/DhKjZybkpBd.json) |
 | DhkM5mJRn9Q | [수집함](../inbox/DhkM5mJRn9Q.json) | 미분석 |
+| Dhkp_33gHR2 | [수집함](../inbox/Dhkp_33gHR2.json) | 미분석 |
 | DhL1iyQB51s | [수집함](../inbox/DhL1iyQB51s.json) | [부분 확인 · 1/1장 · 영상 1/1](reviews/DhL1iyQB51s.json) |
+| DhlhNStHx4r | [수집함](../inbox/DhlhNStHx4r.json) | 미분석 |
 | DhLutakt2-g | [수집함](../inbox/DhLutakt2-g.json) | 미분석 |
 | DhMIUqmBzDE | [수집함](../inbox/DhMIUqmBzDE.json) | [부분 확인 · 1/1장 · 영상 0/1](reviews/DhMIUqmBzDE.json) |
 | DhMjjDNHan1 | [수집함](../inbox/DhMjjDNHan1.json) | [원본 기록 완료 · 12/12장 · 영상 11/11](reviews/DhMjjDNHan1.json) |
+| DhmodWoD7MM | [수집함](../inbox/DhmodWoD7MM.json) | 미분석 |
 | DhMuvYBE8vn | [수집함](../inbox/DhMuvYBE8vn.json) | [원본 기록 완료 · 1/1장 · 영상 0/0](reviews/DhMuvYBE8vn.json) |
 | DhMxrZHEcOt | [수집함](../inbox/DhMxrZHEcOt.json) | [원본 기록 완료 · 9/9장 · 영상 0/0](reviews/DhMxrZHEcOt.json) |
 | DhN36OiIhbO | [수집함](../inbox/DhN36OiIhbO.json) | [부분 확인 · 1/1장 · 영상 1/1](reviews/DhN36OiIhbO.json) |
 | DhNdgucI-q4 | [수집함](../inbox/DhNdgucI-q4.json) | [부분 확인 · 9/9장 · 영상 0/0](reviews/DhNdgucI-q4.json) |
 | DhNE-vSiBlr | [수집함](../inbox/DhNE-vSiBlr.json) | [부분 확인 · 8/8장 · 영상 0/7](reviews/DhNE-vSiBlr.json) |
+| DhnGq_VDvLY | [수집함](../inbox/DhnGq_VDvLY.json) | 미분석 |
+| DhnJIjDI5Gt | [수집함](../inbox/DhnJIjDI5Gt.json) | 미분석 |
 | DhNmqveB7n6 | [수집함](../inbox/DhNmqveB7n6.json) | [부분 확인 · 1/1장 · 영상 0/1](reviews/DhNmqveB7n6.json) |
 | DhNn4Rok8ji | [수집함](../inbox/DhNn4Rok8ji.json) | [부분 확인 · 1/1장 · 영상 0/1](reviews/DhNn4Rok8ji.json) |
 | DhODrovheUE | [수집함](../inbox/DhODrovheUE.json) | [부분 확인 · 1/1장 · 영상 1/1](reviews/DhODrovheUE.json) |
@@ -479,6 +494,7 @@
 | DhPJ7vgEyWf | [수집함](../inbox/DhPJ7vgEyWf.json) | [부분 확인 · 9/9장 · 영상 8/8](reviews/DhPJ7vgEyWf.json) |
 | DhPwtZKADMK | [수집함](../inbox/DhPwtZKADMK.json) | 미분석 |
 | DhSPS5BGOD- | [수집함](../inbox/DhSPS5BGOD-.json) | [부분 확인 · 9/9장 · 영상 0/0](reviews/DhSPS5BGOD-.json) |
+| DhTMkNdDv2e | [수집함](../inbox/DhTMkNdDv2e.json) | 미분석 |
 | DhYjkPgDrTU | [수집함](../inbox/DhYjkPgDrTU.json) | 미분석 |
 | DhZ-atpKWaC | [수집함](../inbox/DhZ-atpKWaC.json) | 미분석 |
 | DhZby4dktNQ | [수집함](../inbox/DhZby4dktNQ.json) | 미분석 |
